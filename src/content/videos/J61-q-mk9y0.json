@@ -1,0 +1,16 @@
+{
+  "id": "J61-q-mk9y0",
+  "titulo": "LLM-as-a-Judge: How to Grade AI Agents | Stanford CS329Z Lecture 13 with John Yang",
+  "canal": "Stanford Online",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Aula sobre como usar um LLM como avaliador de agentes: tipos de avaliador, vieses conhecidos, comparação pareada e pontual, e medida de não determinismo com pass@k e pass^k. Para quem monta avaliações de agentes.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=J61-q-mk9y0",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-11-29",
+  "verificado_em": "2026-11-29"
+}

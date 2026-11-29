@@ -1,0 +1,16 @@
+{
+  "id": "WVCz1Lg7XFo",
+  "titulo": "Mixture of Experts and Looped Transformers from Scratch",
+  "canal": "Vizuara",
+  "modulo": 5,
+  "nivel": "Intermediário",
+  "resumo": "Aula que implementa do zero uma camada Mixture of Experts e um transformer em laço, que reaplica os mesmos blocos várias vezes. Para quem já conhece o transformer e quer ver o roteamento e o laço em código.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=WVCz1Lg7XFo",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-11-29",
+  "verificado_em": "2026-11-29"
+}

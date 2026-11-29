@@ -1,0 +1,16 @@
+{
+  "id": "N3lMEjynpr8",
+  "titulo": "Is Context Rot Still Real? I Tested All 5 Failure Modes",
+  "canal": "Prompt Engineering",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Explica com um agente de código os cinco modos de degradação do contexto em agentes longos, de envenenamento a autocondicionamento, e a correção usual de cada um: validação, compactação, curadoria de ferramentas e poda.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=N3lMEjynpr8",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-11-29",
+  "verificado_em": "2026-11-29"
+}
