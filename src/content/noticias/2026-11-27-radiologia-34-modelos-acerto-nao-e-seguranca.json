@@ -1,0 +1,27 @@
+{
+  "titulo": "Estudo com 34 modelos de IA em radiologia mostra que acertar mais não basta para errar com menos risco",
+  "resumo": "Pesquisadores alemães testaram modelos rodando localmente em seis formas de uso; só a evidência escrita por médicos derrubou os erros perigosos, e a busca automática não repetiu o efeito.",
+  "data": "2026-11-27",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "Um estudo publicado em 27 de novembro na revista npj Digital Medicine, do grupo Nature, avaliou 34 modelos de linguagem rodando em servidores próprios diante de 200 perguntas de radiologia de múltipla escolha. Os autores são da Universidade Friedrich-Alexander de Erlangen-Nürnberg, do Hospital Universitário de Erlangen e da RWTH Aachen, na Alemanha.",
+    "A pergunta era se ganhar precisão torna o modelo mais seguro. Para medir isso, cada alternativa recebeu rótulos de risco, marcando se escolhê-la poderia causar dano, atraso ou erro grave de conduta. Cada modelo respondeu em seis condições, de nenhum material de apoio até busca automática em fontes externas e contexto máximo, num total de 40.800 avaliações.",
+    "Quando os modelos receberam um texto curto escrito por médicos com a explicação correta, a média de acerto subiu de 73,5% para 94,1% e a taxa de erro de alto risco caiu de 12,0% para 2,6%. Essa condição funciona como teto do experimento: no uso real, ninguém entrega ao modelo a resposta já explicada.",
+    "As estratégias que existem na prática, como a busca automática no Radiopaedia, a busca em várias etapas feita por agente, encher a janela de contexto e gerar várias respostas para votar, melhoraram algumas métricas, mas não chegaram ao mesmo perfil de segurança. Segundo os autores, a forma de uso explicou mais a variação nas métricas de segurança do que a família do modelo.",
+    "Os próprios autores registram os limites: é um único teste, só com texto e múltipla escolha, sem interpretação de imagens, e os rótulos de risco dependem do julgamento de um radiologista, não de uma referência validada externamente. As perguntas e o código estão públicos no Hugging Face e no GitHub."
+  ],
+  "harpia": "Ajuda a ler com cuidado o anúncio de um modelo que acerta mais: numa área sensível, a medida que importa é quanto custa cada erro. O estudo também pode ser refeito por outros grupos, com dados e código abertos, e testa modelos que uma instituição consegue rodar por conta própria.",
+  "fontes": [
+    {
+      "veiculo": "npj Digital Medicine",
+      "titulo": "Safety and accuracy diverge across deployment conditions in clinical large language models",
+      "url": "https://www.nature.com/articles/s41746-026-03455-y"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-11-29",
+  "verificado_em": "2026-11-29",
+  "ordem": 999
+}

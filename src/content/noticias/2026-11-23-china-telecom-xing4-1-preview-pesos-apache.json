@@ -1,0 +1,37 @@
+{
+  "titulo": "China Telecom abre os pesos do Xing4.1-Preview, modelo de 285 bilhões de parâmetros treinado em chips Ascend",
+  "resumo": "Modelo sai sob licença Apache 2.0, com contexto nativo de 1 milhão de tokens; as notas de desempenho foram medidas pela própria equipe e ainda não têm verificação independente.",
+  "data": "2026-11-23",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A China Telecom Artificial Intelligence Technology, empresa de IA da operadora estatal chinesa, anunciou em 23 de novembro a abertura dos pesos do Xing4.1-Preview, disponíveis no Hugging Face, no ModelScope e em outros repositórios. O modelo é o mais recente da série Xing, antes chamada TeleChat, e usa mistura de especialistas: são 285 bilhões de parâmetros no total, dos quais cerca de 17 bilhões trabalham em cada token.",
+    "Segundo o repositório no GitHub, pesos e código saem sob a licença Apache 2.0, que permite uso comercial. A janela de contexto nativa é de 1 milhão de tokens. A arquitetura combina duas técnicas de atenção que a própria equipe diz ter adotado do DeepSeek V3.2, voltadas a reduzir memória e cálculo em textos longos.",
+    "O que distingue o lançamento é a infraestrutura de treino. A equipe informa ter usado 8.192 chips Ascend 910C e o framework MindSpore, e o relatório técnico publicado no arXiv descreve escolhas de projeto feitas para esse hardware, como uma rede mais larga e menos profunda, com 45 camadas, e um vocabulário que, segundo os autores, reduz em 23% o número de tokens em código.",
+    "Na tabela do repositório, o modelo marca 74,5 no SWE-Bench Pro V2 (Hard51) e 28,7 no Terminal-Bench 4.0, testes de programação com agentes. A nota da própria equipe esclarece que esses números foram medidos por ela mesma. Nos dois testes, o Xing4.1-Preview fica atrás do DeepSeek-V4.1-Flash na mesma tabela. Não encontramos avaliação independente do modelo.",
+    "Rodar em casa não é viável. A documentação estima cerca de oito GPUs de 80 GB só para os pesos em BF16. O repositório também avisa que llama.cpp e KTransformers, ferramentas comuns para uso local, atendem apenas à série Xing4.0; para esta versão, o caminho indicado é o vLLM, com plugin próprio, ou o SGLang."
+  ],
+  "harpia": "Mostra um modelo grande, com licença permissiva e relatório técnico público, saindo de uma cadeia de treino fora das GPUs que dominam o setor. Para quem acompanha abertura, vale separar o que está aberto (pesos, código, método) do que ainda é só palavra da empresa (as notas de desempenho).",
+  "fontes": [
+    {
+      "veiculo": "GitHub",
+      "titulo": "XingChen-AGI/Xing4.1-Preview",
+      "url": "https://github.com/XingChen-AGI/Xing4.1-Preview"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "XingChen-AGI/Xing4.1-Preview",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview"
+    },
+    {
+      "veiculo": "arXiv",
+      "titulo": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
+      "url": "https://arxiv.org/abs/2611.22115"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-11-29",
+  "verificado_em": "2026-11-29",
+  "ordem": 999
+}
