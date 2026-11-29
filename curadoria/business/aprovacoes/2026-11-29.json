@@ -1,0 +1,73 @@
+{
+  "data": "2026-11-29",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-11-29-bcg-capital-climatico-india.json",
+      "sha256": "f4578114a849f66e6650243becafa76e751c8c8d8d5ebc25f4dc2eb5af874967",
+      "sha256_publicado": "fb935ba42bc711a7a248b8cb655abc63694da23e18c6158486e37ebeee0eac33",
+      "pauta": "business_pauta_29",
+      "verificacao": {
+        "responsavel": "business_verify_29",
+        "consultado_em": "2026-11-29",
+        "escopo": "Página original e PDF integral de 82 páginas consultados; nota metodológica e gráfico conferidos. A equipe não reproduziu as bases privadas de negócios.",
+        "evidencias": [
+          "https://www.bcg.com/publications/2026/india-climate-sustainability-capital-opportunity",
+          "https://web-assets.bcg.com/f1/55/45592dbc4596a61bca8214cbbcf6/indias-climate-sustainability-moment-capital-opportunity-and-the-road-ahead.pdf"
+        ],
+        "alegacoes": [
+          {
+            "texto": "BCG e IVCA publicaram o relatório em 26 de novembro de 2026 com os sete autores listados no item.",
+            "url": "https://www.bcg.com/publications/2026/india-climate-sustainability-capital-opportunity",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e autoria da página BCG."
+          },
+          {
+            "texto": "O estudo estima cerca de US$ 31 bilhões em aportes de capital de 2021 a outubro de 2026 na Índia, com mais de 90% em energia e transporte.",
+            "url": "https://web-assets.bcg.com/f1/55/45592dbc4596a61bca8214cbbcf6/indias-climate-sustainability-moment-capital-opportunity-and-the-road-ahead.pdf",
+            "resultado": "confirmada",
+            "local": "Página 12, gráfico de captação e setores."
+          },
+          {
+            "texto": "O recorte soma aproximadamente US$ 19 bilhões em energia e combustíveis de baixo carbono e US$ 9,5 bilhões em transporte.",
+            "url": "https://web-assets.bcg.com/f1/55/45592dbc4596a61bca8214cbbcf6/indias-climate-sustainability-moment-capital-opportunity-and-the-road-ahead.pdf",
+            "resultado": "confirmada",
+            "local": "Página 12, composição setorial arredondada."
+          },
+          {
+            "texto": "Os autores combinaram negócios de Tracxn e Venture Intelligence, retiraram duplicatas e excluíram dívida e IPOs.",
+            "url": "https://web-assets.bcg.com/f1/55/45592dbc4596a61bca8214cbbcf6/indias-climate-sustainability-moment-capital-opportunity-and-the-road-ahead.pdf",
+            "resultado": "confirmada",
+            "local": "Página 6, A Note to the Reader, e nota do gráfico na página 12."
+          },
+          {
+            "texto": "O gráfico mostra cerca de US$ 5,6 bilhões em 458 rodadas de 2025 e US$ 6,2 bilhões em 243 rodadas até outubro de 2026.",
+            "url": "https://web-assets.bcg.com/f1/55/45592dbc4596a61bca8214cbbcf6/indias-climate-sustainability-moment-capital-opportunity-and-the-road-ahead.pdf",
+            "resultado": "qualificada",
+            "local": "Página 12; 2026 é período parcial, valores arredondados."
+          },
+          {
+            "texto": "As cifras cobrem empresas com presença importante na Índia e uma definição ampla de clima e sustentabilidade; são indicativas, não censo global.",
+            "url": "https://web-assets.bcg.com/f1/55/45592dbc4596a61bca8214cbbcf6/indias-climate-sustainability-moment-capital-opportunity-and-the-road-ahead.pdf",
+            "resultado": "qualificada",
+            "local": "Página 6, escopo e ressalvas do método."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_29",
+        "nota": 8.0,
+        "justificativa": "Relatório original recente com método e concentração setorial claros, útil para estratégia de capital; a matéria delimita geografia, parcialidade de 2026 e interesses das instituições.",
+        "criterios": {
+          "rigor": 8.0,
+          "relevancia": 7.5,
+          "utilidade": 8.1,
+          "atualidade": 8.9,
+          "clareza": 8.5,
+          "conflitos": 6.8
+        }
+      },
+      "publicacao": "editorial_round_29"
+    }
+  ]
+}

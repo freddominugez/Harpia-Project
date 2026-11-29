@@ -1,0 +1,31 @@
+{
+  "titulo": "BCG mapeia concentração do capital climático da Índia em energia e transporte",
+  "resumo": "BCG e IVCA mapeiam cerca de US$ 31 bilhões em aportes de capital desde 2021; energia e transporte concentram mais de 90%. O recorte vai até outubro de 2026 e exclui dívida e IPOs.",
+  "fonte": "bcg",
+  "url": "https://www.bcg.com/publications/2026/india-climate-sustainability-capital-opportunity",
+  "tipo": "noticia",
+  "trilha": "estrategia",
+  "autores": "Anirban Mukherjee, Roshni Rathi, Ashish Kulkarni, Nikita Gulgule, Tanay Shah, Vanshika Vanshika e Saathvik Sista",
+  "data": "2026-11-26",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Página e relatório integral de 82 páginas, em inglês, publicados pela BCG em colaboração com a Indian Venture and Alternate Capital Association (IVCA).",
+  "evidencia": "Levantamento de aportes de capital reportados na Índia, de 2021 a outubro de 2026.",
+  "limites": "BCG e IVCA definem clima e sustentabilidade de modo amplo. As cifras são arredondadas e indicativas, resultam de negócios reportados em duas bases e cobrem empresas com presença importante na Índia; não incluem dívida nem IPOs. O recorte de 2026 termina em outubro e não representa o ano completo. Os números de captação citados não medem retorno financeiro dos investimentos nem permitem extrapolar a distribuição de capital para o Brasil. A BCG atua como consultoria e a IVCA representa investidores do setor.",
+  "status": "publicado",
+  "justificativa": "Relatório original recente, com nota metodológica e dados setoriais, útil para entender onde o capital climático se concentra e quais segmentos ainda exigem avaliação de risco e financiamento adequados.",
+  "revisor": "business_verify_29",
+  "revisado_em": "2026-11-29",
+  "corpo": [
+    "Um relatório da Boston Consulting Group (BCG) com a Indian Venture and Alternate Capital Association (IVCA), publicado em 26 de novembro, mapeou cerca de US$ 31 bilhões em investimentos de capital em empresas de clima e sustentabilidade com presença importante na Índia desde 2021. Mais de 90% do valor foi para energia, combustíveis de baixo carbono e transporte: aproximadamente US$ 19 bilhões no primeiro grupo e US$ 9,5 bilhões no segundo. Os demais setores mapeados incluem manufatura e resíduos, agricultura e outras soluções.",
+    "Para montar o retrato, os autores combinaram negócios registrados nas bases Tracxn e Venture Intelligence, retiraram duplicatas e adotaram outubro de 2026 como data de corte. O estudo conta aportes de capital próprio e exclui dívida e ofertas públicas iniciais de ações. Sua definição de clima e sustentabilidade inclui também água, adaptação, seguros e serviços, além das tecnologias de redução de emissões. Por isso, os valores são estimativas arredondadas do universo reportado nas bases, não um censo de todo o financiamento climático indiano.",
+    "O relatório mostra cerca de US$ 5,6 bilhões em 458 rodadas de investimento em 2025 e US$ 6,2 bilhões em 243 rodadas de janeiro a outubro de 2026. O segundo período é parcial e não deve ser tratado como comparação de dois anos completos. Na leitura da BCG e da IVCA, setores já amadurecidos atraem rodadas maiores, enquanto soluções de adaptação e segmentos ainda em validação precisam demonstrar tecnologia, risco e possibilidade de financiamento em etapas diferentes.",
+    "Para gestores e investidores, o dado mais útil é a concentração: uma tese de transição climática não garante que o capital alcance todas as soluções por igual. A distribuição observada descreve negócios reportados na Índia e não mede retorno, impacto ambiental ou demanda futura. Também não descreve automaticamente o mercado brasileiro. O relatório ajuda a formular perguntas sobre maturidade e estrutura de financiamento, sem provar que os setores menos financiados ofereçam melhor oportunidade de investimento."
+  ],
+  "referencias": [
+    "https://www.bcg.com/publications/2026/india-climate-sustainability-capital-opportunity"
+  ],
+  "evidencias_revisao": [
+    "https://web-assets.bcg.com/f1/55/45592dbc4596a61bca8214cbbcf6/indias-climate-sustainability-moment-capital-opportunity-and-the-road-ahead.pdf"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "data": "2026-11-29",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-11-27-radiologia-34-modelos-acerto-nao-e-seguranca.json",
+      "sha256": "3954ae3445a297165a3b5dbde4f8d145ce98aaf41b9f9c53ebd2e51c5a4e890a",
+      "pauta": {
+        "responsavel": "tech_pauta_29",
+        "justificativa": "Resultados de artigo revisado sobre acerto e erros de alto risco, com distinção entre teto experimental e busca praticável."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_29",
+        "consultado_em": "2026-11-29",
+        "evidencias": [
+          "https://www.nature.com/articles/s41746-026-03455-y",
+          "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf"
+        ],
+        "alegacoes": [
+          {
+            "texto": "O artigo da npj Digital Medicine foi publicado em 27 de novembro de 2026 e descreve 34 modelos, 200 perguntas e seis condições, somando 40.800 avaliações.",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf",
+            "resultado": "confirmada",
+            "local": "Primeira página, resumo e método."
+          },
+          {
+            "texto": "A condição com explicação clínica correta elevou a média de acerto de 73,5% para 94,1% e reduziu erros de alto risco de 12,0% para 2,6%.",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf",
+            "resultado": "confirmada",
+            "local": "Resumo e Tabela 3; condição de teto experimental."
+          },
+          {
+            "texto": "Busca padrão e por agente, contexto máximo e outras condições não reproduziram o perfil de segurança da evidência correta.",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf",
+            "resultado": "qualificada",
+            "local": "Resumo, Tabela 3 e discussão; efeito restrito ao teste textual."
+          },
+          {
+            "texto": "Os rótulos foram atribuídos por um radiologista e reanotados por segundo avaliador independente; concordância bruta para alto risco foi 59,8%.",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf",
+            "resultado": "confirmada",
+            "local": "Resultados e seção de limitações; análises principais usam a primeira anotação."
+          },
+          {
+            "texto": "O conjunto de pesquisa tem 200 registros, mas parte dos enunciados não é redistribuída por direitos de terceiros; reprodução integral requer acesso às fontes originais.",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf",
+            "resultado": "qualificada",
+            "local": "Seção Data availability e descrição do release RadSaFE-200."
+          }
+        ],
+        "escopo": "Texto integral e PDF primário consultados; números e método conferidos, sem repetir o experimento. Estudo de perguntas textuais, sem imagens ou uso clínico real."
+      },
+      "selecao": {
+        "responsavel": "tech_select_29",
+        "nota": 4.5,
+        "justificativa": "Estudo revisado recente e inédito no acervo, com achados úteis sobre segurança e limites metodológicos claros; notícia e card cumprem funções diferentes.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.7,
+          "utilidade": 4.6,
+          "atualidade": 4.8,
+          "clareza": 4.4
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_29",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "fa48d6e8b3628d95f1ce08c7542acb2a6f27bec68a4dd0fdd25efd92308d35b8"
+    },
+    {
+      "path": "src/content/artigos/2026-safety-accuracy-clinical-llms.json",
+      "sha256": "010ace793332a7cf6eca06eca47198058540b4027c7f008531b36dc8a4ea521a",
+      "pauta": {
+        "responsavel": "tech_pauta_29",
+        "justificativa": "Card bibliográfico do mesmo paper, para acesso ao original na biblioteca sem repetir a matéria."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_29",
+        "consultado_em": "2026-11-29",
+        "evidencias": [
+          "https://www.nature.com/articles/s41746-026-03455-y",
+          "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf"
+        ],
+        "alegacoes": [
+          {
+            "texto": "O artigo da npj Digital Medicine foi publicado em 27 de novembro de 2026 e descreve 34 modelos, 200 perguntas e seis condições, somando 40.800 avaliações.",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf",
+            "resultado": "confirmada",
+            "local": "Primeira página, resumo e método."
+          },
+          {
+            "texto": "A condição com explicação clínica correta elevou a média de acerto de 73,5% para 94,1% e reduziu erros de alto risco de 12,0% para 2,6%.",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf",
+            "resultado": "confirmada",
+            "local": "Resumo e Tabela 3; condição de teto experimental."
+          },
+          {
+            "texto": "Busca padrão e por agente, contexto máximo e outras condições não reproduziram o perfil de segurança da evidência correta.",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf",
+            "resultado": "qualificada",
+            "local": "Resumo, Tabela 3 e discussão; efeito restrito ao teste textual."
+          },
+          {
+            "texto": "Os rótulos foram atribuídos por um radiologista e reanotados por segundo avaliador independente; concordância bruta para alto risco foi 59,8%.",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf",
+            "resultado": "confirmada",
+            "local": "Resultados e seção de limitações; análises principais usam a primeira anotação."
+          },
+          {
+            "texto": "O conjunto de pesquisa tem 200 registros, mas parte dos enunciados não é redistribuída por direitos de terceiros; reprodução integral requer acesso às fontes originais.",
+            "url": "https://www.nature.com/articles/s41746-026-03455-y_reference.pdf",
+            "resultado": "qualificada",
+            "local": "Seção Data availability e descrição do release RadSaFE-200."
+          }
+        ],
+        "escopo": "Texto integral e PDF primário consultados; números e método conferidos, sem repetir o experimento. Estudo de perguntas textuais, sem imagens ou uso clínico real."
+      },
+      "selecao": {
+        "responsavel": "tech_select_29",
+        "nota": 4.5,
+        "justificativa": "Estudo revisado recente e inédito no acervo, com achados úteis sobre segurança e limites metodológicos claros; notícia e card cumprem funções diferentes.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.7,
+          "utilidade": 4.6,
+          "atualidade": 4.8,
+          "clareza": 4.4
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_29",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "a76ece415db8f2215e94b946e8ed1cd1eaf8e26c0bde1b5f91d8f9291d17eab0"
+    }
+  ]
+}
