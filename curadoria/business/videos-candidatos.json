@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-11-29T18:52:38.492927+00:00",
+  "atualizado_em": "2026-11-30T23:42:57.121654+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -9,15 +9,15 @@
       "status": "ok",
       "itens": 2,
       "mensagem": "",
-      "verificado_em": "2026-11-29T18:52:38.492927+00:00"
+      "verificado_em": "2026-11-30T23:42:57.121654+00:00"
     },
     {
       "id": "UC8DhN1cJi0QklBQot5hv_kg",
       "fonte": "fgv",
       "status": "ok",
-      "itens": 0,
+      "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-11-29T18:52:38.492927+00:00"
+      "verificado_em": "2026-11-30T23:42:57.121654+00:00"
     },
     {
       "id": "UCWo4IA01TXzBeGJJKWHOG9g",
@@ -25,7 +25,7 @@
       "status": "ok",
       "itens": 4,
       "mensagem": "",
-      "verificado_em": "2026-11-29T18:52:38.492927+00:00"
+      "verificado_em": "2026-11-30T23:42:57.121654+00:00"
     },
     {
       "id": "UCk8n46m74K5XWfdeBzOXDfA",
@@ -33,7 +33,7 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-11-29T18:52:38.492927+00:00"
+      "verificado_em": "2026-11-30T23:42:57.121654+00:00"
     },
     {
       "id": "UC9aeQQ-NqjHS3nfiod2PMSA",
@@ -41,7 +41,7 @@
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-11-29T18:52:38.492927+00:00"
+      "verificado_em": "2026-11-30T23:42:57.121654+00:00"
     },
     {
       "id": "UCRPKXKBG8n6r6vIXoxsD2pQ",
@@ -49,7 +49,7 @@
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-11-29T18:52:38.492927+00:00"
+      "verificado_em": "2026-11-30T23:42:57.121654+00:00"
     },
     {
       "id": "UC0wOrSaO_sBGGU9Jderpk7g",
@@ -57,7 +57,7 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-11-29T18:52:38.492927+00:00"
+      "verificado_em": "2026-11-30T23:42:57.121654+00:00"
     },
     {
       "id": "UCU9Z1eLsDa_meEfsmx-Ys0w",
@@ -65,10 +65,55 @@
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-11-29T18:52:38.492927+00:00"
+      "verificado_em": "2026-11-30T23:42:57.121654+00:00"
     }
   ],
   "itens": [
+    {
+      "id": "cfd380afae305d05628e",
+      "ambiente": "business",
+      "tipo": "video",
+      "titulo": "FGV EAESP | Master in Management | Depoimento Coordenador",
+      "url": "https://www.youtube.com/watch?v=DjvVgziCcgQ",
+      "fonte": "fgv",
+      "video_id": "DjvVgziCcgQ",
+      "channel_id": "UC8DhN1cJi0QklBQot5hv_kg",
+      "data": "2026-11-30",
+      "verificado_em": "2026-11-30",
+      "status": "candidato",
+      "revisao_editorial": false,
+      "revisao_integral": false
+    },
+    {
+      "id": "eb6600c46ab0a49f783b",
+      "ambiente": "business",
+      "tipo": "video",
+      "titulo": "FGV EAESP | Mestrado Peofissional em Gestão da Saúde| Depoimento Alumni Linha Saúde",
+      "url": "https://www.youtube.com/watch?v=N3gx5z0XLjM",
+      "fonte": "fgv",
+      "video_id": "N3gx5z0XLjM",
+      "channel_id": "UC8DhN1cJi0QklBQot5hv_kg",
+      "data": "2026-11-30",
+      "verificado_em": "2026-11-30",
+      "status": "candidato",
+      "revisao_editorial": false,
+      "revisao_integral": false
+    },
+    {
+      "id": "60409a482a445164c745",
+      "ambiente": "business",
+      "tipo": "video",
+      "titulo": "FGV EAESP | Mestrado Peofissional em Gestão da Saúde| Depoimento Alumni Linha Saúde",
+      "url": "https://www.youtube.com/watch?v=ENLg6o95AvM",
+      "fonte": "fgv",
+      "video_id": "ENLg6o95AvM",
+      "channel_id": "UC8DhN1cJi0QklBQot5hv_kg",
+      "data": "2026-11-30",
+      "verificado_em": "2026-11-30",
+      "status": "candidato",
+      "revisao_editorial": false,
+      "revisao_integral": false
+    },
     {
       "id": "532bef5f1db4777a994f",
       "ambiente": "business",
@@ -79,7 +124,7 @@
       "video_id": "5blTvdIla7g",
       "channel_id": "UC1fHbk7N11bB8UnL4tYg26A",
       "data": "2026-11-27",
-      "verificado_em": "2026-11-29",
+      "verificado_em": "2026-11-30",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -94,7 +139,7 @@
       "video_id": "ctEoY7hGYb0",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-11-26",
-      "verificado_em": "2026-11-29",
+      "verificado_em": "2026-11-30",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -109,7 +154,7 @@
       "video_id": "-cZob5-S_k8",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-11-24",
-      "verificado_em": "2026-11-29",
+      "verificado_em": "2026-11-30",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -124,7 +169,7 @@
       "video_id": "MAZjMtCiZtU",
       "channel_id": "UC9aeQQ-NqjHS3nfiod2PMSA",
       "data": "2026-11-21",
-      "verificado_em": "2026-11-29",
+      "verificado_em": "2026-11-30",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -139,7 +184,7 @@
       "video_id": "mbK4fMHMf4g",
       "channel_id": "UC1fHbk7N11bB8UnL4tYg26A",
       "data": "2026-11-19",
-      "verificado_em": "2026-11-29",
+      "verificado_em": "2026-11-30",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -154,7 +199,7 @@
       "video_id": "xwalFe0v49o",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-11-18",
-      "verificado_em": "2026-11-29",
+      "verificado_em": "2026-11-30",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -169,7 +214,7 @@
       "video_id": "BzspzfjwNEU",
       "channel_id": "UCRPKXKBG8n6r6vIXoxsD2pQ",
       "data": "2026-11-18",
-      "verificado_em": "2026-11-29",
+      "verificado_em": "2026-11-30",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -184,7 +229,7 @@
       "video_id": "evQcbeOlvWc",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-11-10",
-      "verificado_em": "2026-11-29",
+      "verificado_em": "2026-11-30",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -199,7 +244,7 @@
       "video_id": "gmmvzYJZMGs",
       "channel_id": "UCU9Z1eLsDa_meEfsmx-Ys0w",
       "data": "2026-10-30",
-      "verificado_em": "2026-11-29",
+      "verificado_em": "2026-11-30",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
