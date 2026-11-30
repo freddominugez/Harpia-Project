@@ -1,0 +1,32 @@
+{
+  "titulo": "ANPD, Ministério da Justiça e PF ampliam cobrança a serviços de IA contra imagens de abuso infantil; ministério mapeia 32 sites",
+  "resumo": "Reportagem da Folha mostra que a PF recebeu 947.767 alertas do NCMEC até outubro, mais que em 2025, e que a ANPD monitora 22 serviços desde agosto.",
+  "data": "2026-11-27",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "A Agência Nacional de Proteção de Dados (ANPD), o Ministério da Justiça e a Polícia Federal atuam em conjunto para cobrar de serviços de inteligência artificial barreiras contra a criação de imagens de abuso sexual infantil, segundo reportagem da Folhapress publicada em 27 de novembro pelo jornal O Tempo. A ação prevê fiscalização dos sistemas de segurança das empresas e envio de possíveis crimes para investigação.",
+    "Segundo dados que a PF forneceu à Folha, a corporação recebeu 947.767 relatórios do Centro Nacional para Crianças Desaparecidas e Exploradas (NCMEC), dos Estados Unidos, de janeiro a outubro de 2026, acima dos 926.018 de todo o ano de 2025. A reportagem ressalva que os relatórios são suspeitas a verificar, não equivalem a vítimas ou crimes confirmados e não separam os casos que envolvem IA.",
+    "Desde agosto, a ANPD monitora 22 serviços, entre plataformas, lojas de aplicativos e ferramentas de IA, como App Store, Google Play, ChatGPT, Gemini e Meta AI. A agência verifica se há filtros, detecção, moderação e canais de denúncia. As respostas das empresas estão em análise, e estar na lista não significa que uma irregularidade foi constatada.",
+    "O Ministério da Justiça mapeou 32 sites que ofereciam a criação de imagens de nudez a partir de fotografias e encaminhou o levantamento à PF, à ANPD e à Secretaria Nacional de Segurança Pública. A pasta aponta um limite: tirar um aplicativo da loja reduz sua distribuição, mas um site pode voltar em outro endereço.",
+    "A Lei 15.487, de 6 de agosto de 2026, criou no Estatuto da Criança e do Adolescente o crime de simular a participação de criança ou adolescente em conteúdo de violência sexual por montagem de imagem ou voz, \"inclusive com uso de inteligência artificial\", com pena de três a cinco anos de reclusão e multa. A ANPD não informou prazo para concluir a fiscalização."
+  ],
+  "harpia": "Mostra como o Brasil já aplica regras a ferramentas de IA generativa por meio da proteção de dados e da lei penal, antes do marco legal da IA. Os números ajudam a dimensionar o problema, com a ressalva de que os alertas não distinguem o que foi feito com IA.",
+  "fontes": [
+    {
+      "veiculo": "O Tempo (Folhapress)",
+      "titulo": "Brasil cobra plataformas para barrar criação de imagens de violência sexual infantil com IA",
+      "url": "https://www.otempo.com.br/brasil/2026/11/27/brasil-cobra-plataformas-para-barrar-criacao-de-imagens-de-violencia-sexual-infantil-com-ia"
+    },
+    {
+      "veiculo": "Presidência da República",
+      "titulo": "Lei nº 15.487, de 6 de agosto de 2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15487.htm"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-11-30",
+  "verificado_em": "2026-11-30",
+  "ordem": 999
+}

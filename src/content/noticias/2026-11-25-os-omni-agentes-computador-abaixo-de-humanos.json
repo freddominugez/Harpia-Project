@@ -1,0 +1,27 @@
+{
+  "titulo": "Teste OS-Omni mostra agentes de IA ainda abaixo de pessoas em tarefas longas no computador, sobretudo em iOS e macOS",
+  "resumo": "Em tarefas com cerca de 68 passos em seis sistemas, o melhor agente avaliado completou 68,5%, contra 77,3% das pessoas. No Linux, os modelos superaram os humanos.",
+  "data": "2026-11-25",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "Um grupo de 76 pesquisadores publicou em 25 de novembro, no arXiv, o OS-Omni, um teste para agentes de IA que operam o computador sozinhos, clicando e digitando como uma pessoa. É uma versão de pré-publicação; na página do arXiv, os autores associam o trabalho à conferência NeurIPS 2026.",
+    "A diferença em relação a testes anteriores é cobrir vários ambientes ao mesmo tempo: Windows, Ubuntu, macOS, iOS, Android e navegador. A primeira versão tem 48 tarefas por plataforma e 12 fluxos que exigem usar um computador e um celular Android juntos, com aplicativos simulados de conta, carrinho de compras, orçamento, agenda e mensagens.",
+    "Segundo os autores, um estudo com pessoas mostrou que cada tarefa exige em média 67,54 passos de interação, contra 15 passos no OSWorld, teste conhecido da área. O resultado final é conferido por verificadores automáticos que olham o estado em que o sistema ficou, e não só a resposta do agente.",
+    "O melhor agente avaliado, o Claude Opus 5.5, da Anthropic, completou em média 68,5% das tarefas, 8,8 pontos abaixo da referência humana de 77,3%. A diferença varia muito por plataforma: os modelos de ponta superaram as pessoas no Linux, mas ficaram mais de 25 pontos atrás no iOS e no macOS.",
+    "Para os autores, os agentes atuais ainda estão longe de usar o computador de forma confiável em tarefas longas, em especial quando é preciso acompanhar o estado do sistema por muitos passos. O teste será publicado em ondas de 300 tarefas, e o artigo trata só da primeira."
+  ],
+  "harpia": "Agentes que usam o computador pela pessoa estão chegando a produtos comuns. Medidas independentes como esta mostram onde eles ainda falham, e que o desempenho muda conforme o sistema operacional, algo que propaganda de lançamento costuma omitir.",
+  "fontes": [
+    {
+      "veiculo": "arXiv",
+      "titulo": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "url": "https://arxiv.org/abs/2611.34232"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-11-30",
+  "verificado_em": "2026-11-30",
+  "ordem": 999
+}

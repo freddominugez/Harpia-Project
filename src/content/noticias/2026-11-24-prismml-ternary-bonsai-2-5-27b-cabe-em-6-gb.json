@@ -1,0 +1,27 @@
+{
+  "titulo": "PrismML publica o Ternary Bonsai 2.5, versão de 27 bilhões de parâmetros do Qwen3.8 que ocupa menos de 6 GB",
+  "resumo": "Pesos ternários sob Apache 2.0 reduzem o modelo de 53,8 GB para 5,93 GB. A empresa diz manter quase todo o desempenho em agentes; os números ainda não têm teste externo.",
+  "data": "2026-11-24",
+  "categoria": "abertos",
+  "icone": "chip",
+  "corpo": [
+    "A PrismML publicou em 24 de novembro, no Hugging Face, os arquivos do Ternary Bonsai 2.5 27B, segundo a data de criação do repositório. É uma versão comprimida do Qwen3.8-27B, modelo de pesos abertos da equipe Qwen, em que cada peso só pode valer menos um, zero ou mais um, com um fator de escala compartilhado a cada 128 pesos. A licença é Apache 2.0, que permite uso comercial.",
+    "Com isso, o arquivo principal tem 5,93 GB e usa 1,76 bit por peso, contra 53,8 GB da versão em 16 bits, segundo a ficha do modelo. A arquitetura do Qwen3.8 é mantida, com janela de contexto de 262 mil tokens e um módulo de visão opcional, distribuído à parte. A ficha cita, a partir do relato de um usuário, uso de cerca de 7,8 GB de memória numa placa RTX 3080 de 10 GB.",
+    "Segundo a PrismML, a versão 2.5 foi ajustada para agentes que chamam ferramentas e escrevem código. Na média de cinco testes de chamada de ferramentas, a empresa relata 77,2 pontos, contra 77,7 do modelo original em 16 bits. Em três testes de programação com agentes, relata 54,2 contra 60,5, ou cerca de 90% do original. Todos esses números foram medidos pela própria empresa.",
+    "Há três formatos de arquivo. O Q2_0 roda no llama.cpp oficial a partir da versão b11556; a ficha avisa que versões mais antigas carregam o arquivo sem erro, mas produzem texto sem sentido. Os formatos PTQ1_0 e PQ2_0, menores e mais rápidos, ainda dependem de uma versão modificada do llama.cpp mantida pela PrismML, e o PTQ1_0 está em revisão para entrar no projeto principal.",
+    "A ficha também traz uma versão com cabeça de predição de vários tokens, que segundo a empresa acelera a geração de 1,5 a 1,8 vez em placas NVIDIA, e um export para MLX, usado em computadores Apple. Os testes de velocidade em celular usam uma correção que, segundo a própria ficha, ainda não foi publicada."
+  ],
+  "harpia": "Mostra até onde a compressão leva um modelo de 27 bilhões de parâmetros para caber num computador doméstico, que é o caminho para rodar IA em casa sem depender de nuvem. Como os resultados são da própria empresa, vale esperar medições independentes antes de tomar os números como certos.",
+  "fontes": [
+    {
+      "veiculo": "Hugging Face (PrismML)",
+      "titulo": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-11-30",
+  "verificado_em": "2026-11-30",
+  "ordem": 999
+}
