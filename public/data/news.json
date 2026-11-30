@@ -1,5 +1,257 @@
 [
  {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Decision Models as Rerankers: Matching Commercial Rerank APIs at a Fraction of the Cost",
+  "url": "https://arxiv.org/abs/2611.35121",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Granite Embedding Vision R2",
+  "url": "https://arxiv.org/abs/2611.35217",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "UniCoRn: A Benchmark for Unified Compression and Reranking",
+  "url": "https://arxiv.org/abs/2611.35302",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "InfiniSearch: Retrieval from LLM-Scale Corpora Beyond Lexical Matching",
+  "url": "https://arxiv.org/abs/2611.36106",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Context-Triggered Associative Retrieval through Lexical Conditioning",
+  "url": "https://arxiv.org/abs/2611.36936",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "A Comparative Reproducibility Study of Jev and Leading Reranking Models",
+  "url": "https://arxiv.org/abs/2611.37664",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "How Should We Rerank Multi-Constraint Video Search? Whole-Query Judgments, Frames, and Their Cost",
+  "url": "https://arxiv.org/abs/2611.35666",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Token-Level Diagnostics for Name-Bias Audits in Late-Interaction Retrieval",
+  "url": "https://arxiv.org/abs/2611.36486",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
+  "url": "https://arxiv.org/abs/2611.37400",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "VersionRAG: Version-Aware Retrieval-Augmented Generation for Evolving Documents",
+  "url": "https://arxiv.org/abs/2510.08109",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "ADORE: Iterative Query Expansion with Retrieval-Grounded Relevance Feedback",
+  "url": "https://arxiv.org/abs/2606.13905",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "VikingRAG: Accurate and Token-efficient Retrieval-augmented Generation over Structured Documents",
+  "url": "https://arxiv.org/abs/2609.11390",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Hyperbolic machine learning moment closures for the Vlasov--Poisson--BGK equations",
+  "url": "https://arxiv.org/abs/2611.34990",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "MARO: Multi-Agent Retrieval-Augmented Question Answering over Korean Policy Reports and Its Protocol-Sensitive Evaluation",
+  "url": "https://arxiv.org/abs/2611.35619",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Fisher-Rao Geodesic Attention: Spherical and Hyperbolic Attention from Information Geometry",
+  "url": "https://arxiv.org/abs/2611.36027",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Stiefel-Projected 4D Tucker Fast-Weight Memory: Zero-SVD Cubic-Kernel Linear Attention, Exact Subspace Unlearning and O(1) Multi-Hop Retrieval",
+  "url": "https://arxiv.org/abs/2611.36196",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "What Survives Composition? A Survey of Hyperbolic Neural Networks, Dynamics, and Evidence",
+  "url": "https://arxiv.org/abs/2611.36639",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Interpretable & Fine-grained Novelty Detection via LLM Embeddings",
+  "url": "https://arxiv.org/abs/2611.37230",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "TabDivER: A Diversity-Enhanced Retrieval Framework for Tabular Foundation Models",
+  "url": "https://arxiv.org/abs/2611.37302",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+  "url": "https://arxiv.org/abs/2611.37375",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "TokAudit: Auditing What Extra Capacity Buys in Time-Series Tokenizers",
+  "url": "https://arxiv.org/abs/2611.37477",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures",
+  "url": "https://arxiv.org/abs/2611.37751",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion",
+  "url": "https://arxiv.org/abs/2611.35314",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "CarryQ: Temporal Error Compensation for Robot Action Tokenization",
+  "url": "https://arxiv.org/abs/2611.35389",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs",
+  "url": "https://arxiv.org/abs/2611.35414",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG",
+  "url": "https://arxiv.org/abs/2611.36349",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2611.36826",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Quantifying and Bridging the Spoken--Written Vocabulary Gap in Japanese TTS with Large-Scale Ruby-Guided Speech Synthesis",
+  "url": "https://arxiv.org/abs/2611.37197",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B",
+  "url": "https://arxiv.org/abs/2611.37273",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Evaluating Retrieval-Augmented Large Language Models for Causal Discovery in Cerebral Palsy",
+  "url": "https://arxiv.org/abs/2611.37284",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "REE-BoN: Efficient Best-of-N Scoring via Depth-wise Retrieve-Rerank",
+  "url": "https://arxiv.org/abs/2611.37705",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "A Single Pass Captures the Gain of Document Assessment in Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2611.37839",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning",
+  "url": "https://arxiv.org/abs/2611.37419",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "SimCT: Recovering Lost Supervision for Cross-Tokenizer On-Policy Distillation",
+  "url": "https://arxiv.org/abs/2605.07711",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Dual-Confidence Contrastive Decoding for Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2607.00570",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "ConVAWG: A Retrieval-Grounded Framework for Controlled Synthetic Dialogue Generation in Violence Against Women and Girls",
+  "url": "https://arxiv.org/abs/2608.11200",
+  "data": "30/11/2026",
+  "ts": 1796014800
+ },
+ {
   "fonte": "OpenAI",
   "titulo": "A step toward defining the Standard Model on a lattice",
   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
