@@ -1,0 +1,16 @@
+{
+  "id": "438fSpJ-FjE",
+  "titulo": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+  "canal": "AI Engineer",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Mostra como ontologias e regras de domínio validam chamadas de ferramenta antes e depois da execução num laço de agente, com Pydantic, SHACL e SPARQL. Para quem constrói agentes com uso de ferramentas.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=438fSpJ-FjE",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-11-30",
+  "verificado_em": "2026-11-30"
+}
