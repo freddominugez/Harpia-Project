@@ -1,30 +1,35 @@
 {
   "titulo": "Ministério da Educação da China publica quadro de letramento em IA para alunos, com 4 dimensões e 12 indicadores",
-  "resumo": "Documento define o que alunos do primário ao ensino médio devem saber sobre IA e manda incluir esse letramento na avaliação escolar, com o ser humano no comando.",
+  "resumo": "Quadro para a educação básica reúne quatro dimensões e 12 indicadores, com metas por etapa escolar. O ministério pede acompanhamento da formação, sem criar nova prova.",
   "data": "2026-11-30",
   "categoria": "letramento",
   "icone": "escola",
   "corpo": [
-    "O Ministério da Educação da China divulgou em 30 de novembro o Quadro de Letramento em Inteligência Artificial para Alunos do Ensino Fundamental e Médio, edição 2026, segundo a agência estatal China News Service, que cita o site do ministério. O documento foi emitido pelo gabinete geral do ministério; o Pandaily informa que o aviso que acompanha o texto é datado de 26 de novembro.",
-    "Segundo a China News Service, a ideia central do quadro é manter a liderança humana na colaboração entre pessoas e máquinas. O letramento em IA é dividido em quatro dimensões, valores, conhecimento, habilidades e pensamento, que somam 12 indicadores. Os nomes de cada indicador não aparecem nas reportagens consultadas.",
-    "As exigências mudam por etapa: no primário, a ênfase é perceber e experimentar a tecnologia; nos anos finais do fundamental, entender e aplicar; no ensino médio, integrar e criar. O ministério apresenta o quadro como base para currículo, ensino, produção de materiais e reforma da avaliação nas escolas.",
-    "O texto pede que as autoridades locais incluam o letramento em IA dos alunos na avaliação da qualidade da educação e na avaliação de formação geral de cada estudante, com monitoramento regular por etapa. Também pede formação de professores para ensinar em ambientes com IA e diz que o objetivo inclui evitar o uso indevido e abusivo da tecnologia.",
-    "Segundo o Pandaily, que resume uma sessão de perguntas e respostas oficial, o ministério alerta contra transformar as exigências em nova meta de prova, aumentar a carga dos alunos ou reduzir o quadro a uma lista de habilidades técnicas. O documento é uma orientação: as reportagens não indicam que um curso ou exame nacional já esteja em funcionamento."
+    "O Centro de Planejamento e Desenvolvimento Escolar do Ministério da Educação da China publicou em 30 de novembro o aviso sobre o Quadro de Letramento em Inteligência Artificial para Alunos da Educação Básica, edição 2026. O texto do gabinete do ministério está assinado em 17 de novembro; 30 de novembro é a data exibida na página que o disponibiliza. O quadro integral acompanha o aviso como arquivo DOCX.",
+    "O documento coloca a pessoa no comando da colaboração com a IA. Divide o letramento em quatro dimensões — valores, conhecimento, habilidades e pensamento — e 12 indicadores numerados. Não se limita a ensinar o uso de ferramentas: inclui julgamento crítico, segurança e responsabilidade pelas decisões apoiadas por IA.",
+    "As expectativas mudam por etapa: no primário, a ênfase é perceber e experimentar a tecnologia; nos anos finais do fundamental, entender e aplicar; no ensino médio, integrar e criar. O ministério apresenta o quadro como referência para currículo, ensino, produção de materiais e avaliação, sem afirmar que todas as escolas já o implantaram.",
+    "O aviso pede que autoridades locais acompanhem o letramento em IA na avaliação da qualidade da educação e da formação geral dos estudantes, com atenção a cada etapa. Também orienta a formação de professores e o uso responsável da tecnologia para evitar dependência ou abuso.",
+    "Em perguntas e respostas publicadas pelo mesmo centro, um representante do ministério alerta para não converter os indicadores em uma nova prova ou aumentar a carga escolar. O documento define diretrizes e metas de aprendizagem; as fontes oficiais consultadas não demonstram que um curso ou exame nacional já esteja em funcionamento."
   ],
-  "harpia": "É um dos primeiros quadros nacionais de letramento em IA para escolas com indicadores por etapa e ligação direta com a avaliação. Serve de comparação para o Brasil, que acaba de aprovar diretrizes do CNE para IA na educação, e mostra a escolha de tratar letramento como valores e pensamento, não só como uso de ferramenta.",
+  "harpia": "O quadro ajuda a comparar abordagens de educação em IA: organiza metas por etapa e trata valores, conhecimento, habilidades e pensamento como partes do letramento. A orientação oficial distingue acompanhamento pedagógico de uma nova prova.",
   "fontes": [
     {
-      "veiculo": "China News Service",
-      "titulo": "教育部印发《中小学生人工智能素养框架（2026年版）》",
-      "url": "https://www.chinanews.com.cn/edu/2026/11-30/10739894.shtml"
+      "veiculo": "Ministério da Educação da China · centro vinculado",
+      "titulo": "Aviso oficial sobre o quadro de letramento em IA (2026)",
+      "url": "https://csdp.edu.cn/article/11049.html"
     },
     {
-      "veiculo": "Pandaily",
-      "titulo": "Ministry of Education Issues an AI Literacy Framework (2026 Edition) for School Students",
-      "url": "https://pandaily.com/ministry-of-education-ai-literacy-framework-2026-edition"
+      "veiculo": "Ministério da Educação da China · documento anexo",
+      "titulo": "中小学生人工智能素养框架（2026年版）",
+      "url": "https://csdp.edu.cn/upload/attachment/202611/30/104207/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%B4%A0%E5%85%BB%E6%A1%86%E6%9E%B6%EF%BC%882026%E5%B9%B4%E7%89%88%EF%BC%89.docx"
+    },
+    {
+      "veiculo": "Ministério da Educação da China · perguntas e respostas",
+      "titulo": "Respostas oficiais sobre o quadro de letramento em IA",
+      "url": "https://csdp.edu.cn/article/11047.html"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-11-30",
   "verificado_em": "2026-11-30",

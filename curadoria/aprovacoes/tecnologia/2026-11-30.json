@@ -1,0 +1,199 @@
+{
+  "data": "2026-11-30",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-11-25-os-omni-agentes-computador-abaixo-de-humanos.json",
+      "sha256": "1a2dfde98c019079593c2be48edf87c2393fc16c949926d1e1ff3b944266ea83",
+      "pauta": {
+        "responsavel": "tech_pauta_30",
+        "justificativa": "Publicar análise do teste multiplataforma, distinguindo média macro, referência humana e limites de aplicativos simulados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_30",
+        "consultado_em": "2026-11-30",
+        "evidencias": [
+          "https://arxiv.org/abs/2611.34232",
+          "https://arxiv.org/html/2611.34232v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "O preprint OS-Omni foi submetido em 25 de novembro de 2026 e descreve 300 tarefas em seis ambientes e fluxos entre dispositivos.",
+            "url": "https://arxiv.org/html/2611.34232v1",
+            "resultado": "confirmada",
+            "local": "Resumo, introdução e definição do conjunto."
+          },
+          {
+            "texto": "O melhor agente atinge 68,5% na média macro por ambiente; a referência humana é 77,3%.",
+            "url": "https://arxiv.org/html/2611.34232v1",
+            "resultado": "confirmada",
+            "local": "Tabela principal de resultados e resumo."
+          },
+          {
+            "texto": "A média de 67,54 passos humanos considera cinco sistemas operacionais, sem Web, frente a 15 passos no OSWorld.",
+            "url": "https://arxiv.org/html/2611.34232v1",
+            "resultado": "confirmada",
+            "local": "Seção de desenho do benchmark e estatística dos trajetos."
+          },
+          {
+            "texto": "Os três modelos de ponta superaram a referência humana no Linux, mas há lacunas superiores a 25 pontos no iOS e macOS.",
+            "url": "https://arxiv.org/html/2611.34232v1",
+            "resultado": "confirmada",
+            "local": "Resultados por plataforma e discussão."
+          },
+          {
+            "texto": "180 das 300 tarefas usam pelo menos um dos 18 aplicativos simulados; o estudo não comprova desempenho igual em serviços comerciais reais.",
+            "url": "https://arxiv.org/html/2611.34232v1",
+            "resultado": "qualificada",
+            "local": "Descrição dos aplicativos e limitações."
+          }
+        ],
+        "escopo": "Fontes primárias e texto integral consultados; afirmações e limites conferidos, sem reproduzir os experimentos nem afirmar implantação externa."
+      },
+      "selecao": {
+        "responsavel": "tech_select_30",
+        "nota": 4.4,
+        "justificativa": "Teste original relevante para uso real de agentes; a matéria mantém médias, ambientes e limites da simulação.",
+        "criterios": {
+          "rigor": 4.5,
+          "relevancia": 4.7,
+          "utilidade": 4.3,
+          "atualidade": 4.0,
+          "clareza": 4.5
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_30",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "424f082b23c657b9ff89d36654a886f2e8d24a3ec64aef02e2bda63a36f69c1a"
+    },
+    {
+      "path": "src/content/noticias/2026-11-30-china-quadro-letramento-ia-alunos-12-indicadores.json",
+      "sha256": "d4f3f6d6e07f6a7030ce50e555a334274f4588087ec5f2f931830a7b71075da6",
+      "pauta": {
+        "responsavel": "tech_pauta_30",
+        "justificativa": "Cobrir a diretriz oficial de letramento em IA com leitura do quadro integral e da explicação do ministério."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_30",
+        "consultado_em": "2026-11-30",
+        "evidencias": [
+          "https://csdp.edu.cn/article/11049.html",
+          "https://csdp.edu.cn/upload/attachment/202611/30/104207/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%B4%A0%E5%85%BB%E6%A1%86%E6%9E%B6%EF%BC%882026%E5%B9%B4%E7%89%88%EF%BC%89.docx",
+          "https://csdp.edu.cn/article/11047.html"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A página oficial disponibilizou o aviso em 30 de novembro de 2026; o texto do gabinete é assinado em 17 de novembro.",
+            "url": "https://csdp.edu.cn/article/11049.html",
+            "resultado": "confirmada",
+            "local": "Data da página e data do aviso anexo."
+          },
+          {
+            "texto": "O quadro integral organiza quatro dimensões e 12 indicadores de letramento em IA.",
+            "url": "https://csdp.edu.cn/upload/attachment/202611/30/104207/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%B4%A0%E5%85%BB%E6%A1%86%E6%9E%B6%EF%BC%882026%E5%B9%B4%E7%89%88%EF%BC%89.docx",
+            "resultado": "confirmada",
+            "local": "Cabeçalhos das quatro dimensões e indicadores numerados 1–12."
+          },
+          {
+            "texto": "As dimensões incluem valores, conhecimento, habilidades e pensamento, com foco em decisão humana, pensamento crítico e segurança.",
+            "url": "https://csdp.edu.cn/upload/attachment/202611/30/104207/%E4%B8%AD%E5%B0%8F%E5%AD%A6%E7%94%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%B4%A0%E5%85%BB%E6%A1%86%E6%9E%B6%EF%BC%882026%E5%B9%B4%E7%89%88%EF%BC%89.docx",
+            "resultado": "confirmada",
+            "local": "Quadro e descrições de indicadores."
+          },
+          {
+            "texto": "As metas variam por etapa de ensino e o aviso orienta currículo, avaliação e formação de professores.",
+            "url": "https://csdp.edu.cn/article/11049.html",
+            "resultado": "confirmada",
+            "local": "Corpo do aviso e documento anexo."
+          },
+          {
+            "texto": "A explicação oficial recomenda não transformar os indicadores em nova prova ou carga escolar.",
+            "url": "https://csdp.edu.cn/article/11047.html",
+            "resultado": "confirmada",
+            "local": "Perguntas e respostas oficiais."
+          },
+          {
+            "texto": "As fontes definem diretrizes; não documentam implementação em todas as escolas.",
+            "url": "https://csdp.edu.cn/article/11049.html",
+            "resultado": "qualificada",
+            "local": "Escopo do aviso, sem dados de implantação nacional."
+          }
+        ],
+        "escopo": "Fontes primárias e texto integral consultados; afirmações e limites conferidos, sem reproduzir os experimentos nem afirmar implantação externa."
+      },
+      "selecao": {
+        "responsavel": "tech_select_30",
+        "nota": 4.6,
+        "justificativa": "Documento oficial recente, abrangente e aplicável ao debate de educação em IA, sem extrapolar para implantação.",
+        "criterios": {
+          "rigor": 4.6,
+          "relevancia": 4.4,
+          "utilidade": 4.4,
+          "atualidade": 5.0,
+          "clareza": 4.5
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_30",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "6e1b42fcafc573a366bd0e6cf1d755d5d5b24c9b500b415c40876238506e6654"
+    },
+    {
+      "path": "src/content/artigos/2026-unicorn-a-benchmark-for-unified-compression-and-re.json",
+      "sha256": "0bbf87921754a5edaa72af51e5ec708dce159d9d090777c27a47aea61e540ccf",
+      "pauta": {
+        "responsavel": "tech_pauta_30",
+        "justificativa": "Adicionar o benchmark UniCoRn à biblioteca técnica, com acesso direto ao original."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_30",
+        "consultado_em": "2026-11-30",
+        "evidencias": [
+          "https://arxiv.org/abs/2611.35302",
+          "https://arxiv.org/html/2611.35302v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "UniCoRn é um preprint submetido em 25 de novembro de 2026 sobre compressão de contexto e reranqueamento.",
+            "url": "https://arxiv.org/abs/2611.35302",
+            "resultado": "confirmada",
+            "local": "Metadados e resumo do arXiv."
+          },
+          {
+            "texto": "O benchmark reúne 17 conjuntos, 10 domínios, cinco idiomas e 11 métodos, com três níveis de avaliação.",
+            "url": "https://arxiv.org/html/2611.35302v1",
+            "resultado": "confirmada",
+            "local": "Resumo, configuração experimental e resultados."
+          },
+          {
+            "texto": "Parte das tarefas usa dados sintéticos e julgamento por LLM, limites para extrapolação.",
+            "url": "https://arxiv.org/html/2611.35302v1",
+            "resultado": "qualificada",
+            "local": "Seções de benchmark e limitações."
+          }
+        ],
+        "escopo": "Fontes primárias e texto integral consultados; afirmações e limites conferidos, sem reproduzir os experimentos nem afirmar implantação externa."
+      },
+      "selecao": {
+        "responsavel": "tech_select_30",
+        "nota": 4.2,
+        "justificativa": "Benchmark amplo de busca e compressão, inédito na biblioteca, com ressalvas sobre dados sintéticos e avaliação.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.4,
+          "utilidade": 4.1,
+          "atualidade": 4.3,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_30",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "dbd0b5947059257982e6669c534839d862b293d44cf41bf47e0566bcd46ab011"
+    }
+  ]
+}

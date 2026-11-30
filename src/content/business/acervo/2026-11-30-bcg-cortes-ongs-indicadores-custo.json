@@ -1,0 +1,28 @@
+{
+  "titulo": "BCG mostra por que indicadores de custo podem subir durante cortes em ONGs",
+  "resumo": "Em cinco ONGs humanitárias, quatro reduziram equipes após cortes de financiamento. Custos médios e índices de overhead podem subir por mudanças na composição da equipe e na receita.",
+  "fonte": "bcg",
+  "url": "https://www.bcg.com/publications/2026/humanitarian-ngos-response-funding-cuts",
+  "tipo": "noticia",
+  "trilha": "gestao",
+  "autores": "Elizabeth Millman Hardin, Andrew Hastings, Tobias Wriedt e Camille McConaughey",
+  "data": "2026-11-30",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo integral em inglês no site da BCG, com método, gráficos e organizações participantes identificadas. A página exibe 30 de novembro; um metadado técnico registra 25 de novembro de 2026.",
+  "evidencia": "Comparação de dados de cinco ONGs e entrevistas estruturadas com suas lideranças.",
+  "limites": "O grupo estudado reúne apenas cinco grandes ONGs humanitárias participantes da análise. O artigo harmoniza dados de receitas, custos e pessoal de três anos fiscais e entrevistas com líderes, mas não expõe microdados individuais nem grupo controle externo. Os resultados descrevem essas organizações; não provam que cada corte de financiamento causou cada mudança de custo ou que os padrões se repetem em todas as ONGs. A BCG conduziu o estudo com as participantes e tem interesse em gestão do setor.",
+  "status": "publicado",
+  "justificativa": "Estudo original recente com dados comparáveis e limite de amostra claro; esclarece como interpretar custos, estrutura e capacidade de atendimento durante uma contração de receita.",
+  "revisor": "business_verify_30",
+  "revisado_em": "2026-11-30",
+  "corpo": [
+    "Uma página da Boston Consulting Group (BCG), datada de 30 de novembro, apresenta uma análise de cinco grandes ONGs humanitárias — CARE, International Rescue Committee, Prosper Global (antiga Mercy Corps), GiveDirectly e Save the Children — após a contração do financiamento internacional. A consultoria reuniu três anos fiscais de dados de receita, custos e pessoal em uma base comparável e entrevistou de forma estruturada líderes de finanças e operações. As organizações têm fontes de recursos e modelos de atuação diferentes.",
+    "Quatro das cinco reduziram o quadro de pessoal entre os anos fiscais de 2024 e 2025, em proporções aproximadas de 15% a 50%. Os cortes atingiram sobretudo cargos de campo vinculados a programas que perderam verbas. O impacto sobre receita não foi uniforme: uma das organizações cresceu no período analisado, enquanto outras tiveram retração. Por isso, a média do grupo não descreve a situação de cada participante.",
+    "Entre 2023 e 2025, o custo médio por funcionário subiu de 5% a 45% em quatro organizações. A BCG atribui o movimento à saída proporcionalmente maior de funções de campo de menor custo, que alterou a composição da equipe remanescente. A proporção de despesas centrais sobre a receita também pode aumentar quando o denominador cai, mesmo sem aumento do gasto central em valores absolutos. Ler essas razões isoladamente como ineficiência pode levar a uma conclusão errada.",
+    "A parcela do gasto destinada à captação de doações ficou estável ou aumentou no grupo estudado, segundo a análise, numa tentativa de proteger a capacidade futura de arrecadar. Para gestores e conselhos, os números sugerem acompanhar despesas absolutas, composição da equipe, receita e capacidade de prestar serviços em conjunto. São cinco casos estudados pela própria consultoria em parceria com as ONGs: o artigo não demonstra uma relação causal universal entre cortes de verba, custos e resultados para beneficiários."
+  ],
+  "referencias": [
+    "https://www.bcg.com/publications/2026/humanitarian-ngos-response-funding-cuts"
+  ]
+}
