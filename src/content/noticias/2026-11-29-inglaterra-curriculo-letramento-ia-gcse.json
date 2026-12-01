@@ -1,0 +1,37 @@
+{
+  "titulo": "Inglaterra propõe novo currículo escolar com letramento em IA do primário ao fim do ensino médio",
+  "resumo": "Proposta do Departamento de Educação leva conteúdo sobre IA, viés e desinformação a todas as etapas e cria um GCSE de computação com dados e IA. Texto vai a consulta pública.",
+  "data": "2026-11-29",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "O Departamento de Educação da Inglaterra anunciou em 29 de novembro uma revisão ampla do currículo nacional. Segundo o comunicado, os alunos vão aprender a reconhecer conteúdo gerado por IA, identificar desinformação e entender como algoritmos moldam a informação que recebem. O conteúdo vai do Key Stage 1 ao Key Stage 4, ou seja, dos primeiros anos do primário até o fim da etapa obrigatória.",
+    "A progressão prevista começa com reconhecer conteúdo enganoso no primário e chega à compreensão de viés no secundário. O letramento digital e midiático entra em várias disciplinas, como inglês, computação e cidadania, e não apenas nas aulas de tecnologia.",
+    "O documento da consulta pública detalha que o letramento digital inclui entender as oportunidades da IA, como analisar dados e apoiar decisões, e também os riscos, como respostas imprecisas ou enviesadas e dependência excessiva. O texto afirma que o uso de IA deve ser adequado à idade, à maturidade e às necessidades de cada aluno.",
+    "A proposta substitui o GCSE de ciência da computação, exame do fim da etapa obrigatória, por um GCSE de computação mais amplo, que junta programação e fundamentos com trabalho prático em dados, IA e criação de produtos digitais. A proposta também inclui o ensino de metacognição, isto é, como cada aluno aprende.",
+    "As mudanças ainda são uma proposta. O governo abriu consulta pública sobre o novo currículo e o primeiro conjunto de conteúdos dos GCSEs, e o texto final depende dessa etapa. A secretária de Educação, Lucy Powell, disse que o objetivo é preparar os jovens para um futuro que muda rápido, e não para um passado."
+  ],
+  "harpia": "Mostra um país tratando letramento em IA como conteúdo de todas as etapas e de várias disciplinas, com foco em viés, desinformação e dependência. É uma referência útil para comparar com as diretrizes brasileiras.",
+  "fontes": [
+    {
+      "veiculo": "GOV.UK (Departamento de Educação)",
+      "titulo": "Major National Curriculum overhaul to equip young people for their fast-changing future, not some bygone past",
+      "url": "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap"
+    },
+    {
+      "veiculo": "GOV.UK (Departamento de Educação)",
+      "titulo": "Education for all: a national curriculum with ambition for every child (consulta pública)",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0d8583dd1c746a6c9dc12c/Education_for_all_-_a_national_curriculum_with_ambition_for_every_child_-_government_consultation.pdf"
+    },
+    {
+      "veiculo": "AI Magazine",
+      "titulo": "AI Literacy Joins the National Curriculum in Major Overhaul",
+      "url": "https://aimagazine.com/news/ai-literacy-joins-the-national-curriculum-in-major-overhaul"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-01",
+  "verificado_em": "2026-12-01",
+  "ordem": 999
+}

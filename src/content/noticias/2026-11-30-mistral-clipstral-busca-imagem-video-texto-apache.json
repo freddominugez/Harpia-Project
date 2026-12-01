@@ -1,0 +1,32 @@
+{
+  "titulo": "Mistral abre os pesos do Clipstral, modelo de 1,24 bilhão de parâmetros para buscar imagens, vídeos e textos",
+  "resumo": "Modelo de embeddings põe imagem, vídeo e texto em vários idiomas no mesmo espaço de busca. Pesos e código saíram sob Apache 2.0; os resultados são da própria Mistral.",
+  "data": "2026-11-30",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A Mistral publicou em 30 de novembro o Mistral Multimodal Embed, apelidado de Clipstral. É um modelo de embeddings: ele transforma imagens, trechos de vídeo e textos em vetores num mesmo espaço, o que permite buscar fotos ou vídeos a partir de uma frase, ou achar itens parecidos a partir de uma imagem.",
+    "O modelo tem 1,24 bilhão de parâmetros, divididos entre um codificador de visão de 409 milhões, um codificador de vídeo de 50 milhões e um codificador de texto de 783 milhões. Segundo a empresa, ele lê imagens na resolução original, aceita vídeos de 16 quadros e textos de qualquer tamanho em vários idiomas, sem o limite de 32 a 77 tokens comum em modelos do tipo.",
+    "Os pesos e o código de inferência estão no Hugging Face sob licença Apache 2.0, que permite uso comercial, acompanhados de um relatório técnico. A Mistral diz que o modelo roda numa única GPU NVIDIA H100 ou H200, o que permite instalá-lo no servidor de quem detém as imagens.",
+    "Na comparação feita pela própria Mistral, com 14 modelos abertos e 37 benchmarks, o Clipstral lidera a busca de imagens e de vídeos entre os modelos abertos de até 4 bilhões de parâmetros. A empresa reconhece que modelos maiores, como o Qwen3-VL-Embedding de 8 bilhões, pontuam mais em algumas tarefas. Não houve, até agora, avaliação independente desses números.",
+    "No teste multilíngue XM3600, com legendas em 36 idiomas, a Mistral relata 59,7 de acerto no primeiro resultado no conjunto de idiomas, e desempenho parecido entre inglês e as outras 35 línguas. A empresa também anuncia ajuste fino pago pelo seu serviço Forge, que não faz parte do que foi aberto."
+  ],
+  "harpia": "Um modelo aberto e pequeno para buscar imagens e vídeos com frases em vários idiomas é útil para bibliotecas, acervos e escolas que querem organizar seu material sem mandar os arquivos para fora. Os números ainda precisam de teste independente.",
+  "fontes": [
+    {
+      "veiculo": "Mistral AI",
+      "titulo": "Introducing Mistral Multimodal Embed",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "mistralai/Mistral-Multimodal-Embed-1B",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-01",
+  "verificado_em": "2026-12-01",
+  "ordem": 999
+}

@@ -1,0 +1,27 @@
+{
+  "titulo": "Relatório do Hugging Face mostra modelos abertos meses atrás dos fechados e bem atrás em pesquisa científica",
+  "resumo": "Balanço do outono de 2026 conta mais de 3 milhões de modelos públicos no Hub, aponta a China à frente dos mais curtidos e registra a distância que ainda separa abertos e fechados na ciência.",
+  "data": "2026-11-30",
+  "categoria": "abertos",
+  "icone": "globo",
+  "corpo": [
+    "O Hugging Face publicou em 30 de novembro o relatório State of Open Source, edição de outono de 2026, um balanço do ecossistema de IA aberta. Segundo o texto, o Hub hospeda mais de 3 milhões de modelos públicos, 1 milhão de conjuntos de dados e 1,5 milhão de Spaces.",
+    "O relatório cita um ranking composto externo que coloca os principais modelos abertos de dois a cinco meses atrás dos proprietários que chegam a notas parecidas, a depender do benchmark. Em programação e uso de ferramentas a distância é pequena, e o custo por token dos abertos tende a ser bem menor.",
+    "A distância é maior em pesquisa científica. No índice da Artificial Analysis lançado em outubro, os melhores modelos com pesos publicados somaram 32 pontos, contra 58 do Claude Opus 5.5. No Terminal-Bench-Science, com 70 fluxos de trabalho de pesquisa, o melhor aberto acertou 13%, contra 63% do GPT-6 Astra, e a maioria dos abertos ficou abaixo de 10%.",
+    "Entre os modelos mais curtidos do Hub, a maioria agora vem de laboratórios chineses, como Qwen, Kimi e DeepSeek. O Qwen continua sendo a base mais usada para modelos derivados, com mais de 170 mil. Quanto às licenças, o texto observa que modelos de 20 a 40 bilhões de parâmetros tendem a sair com MIT ou Apache 2.0, enquanto os muito grandes recebem licenças próprias, muitas vezes restringindo o uso como serviço.",
+    "O relatório também registra crescimento fora dos chatbots. Conjuntos de dados de robótica passaram a ser a segunda maior categoria do Hub, e pesquisadores publicaram 18.400 conjuntos de dados científicos entre 1º de janeiro e 20 de novembro, contra 4.200 no mesmo período de 2025. Os números são do próprio Hugging Face, que tem interesse direto no crescimento do ecossistema aberto."
+  ],
+  "harpia": "Dá um retrato com números de onde os modelos abertos já servem e onde ainda ficam para trás, como na pesquisa científica. Ajuda quem escolhe entre aberto e fechado a ver também a questão das licenças.",
+  "fontes": [
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-01",
+  "verificado_em": "2026-12-01",
+  "ordem": 999
+}

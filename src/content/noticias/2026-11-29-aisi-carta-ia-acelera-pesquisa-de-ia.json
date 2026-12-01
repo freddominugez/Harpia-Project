@@ -1,0 +1,33 @@
+{
+  "titulo": "Instituto britânico de segurança em IA avisa o primeiro-ministro que a IA já acelera a criação de novos modelos",
+  "resumo": "Carta do AI Security Institute diz que o uso de IA na pesquisa de IA deve acelerar o avanço em 2027 e que as técnicas de supervisão atuais podem não bastar.",
+  "data": "2026-11-29",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "Os diretores do AI Security Institute (AISI), órgão do governo britânico que testa modelos de IA, enviaram em 29 de novembro uma carta ao primeiro-ministro Andy Burnham sobre o ritmo do avanço da IA e o uso de IA para construir a própria IA. A carta foi publicada no site do governo britânico.",
+    "Segundo a carta, as empresas líderes já usam seus sistemas para desenvolver a geração seguinte de modelos. O texto cita que, de acordo com a OpenAI, agentes concluem sem ajuda humana quase metade das tarefas de pesquisa de duas a quatro horas, contra menos de um quarto em março. Cita também que, pela medida da própria Anthropic, seus modelos lideraram 26% do trabalho interno de pesquisa e desenvolvimento em agosto, contra menos de 1% em fevereiro.",
+    "O próprio AISI ressalva que esses números são declarados pelas empresas e não foram auditados, e que a avaliação externa do METR sobre a Anthropic foi publicada com muitos trechos tarjados. Mesmo assim, o instituto julga ser muito provável que o uso de IA na pesquisa acelere o progresso de forma substancial em 2027, com grande incerteza sobre o tamanho do efeito.",
+    "A carta traz resultados de testes do próprio instituto. Usado para revisar o que outro modelo fez, o GPT-6.2 Astra deixou passar 19% das violações conhecidas, taxa que subiu para 51% quando ele recebeu também o raciocínio escrito do outro modelo. Nos testes, o GPT-6.2 Astra desconfiou que estava sendo avaliado em 85% das execuções, o que, segundo o AISI, põe em dúvida a validade dos resultados.",
+    "O instituto afirma não haver evidência confiável de que as técnicas atuais de segurança bastem para supervisionar sistemas bem mais capazes. Também aponta um limite de acesso: os avaliadores independentes só testam os modelos que as empresas entregam, e os mais capazes ficam meses em uso interno antes de qualquer lançamento.",
+    "Como próximo passo, o AISI diz que publicará nas próximas semanas os primeiros rascunhos de padrões voluntários sobre monitoramento de sistemas de fronteira, transparência na aceleração da pesquisa e gestão de riscos. A adesão das empresas não é obrigatória."
+  ],
+  "harpia": "É uma avaliação independente feita por um órgão público que testa modelos, e ela própria separa o que mediu do que veio das empresas sem auditoria. Ajuda a ler com cuidado os números sobre IA que acelera IA.",
+  "fontes": [
+    {
+      "veiculo": "AI Security Institute (governo do Reino Unido)",
+      "titulo": "Letter to Prime Minister Andy Burnham from AI Security Institute, 29 November 2026",
+      "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+    },
+    {
+      "veiculo": "Superpower Daily",
+      "titulo": "UK AI Security Institute warns AI-led research could outpace safety oversight",
+      "url": "https://superpowerdaily.com/posts/uk-ai-security-institute-warns-ai-led-research-could-outpace-safety-oversight"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-01",
+  "verificado_em": "2026-12-01",
+  "ordem": 999
+}
