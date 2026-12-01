@@ -1,0 +1,16 @@
+{
+  "id": "mvqsiQk5iqQ",
+  "titulo": "Gemini Neon + Code Mode: 95% Fewer Tokens",
+  "canal": "Prompt Engineering",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Mostra como execução de código com MCP e carga sob demanda de definições de ferramentas tiram resultados brutos do contexto, com contagem de tokens de entrada na mesma tarefa. Para quem monta agentes.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=mvqsiQk5iqQ",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-01",
+  "verificado_em": "2026-12-01"
+}

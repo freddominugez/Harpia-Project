@@ -1,0 +1,16 @@
+{
+  "id": "heiGKFgvJvk",
+  "titulo": "How SWE-bench Was Built | Stanford CS329Z Guest Lecture with Carlos Jimenez, Alex Wettig & John Yang",
+  "canal": "Stanford Online",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Os autores do SWE-bench explicam como issues e pull requests viraram casos de teste, como os ambientes de execução foram montados e o que veio depois. Para quem avalia agentes de código.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=heiGKFgvJvk",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-01",
+  "verificado_em": "2026-12-01"
+}
