@@ -1,0 +1,31 @@
+{
+  "titulo": "Estudo com bancos associa respostas alinhadas ao cliente a melhor sentimento nas redes",
+  "resumo": "Análise de quase um milhão de tuítes de quatro bancos liga respostas que acompanham o assunto do cliente a melhor sentimento posterior. O efeito depende do tom da conversa.",
+  "fonte": "ama",
+  "url": "https://www.ama.org/2026/11/30/redirecting-social-media-conversations-to-improve-customer-sentiment/",
+  "tipo": "noticia",
+  "trilha": "clientes",
+  "autores": "Sichen Meng e Vidhya Krishnaraju",
+  "data": "2026-11-30",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Síntese e entrevista com autores em inglês, abertas no site da American Marketing Association. O PDF do artigo acadêmico original, de 2025 (DOI 10.1177/00222437251329816), foi consultado via leitor web; o acesso direto à editora retornou restrição.",
+  "evidencia": "O artigo do Journal of Marketing Research analisa quase 1 milhão de tuítes, mais de 206 mil conversas, quatro bancos dos EUA e dez anos, com regressões e controles; a AMA publicou síntese e entrevista em 30/11.",
+  "limites": "Estudo observacional de conversas de quatro bancos dos Estados Unidos no Twitter entre 2011 e 2020. Regressões com controles e correções de seleção reduzem alguns vieses, mas não demonstram causalidade universal para cada escolha de linguagem. O PDF integral foi consultado via leitor web, embora o acesso direto à editora tenha retornado restrição. Não houve experimento com respostas geradas por IA nem demonstração de generalização para outros setores ou canais.",
+  "status": "publicado",
+  "justificativa": "Pesquisa original com amostra grande e recomendações específicas para atendimento, acompanhada de ressalvas sobre o desenho observacional e a aplicação fora de bancos.",
+  "revisor": "business_verify_01",
+  "revisado_em": "2026-12-01",
+  "corpo": [
+    "A American Marketing Association (AMA) publicou em 30 de novembro uma síntese assinada por Sichen Meng e Vidhya Krishnaraju sobre um estudo de 2025 no Journal of Marketing Research, de Mohammad Saljoughian, Kelly Hewett, Harald van Heerde e William Rand. A questão é como a resposta de uma empresa numa conversa pública afeta o tom da mensagem seguinte do cliente. A página inclui entrevista com os pesquisadores.",
+    "O estudo analisou quase um milhão de tuítes em mais de 206 mil conversas envolvendo quatro grandes bancos dos Estados Unidos entre 2011 e 2020. Os pesquisadores examinaram a sequência entre mensagem do cliente, resposta da empresa e mensagem seguinte, em vez de tratar cada postagem isoladamente. Segundo a AMA, só cerca de 30% dos tuítes de usuários na amostra eram negativos.",
+    "Na análise apresentada pela AMA, responder ao mesmo assunto trazido pelo cliente foi o elemento de resposta mais forte para um sentimento posterior mais favorável. Quando a conversa já era negativa, manter o foco no assunto, mostrar empatia e, quando adequado, oferecer um canal privado eram prioridades. Em conversas já positivas, positividade e autenticidade ganhavam importância. Assinar com o primeiro nome também teve associação positiva, embora menor que a do alinhamento ao assunto.",
+    "Para equipes de atendimento, a implicação é classificar a conversa pelo assunto e pelo tom anterior antes de redigir uma resposta, evitando mensagens genéricas. A evidência vem de observação de bancos no Twitter, não de um experimento que isole o efeito causal de cada escolha de linguagem. Os dados tampouco testam respostas escritas por IA; os próprios pesquisadores dizem que não sabem se clientes percebem uma resposta automatizada como escuta genuína."
+  ],
+  "referencias": [
+    "https://www.ama.org/2026/11/30/redirecting-social-media-conversations-to-improve-customer-sentiment/"
+  ],
+  "evidencias_revisao": [
+    "https://journals.sagepub.com/doi/pdf/10.1177/00222437251329816"
+  ]
+}

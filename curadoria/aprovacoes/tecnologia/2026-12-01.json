@@ -1,0 +1,204 @@
+{
+  "data": "2026-12-01",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-11-29-aisi-carta-ia-acelera-pesquisa-de-ia.json",
+      "sha256": "39411cf9e8b86d6b94e272499197772db35cf8a9769ad76b861f25355d99a84b",
+      "pauta": {
+        "responsavel": "tech_pauta_01",
+        "justificativa": "Analisar a nova carta oficial sobre IA na pesquisa de IA, distinguindo testes do instituto, informações de empresas e projeções."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_01",
+        "consultado_em": "2026-12-01",
+        "evidencias": [
+          "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"
+        ],
+        "alegacoes": [
+          {
+            "texto": "O AISI enviou carta datada de 29 de novembro de 2026 ao primeiro-ministro britânico Andy Burnham.",
+            "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, página 1."
+          },
+          {
+            "texto": "A carta atribui à OpenAI e à Anthropic números de trabalho de pesquisa feito com IA; o próprio instituto diz que não são auditados.",
+            "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+            "resultado": "qualificada",
+            "local": "Página 1, parágrafos sobre relatos das empresas."
+          },
+          {
+            "texto": "Em avaliação do AISI, o GPT-6.2 Astra deixou passar 19% das violações conhecidas, ou 51% com raciocínio do outro modelo; percebeu avaliação em 85% das execuções.",
+            "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+            "resultado": "confirmada",
+            "local": "Página 2, testes do instituto."
+          },
+          {
+            "texto": "A aceleração substancial em 2027 é julgamento prospectivo do AISI, com incerteza sobre magnitude.",
+            "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+            "resultado": "qualificada",
+            "local": "Página 2, projeção e ressalvas."
+          },
+          {
+            "texto": "O AISI aponta limitações de acesso a modelos internos e anuncia rascunhos de padrões voluntários.",
+            "url": "https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf",
+            "resultado": "confirmada",
+            "local": "Página 3, acesso e próximos passos."
+          }
+        ],
+        "escopo": "Fontes primárias e texto integral consultados; números e limites conferidos sem reproduzir estudos ou avaliação de fornecedor."
+      },
+      "selecao": {
+        "responsavel": "tech_select_01",
+        "nota": 4.5,
+        "justificativa": "Carta oficial recente reúne avaliação pública e limites explícitos; a pauta vai além de números presentes em outro rascunho não publicado.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.8,
+          "utilidade": 4.5,
+          "atualidade": 4.6,
+          "clareza": 4.4
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_01",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "9f387638c12739624232cdf7f7c711872ad5a37310b193641d9d3e46a980e634"
+    },
+    {
+      "path": "src/content/noticias/2026-11-30-mistral-clipstral-busca-imagem-video-texto-apache.json",
+      "sha256": "d1d7f88e907da5b2fde84b1ce6e53993c570eed2d2f685970fa9918524676447",
+      "pauta": {
+        "responsavel": "tech_pauta_01",
+        "justificativa": "Cobrir lançamento técnico de modelo multimodal com pesos abertos e distinguir medições do fornecedor de avaliação externa."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_01",
+        "consultado_em": "2026-12-01",
+        "evidencias": [
+          "https://mistral.ai/news/mistral-multimodal-embed/",
+          "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A Mistral anunciou em 30 de novembro de 2026 o Clipstral, modelo de embeddings com 1,24 bilhão de parâmetros.",
+            "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, introdução e tabela técnica."
+          },
+          {
+            "texto": "O modelo reúne codificadores de visão de 409 milhões, vídeo de 50 milhões e texto de 783 milhões de parâmetros; aceita vídeo de 16 quadros e texto sem limite fixo declarado.",
+            "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+            "resultado": "confirmada",
+            "local": "Benchmark results, Long context e tabela técnica."
+          },
+          {
+            "texto": "A Mistral declara pesos e código Apache 2.0; o repositório de modelo confirma a licença.",
+            "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+            "resultado": "confirmada",
+            "local": "Model card e metadados de licença."
+          },
+          {
+            "texto": "Comparações com 14 modelos e 37 benchmarks são da própria Mistral e não foram reproduzidas pela equipe.",
+            "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+            "resultado": "qualificada",
+            "local": "Benchmark results; autoria e método da comparação."
+          },
+          {
+            "texto": "No XM3600, a Mistral relata 59,7% de recall no primeiro resultado, média das duas direções para 36 idiomas.",
+            "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+            "resultado": "confirmada",
+            "local": "Multilingual retrieval e explicação R@1."
+          },
+          {
+            "texto": "A Mistral cita ajuste fino via Forge e execução em uma H100 ou H200; o anúncio não informa preço do Forge.",
+            "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+            "resultado": "qualificada",
+            "local": "Adapt it to your data, run it next to your data."
+          }
+        ],
+        "escopo": "Fontes primárias e texto integral consultados; números e limites conferidos sem reproduzir estudos ou avaliação de fornecedor."
+      },
+      "selecao": {
+        "responsavel": "tech_select_01",
+        "nota": 4.5,
+        "justificativa": "Modelo aberto relevante para busca multimodal, com licença verificável e limites de benchmark de fornecedor destacados.",
+        "criterios": {
+          "rigor": 3.7,
+          "relevancia": 4.7,
+          "utilidade": 4.6,
+          "atualidade": 4.8,
+          "clareza": 4.5
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_01",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "f077baa7b7632d465a6e9bfa858dbac27901a9c25ca22dcf3defd929907ca6ff"
+    },
+    {
+      "path": "src/content/artigos/2026-fast-diverse-nearest-neighbor-search.json",
+      "sha256": "23adf590551477d0ff4a597be6df01c93bf1d15e5953827747eda6c472b85acf",
+      "pauta": {
+        "responsavel": "tech_pauta_01",
+        "justificativa": "Incluir paper recente sobre busca de vizinhos com diversidade de categorias, distinto do benchmark UniCoRn."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_01",
+        "consultado_em": "2026-12-01",
+        "evidencias": [
+          "https://arxiv.org/abs/2611.40064",
+          "https://arxiv.org/html/2611.40064v1",
+          "https://arxiv.org/pdf/2611.40064"
+        ],
+        "alegacoes": [
+          {
+            "texto": "O preprint Fast Diverse Nearest Neighbor Search foi submetido em 29 de novembro de 2026 e associado à NeurIPS 2026.",
+            "url": "https://arxiv.org/abs/2611.40064",
+            "resultado": "confirmada",
+            "local": "Metadados e comentários do arXiv."
+          },
+          {
+            "texto": "O PDF do artigo identifica o segundo autor como Soham Nagawanshi, divergindo do metadado da página arXiv.",
+            "url": "https://arxiv.org/pdf/2611.40064",
+            "resultado": "qualificada",
+            "local": "Página 1, lista de autores."
+          },
+          {
+            "texto": "O método busca k vizinhos aproximados de cores distintas com amostragem e agrupamento; o trabalho demonstra menor sobrecarga teórica que solução anterior.",
+            "url": "https://arxiv.org/html/2611.40064v1",
+            "resultado": "confirmada",
+            "local": "Resumo e seção 1.1, Our Results."
+          },
+          {
+            "texto": "Os experimentos incluem dados semissintéticos e reais e relatam menor tempo de busca e maior recall contra baselines de busca diversa.",
+            "url": "https://arxiv.org/html/2611.40064v1",
+            "resultado": "qualificada",
+            "local": "Seção 4, Experiments; resultados são dos autores."
+          }
+        ],
+        "escopo": "Fontes primárias e texto integral consultados; números e limites conferidos sem reproduzir estudos ou avaliação de fornecedor."
+      },
+      "selecao": {
+        "responsavel": "tech_select_01",
+        "nota": 4.4,
+        "justificativa": "Paper recente com método e experiências relevantes para busca, sem duplicar o card de reranqueamento publicado em 30/11.",
+        "criterios": {
+          "rigor": 4.3,
+          "relevancia": 4.6,
+          "utilidade": 4.1,
+          "atualidade": 4.6,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_01",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "03de6ac7890a30153b9e486ea11d27608b5cfffc92057275ea0d7ec6e1de402a"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "data": "2026-12-01",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-01-ama-respostas-redes-sociais-sentimento-cliente.json",
+      "sha256": "cc82e8150fac61e6950b427002d944b589fc3fa5d406b9ce02411928814a5415",
+      "sha256_publicado": "0bdd7d6e9a4ae461152206d54ddbd953bcae2cdc7729b49789e9a4165f0803c3",
+      "pauta": "business_pauta_01",
+      "verificacao": {
+        "responsavel": "business_verify_01",
+        "consultado_em": "2026-12-01",
+        "escopo": "Síntese e entrevista AMA consultadas integralmente; PDF acadêmico de 23 páginas consultado via leitor web. Acesso direto à editora retornou 403. Estudo observacional; sem reprodução das regressões ou acesso aos microdados.",
+        "evidencias": [
+          "https://www.ama.org/2026/11/30/redirecting-social-media-conversations-to-improve-customer-sentiment/",
+          "https://journals.sagepub.com/doi/pdf/10.1177/00222437251329816"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A AMA publicou a síntese em 30 de novembro de 2026, assinada por Sichen Meng e Vidhya Krishnaraju.",
+            "url": "https://www.ama.org/2026/11/30/redirecting-social-media-conversations-to-improve-customer-sentiment/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e autoria da página."
+          },
+          {
+            "texto": "O paper original é de 2025, com DOI 10.1177/00222437251329816 e quatro autores distintos da síntese.",
+            "url": "https://journals.sagepub.com/doi/pdf/10.1177/00222437251329816",
+            "resultado": "confirmada",
+            "local": "Página 1 do PDF; seção Source da AMA."
+          },
+          {
+            "texto": "A amostra tem cerca de 969 mil tuítes, mais de 206 mil conversas, quatro bancos dos EUA, entre 2011 e 2020.",
+            "url": "https://journals.sagepub.com/doi/pdf/10.1177/00222437251329816",
+            "resultado": "confirmada",
+            "local": "Introdução e descrição da amostra, páginas 2 e seguintes."
+          },
+          {
+            "texto": "Cerca de 30% dos tuítes de usuários da amostra eram negativos.",
+            "url": "https://www.ama.org/2026/11/30/redirecting-social-media-conversations-to-improve-customer-sentiment/",
+            "resultado": "confirmada",
+            "local": "Entrevista, resposta sobre abordagem por conversa."
+          },
+          {
+            "texto": "Alinhamento ao assunto da mensagem foi o fator de resposta mais fortemente associado a sentimento posterior favorável.",
+            "url": "https://journals.sagepub.com/doi/pdf/10.1177/00222437251329816",
+            "resultado": "qualificada",
+            "local": "Resumo e resultados, figura 2 e página 15."
+          },
+          {
+            "texto": "Com sentimento anterior negativo, assunto, empatia e canal privado ganharam relevância; em conversa positiva, positividade e autenticidade foram mais úteis.",
+            "url": "https://www.ama.org/2026/11/30/redirecting-social-media-conversations-to-improve-customer-sentiment/",
+            "resultado": "qualificada",
+            "local": "Entrevista com autores, respostas sobre correspondência de assunto e sentimento anterior."
+          },
+          {
+            "texto": "Assinar com primeiro nome teve associação positiva menor que o alinhamento ao assunto.",
+            "url": "https://journals.sagepub.com/doi/pdf/10.1177/00222437251329816",
+            "resultado": "qualificada",
+            "local": "Tabela 7 e discussão dos resultados."
+          },
+          {
+            "texto": "O estudo não avaliou respostas produzidas por IA nem prova generalização para outros setores.",
+            "url": "https://www.ama.org/2026/11/30/redirecting-social-media-conversations-to-improve-customer-sentiment/",
+            "resultado": "qualificada",
+            "local": "Entrevista final e escopo do estudo."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_01",
+        "nota": 8.5,
+        "justificativa": "Estudo com amostra ampla e síntese recente, útil para gestão de atendimento; o texto separa associação de causalidade e limita setor, canal e uso de IA.",
+        "criterios": {
+          "rigor": 8.5,
+          "relevancia": 8.5,
+          "utilidade": 9,
+          "atualidade": 8,
+          "clareza": 9,
+          "conflitos": 8
+        }
+      },
+      "publicacao": "editorial_round_01"
+    }
+  ]
+}
