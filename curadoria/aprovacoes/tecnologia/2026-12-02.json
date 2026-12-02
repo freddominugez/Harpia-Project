@@ -1,0 +1,241 @@
+{
+  "data": "2026-12-02",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-11-30-ai2-olmicro-cinco-modelos-pequenos-abertos.json",
+      "sha256": "feabf7853da6cf5201c44d30cab1d9ff34a213861505d866233b989902a4346c",
+      "pauta": {
+        "responsavel": "tech_pauta_02",
+        "justificativa": "Cobrir pesquisa de modelos pequenos com código, dados e checkpoints publicados, separando estimativas, resultados próprios e lacuna de reprodutibilidade."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_02",
+        "consultado_em": "2026-12-02",
+        "evidencias": [
+          "https://huggingface.co/blog/allenai/olmicro",
+          "https://allenai.org/papers/olmicro",
+          "https://github.com/allenai/olmicro"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A Ai2 anunciou em 30/11 cinco modelos base Olmicro de 275 milhões a 2,7 bilhões de parâmetros.",
+            "url": "https://huggingface.co/blog/allenai/olmicro",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e Five sizes, one open recipe."
+          },
+          {
+            "texto": "A Ai2 publicou 1.707 checkpoints; anúncio ressalva 5 mil passos na extensão longa dos modelos menores que 2,7B.",
+            "url": "https://huggingface.co/blog/allenai/olmicro",
+            "resultado": "confirmada",
+            "local": "Five sizes, one open recipe, lista de checkpoints."
+          },
+          {
+            "texto": "O README informa que a amostra exata da extensão longa não é pública, apesar de publicar mistura de dados e código.",
+            "url": "https://github.com/allenai/olmicro",
+            "resultado": "qualificada",
+            "local": "Training data and reproducibility."
+          },
+          {
+            "texto": "Modelos/código usam Apache 2.0 e dados publicados ODC-BY 1.0.",
+            "url": "https://github.com/allenai/olmicro",
+            "resultado": "confirmada",
+            "local": "README e informações de licença."
+          },
+          {
+            "texto": "A Ai2 calcula 1,55 GiB de memória de contexto a 65.536 tokens para o modelo de 2,7B, frente a 7,50 GiB para comparador de atenção integral.",
+            "url": "https://huggingface.co/blog/allenai/olmicro",
+            "resultado": "qualificada",
+            "local": "How Olmicro’s hybrid architecture reduces memory use; estimativa, não medição."
+          },
+          {
+            "texto": "Na avaliação da Ai2, média OlmoBaseEval 56,5 contra 56,7 de SmolLM3 3B, com 5,27T versus 11,2T tokens de treino.",
+            "url": "https://allenai.org/papers/olmicro",
+            "resultado": "confirmada",
+            "local": "Resultados de modelos base e comparadores."
+          },
+          {
+            "texto": "Nos testes dos autores, MATH-500 do Olmicro 2,7B foi de 37,4% a 77,3% após 400 passos de RL.",
+            "url": "https://allenai.org/papers/olmicro",
+            "resultado": "confirmada",
+            "local": "Tabela 5 e seção 4."
+          },
+          {
+            "texto": "O relatório reconhece queda acima de 64 mil tokens e não mede latência de inferência.",
+            "url": "https://allenai.org/papers/olmicro",
+            "resultado": "qualificada",
+            "local": "Long context, limitations e segurança."
+          }
+        ],
+        "escopo": "Fontes primárias e textos integrais consultados; números e limites conferidos. Não reproduzimos os experimentos nem auditamos dados de fornecedor."
+      },
+      "selecao": {
+        "responsavel": "tech_select_02",
+        "nota": 4.5,
+        "justificativa": "Material de pesquisa aberto e útil para ensino, com ressalvas de amostra não pública, estimativa de memória e avaliações próprias.",
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.7,
+          "utilidade": 4.8,
+          "atualidade": 4.3,
+          "clareza": 4.4
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_02",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "59aaf23830efacbd0a5d33e000bdc3b6c8c683b5345fc5724ec95b94a96f65f4"
+    },
+    {
+      "path": "src/content/noticias/2026-12-01-amazon-ergo-pesos-abertos-1-1-trilhao.json",
+      "sha256": "c2fbe4e08bcd4acbd899f740a07ed5342f9f55fb7dfde0e96987b3fd4a6f9b24",
+      "pauta": {
+        "responsavel": "tech_pauta_02",
+        "justificativa": "Cobrir o modelo grande de pesos baixáveis, distinguindo licença própria, exigência de hardware e medições do fornecedor."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_02",
+        "consultado_em": "2026-12-02",
+        "evidencias": [
+          "https://www.aboutamazon.com/amazon-ergo",
+          "https://huggingface.co/Amazon-FMR/Ergo"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A Amazon anunciou em 1º de dezembro de 2026 o Ergo, modelo de pesos abertos para programação e agentes.",
+            "url": "https://www.aboutamazon.com/amazon-ergo",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e introdução."
+          },
+          {
+            "texto": "Ergo tem 1,1 trilhão de parâmetros totais e 55 bilhões ativos por token, com 256 especialistas e oito roteados por camada.",
+            "url": "https://huggingface.co/Amazon-FMR/Ergo",
+            "resultado": "confirmada",
+            "local": "Model details e arquitetura."
+          },
+          {
+            "texto": "O contexto declarado chega a 1 milhão de tokens e a saída a 128 mil.",
+            "url": "https://huggingface.co/Amazon-FMR/Ergo",
+            "resultado": "confirmada",
+            "local": "Model details e limitações."
+          },
+          {
+            "texto": "A licença é Amazon Ergo Open-Weights License, própria, com política de uso aceitável; não é licença padrão de código aberto.",
+            "url": "https://huggingface.co/Amazon-FMR/Ergo",
+            "resultado": "qualificada",
+            "local": "License e termos de distribuição."
+          },
+          {
+            "texto": "Pesos foram disponibilizados em MXFP4, MXFP8 e BF16 com centenas de gigabytes a terabytes.",
+            "url": "https://huggingface.co/Amazon-FMR/Ergo",
+            "resultado": "confirmada",
+            "local": "Files e tamanhos declarados."
+          },
+          {
+            "texto": "Amazon relata 74,2% em DeepSWE e 46,2% em Terminal-Bench 4.0; a maior parte das comparações foi executada pela empresa.",
+            "url": "https://www.aboutamazon.com/amazon-ergo",
+            "resultado": "qualificada",
+            "local": "Benchmark results e notas de execução."
+          },
+          {
+            "texto": "O Bedrock oferece preço declarado de US$ 1 por milhão de tokens de entrada e US$ 3 por milhão de saída no anúncio.",
+            "url": "https://www.aboutamazon.com/amazon-ergo",
+            "resultado": "qualificada",
+            "local": "Preço anunciado no lançamento, sujeito a mudança."
+          },
+          {
+            "texto": "A ficha do modelo ressalva limites frente a modelos fechados, em conhecimento geral e segurança para hospedagem própria.",
+            "url": "https://huggingface.co/Amazon-FMR/Ergo",
+            "resultado": "qualificada",
+            "local": "Limitations e safety."
+          }
+        ],
+        "escopo": "Fontes primárias e textos integrais consultados; números e limites conferidos. Não reproduzimos os experimentos nem auditamos dados de fornecedor."
+      },
+      "selecao": {
+        "responsavel": "tech_select_02",
+        "nota": 4.5,
+        "justificativa": "Lançamento de grande impacto técnico com pesos disponíveis e licença distinta de open source; benchmarks atribuídos à Amazon.",
+        "criterios": {
+          "rigor": 3.8,
+          "relevancia": 4.8,
+          "utilidade": 4.4,
+          "atualidade": 4.9,
+          "clareza": 4.5
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_02",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "780cc97a111bde4303df39f5a574666fc8429a95c334c3c1a9c2ac1405146c34"
+    },
+    {
+      "path": "src/content/artigos/2026-siftmax-progressive-maxsim-reranking-with-quantiza.json",
+      "sha256": "7a0f696af476ed47d607ea12f1217a967ab1490fea51460773450861ecd93ca2",
+      "pauta": {
+        "responsavel": "tech_pauta_02",
+        "justificativa": "Adicionar paper de reranqueamento multivetor com quantização de 1 bit ligado ao caminho 1."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_02",
+        "consultado_em": "2026-12-02",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.00706",
+          "https://arxiv.org/html/2612.00706v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "SiftMax foi submetido ao arXiv em 1 de dezembro de 2026 e lista oito autores.",
+            "url": "https://arxiv.org/abs/2612.00706",
+            "resultado": "confirmada",
+            "local": "Metadados e versão v1."
+          },
+          {
+            "texto": "O método combina limites RaBitQ e MaxSim, filtra com códigos de 1 bit e refina seletivamente com bits adicionais.",
+            "url": "https://arxiv.org/html/2612.00706v1",
+            "resultado": "confirmada",
+            "local": "Resumo, seções 3 e 4."
+          },
+          {
+            "texto": "Experimentos cobrem quatro conjuntos; em Science a recall MaxSim 0,90 a pipeline relata 9,1x e 10,1x QPS frente a PLAID e LEMUR.",
+            "url": "https://arxiv.org/html/2612.00706v1",
+            "resultado": "qualificada",
+            "local": "Resumo e seções 5.1–5.3; ganho condicionado ao conjunto e recall."
+          },
+          {
+            "texto": "A relaxação e o score final quantizado trocam parte de recall por velocidade; resultado não é garantia global.",
+            "url": "https://arxiv.org/html/2612.00706v1",
+            "resultado": "qualificada",
+            "local": "Seções 4.3 e 5.4, sensibilidade."
+          },
+          {
+            "texto": "O trabalho é preprint com coautoria da empresa Zilliz e resultados ainda medidos pelos próprios autores.",
+            "url": "https://arxiv.org/html/2612.00706v1",
+            "resultado": "qualificada",
+            "local": "Cabeçalho, afiliações e experimentos."
+          }
+        ],
+        "escopo": "Fontes primárias e textos integrais consultados; números e limites conferidos. Não reproduzimos os experimentos nem auditamos dados de fornecedor."
+      },
+      "selecao": {
+        "responsavel": "tech_select_02",
+        "nota": 4.5,
+        "justificativa": "Paper recente relevante ao caminho de MaxSim e quantização, apresentado como arte prévia sem extrapolar ganho experimental.",
+        "criterios": {
+          "rigor": 4.3,
+          "relevancia": 4.9,
+          "utilidade": 4.5,
+          "atualidade": 4.8,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_02",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "5ee0ce0c7502ae46ccf4396c2bb4a71b75caf49af16fbd914685ba7a8ea11e2f"
+    }
+  ]
+}

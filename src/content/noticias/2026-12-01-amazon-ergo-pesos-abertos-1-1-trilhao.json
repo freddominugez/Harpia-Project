@@ -22,14 +22,9 @@
       "veiculo": "Hugging Face",
       "titulo": "Amazon-FMR/Ergo",
       "url": "https://huggingface.co/Amazon-FMR/Ergo"
-    },
-    {
-      "veiculo": "MarkTechPost",
-      "titulo": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
-      "url": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-02",
   "verificado_em": "2026-12-02",

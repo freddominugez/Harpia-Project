@@ -1,0 +1,29 @@
+{
+  "titulo": "Compras menores e marcas próprias mudam a demanda por embalagens, aponta McKinsey",
+  "resumo": "Nos EUA, a frequência de compras de supermercado subiu 5% enquanto as unidades por visita caíram 3,2%. A McKinsey relaciona a mudança a formatos e clientes de embalagem.",
+  "fonte": "mckinsey",
+  "url": "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
+  "tipo": "noticia",
+  "trilha": "estrategia",
+  "autores": "Daniel Nordigården, David Feber, Felix Grünewald e Soenke Lehmitz",
+  "data": "2026-12-01",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Análise integral em inglês no site da McKinsey, publicada em 1º de dezembro de 2026. Ela aplica dados do relatório State of Grocery North America 2026, publicado em junho; o artigo foi consultado pelo leitor web, pois o acesso HTTP direto teve falha de tempo.",
+  "evidencia": "Relatório original com pesquisa de 4.989 consumidores e 43 executivos de varejo nos EUA e Canadá, mais dados de compras; artigo de dezembro interpreta implicações para fornecedores de embalagens.",
+  "limites": "Os dados de frequência e unidades por visita referem-se ao canal de supermercados dos Estados Unidos entre agosto de 2024 e agosto de 2025. A pesquisa de consumidores e varejistas reúne EUA e Canadá e mede respostas declaradas; não mede o efeito causal de uma embalagem. As mudanças de portfólio e relacionamento com varejistas são recomendações da consultoria. O estudo não demonstra que as mesmas proporções ou formatos se apliquem ao Brasil. A McKinsey presta consultoria a empresas do setor.",
+  "status": "publicado",
+  "justificativa": "A análise conecta dados de compras e pesquisa com decisões concretas de portfólio e clientes, mantendo claras a origem dos números e as inferências estratégicas.",
+  "revisor": "business_verify_02",
+  "revisado_em": "2026-12-02",
+  "corpo": [
+    "A McKinsey publicou em 1º de dezembro uma análise de Daniel Nordigården, David Feber, Felix Grünewald e Soenke Lehmitz, com contribuição de Anne Grimmelt, sobre demanda por embalagens no varejo alimentar norte-americano. O texto aplica dados do relatório State of Grocery North America 2026, divulgado em junho. A base combina pesquisa com 4.989 consumidores, 43 executivos de varejo dos Estados Unidos e Canadá e dados de mercado e compras.",
+    "No canal de supermercados dos Estados Unidos, de agosto de 2024 a agosto de 2025, a frequência de compra cresceu cerca de 5%, enquanto as unidades por visita caíram 3,2%, segundo o painel de recibos citado no relatório. Em outra medida, 47% dos consumidores pesquisados disseram estar migrando para marcas próprias e 34% relataram comprar mais a granel para economizar. As porcentagens descrevem fontes e perguntas diferentes; não são uma medida única de volume de embalagens.",
+    "A McKinsey interpreta que o avanço das marcas próprias desloca decisões sobre embalagens para varejistas e fabricantes contratados. Recomenda que fornecedores se aproximem dessas equipes mais cedo no desenho de materiais e formatos. O texto também aponta necessidades diferentes entre compras em clubes, com pacotes maiores, e lojas de conveniência, com unidades avulsas. São implicações propostas pelos autores, não efeitos experimentais medidos no relatório.",
+    "Nas entregas de supermercado, a consultoria recomenda projetar embalagens para separação de pedidos, manuseio extra e transporte junto de outros produtos, avaliando danos, vazamentos, ocupação de espaço e custo total de atendimento. O relatório não testa uma solução de embalagem específica nem demonstra que as tendências se repetirão em outros mercados. Para empresas brasileiras, os dados ajudam a formular hipóteses a testar com clientes locais, sem transportar as porcentagens diretamente."
+  ],
+  "referencias": [
+    "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
+    "https://www.mckinsey.com/industries/retail/our-insights/the-state-of-grocery-north-america"
+  ]
+}

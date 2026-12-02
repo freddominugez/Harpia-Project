@@ -1,0 +1,79 @@
+{
+  "data": "2026-12-02",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-02-mckinsey-compras-embalagens-marcas-proprias.json",
+      "sha256": "560f0d62bfe5d7a3256960ffa7f29dfa5900fdff2731fd9d88015fc543f6b795",
+      "sha256_publicado": "d73f20bfc3962d984af43833df1dfb90762224e87b189e4437accf7a25d0d821",
+      "pauta": "business_pauta_02",
+      "verificacao": {
+        "responsavel": "business_verify_02",
+        "consultado_em": "2026-12-02",
+        "escopo": "Análise McKinsey de 1/12 e relatório original de junho consultados integralmente pelo leitor web. O artigo aplicado expõe recomendações; não reproduzimos painel, survey ou cálculos. Acesso HTTP direto ao artigo aplicado expirou por tempo.",
+        "evidencias": [
+          "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
+          "https://www.mckinsey.com/industries/retail/our-insights/the-state-of-grocery-north-america"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A análise foi publicada em 1 de dezembro de 2026 por Nordigården, Feber, Grünewald e Lehmitz, com contribuição de Anne Grimmelt.",
+            "url": "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e seção About the authors, linhas 4–18."
+          },
+          {
+            "texto": "O relatório de junho combina pesquisa com 4.989 consumidores, 43 executivos de varejo dos EUA e Canadá e dados de compras.",
+            "url": "https://www.mckinsey.com/industries/retail/our-insights/the-state-of-grocery-north-america",
+            "resultado": "confirmada",
+            "local": "Introdução e nota do Exhibit 2, linhas 32 e 65–66."
+          },
+          {
+            "texto": "No canal de supermercados dos EUA, frequência subiu cerca de 5% e unidades por visita caíram 3,2% de agosto de 2024 a agosto de 2025.",
+            "url": "https://www.mckinsey.com/industries/retail/our-insights/the-state-of-grocery-north-america",
+            "resultado": "confirmada",
+            "local": "Tema 1, Exhibit 1, linhas 50–57."
+          },
+          {
+            "texto": "Na pesquisa, 47% relataram migrar para marcas próprias e 34% disseram comprar mais a granel.",
+            "url": "https://www.mckinsey.com/industries/retail/our-insights/the-state-of-grocery-north-america",
+            "resultado": "confirmada",
+            "local": "Tema 1, questionário e nota, linhas 52–53."
+          },
+          {
+            "texto": "A McKinsey recomenda fornecedores aproximarem-se de varejistas e fabricantes contratados e distinguirem formatos de clubes e lojas de conveniência.",
+            "url": "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
+            "resultado": "qualificada",
+            "local": "Seções sobre marcas próprias e formatos, linhas 22–35."
+          },
+          {
+            "texto": "A McKinsey recomenda avaliar embalagem para separação, manuseio, transporte, danos, espaço e custo total em entregas.",
+            "url": "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
+            "resultado": "qualificada",
+            "local": "Seção sobre entregas, linhas 45–49."
+          },
+          {
+            "texto": "As implicações para embalagem são análise estratégica da consultoria; o estudo não mede causalmente uma solução específica nem prova extrapolação ao Brasil.",
+            "url": "https://www.mckinsey.com/industries/packaging-and-paper/our-insights/the-outlook-for-packaging-demand-in-na-lessons-from-grocery",
+            "resultado": "qualificada",
+            "local": "Natureza do artigo aplicado e seção Targeting new sources of demand."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_02",
+        "nota": 8.5,
+        "justificativa": "Análise recente com base de pesquisa e dados de compras identificáveis, útil para decisões de portfólio, com atribuição clara e limites geográficos e causais.",
+        "criterios": {
+          "rigor": 8.0,
+          "relevancia": 8.5,
+          "utilidade": 8.5,
+          "atualidade": 9.0,
+          "clareza": 9.0,
+          "conflitos": 7.5
+        }
+      },
+      "publicacao": "editorial_round_02"
+    }
+  ]
+}

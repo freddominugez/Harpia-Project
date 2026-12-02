@@ -1,6 +1,6 @@
 {
   "titulo": "Fundação inglesa recruta escolas para três testes controlados sobre o que alunos aprendem e lembram depois de usar IA",
-  "resumo": "A EEF vai comparar chatbots comuns, modos guiados e estudo sem IA em matemática, biologia e ciências, com provas sem IA semanas depois. Os resultados saem entre 2027 e 2028.",
+  "resumo": "A EEF recruta escolas para comparar chatbots comuns, modos guiados e estudo sem IA em matemática, biologia e ciências. As avaliações virão ao fim das atividades ou semanas depois.",
   "data": "2026-11-27",
   "categoria": "letramento",
   "icone": "escola",
@@ -11,12 +11,27 @@
     "O terceiro teste, conduzido pela Verian, compara seis semanas de lição de casa de matemática com o modo guiado do Gemini contra o apoio habitual das escolas. Somadas, as vagas chegam a 134 escolas, e os prazos de inscrição vão de 22 de janeiro a 5 de março de 2027.",
     "Por enquanto há só o desenho dos estudos, não resultados. Segundo a EEF, os dados de ciências devem sair no outono de 2027 do hemisfério norte, e os de matemática e biologia na primavera de 2028. A diretora-executiva da fundação, Becky Francis, diz que há lacunas importantes sobre os riscos à retenção de conhecimento e ao pensamento crítico."
   ],
-  "harpia": "Testes com sorteio de turmas e prova sem IA semanas depois são o tipo de evidência que falta no debate sobre IA na escola, inclusive no Brasil, agora que o MEC tem diretrizes para o tema. Vale acompanhar o desenho e cobrar os resultados.",
+  "harpia": "Testes com sorteio de turmas e prova sem IA semanas depois são o tipo de evidência que falta no debate sobre IA na escola, inclusive no Brasil. Vale acompanhar o desenho e cobrar os resultados.",
   "fontes": [
     {
-      "veiculo": "EdTech Innovation Hub",
-      "titulo": "EEF recruits schools to test what students learn and remember after using AI",
-      "url": "https://www.edtechinnovationhub.com/news/eef-recruits-schools-to-test-what-students-learn-and-remember-after-using-ai"
+      "veiculo": "Education Endowment Foundation",
+      "titulo": "EEF launches three landmark studies to investigate how AI affects how young people learn",
+      "url": "https://educationendowmentfoundation.org.uk/news/how-ai-affects-how-young-people-learn"
+    },
+    {
+      "veiculo": "Education Endowment Foundation",
+      "titulo": "Ensaio de revisão em ciências com IA guiada, padrão e sem IA",
+      "url": "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/does-using-guided-ai-tools-more-effectively-support-gcse-science-revision-than-using-standard-ai-tools-or-revising-without-ai"
+    },
+    {
+      "veiculo": "Education Endowment Foundation",
+      "titulo": "Ensaio de biologia sobre aprendizagem e retenção com IA",
+      "url": "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/how-does-using-ai-tools-affect-what-pupils-learn-and-remember-and-how-well-do-they-judge-when-to-use-it-to-support-their-learning"
+    },
+    {
+      "veiculo": "Education Endowment Foundation",
+      "titulo": "Ensaio de matemática com Gemini Guided Learning",
+      "url": "https://educationendowmentfoundation.org.uk/projects-and-evaluation/projects/does-using-gemini-guided-learning-a-guided-ai-tool-for-maths-homework-support-greater-knowledge-and-understanding-of-maths-than-usual-maths-homework-approaches"
     }
   ],
   "status": "rascunho",
