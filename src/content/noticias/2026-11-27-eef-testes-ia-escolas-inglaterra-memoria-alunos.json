@@ -1,0 +1,27 @@
+{
+  "titulo": "Fundação inglesa recruta escolas para três testes controlados sobre o que alunos aprendem e lembram depois de usar IA",
+  "resumo": "A EEF vai comparar chatbots comuns, modos guiados e estudo sem IA em matemática, biologia e ciências, com provas sem IA semanas depois. Os resultados saem entre 2027 e 2028.",
+  "data": "2026-11-27",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "A Education Endowment Foundation (EEF), fundação inglesa que financia pesquisa em educação, abriu em 27 de novembro o recrutamento de escolas públicas de ensino secundário da Inglaterra para três testes controlados e aleatorizados sobre IA generativa na aprendizagem.",
+    "O foco é o que a EEF chama de descarga cognitiva: quando o aluno entrega à IA tarefas como lembrar, planejar ou raciocinar. A pergunta é quando isso ajuda a pensar mais fundo e quando reduz o esforço mental de que o aprendizado depende. A fundação diz que vai olhar com atenção para alunos de famílias de menor renda.",
+    "No teste de ciências do 10º ano, conduzido pelo Behavioural Insights Team, turmas de uma mesma escola serão sorteadas para revisar com o Copilot ou o Gemini comuns, que dão respostas diretas, com os modos guiados dessas ferramentas, que pedem ao aluno para raciocinar, ou sem IA. Todos fazem uma prova sem consulta uma a duas semanas depois. Em biologia do 9º ano, uma equipe da Universidade de Leeds vai repetir a prova duas a três semanas após as aulas.",
+    "O terceiro teste, conduzido pela Verian, compara seis semanas de lição de casa de matemática com o modo guiado do Gemini contra o apoio habitual das escolas. Somadas, as vagas chegam a 134 escolas, e os prazos de inscrição vão de 22 de janeiro a 5 de março de 2027.",
+    "Por enquanto há só o desenho dos estudos, não resultados. Segundo a EEF, os dados de ciências devem sair no outono de 2027 do hemisfério norte, e os de matemática e biologia na primavera de 2028. A diretora-executiva da fundação, Becky Francis, diz que há lacunas importantes sobre os riscos à retenção de conhecimento e ao pensamento crítico."
+  ],
+  "harpia": "Testes com sorteio de turmas e prova sem IA semanas depois são o tipo de evidência que falta no debate sobre IA na escola, inclusive no Brasil, agora que o MEC tem diretrizes para o tema. Vale acompanhar o desenho e cobrar os resultados.",
+  "fontes": [
+    {
+      "veiculo": "EdTech Innovation Hub",
+      "titulo": "EEF recruits schools to test what students learn and remember after using AI",
+      "url": "https://www.edtechinnovationhub.com/news/eef-recruits-schools-to-test-what-students-learn-and-remember-after-using-ai"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-02",
+  "verificado_em": "2026-12-02",
+  "ordem": 999
+}

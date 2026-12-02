@@ -1,0 +1,37 @@
+{
+  "titulo": "Amazon publica os pesos do Ergo, modelo de 1,1 trilhão de parâmetros para programação, sob licença própria",
+  "resumo": "O Ergo usa 55 bilhões de parâmetros por token e lê até 1 milhão de tokens. A licença permite uso comercial com política de uso; os resultados de testes são, na maioria, da própria Amazon.",
+  "data": "2026-12-01",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A Amazon publicou em 1º de dezembro o Ergo, modelo de pesos abertos da sua equipe Frontier Model Research. O foco é programação e tarefas longas feitas por agentes. Os pesos estão no Hugging Face em três precisões: MXFP4 (626 GB), MXFP8 (1,17 TB) e BF16 (2,22 TB).",
+    "É um modelo de mistura de especialistas: tem 1,1 trilhão de parâmetros no total, mas cada token passa por 55 bilhões. Cada camada tem 256 especialistas, dos quais 8 são ativados por token, mais um compartilhado. A janela de contexto é de 1 milhão de tokens e a resposta pode chegar a 128 mil. Segundo a ficha do modelo, ele só lê texto e sempre raciocina antes de responder.",
+    "A licença é própria, a Amazon Ergo Open-Weights License, e não uma licença de código aberto padrão. De acordo com a empresa, ela é gratuita e permite rodar, ajustar, modificar, redistribuir e usar o modelo em produtos comerciais, desde que se siga uma política de uso aceitável. A Amazon também oferece o modelo pago no Bedrock, a US$ 1 por milhão de tokens de entrada e US$ 3 por milhão de saída.",
+    "A Amazon diz que o Ergo marcou 74,2% no DeepSWE e 46,2% no Terminal-Bench 4.0, e que lidera entre modelos abertos americanos nos testes de programação que escolheu. A própria tabela da empresa mostra o Kimi K3.1 Pro, aberto e chinês, à frente em vários deles, e modelos fechados da geração atual bem acima no teste interno de engenharia de software (85,3 contra 65,4). A maior parte dos números é de execuções da própria Amazon; só alguns vêm de placares públicos independentes.",
+    "A ficha do modelo lista limites: o Ergo erra mais na primeira tentativa do que os melhores modelos fechados, foi focado em código e pontua menos em conhecimento geral e raciocínio científico, e pode gerar código que parece certo e falha. A Amazon afirma ter avaliado riscos com empresas especializadas, mas o relatório de segurança ainda não saiu. Quem hospedar o modelo por conta própria fica responsável pelas proteções."
+  ],
+  "harpia": "Um modelo deste porte com pesos baixáveis amplia o que universidades e governos podem estudar e hospedar sem depender de uma API. Mas a licença é da empresa, não uma licença aberta padrão, e o tamanho exige centenas de gigabytes de memória: está longe de rodar em casa.",
+  "fontes": [
+    {
+      "veiculo": "Amazon",
+      "titulo": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo"
+    },
+    {
+      "veiculo": "MarkTechPost",
+      "titulo": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+      "url": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-02",
+  "verificado_em": "2026-12-02",
+  "ordem": 999
+}
