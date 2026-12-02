@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "titulo": "Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search",
+  "autores": "Ganesh · arXiv",
+  "url": "https://arxiv.org/abs/2612.00002",
+  "grupo": "busca",
+  "selo": "medido",
+  "rotulo": "índice em disco · busca vetorial",
+  "ordem": 999,
+  "fonte_url": "https://arxiv.org/abs/2612.00002",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-02",
+  "verificado_em": "2026-12-02"
+}

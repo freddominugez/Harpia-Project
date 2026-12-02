@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "titulo": "Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression",
+  "autores": "Fu · arXiv",
+  "url": "https://arxiv.org/abs/2612.00550",
+  "grupo": "fund",
+  "selo": "medido",
+  "rotulo": "cache KV · módulo 10",
+  "ordem": 999,
+  "fonte_url": "https://arxiv.org/abs/2612.00550",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-02",
+  "verificado_em": "2026-12-02"
+}

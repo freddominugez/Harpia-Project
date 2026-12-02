@@ -1,0 +1,16 @@
+{
+  "id": "lpfenT47boI",
+  "titulo": "Context Retrieval and Memory for Agents",
+  "canal": "LangChain",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Explica três falhas comuns de recuperação de contexto em agentes e uma correção para cada, com busca por glob, grep e busca semântica. Para quem constrói agentes com janela de contexto limitada.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=lpfenT47boI",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-02",
+  "verificado_em": "2026-12-02"
+}

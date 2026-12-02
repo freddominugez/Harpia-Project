@@ -1,0 +1,16 @@
+{
+  "id": "1IiOOsSeSjk",
+  "titulo": "Can One AI Read Another AI’s Mind?",
+  "canal": "Jia-Bin Huang",
+  "modulo": 2,
+  "nivel": "Intermediário",
+  "resumo": "Mostra como uma rotação e um fator de escala levam o estado oculto de um modelo de linguagem para o espaço de outro, com Procrustes e resultados de transferência. Para quem estuda representações e embeddings.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=1IiOOsSeSjk",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-02",
+  "verificado_em": "2026-12-02"
+}
