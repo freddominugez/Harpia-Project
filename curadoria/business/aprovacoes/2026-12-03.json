@@ -1,0 +1,78 @@
+{
+  "data": "2026-12-03",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-03-bcg-provisoes-fechamento-minas-transicao.json",
+      "sha256": "0f400d71c83adec35989ca264b75d0d44ccf85ce33747f6e51ac0feb462146fc",
+      "sha256_publicado": "43140b0a978ae8e610b4970a6b0549e53ed38f15b5ca783b348406ac98a13f26",
+      "pauta": "business_pauta_03",
+      "verificacao": {
+        "responsavel": "business_verify_03",
+        "consultado_em": "2026-12-03",
+        "escopo": "Artigo integral BCG consultado por dois revisores independentes. Provisões contábeis e universo selecionado; cálculos originais da BCG não reproduzidos.",
+        "evidencias": [
+          "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate"
+        ],
+        "alegacoes": [
+          {
+            "texto": "BCG publicou artigo em 2 de dezembro de 2026 assinado por sete autores.",
+            "url": "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, linhas 730–735."
+          },
+          {
+            "texto": "Grupo analisado reúne 20 maiores mineradoras globais por receita de minerais da transição, excluídas empresas puras de ouro ou carvão.",
+            "url": "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate",
+            "resultado": "confirmada",
+            "local": "Financial Provisions for Mine Closure Are Growing, linha 773."
+          },
+          {
+            "texto": "Provisões de fechamento passaram de US$ 44 bilhões em 2015 para US$ 70 bilhões em 2025, ajustadas pela inflação, alta real de 55%.",
+            "url": "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate",
+            "resultado": "confirmada",
+            "local": "Financial Provisions for Mine Closure Are Growing, linhas 772–775."
+          },
+          {
+            "texto": "Provisões como proporção dos ativos totais passaram de 4% para 7% no período.",
+            "url": "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate",
+            "resultado": "confirmada",
+            "local": "Financial Provisions for Mine Closure Are Growing, linha 774."
+          },
+          {
+            "texto": "Artigo projeta mais de mil fechamentos até 2040, dependentes de preços, tecnologia e regras locais.",
+            "url": "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate",
+            "resultado": "qualificada",
+            "local": "The Focus on Responsible Closure Is Increasing, linhas 762–764."
+          },
+          {
+            "texto": "Apenas 3% de 1.900 minas fechadas na base S&P estavam registradas como reabilitadas; não é taxa mundial.",
+            "url": "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate",
+            "resultado": "qualificada",
+            "local": "The Focus on Responsible Closure Is Increasing, linhas 765–767."
+          },
+          {
+            "texto": "Exemplos de custos finais superiores a estimativas vêm de casos publicados sem amostra representativa declarada.",
+            "url": "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate",
+            "resultado": "qualificada",
+            "local": "Financial Provisions for Mine Closure Are Growing, linhas 776–778."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_03",
+        "nota": 8.4,
+        "justificativa": "Análise recente com números e universo identificáveis, útil para planejamento de riscos, com limites metodológicos e conflito de consultoria explícitos.",
+        "criterios": {
+          "rigor": 8.0,
+          "relevancia": 8.3,
+          "utilidade": 8.4,
+          "atualidade": 9.5,
+          "clareza": 9.0,
+          "conflitos": 7.2
+        }
+      },
+      "publicacao": "editorial_round_03"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "titulo": "BCG estima US$ 70 bilhões em provisões para fechar minas de minerais da transição",
+  "resumo": "Nas 20 maiores mineradoras de minerais da transição analisadas, provisões para fechamento subiram 55% em termos reais desde 2015, segundo a BCG.",
+  "fonte": "bcg",
+  "url": "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate",
+  "tipo": "noticia",
+  "trilha": "estrategia",
+  "autores": "Jan Philipp Bender, Rebecca Russell, Monika Saunders, Lucas Zuquim, Maurice Berns, Martha Vasquez e Eden Cottee-Jones",
+  "data": "2026-12-02",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo integral em inglês publicado pela Boston Consulting Group em 2 de dezembro de 2026.",
+  "evidencia": "Análise da BCG de provisões contábeis para fechamento das 20 maiores mineradoras globais por receita que extraem minerais da transição, excluídas empresas dedicadas exclusivamente a ouro ou carvão.",
+  "limites": "Os US$ 70 bilhões são provisões contábeis aproximadas de um grupo selecionado, não despesas já realizadas nem o passivo de toda a mineração. A BCG não publica no artigo uma amostra que permita generalizar seus casos de custos finais acima das estimativas. A classificação de reabilitação usa registros de uma base da S&P; não mede a taxa mundial de fechamento adequado. Não há demonstração causal nem estimativa específica para o Brasil. A BCG presta consultoria ao setor.",
+  "status": "publicado",
+  "justificativa": "A análise recente traduz o planejamento de fechamento de minas em risco financeiro, ambiental e operacional, com recorte e números identificáveis.",
+  "revisor": "business_verify_03",
+  "revisado_em": "2026-12-03",
+  "corpo": [
+    "Uma análise da Boston Consulting Group (BCG) publicada em 2 de dezembro de 2026 examinou as provisões para fechamento das 20 maiores mineradoras globais por receita que extraem minerais usados na transição energética. O grupo exclui empresas dedicadas exclusivamente a ouro ou carvão. Segundo os autores, suas obrigações contábeis somadas cresceram de US$ 44 bilhões em 2015 para cerca de US$ 70 bilhões em 2025, após ajuste pela inflação: alta real de 55%.",
+    "No mesmo grupo, essas provisões passaram de 4% para 7% dos ativos totais no período. A cifra registra obrigações futuras estimadas no balanço, não dinheiro já reservado ou gasto no encerramento das operações. A BCG argumenta que tratar o fechamento apenas como obrigação de fim de vida pode subestimar custos de tratamento de água, recuperação de solo e gestão de rejeitos.",
+    "O artigo projeta mais de mil minas com fechamento previsto até 2040, sujeito a preços de commodities, tecnologia e regras locais. Na S&P World Mining Database, apenas 3% de 1.900 minas registradas como fechadas constam como reabilitadas. Essa porcentagem descreve a situação cadastral dessa base e não autoriza concluir que somente 3% das minas do mundo tenham sido recuperadas.",
+    "Para gestores e investidores, a recomendação da BCG é incorporar o plano de fechamento às decisões operacionais e financeiras desde cedo, com diálogo com comunidades, clientes e reguladores. O artigo reúne casos publicados em que o custo final superou a previsão inicial, mas não informa uma amostra capaz de medir a frequência desse erro em toda a indústria. Seus números globais não devem ser transportados diretamente para projetos brasileiros."
+  ],
+  "referencias": [
+    "https://www.bcg.com/publications/2026/mine-closure-costs-miners-underestimate"
+  ]
+}

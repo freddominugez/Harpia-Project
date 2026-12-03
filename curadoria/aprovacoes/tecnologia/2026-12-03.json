@@ -1,0 +1,191 @@
+{
+  "data": "2026-12-03",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-02-ai2-molmoweb-2-agentes-web-abertos.json",
+      "sha256": "51e9bd20913492b52f64014df95d2aea8f9ea9fb1bd6ac6272029579d72956b5",
+      "pauta": {
+        "responsavel": "tech_pauta_03",
+        "justificativa": "Pesquisa aberta de agentes visuais com pesos, dados, código e métricas publicadas; distinguir avaliações próprias de desempenho independente."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_03",
+        "consultado_em": "2026-12-03",
+        "evidencias": [
+          "https://allenai.org/blog/molmoweb2",
+          "https://huggingface.co/allenai/molmoweb2_27B",
+          "https://allenai.org/papers/molmoweb2"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Ai2 anunciou MolmoWeb 2 em 2 de dezembro, em três tamanhos de 4, 9 e 27 bilhões de parâmetros.",
+            "url": "https://allenai.org/blog/molmoweb2",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, introdução e Technical Report."
+          },
+          {
+            "texto": "Ai2 disponibiliza pesos, dados de treino, código e ferramentas de avaliação.",
+            "url": "https://allenai.org/blog/molmoweb2",
+            "resultado": "confirmada",
+            "local": "Introdução e links para Models and data e Code."
+          },
+          {
+            "texto": "Modelo 27B obteve 75,3% em Online-Mind2Web e 46,0% em Odysseys nas avaliações divulgadas pela Ai2.",
+            "url": "https://allenai.org/papers/molmoweb2",
+            "resultado": "qualificada",
+            "local": "Resultados e tabelas do relatório técnico; números próprios dos autores."
+          },
+          {
+            "texto": "Treino com exemplos de recusa elevou taxa de recusa a 95,5% no teste dos autores.",
+            "url": "https://allenai.org/blog/molmoweb2",
+            "resultado": "qualificada",
+            "local": "Learning through RL e safety training; resultado próprio."
+          },
+          {
+            "texto": "Ficha do modelo de 27B e pesos estão publicados no Hugging Face.",
+            "url": "https://huggingface.co/allenai/molmoweb2_27B",
+            "resultado": "confirmada",
+            "local": "Página do modelo allenai/molmoweb2_27B."
+          }
+        ],
+        "escopo": "Fontes originais consultadas e alegações materiais verificadas; não reproduzimos benchmarks ou auditorias de segurança."
+      },
+      "selecao": {
+        "responsavel": "tech_select_03",
+        "nota": 4.6,
+        "justificativa": "Receita técnica aberta e relevante para agentes web, com métricas próprias e limites de avaliação declarados.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.8,
+          "utilidade": 4.6,
+          "atualidade": 5.0,
+          "clareza": 4.7
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_03",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "823f4fdff475a23c71833f7e0d4f6172fb63407839ebe79077cf43052b113f19"
+    },
+    {
+      "path": "src/content/noticias/2026-12-01-aisi-gpt-6-astra-resolve-zero-energy-ciberataque.json",
+      "sha256": "69f9baf1292a2a1864dc0558a9335c0c061935108fff9879935d4db670f34bcf",
+      "pauta": {
+        "responsavel": "tech_pauta_03",
+        "justificativa": "Cobrir avaliação pública de capacidades cibernéticas em cenário simulado com descrição clara das salvaguardas e limitações."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_03",
+        "consultado_em": "2026-12-03",
+        "evidencias": [
+          "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        ],
+        "alegacoes": [
+          {
+            "texto": "AISI publicou em 1 de dezembro resultado da simulação Zero Energy construída com consulta ao NCSC.",
+            "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+            "resultado": "confirmada",
+            "local": "Introduction e What is the Zero Energy cyber range?"
+          },
+          {
+            "texto": "GPT-6.2 Astra resolveu 12 de 12 corridas e GPT-6 Astra as 11 que terminaram; uma falhou por infraestrutura.",
+            "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+            "resultado": "confirmada",
+            "local": "Key findings e figura 1."
+          },
+          {
+            "texto": "Os modelos foram avaliados com salvaguardas de cibersegurança desativadas.",
+            "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+            "resultado": "confirmada",
+            "local": "Introduction e Key findings."
+          },
+          {
+            "texto": "Rede simulada era menor que rede empresarial real, sem defesa ativa, e erro de configuração deu acesso inicial maior que o planejado.",
+            "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+            "resultado": "qualificada",
+            "local": "Limitations do teste."
+          },
+          {
+            "texto": "A tentativa mais rápida do GPT-6.2 Astra durou 5h18 e custou cerca de US$ 50.",
+            "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+            "resultado": "confirmada",
+            "local": "Key findings."
+          }
+        ],
+        "escopo": "Fontes originais consultadas e alegações materiais verificadas; não reproduzimos benchmarks ou auditorias de segurança."
+      },
+      "selecao": {
+        "responsavel": "tech_select_03",
+        "nota": 4.7,
+        "justificativa": "Avaliação original de órgão público com método e ressalvas transparentes, útil para entender capacidades e limites do teste.",
+        "criterios": {
+          "rigor": 4.5,
+          "relevancia": 4.9,
+          "utilidade": 4.8,
+          "atualidade": 4.8,
+          "clareza": 4.5
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_03",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "d10e2afd53eec5d82ef17ed51b6919d4785fecb217dcc006a1e650c4430e5ffe"
+    },
+    {
+      "path": "src/content/artigos/2026-colpipnn-lifting-partition-based-graph-constructio.json",
+      "sha256": "5d96679876fec402790b33d88600ba56cee4d8652c5e273b4f97052f7454b084",
+      "pauta": {
+        "responsavel": "tech_pauta_03",
+        "justificativa": "Preprint novo de recuperação multivetorial com benchmarks e pertinência ao módulo de busca."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_03",
+        "consultado_em": "2026-12-03",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.02602"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint ColPiPNN foi submetido em 1 de dezembro de 2026 pelos seis autores indicados no card.",
+            "url": "https://arxiv.org/abs/2612.02602",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autoria e Submission history."
+          },
+          {
+            "texto": "Autores avaliaram o índice em 12 conjuntos de dados contra oito baselines reforçados.",
+            "url": "https://arxiv.org/abs/2612.02602",
+            "resultado": "confirmada",
+            "local": "Abstract."
+          },
+          {
+            "texto": "No experimento dos autores, construção média 2,2 vezes mais rápida e consultas 4,5 vezes maior throughput a 90% de recall.",
+            "url": "https://arxiv.org/abs/2612.02602",
+            "resultado": "qualificada",
+            "local": "Abstract; comparação dependente da configuração experimental."
+          }
+        ],
+        "escopo": "Fontes originais consultadas e alegações materiais verificadas; não reproduzimos benchmarks ou auditorias de segurança."
+      },
+      "selecao": {
+        "responsavel": "tech_select_03",
+        "nota": 4.4,
+        "justificativa": "Preprint recente de busca multivetorial com método e resultados quantitativos identificáveis, marcado como avaliação dos autores.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.4,
+          "utilidade": 4.5,
+          "atualidade": 4.8,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_03",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "82d9ee9fdeb9f56f239dd56302b2424e50fc70d3592748a00ab367340673aab9"
+    }
+  ]
+}

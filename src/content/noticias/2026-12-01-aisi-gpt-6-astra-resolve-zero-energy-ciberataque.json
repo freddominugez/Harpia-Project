@@ -1,5 +1,5 @@
 {
-  "titulo": "Dois modelos da OpenAI invadem sozinhos a rede simulada mais difícil do instituto britânico de segurança em IA",
+  "titulo": "Dois modelos da OpenAI concluem teste de ciberataque em rede simulada do instituto britânico de segurança em IA",
   "resumo": "O GPT-6.2 Astra resolveu o Zero Energy em 12 de 12 tentativas e o GPT-6 Astra em 11, com as salvaguardas desligadas. A rede levou 5 meses para ser montada e caiu no primeiro uso.",
   "data": "2026-12-01",
   "categoria": "pesquisa",
@@ -19,7 +19,7 @@
       "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-03",
   "verificado_em": "2026-12-03",
