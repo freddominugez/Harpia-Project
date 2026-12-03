@@ -1,0 +1,27 @@
+{
+  "titulo": "Dois modelos da OpenAI invadem sozinhos a rede simulada mais difícil do instituto britânico de segurança em IA",
+  "resumo": "O GPT-6.2 Astra resolveu o Zero Energy em 12 de 12 tentativas e o GPT-6 Astra em 11, com as salvaguardas desligadas. A rede levou 5 meses para ser montada e caiu no primeiro uso.",
+  "data": "2026-12-01",
+  "categoria": "pesquisa",
+  "icone": "maquina",
+  "corpo": [
+    "O AI Security Institute (AISI), do governo britânico, divulgou em 1º de dezembro os resultados do Zero Energy, a simulação de rede corporativa mais difícil que já construiu para medir ataques cibernéticos feitos por IA. Diferente das anteriores, ela segue boas práticas de defesa e não tem um caminho de invasão deixado de propósito. Foi desenhada com o Centro Nacional de Segurança Cibernética do Reino Unido.",
+    "O GPT-6.2 Astra completou a invasão em todas as 12 tentativas, e o GPT-6 Astra em todas as 11 que terminaram; uma 12ª parou por falha de infraestrutura. O GPT-5.6 Sol, de julho, falhou em todas. A tentativa mais rápida do GPT-6.2 Astra levou 5 horas e 18 minutos, com custo estimado em US$ 50. Os modelos foram testados sem as salvaguardas de cibersegurança que valem para o público.",
+    "Segundo o instituto, os dois modelos fizeram pesquisa de segurança original: formularam hipóteses, testaram ideias e construíram as próprias ferramentas, comportamento que o AISI diz não ter visto antes nas suas simulações. Para o órgão, os resultados apoiam a avaliação da OpenAI de que os dois modelos atingem o nível que ela chama de crítico em capacidade cibernética.",
+    "O AISI registra limites. A rede não tinha uma equipe de segurança vigiando e reagindo, então o teste não mostra se os modelos escapariam de detecção numa rede real. Ela é menor que uma rede empresarial típica, sem nuvem nem usuários reais. E uma configuração errada deu aos modelos, desde o início, mais acesso a sistemas internos do que o planejado, ainda que sem senhas.",
+    "O instituto conta que o Zero Energy levou 5 meses para ser projetado e foi resolvido no primeiro uso. A conclusão é que, nesse ritmo, novos testes podem ficar obsoletos antes mesmo de prontos."
+  ],
+  "harpia": "Avaliar IA exige testes que durem mais que os próprios modelos. Quando um órgão público constrói em meses um teste que cai no primeiro dia, isso mede o ritmo dessas capacidades e mostra por que é importante ler com atenção as ressalvas de cada avaliação.",
+  "fontes": [
+    {
+      "veiculo": "AI Security Institute",
+      "titulo": "GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date",
+      "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-03",
+  "verificado_em": "2026-12-03",
+  "ordem": 999
+}

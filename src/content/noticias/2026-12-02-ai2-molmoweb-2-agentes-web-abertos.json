@@ -1,0 +1,36 @@
+{
+  "titulo": "Ai2 abre o MolmoWeb 2, agentes que navegam na web em três tamanhos, com pesos, dados de treino e código",
+  "resumo": "Os modelos de 4, 9 e 27 bilhões de parâmetros aprendem com tentativas em sites reais. Com 4 mil exemplos de recusa, o maior passou a recusar 95,5% dos pedidos nocivos, segundo a Ai2.",
+  "data": "2026-12-02",
+  "categoria": "abertos",
+  "icone": "globo",
+  "corpo": [
+    "O Allen Institute for AI (Ai2) lançou em 2 de dezembro o MolmoWeb 2, uma família de agentes que usam o navegador como uma pessoa: olham a tela, clicam, digitam e rolam a página. Saíram três tamanhos, de 4, 9 e 27 bilhões de parâmetros, junto com os dados de treino, o relatório técnico, o código de treino, o gerador de dados e as ferramentas de avaliação.",
+    "Os agentes partem do Qwen3.5, modelo que lê imagem e texto. Depois de duas etapas de treino com exemplos, passaram por aprendizado por reforço em sites reais, recebendo de outro modelo uma nota sobre a tarefa cumprida. O conjunto de dados MolmoWebMix 2 reúne cerca de 34 mil trajetórias de navegação, incluindo tarefas em vários sites e exemplos de quando recusar.",
+    "Segundo a Ai2, o modelo de 27 bilhões completou 75,3% das tarefas do teste Online-Mind2Web e resolveu por inteiro 46,0% das tarefas longas do Odysseys. No WebVoyager, ficou com 94,2%, atrás do GLM-5.3-Flash, com 95,4%. Num teste de segurança, a taxa de recusa a pedidos nocivos subiu de 61,9% para 95,5% depois de 4 mil exemplos de recusa no treino, e se manteve após o reforço.",
+    "Os números são da própria Ai2 e ainda não foram reproduzidos por terceiros. A instituição admite que sites mudam com o tempo e que formas diferentes de julgar se a tarefa foi cumprida dão resultados diferentes; por isso publicou o método de avaliação para quem quiser conferir."
+  ],
+  "harpia": "Agentes que agem no navegador costumam ser caixas-pretas de empresas. Um agente com receita completa aberta permite estudar como ele aprende, quando recusa e onde falha, e dá a pesquisadores fora das grandes empresas uma base para testar essas promessas.",
+  "fontes": [
+    {
+      "veiculo": "Ai2",
+      "titulo": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://allenai.org/blog/molmoweb2"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "allenai/molmoweb2_27B",
+      "url": "https://huggingface.co/allenai/molmoweb2_27B"
+    },
+    {
+      "veiculo": "Superpower Daily",
+      "titulo": "Ai2 releases open web agents that learn by practicing on live websites",
+      "url": "https://superpowerdaily.com/posts/ai2-releases-open-web-agents-that-learn-by-practicing-on-live-websites"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-03",
+  "verificado_em": "2026-12-03",
+  "ordem": 999
+}

@@ -1,0 +1,26 @@
+{
+  "titulo": "Pais de oito estados americanos processam o Google para tirar o Gemini das ferramentas escolares",
+  "resumo": "A ação coletiva, aberta num tribunal federal do Texas, não pede indenização. Deputados pediram ao Departamento de Justiça e à FTC que investiguem a empresa por limitar a escolha das escolas.",
+  "data": "2026-12-01",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "Pais de crianças em idade escolar de oito estados americanos entraram em 1º de dezembro com uma ação coletiva num tribunal federal em Marshall, no Texas, contra o Google. Segundo a Associated Press, republicada pela Education Week, o processo não pede indenização: pede uma ordem para retirar a tecnologia de IA Gemini dos produtos educacionais da empresa.",
+    "A ação vem menos de um mês depois de o Google avisar que alunos que usam seus programas na escola só teriam acesso ao buscador se a rede de ensino também aceitasse os recursos de IA. Segundo a reportagem, o próprio processo afirma que mais de 150 milhões de estudantes usam produtos do Google em escolas no mundo e que os Chromebooks estão em cerca de 80% das salas de aula americanas.",
+    "Em nota, o Google disse que as escolas mantêm o controle sobre o acesso às ferramentas e que vai analisar as alegações. Deputados democratas, entre eles Greg Casar, Becca Balint e Pramila Jayapal, pediram ao Departamento de Justiça e à Comissão Federal de Comércio (FTC) que investiguem se a empresa impede as escolas de limitar o acesso dos alunos à IA.",
+    "O caso se soma a decisões de redes de ensino. Em setembro, Nova York e Los Angeles anunciaram moratórias de um ano para o uso de IA generativa pelos alunos, e Los Angeles desligou os resumos de IA nas buscas feitas nos computadores da rede. O processo ainda não teve decisão."
+  ],
+  "harpia": "Quando a IA chega à escola embutida na ferramenta, a escolha deixa de ser pedagógica e vira condição de contrato. O caso mostra por que letramento em IA inclui saber quem decide o que entra na sala de aula e com que poder de recusa.",
+  "fontes": [
+    {
+      "veiculo": "Education Week (Associated Press)",
+      "titulo": "Google Faces Lawsuit From Parents Over AI in Schools",
+      "url": "https://www.edweek.org/policy-politics/google-faces-lawsuit-from-parents-over-ai-in-schools/2026/12"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-03",
+  "verificado_em": "2026-12-03",
+  "ordem": 999
+}

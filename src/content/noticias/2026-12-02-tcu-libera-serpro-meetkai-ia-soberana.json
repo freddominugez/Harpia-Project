@@ -1,0 +1,31 @@
+{
+  "titulo": "TCU libera contrato entre Serpro e MeetKai para plataforma de IA soberana, mas mantém investigação aberta",
+  "resumo": "O tribunal revogou por unanimidade a cautelar que suspendia a parceria. A apuração pedida pela WideLabs, segunda colocada no chamamento, segue com prioridade, e o Serpro pode romper sem ônus.",
+  "data": "2026-12-02",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "O Tribunal de Contas da União (TCU) revogou por unanimidade, em 2 de dezembro, a medida cautelar que impedia a execução do contrato entre o Serpro, estatal federal de processamento de dados, e a MeetKai Brasil para desenvolver e explorar comercialmente uma plataforma nacional de inteligência artificial soberana. A cautelar havia sido referendada pelo plenário em 30 de setembro.",
+    "O contrato, assinado em 27 de julho, prevê modelos de linguagem em português, processamento de dados em território brasileiro e transferência de tecnologia para o Serpro. Segundo a Convergência Digital, o investimento estimado é de R$ 31,4 milhões em cinco anos; a estimativa de R$ 100 milhões em investimentos privados na implantação vem de documento apresentado pela própria MeetKai ao tribunal, de acordo com o Poder360.",
+    "A parceria foi contestada pela WideLabs, segunda colocada no chamamento público do Serpro, que apontou possíveis falhas na comprovação da capacidade técnica da MeetKai e dúvidas sobre os requisitos de soberania de dados. O TCU mandou que essa investigação continue com prioridade.",
+    "Segundo a Convergência Digital, o presidente do tribunal, ministro Vital do Rêgo, advertiu que os recursos gastos a partir de agora correm por conta e risco do Serpro e da MeetKai, diante da possibilidade de a contratação ser anulada. O Serpro poderá romper a parceria sem ônus enquanto não houver contratos com clientes, o que preserva a chance de chamar a WideLabs."
+  ],
+  "harpia": "IA soberana virou meta de política pública no Brasil, mas o que ela entrega depende de contratos como este. Acompanhar quem desenvolve, com que dinheiro e sob que controle é parte de entender a IA que o Estado brasileiro vai oferecer aos cidadãos.",
+  "fontes": [
+    {
+      "veiculo": "Poder360",
+      "titulo": "TCU libera parceria para criação de plataforma brasileira de IA soberana",
+      "url": "https://www.poder360.com.br/brasil/tcu-libera-parceria-para-criacao-de-plataforma-brasileira-de-ia-soberana/"
+    },
+    {
+      "veiculo": "Convergência Digital",
+      "titulo": "TCU revoga cautelar e permite avanço da IA Soberana com acordo MeetKai Brasil e Serpro",
+      "url": "https://convergenciadigital.com.br/governo/tcu-revoga-cautelar-e-permite-avanco-da-ia-soberana-com-acordo-meetkai-brasil-e-serpro/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-03",
+  "verificado_em": "2026-12-03",
+  "ordem": 999
+}

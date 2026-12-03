@@ -1,0 +1,37 @@
+{
+  "titulo": "Google DeepMind abre os pesos do CellGemma, modelo que prevê a reação de células humanas a remédios, sob licença Apache 2.0",
+  "resumo": "Baseado no Gemma 4 E4B, o modelo foi treinado com mais de 564 milhões de estados celulares e roda numa única GPU de estação de trabalho. O único teste em laboratório envolveu cinco remédios.",
+  "data": "2026-12-01",
+  "categoria": "abertos",
+  "icone": "chip",
+  "corpo": [
+    "A Google DeepMind publicou em 1º de dezembro o CellGemma, um modelo aberto que tenta prever como a atividade dos genes de uma célula humana muda diante de quatro tipos de intervenção: remédios de molécula pequena, proteínas de sinalização do sistema imune, edições genéticas com CRISPR e tratamentos registrados em dados de tumores de pacientes. Os pesos estão no Hugging Face sob a licença Apache 2.0.",
+    "O modelo parte do Gemma 4 E4B e, segundo a ficha técnica, tem cerca de 4,5 bilhões de parâmetros efetivos. Cada gene ganhou um símbolo próprio no vocabulário, perto de 20 mil ao todo, e a célula é descrita como uma lista dos genes mais ativos. A empresa diz que ele foi treinado com mais de 564 milhões de estados celulares e que roda numa única GPU de estação de trabalho, mas a página não informa quanta memória de vídeo é preciso.",
+    "No teste de laboratório, feito com parceiros acadêmicos, o CellGemma ranqueou remédios capazes de aumentar a proteína GPNMB em células de câncer de tireoide, para torná-las visíveis a uma terapia CAR T. Segundo o relatório técnico descrito pelo Tech Times, só cinco compostos foram testados: três elevaram a proteína e dois não tiveram efeito, e apenas um funcionou nas três linhagens celulares.",
+    "O Google afirma que o modelo capta quase 50% mais sinal biológico do que uma média estatística simples. No relatório, isso equivale a 48,9% contra 32,7% do sinal alcançável, ou seja, o modelo ainda recupera menos da metade. O teste de referência foi desenhado pela própria DeepMind, e o relatório não diz ter passado por revisão de pares.",
+    "A licença permite uso comercial, mas a ficha no Hugging Face diz que o modelo é destinado só à pesquisa, não conversa como um assistente e não deve ser usado para diagnóstico nem para decisão médica. As previsões, avisa a ficha, precisam de validação em laboratório."
+  ],
+  "harpia": "Um modelo científico com pesos abertos, que cabe numa máquina de laboratório, mostra que a abertura vai além dos assistentes de conversa. O caso também é bom para o letramento: um número como 50% a mais pode significar menos da metade do que se queria medir.",
+  "fontes": [
+    {
+      "veiculo": "Google",
+      "titulo": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "google/cellgemma-e4b",
+      "url": "https://huggingface.co/google/cellgemma-e4b"
+    },
+    {
+      "veiculo": "Tech Times",
+      "titulo": "Google DeepMind Releases CellGemma: Three of Five Ranked Drugs Raised GPNMB Protein in Thyroid Cells",
+      "url": "https://www.techtimes.com/articles/332008/20261202/google-deepmind-releases-cellgemma-three-five-ranked-drugs-raised-gpnmb-protein-thyroid-cells.htm"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-03",
+  "verificado_em": "2026-12-03",
+  "ordem": 999
+}
