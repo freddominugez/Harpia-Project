@@ -1,0 +1,16 @@
+{
+  "id": "P2icDBMbn2g",
+  "titulo": "Nemotron Labs Image: An LLM That Draws Token by Token",
+  "canal": "Sam Witteveen",
+  "modulo": 9,
+  "nivel": "Intermediário",
+  "resumo": "Apresenta um modelo que gera imagens de forma autorregressiva, um token por vez, a partir de um livro de códigos de patches derivado de um LLM. Para quem estuda geração multimodal por tokens.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=P2icDBMbn2g",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-03",
+  "verificado_em": "2026-12-03"
+}

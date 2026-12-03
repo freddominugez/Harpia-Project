@@ -1,0 +1,16 @@
+{
+  "id": "Zo4hSRXD1Ww",
+  "titulo": "Closing the Agentic Loop — Kent C. Dodds",
+  "canal": "AI Engineer",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Descreve como orientar agentes de código numa base grande com mapa de primitivas, registros de decisão, contratos de pull request e verificações determinísticas. Para quem usa agentes em projetos de software.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-03",
+  "verificado_em": "2026-12-03"
+}

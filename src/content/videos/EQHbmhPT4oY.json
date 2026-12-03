@@ -1,0 +1,16 @@
+{
+  "id": "EQHbmhPT4oY",
+  "titulo": "From Filesystems to Databases — Joe Zein, Soal Labs",
+  "canal": "AI Engineer",
+  "modulo": 3,
+  "nivel": "Intermediário",
+  "resumo": "Mostra o trabalho entre pastas de documentos e um banco consultável por agentes: deduplicação, extração tipada, resolução de entidades e Postgres como sistema de registro. Para quem monta RAG sobre acervo interno.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=EQHbmhPT4oY",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-03",
+  "verificado_em": "2026-12-03"
+}
