@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-03T12:54:21.000043+00:00",
+  "atualizado_em": "2026-12-04T19:27:22.169489+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -8,38 +8,62 @@
       "status": "ok",
       "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-03T12:54:21.000043+00:00"
+      "verificado_em": "2026-12-04T19:27:22.169489+00:00"
     },
     {
       "id": "fdc",
       "status": "ok",
       "itens": 4,
       "mensagem": "",
-      "verificado_em": "2026-12-03T12:54:21.000043+00:00"
+      "verificado_em": "2026-12-04T19:27:22.169489+00:00"
     },
     {
       "id": "insead",
       "status": "erro",
       "itens": 0,
       "mensagem": "HTTPError",
-      "verificado_em": "2026-12-03T12:54:21.000043+00:00"
+      "verificado_em": "2026-12-04T19:27:22.169489+00:00"
     },
     {
       "id": "mckinsey",
       "status": "ok",
-      "itens": 3,
+      "itens": 4,
       "mensagem": "",
-      "verificado_em": "2026-12-03T12:54:21.000043+00:00"
+      "verificado_em": "2026-12-04T19:27:22.169489+00:00"
     },
     {
       "id": "wharton",
       "status": "ok",
       "itens": 5,
       "mensagem": "",
-      "verificado_em": "2026-12-03T12:54:21.000043+00:00"
+      "verificado_em": "2026-12-04T19:27:22.169489+00:00"
     }
   ],
   "itens": [
+    {
+      "id": "d796d20354277dc97cf3",
+      "ambiente": "business",
+      "titulo": "AI is changing the way consumers shop. Are CMOs ready?",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
+      "fonte": "mckinsey",
+      "data": "2026-12-03",
+      "verificado_em": "2026-12-04",
+      "tipo": "artigo",
+      "status": "candidato",
+      "revisao_editorial": false
+    },
+    {
+      "id": "e559f665aa236b544ff2",
+      "ambiente": "business",
+      "titulo": "Building Brand Loyalty Through Product and Community",
+      "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-brand-loyalty-through-product-and-community/",
+      "fonte": "wharton",
+      "data": "2026-12-03",
+      "verificado_em": "2026-12-04",
+      "tipo": "artigo",
+      "status": "candidato",
+      "revisao_editorial": false
+    },
     {
       "id": "be0bb7040c07803d26a5",
       "ambiente": "business",
@@ -47,7 +71,7 @@
       "url": "https://sejarelevante.fdc.org.br/rh-possui-um-negocio-avalia-telma-borges/",
       "fonte": "fdc",
       "data": "2026-12-02",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -59,7 +83,7 @@
       "url": "https://www.ama.org/2026/12/01/are-marketing-certifications-worth-it/",
       "fonte": "ama",
       "data": "2026-12-01",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -71,7 +95,7 @@
       "url": "https://sejarelevante.fdc.org.br/profissionais-mudam-mais-rapido-que-as-organizacoes/",
       "fonte": "fdc",
       "data": "2026-11-30",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -83,7 +107,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/jensen-huangs-return-and-the-power-of-a-ceos-brand/",
       "fonte": "wharton",
       "data": "2026-11-25",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -95,7 +119,7 @@
       "url": "https://sejarelevante.fdc.org.br/forum-merco-reputacao-depende-de-discurso-lideranca-e-pratica/",
       "fonte": "fdc",
       "data": "2026-11-23",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -107,7 +131,7 @@
       "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-new-consolidation-m-and-a-shifts-in-european-consumer-tech-and-media",
       "fonte": "mckinsey",
       "data": "2026-11-20",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -119,7 +143,7 @@
       "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-defining-customer-needs-locally-to-create-global-value",
       "fonte": "mckinsey",
       "data": "2026-11-19",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -131,7 +155,7 @@
       "url": "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/",
       "fonte": "ama",
       "data": "2026-11-05",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -143,7 +167,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-a-modern-western-lifestyle-brand/",
       "fonte": "wharton",
       "data": "2026-11-05",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -155,7 +179,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/why-record-holiday-sales-may-not-tell-the-whole-story/",
       "fonte": "wharton",
       "data": "2026-10-28",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -167,19 +191,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/why-your-best-customers-can-be-your-best-marketers/",
       "fonte": "wharton",
       "data": "2026-10-22",
-      "verificado_em": "2026-12-03",
-      "tipo": "artigo",
-      "status": "candidato",
-      "revisao_editorial": false
-    },
-    {
-      "id": "23d4ec3b95a405080bb4",
-      "ambiente": "business",
-      "titulo": "Why Retailers Are Rethinking Risk",
-      "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/why-retailers-are-rethinking-risk/",
-      "fonte": "wharton",
-      "data": "2026-09-23",
-      "verificado_em": "2026-12-03",
+      "verificado_em": "2026-12-04",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
