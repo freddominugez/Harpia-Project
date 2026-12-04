@@ -1,199 +1,220 @@
 [
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval",
-  "url": "https://arxiv.org/abs/2612.02602",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "The Illusion of Test-Time Reasoning in Multimodal Retrieval",
+  "url": "https://arxiv.org/abs/2612.04601",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Generating Assignments for Domain-Specific Programming Languages with Retrieval-Augmented Generation",
-  "url": "https://arxiv.org/abs/2612.02668",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval",
+  "url": "https://arxiv.org/abs/2612.05551",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Asymmetric Query and Static Gallery Calibration for Frozen Composed Image Retrieval",
-  "url": "https://arxiv.org/abs/2612.03666",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "MESH: Towards Efficient and Accurate Multi-Hop Retrieval of Enterprise Information for Confidential AI Systems",
+  "url": "https://arxiv.org/abs/2612.05915",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "FlashRetrieve: Ultrafast and High-Throughput Sparse Retrieval using GPU Acceleration",
-  "url": "https://arxiv.org/abs/2612.04332",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Attention Calibration for Position-Fair Dense Retrieval",
+  "url": "https://arxiv.org/abs/2606.02737",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Cross-modal Image Recommendation for News Articles by Multimodal Foundation Models-based Retrieval-Reranking",
-  "url": "https://arxiv.org/abs/2612.03476",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Multi-Decoder OneRec: Controllable Generative Retrieval for Multi-Objective Industrial Recommendation",
+  "url": "https://arxiv.org/abs/2607.26500",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "ENCORE: Private Retrieval Beyond Vector Similarity",
-  "url": "https://arxiv.org/abs/2612.03596",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search",
+  "url": "https://arxiv.org/abs/2611.27910",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
-  "url": "https://arxiv.org/abs/2612.04324",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Lightfoot: Graph Retrieval-Augmented Generation with Exact, Model-Free Document Deletion",
+  "url": "https://arxiv.org/abs/2611.11010",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Forensic Paired Auditing of Multi-Hop Retrieval with Pair-ID",
-  "url": "https://arxiv.org/abs/2608.08944",
-  "data": "03/12/2026",
-  "ts": 1796274000
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "From Interests to Semantic IDs: Retrieval-Grounded Credit Assignment for Generative Recommendation",
-  "url": "https://arxiv.org/abs/2609.29983",
-  "data": "03/12/2026",
-  "ts": 1796274000
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "ConTra: A Training Framework for Effective Contextual Retrieval via Prefix Generation",
-  "url": "https://arxiv.org/abs/2611.34366",
-  "data": "03/12/2026",
-  "ts": 1796274000
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Select Sentences, Not Reasoning Chains: Efficient Evidence Completion via Selective Feedback Retrieval",
-  "url": "https://arxiv.org/abs/2612.02064",
-  "data": "03/12/2026",
-  "ts": 1796274000
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
-  "url": "https://arxiv.org/abs/2612.01130",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL",
+  "url": "https://arxiv.org/abs/2611.38297",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds",
-  "url": "https://arxiv.org/abs/2612.02853",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Confidence-Driven Incremental Modality Selection for Efficient Inference with Large Multimodal Models",
+  "url": "https://arxiv.org/abs/2612.04662",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error",
-  "url": "https://arxiv.org/abs/2612.03029",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization",
+  "url": "https://arxiv.org/abs/2612.04850",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Where Compression Hurts: Function-Space Sensitivity for Mixed-Precision Neural Network Quantization",
-  "url": "https://arxiv.org/abs/2612.03270",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation",
+  "url": "https://arxiv.org/abs/2612.04890",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "How, Not What: Attributing Downstream Predictions to Named Concepts in Geospatial Foundation Model Embeddings",
-  "url": "https://arxiv.org/abs/2612.03331",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Born-FTT:Quantum-Inspired Density Estimation via Neural Functional Tensor Trains",
+  "url": "https://arxiv.org/abs/2612.04912",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "E-WL: Sampling-Free Uncertain Graph Embeddings",
-  "url": "https://arxiv.org/abs/2612.03503",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Turing Equivalence and Characterizing P with Chain of Continuous Thought Softmax Transformers",
+  "url": "https://arxiv.org/abs/2612.05083",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Loss Landscape Analysis library version 1.3: embedding distribution analysis metrics",
-  "url": "https://arxiv.org/abs/2612.03570",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
+  "url": "https://arxiv.org/abs/2612.05129",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Adaptive Quantization in Generative Flow Networks for Probabilistic Sequential Prediction",
-  "url": "https://arxiv.org/abs/2612.03658",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization",
+  "url": "https://arxiv.org/abs/2612.05476",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.LG",
+  "titulo": "Not Every Token Deserves Softmax",
+  "url": "https://arxiv.org/abs/2612.06276",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier",
+  "url": "https://arxiv.org/abs/2612.04985",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Tensor Train Importance Sampling for Unbiased Estimation of Rare Event Probabilities for Stochastic Reaction Networks",
+  "url": "https://arxiv.org/abs/2612.05598",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+  "url": "https://arxiv.org/abs/2612.06225",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Reformulating Neural Operators in $d+1$ Dimensions for Embedding Evolution",
+  "url": "https://arxiv.org/abs/2505.11766",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval",
+  "url": "https://arxiv.org/abs/2612.04768",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Training-Free Improvement with Translation-Instruction Soft-Token Injection for Indonesian Retrieval Augmented Generation",
+  "url": "https://arxiv.org/abs/2612.05132",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "CETaD: Contradiction Extraction from Textual Data using Siamese Network Embeddings",
+  "url": "https://arxiv.org/abs/2612.05348",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Vocabulary Adaptation for Modeling Cross-Lingual Transfer in Second Language Models",
+  "url": "https://arxiv.org/abs/2612.05816",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Equilibrium or Retrieval? Do LLM Agents Derive or Recall Game-Theoretic Equilibria, and What That Means for Mechanism Design",
+  "url": "https://arxiv.org/abs/2612.04366",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Rethinking Retrieval-Augmented Generation for Medicine: A Large-Scale, Systematic Expert Evaluation and Practical Insights",
+  "url": "https://arxiv.org/abs/2511.06738",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "BayesRAG: Probabilistic Mutual Evidence Corroboration for Multimodal Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2601.07329",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Interpretable Text Embeddings Based on Hierarchical Questions",
+  "url": "https://arxiv.org/abs/2611.06402",
+  "data": "04/12/2026",
+  "ts": 1796360400
+ },
+ {
+  "fonte": "arXiv cs.CL",
   "titulo": "Dissociating word retrieval from semantic control in lesioned language models",
   "url": "https://arxiv.org/abs/2612.02466",
-  "data": "03/12/2026",
-  "ts": 1796274000
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation",
-  "url": "https://arxiv.org/abs/2612.03240",
-  "data": "03/12/2026",
-  "ts": 1796274000
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "RLEF: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval",
-  "url": "https://arxiv.org/abs/2612.03359",
-  "data": "03/12/2026",
-  "ts": 1796274000
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Human-centric Content-based Image Retrieval for the Visual Arts",
-  "url": "https://arxiv.org/abs/2612.03723",
-  "data": "03/12/2026",
-  "ts": 1796274000
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
-  "url": "https://arxiv.org/abs/2612.04139",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Fewer Tokens Are Not Enough: A Devanagari Tokenizer with Protected Letter Units, Tested at the Model Level",
-  "url": "https://arxiv.org/abs/2612.03368",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "Cross-modal RAG: Sub-dimensional Text-to-Image Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2505.21956",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Chain-of-Thought Breaks at Small Output Vocabularies While Direct Answers Survive",
-  "url": "https://arxiv.org/abs/2612.03969",
-  "data": "03/12/2026",
-  "ts": 1796274000
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "Guided Speaker Embedding Based Multiparty VAP",
-  "url": "https://arxiv.org/abs/2612.03513",
-  "data": "03/12/2026",
-  "ts": 1796274000
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "Dataset Scarcity Limits Robust Evaluation of Multilingual Embedding Models: A Case Study of Slavic Languages",
-  "url": "https://arxiv.org/abs/2608.24477",
-  "data": "03/12/2026",
-  "ts": 1796274000
+  "titulo": "KV$^2$: A Self-Refining KV Cache",
+  "url": "https://arxiv.org/abs/2610.03198",
+  "data": "04/12/2026",
+  "ts": 1796360400
  },
  {
   "fonte": "OpenAI",
