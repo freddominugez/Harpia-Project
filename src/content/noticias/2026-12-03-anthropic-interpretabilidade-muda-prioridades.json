@@ -1,5 +1,5 @@
 {
-  "titulo": "Equipe de interpretabilidade da Anthropic troca o mapa completo dos modelos por monitorar o que eles pensam sem escrever",
+  "titulo": "Anthropic prioriza monitoramento interno e comportamentos específicos na pesquisa de interpretabilidade",
   "resumo": "Texto de 3 de dezembro diz que entender um modelo inteiro se mostrou difícil e que o foco agora é segurança em 6 a 18 meses, com leitura direta das ativações internas.",
   "data": "2026-12-03",
   "categoria": "pesquisa",
@@ -7,11 +7,11 @@
   "corpo": [
     "Jack Lindsey, da equipe de interpretabilidade da Anthropic, publicou em 3 de dezembro no Transformer Circuits uma atualização das prioridades do grupo. Por anos, a meta principal foi decompor redes neurais em peças compreensíveis e descrever como elas produzem cada comportamento. Segundo o texto, no último ano o foco passou para pesquisas com efeito em segurança no curto e médio prazo, de 6 a 18 meses.",
     "O primeiro motivo citado é a perda de monitorabilidade. Lindsey afirma que o Claude Mythos 5.2 resolve muito mais problemas sem escrever o raciocínio do que modelos anteriores, e lembra que a OpenAI relatou algo parecido no GPT-6 Astra. Se parte do pensamento não aparece no texto, ler a saída do modelo deixa de bastar, e cresce a necessidade de monitores que leiam diretamente as ativações internas.",
-    "O texto diz que técnicas de decodificar ativações em descrições de texto, como autoencoders de linguagem natural e as lentes Jacobiana, de modelo e oráculo, já rodam no monitoramento de produção da empresa. A própria equipe avalia que esses métodos ainda não são confiáveis o bastante para servir como linha principal de defesa, mas podem apontar falhas no monitoramento comum.",
+    "O texto lista técnicas de decodificar ativações em descrições de texto, como autoencoders de linguagem natural e as lentes Jacobiana, de template e oráculo. A equipe afirma usar autoencoders de linguagem natural e a lente de oráculo no monitoramento de produção. Ainda considera esses métodos insuficientemente confiáveis como linha principal de defesa, mas vê neles uma forma de apontar falhas no monitoramento comum.",
     "Outra mudança é de método: entender o modelo inteiro esbarrou em obstáculos, enquanto localizar o mecanismo de um comportamento específico tem dado resultados preliminares, com ajuda de agentes de IA. A equipe passou a estudar neurônios e cabeças de atenção do próprio modelo, em vez de treinar autoencoders esparsos que o substituem. O texto também admite que o treino de alinhamento muitas vezes generaliza mal, mudando o comportamento só em contextos estreitos.",
     "O texto não traz tabelas nem resultados medidos: é uma descrição de rumo feita pela própria empresa. A equipe convida pesquisadores de fora a trabalhar nas mesmas direções, sobretudo em agentes que executam tarefas longas."
   ],
-  "harpia": "A interpretabilidade é um dos temas centrais do Harpya. Ver o grupo que popularizou os autoencoders esparsos admitir que o mapa completo dos modelos ficou distante, e que o raciocínio visível está encolhendo, muda o que vale ensinar sobre como sabemos o que uma IA está fazendo.",
+  "harpia": "A interpretabilidade é um dos temas centrais do Harpya. A mudança de prioridades mostra por que a leitura do raciocínio escrito pode deixar lacunas e por que métodos que examinam ativações internas merecem estudo, ainda com limites de confiabilidade.",
   "fontes": [
     {
       "veiculo": "Transformer Circuits",
@@ -19,7 +19,7 @@
       "url": "https://transformer-circuits.pub/2026/priorities-update/"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-04",
   "verificado_em": "2026-12-04",

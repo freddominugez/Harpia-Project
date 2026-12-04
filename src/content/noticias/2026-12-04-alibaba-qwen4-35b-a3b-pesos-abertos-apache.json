@@ -1,29 +1,34 @@
 {
-  "titulo": "Alibaba abre os pesos do Qwen4-35B-A3B, primeiro modelo médio da série Qwen4, sob licença Apache 2.0",
-  "resumo": "O modelo usa 3 bilhões de parâmetros ativos por vez, aceita texto, imagem e vídeo e tem contexto de 1 milhão de tokens. Os números de desempenho são da própria Alibaba.",
+  "titulo": "Alibaba publica pesos do Qwen4-35B-A3B sob licença Apache 2.0",
+  "resumo": "Modelo multimodal combina especialistas e contexto de até 1 milhão de tokens. Ficha da Qwen cita 3 bilhões de parâmetros ativos; anúncio conjunto estima 3,8 bilhões.",
   "data": "2026-12-04",
   "categoria": "abertos",
   "icone": "chip",
   "corpo": [
-    "A equipe Qwen, da Alibaba, publicou na manhã de 4 de dezembro os pesos do Qwen4-35B-A3B no Hugging Face e no ModelScope. Segundo o Pandaily, a licença é a Apache 2.0, que permite baixar, modificar e usar o modelo comercialmente. É o primeiro modelo de tamanho médio da série Qwen4 com pesos abertos: o Qwen4-Max, apresentado em novembro, segue sem pesos abertos.",
-    "Pela ficha técnica, o modelo tem 35 bilhões de parâmetros, dos quais cerca de 3 bilhões trabalham a cada passo, mais 20 bilhões de parâmetros de uma tabela de n-gramas e 2 bilhões de uma camada que prevê vários tokens de uma vez. A página do Hugging Face registra 57 bilhões de parâmetros no arquivo completo. São 256 especialistas, com 8 acionados por vez além de um compartilhado, e uma janela de contexto de 1.048.576 tokens.",
-    "A arquitetura mistura atenção linear (Gated DeltaNet) com atenção esparsa, o que, segundo a Alibaba, reduz a memória usada em textos longos. O modelo aceita texto, imagem e vídeo e roda em vLLM, SGLang e Transformers; para uso em casa, a ficha aponta llama.cpp, Ollama e MLX. No dia do lançamento, a página do modelo já listava 115 versões quantizadas feitas pela comunidade.",
-    "Os números de desempenho pedem cautela. Parte dos testes citados na ficha vem da Artificial Analysis e do placar da Mercor, mas o Work360 é um teste interno da própria Alibaba. O Pandaily registra ainda divergência nos números oficiais: a imprensa chinesa fala em 3 bilhões de parâmetros ativos, enquanto o blog do Hugging Face fala em cerca de 3,8 bilhões. As comparações com o Inkling2 Mini e o Qwen3.8-27B são afirmações da empresa, sem teste independente até agora."
+    "A equipe Qwen, da Alibaba, publicou os pesos do Qwen4-35B-A3B no Hugging Face. Um anúncio de 4 de dezembro feito com o Hugging Face e a ficha oficial do modelo registram licença Apache 2.0, que permite uso e modificação inclusive em aplicações comerciais. A disponibilização dos pesos torna a arquitetura acessível para estudo e testes locais, embora desempenho e requisitos de hardware dependam da configuração.",
+    "O modelo combina especialistas com cerca de 35 bilhões de parâmetros principais e aceita texto, imagem e vídeo. O anúncio informa aproximadamente 3,8 bilhões de parâmetros ativos por token, enquanto a ficha da própria Qwen descreve cerca de 3 bilhões. Os dois materiais oficiais usam contagens diferentes; não é prudente tratar um número como medida única sem esclarecer o que cada um contabiliza. Ambos apresentam janela máxima de contexto de 1.048.576 tokens.",
+    "A arquitetura reúne mecanismos de atenção e uma tabela de n-gramas. O anúncio descreve suporte inicial em Transformers, llama.cpp, vLLM, SGLang e MLX, entre outras ferramentas. A janela máxima informada é um limite de configuração; não demonstra, por si, qualidade de resposta em todo esse comprimento nem que o modelo rode confortavelmente em qualquer computador.",
+    "As avaliações de desempenho divulgadas no lançamento são da equipe responsável ou de referências indicadas por ela. Comparações entre modelos variam com tarefas, hardware, quantização e parâmetros de inferência. A licença e os pesos publicados permitem que outras pessoas testem essas afirmações, mas esta matéria não reproduziu os benchmarks."
   ],
-  "harpia": "Um modelo com contexto de 1 milhão de tokens, licença permissiva e poucos parâmetros ativos amplia o que dá para estudar e rodar fora das grandes empresas. Para o Harpya, é material concreto para testar o que modelos abertos médios conseguem fazer em hardware acessível.",
+  "harpia": "O modelo oferece material concreto para estudar especialistas, atenção, contexto longo e inferência multimodal. Os pesos abertos permitem experimentos próprios; o catálogo deve separar especificações divulgadas dos resultados ainda dependentes de teste.",
   "fontes": [
     {
-      "veiculo": "Hugging Face",
+      "veiculo": "Qwen e Hugging Face",
+      "titulo": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "veiculo": "Qwen",
       "titulo": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
     },
     {
-      "veiculo": "Pandaily",
-      "titulo": "Alibaba Releases Qwen4-35B-A3B, the First Mid-Size Qwen4 Open Weights",
-      "url": "https://pandaily.com/qwen4-35b-a3b-open-weights"
+      "veiculo": "Hugging Face",
+      "titulo": "API do modelo Qwen4-35B-A3B",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-04",
   "verificado_em": "2026-12-04",

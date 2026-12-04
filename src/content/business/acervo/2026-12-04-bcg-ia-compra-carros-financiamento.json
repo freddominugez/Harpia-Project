@@ -1,0 +1,28 @@
+{
+  "titulo": "BCG: IA ajuda a comparar carros, mas pouco apoia decisões de financiamento",
+  "resumo": "Em pesquisa com 3.070 compradores de carros em três países, 31% disseram usar IA na compra. Entre esses usuários, só 3,3% buscaram ajuda para financiamento.",
+  "fonte": "bcg",
+  "url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+  "tipo": "noticia",
+  "trilha": "estrategia",
+  "autores": "Christoph Heuser, Julien Bert, Karen Lellouche Tordjman e Ferdinand Harries",
+  "data": "2026-12-03",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo integral em inglês da Boston Consulting Group, publicado em 3 de dezembro de 2026.",
+  "evidencia": "Duas pesquisas paralelas de BCG e Automotive News: 3.070 compradores de carros na Alemanha, no Reino Unido e nos Estados Unidos e 440 executivos de montadoras, concessionárias e marketplaces.",
+  "limites": "As porcentagens resultam de respostas declaradas nas pesquisas. Os 31% usam como base todos os compradores entrevistados; os 44,1%, 31,1% e 3,3% usam apenas os compradores que disseram utilizar IA. A publicação não apresenta amostragem ou intervalos de confiança suficientes para extrapolação populacional, não estabelece causalidade entre IA e satisfação, não mede retorno dos investimentos e não inclui consumidores brasileiros. A BCG presta consultoria ao setor automotivo.",
+  "status": "publicado",
+  "justificativa": "Pesquisa recente com bases e denominadores identificáveis, útil para revisar prioridades de atendimento digital e transparência de preços sem presumir causalidade.",
+  "revisor": "business_verify_04",
+  "revisado_em": "2026-12-04",
+  "corpo": [
+    "A Boston Consulting Group (BCG) publicou em 3 de dezembro uma análise feita com a Automotive News sobre o uso de inteligência artificial na compra de carros. As instituições conduziram duas pesquisas paralelas: uma com 3.070 compradores na Alemanha, no Reino Unido e nos Estados Unidos, e outra com 440 executivos de montadoras, concessionárias e marketplaces. O artigo apresenta respostas declaradas, sem demonstrar que a IA causou as diferenças observadas entre grupos.",
+    "Entre os compradores entrevistados, 31% disseram usar IA durante a compra. Dentro desse grupo de usuários, 44,1% a usaram para comparar modelos e recursos e 31,1% para comparar preços e custos. Apenas 3,3% recorreram à tecnologia para perguntas sobre financiamento ou empréstimos. Essa última porcentagem não se refere a todos os 3.070 entrevistados.",
+    "O estudo relata que 33% dos compradores que usaram IA apontaram frustração com a velocidade da compra e a disponibilidade de orientação simples sobre financiamento, ante 25% dos que não usaram IA. A BCG interpreta que montadoras e concessionárias concentram ferramentas de IA na descoberta e configuração de veículos, enquanto preços, condições de pagamento e etapas posteriores da compra seguem difíceis para parte dos clientes. A diferença entre grupos não prova que a IA aumente a frustração.",
+    "Para gestores, o dado sugere testar ferramentas de transparência de preços e orientação financeira junto aos clientes, medindo se elas resolvem dúvidas reais e reduzem o tempo de compra. Trata-se de uma recomendação derivada da análise da consultoria, não de um experimento que tenha medido retorno sobre investimento. A amostra cobre três mercados estrangeiros; o artigo não permite aplicar suas porcentagens diretamente ao Brasil."
+  ],
+  "referencias": [
+    "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration"
+  ]
+}

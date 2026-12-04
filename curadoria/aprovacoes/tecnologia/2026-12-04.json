@@ -1,0 +1,197 @@
+{
+  "data": "2026-12-04",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-04-alibaba-qwen4-35b-a3b-pesos-abertos-apache.json",
+      "sha256": "41fa14070d99fc6aeb1d40ab7f7d7a4e287dbad4dbdac8b4cdf09c6be268758e",
+      "pauta": {
+        "responsavel": "tech_pauta_04",
+        "justificativa": "Cobrir lançamento de modelo multimodal de pesos abertos, registrando divergência oficial na contagem de parâmetros ativos e sem tomar benchmark próprio por independente."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_04",
+        "consultado_em": "2026-12-04",
+        "evidencias": [
+          "https://huggingface.co/blog/qwen4",
+          "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Anúncio conjunto da Qwen e Hugging Face foi publicado em 4 de dezembro de 2026.",
+            "url": "https://huggingface.co/blog/qwen4",
+            "resultado": "confirmada",
+            "local": "Cabeçalho Published December 4, 2026."
+          },
+          {
+            "texto": "Qwen4-35B-A3B aceita texto, imagem e vídeo, com contexto máximo de um milhão de tokens.",
+            "url": "https://huggingface.co/blog/qwen4",
+            "resultado": "confirmada",
+            "local": "Abertura do anúncio; especificações do modelo."
+          },
+          {
+            "texto": "Anúncio informa cerca de 3,8 bilhões de parâmetros ativos por token, enquanto a ficha Qwen descreve cerca de 3 bilhões.",
+            "url": "https://huggingface.co/blog/qwen4",
+            "resultado": "qualificada",
+            "local": "Anúncio, parágrafo inicial; divergência confrontada com Model Overview da ficha Qwen."
+          },
+          {
+            "texto": "Ficha oficial da Qwen informa 35 bilhões de parâmetros principais e contexto de 1.048.576 tokens.",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "resultado": "confirmada",
+            "local": "README Model Overview."
+          },
+          {
+            "texto": "A API da ficha do modelo registra license apache-2.0.",
+            "url": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B",
+            "resultado": "confirmada",
+            "local": "cardData.license e tag license:apache-2.0."
+          },
+          {
+            "texto": "Anúncio cita suporte inicial em Transformers, llama.cpp, vLLM, SGLang e MLX.",
+            "url": "https://huggingface.co/blog/qwen4",
+            "resultado": "confirmada",
+            "local": "Abertura, day-0 support."
+          }
+        ],
+        "escopo": "Fontes originais e texto final consultados por verificador independente; especificações e avaliações são dos autores, sem reprodução dos experimentos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_04",
+        "nota": 4.6,
+        "justificativa": "Modelo aberto e atual para estudo de especialistas, atenção e multimodalidade, com licença primária e divergência oficial de contagem expostas.",
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.8,
+          "utilidade": 4.7,
+          "atualidade": 5.0,
+          "clareza": 4.3
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_04",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "2414f65580eb907f422e504c7817e899f9ae51c6a94ff10cb55772c544a28df2"
+    },
+    {
+      "path": "src/content/noticias/2026-12-03-anthropic-interpretabilidade-muda-prioridades.json",
+      "sha256": "64c07568f7d64081d02cc61c17c1ec92bb14603a7be9664f223d9bf3056d7ff4",
+      "pauta": {
+        "responsavel": "tech_pauta_04",
+        "justificativa": "Registrar mudança declarada de prioridades em interpretabilidade, separando agenda interna de resultado experimental."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_04",
+        "consultado_em": "2026-12-04",
+        "evidencias": [
+          "https://transformer-circuits.pub/2026/priorities-update/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Jack Lindsey publicou atualização de prioridades da equipe de interpretabilidade em 3 de dezembro de 2026.",
+            "url": "https://transformer-circuits.pub/2026/priorities-update/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e introdução."
+          },
+          {
+            "texto": "Equipe prioriza segurança imediata e horizonte de 6 a 18 meses, entre outras direções de pesquisa.",
+            "url": "https://transformer-circuits.pub/2026/priorities-update/",
+            "resultado": "confirmada",
+            "local": "Introdução e lista de direções."
+          },
+          {
+            "texto": "Equipe declara usar autoencoders de linguagem natural e oracle lens em monitoramento de produção, mas não como defesa principal confiável.",
+            "url": "https://transformer-circuits.pub/2026/priorities-update/",
+            "resultado": "qualificada",
+            "local": "Activation decoding e Metamodel development."
+          },
+          {
+            "texto": "Entendimento global do modelo é difícil; localização de mecanismos de comportamentos específicos tem resultados preliminares com agentes.",
+            "url": "https://transformer-circuits.pub/2026/priorities-update/",
+            "resultado": "qualificada",
+            "local": "Global mechanistic understanding e Mechanistic localization."
+          },
+          {
+            "texto": "Equipe estuda componentes nativos como neurônios e cabeças de atenção e relata generalização estreita em parte do alinhamento.",
+            "url": "https://transformer-circuits.pub/2026/priorities-update/",
+            "resultado": "confirmada",
+            "local": "Mechanistic localization e Understanding generalization."
+          }
+        ],
+        "escopo": "Fontes originais e texto final consultados por verificador independente; especificações e avaliações são dos autores, sem reprodução dos experimentos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_04",
+        "nota": 4.5,
+        "justificativa": "Nota original de equipe referência, útil para entender prioridades e limites da monitorabilidade, claramente identificada como agenda e não benchmark.",
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.8,
+          "utilidade": 4.5,
+          "atualidade": 4.8,
+          "clareza": 4.4
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_04",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "e45eac9ac06d044174cff54a317752010f993b29853119bb2a94a539d2da967d"
+    },
+    {
+      "path": "src/content/artigos/2026-bit-aware-scaling-laws-for-memory-bounded-dense-re.json",
+      "sha256": "959a91890ad3d665050e7eeaaf900c3d59fe6bfe9c3e6a408962a717dbfc16c1",
+      "pauta": {
+        "responsavel": "tech_pauta_04",
+        "justificativa": "Incluir preprint recente de busca densa sob limite de memória, pertinente a embeddings e quantização."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_04",
+        "consultado_em": "2026-12-04",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.05551"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint Bit-Aware Scaling Laws foi submetido em 3 de dezembro de 2026 por Zhou, Song, Leng, Wang, Fan e Wang.",
+            "url": "https://arxiv.org/abs/2612.05551",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autores e Submission history."
+          },
+          {
+            "texto": "Autores modelam dimensão de embedding, precisão de quantização, tamanho do modelo, corpus e orçamento do índice.",
+            "url": "https://arxiv.org/abs/2612.05551",
+            "resultado": "confirmada",
+            "local": "Abstract."
+          },
+          {
+            "texto": "Autores descrevem piso de distorção em baixa precisão e configurações ótimas dependentes de orçamento e domínio.",
+            "url": "https://arxiv.org/abs/2612.05551",
+            "resultado": "qualificada",
+            "local": "Abstract; resultado dos autores em preprint ainda sem revisão por pares."
+          }
+        ],
+        "escopo": "Fontes originais e texto final consultados por verificador independente; especificações e avaliações são dos autores, sem reprodução dos experimentos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_04",
+        "nota": 4.4,
+        "justificativa": "Preprint com hipótese técnica diretamente ligada à busca e uso de memória, com autoria e limites de publicação identificados.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.5,
+          "utilidade": 4.5,
+          "atualidade": 4.8,
+          "clareza": 4.1
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_04",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "21c98f545ff15afc78cc76a5444dd2a1962e9fcb5884c1e4372a038d0fa307fd"
+    }
+  ]
+}

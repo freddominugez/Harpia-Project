@@ -1,0 +1,78 @@
+{
+  "data": "2026-12-04",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-04-bcg-ia-compra-carros-financiamento.json",
+      "sha256": "63762c23a34013356611b68aa7afae22df4d120a7daa07430d6ec303c7827881",
+      "sha256_publicado": "96405283ebec8855fe578155b804642919e5eae30219fac5fa9240442f8a3f44",
+      "pauta": "business_pauta_04",
+      "verificacao": {
+        "responsavel": "business_verify_04",
+        "consultado_em": "2026-12-04",
+        "escopo": "Artigo original BCG lido integralmente e texto do Harpya revisado contra ele. Dados de respostas declaradas, sem reprodução das bases ou estudo causal.",
+        "evidencias": [
+          "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration"
+        ],
+        "alegacoes": [
+          {
+            "texto": "BCG publicou em 3 de dezembro de 2026 artigo assinado por Christoph Heuser, Julien Bert, Karen Lellouche Tordjman e Ferdinand Harries.",
+            "url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, linhas 731–735."
+          },
+          {
+            "texto": "BCG e Automotive News pesquisaram 3.070 compradores de carros na Alemanha, no Reino Unido e nos EUA, além de 440 executivos do setor.",
+            "url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+            "resultado": "confirmada",
+            "local": "Introdução da pesquisa, linhas 755–756."
+          },
+          {
+            "texto": "31% de todos os compradores da pesquisa disseram usar IA no processo de compra.",
+            "url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+            "resultado": "confirmada",
+            "local": "AI Is Already Helping Car Buyers, linha 759."
+          },
+          {
+            "texto": "Entre compradores que usaram IA, 44,1% a usaram para comparar modelos e 31,1% para comparar preços e custos.",
+            "url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+            "resultado": "confirmada",
+            "local": "AI Is Already Helping Car Buyers, linha 759."
+          },
+          {
+            "texto": "Entre usuários de IA, 3,3% recorreram a ferramentas para dúvidas de financiamento ou empréstimo.",
+            "url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+            "resultado": "confirmada",
+            "local": "Introdução e AI Isn’t Addressing Key Customer Pain Points, linhas 755 e 769."
+          },
+          {
+            "texto": "33% dos usuários de IA e 25% dos não usuários relataram maior frustração com velocidade de compra e orientação financeira simples; comparação não estabelece causalidade.",
+            "url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+            "resultado": "qualificada",
+            "local": "AI Isn’t Addressing Key Customer Pain Points, linha 769."
+          },
+          {
+            "texto": "A BCG interpreta que montadoras e concessionárias investem sobretudo em descoberta e configuração de veículos, enquanto financiamento e transparência seguem pontos de dificuldade.",
+            "url": "https://www.bcg.com/publications/2026/ai-car-buying-buyer-frustration",
+            "resultado": "qualificada",
+            "local": "The Industry Is Investing Where It Is Already Strong, linhas 782–789."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_04",
+        "nota": 8.5,
+        "justificativa": "Pesquisa recente com denominadores claros e implicações práticas para jornada de compra, mantendo limites de amostra e conflito de consultoria explícitos.",
+        "criterios": {
+          "rigor": 8.0,
+          "relevancia": 8.7,
+          "utilidade": 8.8,
+          "atualidade": 9.5,
+          "clareza": 9.2,
+          "conflitos": 7.0
+        }
+      },
+      "publicacao": "editorial_round_04"
+    }
+  ]
+}
