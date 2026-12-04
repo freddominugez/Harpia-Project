@@ -1,0 +1,31 @@
+{
+  "titulo": "Na Virgínia, 78% das redes escolares liberam IA para alunos, mas só 15% exigem formação prévia dos professores",
+  "resumo": "Levantamento com 94 das 131 redes do estado, apresentado em 2 de dezembro, aponta pouca preparação, pouco monitoramento e espera por orientação estadual.",
+  "data": "2026-12-02",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "O Departamento de Educação da Virgínia, nos Estados Unidos, apresentou em 2 de dezembro ao Conselho Estadual de Educação o resultado de uma pesquisa sobre o uso de IA nas escolas públicas. Responderam 94 das 131 redes escolares do estado no outono de 2026. O levantamento cumpre uma lei estadual em vigor desde julho, que manda o órgão reunir dados, publicar orientações e criar um programa piloto.",
+    "A IA já é rotina: 97% das redes permitem o uso por professores e 78% liberam o uso por alunos em parte ou em todas as salas. A preparação não acompanha. Só 31% das redes se dizem bem ou totalmente preparadas, 50% moderadamente e 19% pouco ou nada. Embora 83% tenham oferecido alguma formação em letramento em IA, apenas 15% exigem essa formação antes de o professor usar as ferramentas.",
+    "O controle também é fraco. Segundo a apresentação, 55% das redes não têm como acompanhar o uso de IA pelos professores, metade dá acesso às conversas dos alunos com a IA e só 23% exigem acordos de privacidade específicos para essas ferramentas. Entre as barreiras, 61% citam falta de tempo, 53% dizem esperar a orientação estadual e 48% apontam pouca formação. Por outro lado, 87% não permitem que professores usem detectores de IA para avaliar trabalhos.",
+    "A orientação estadual deve sair no inverno de 2027, e um piloto de 2 milhões de dólares vai exigir que professores sejam formados antes de usar as ferramentas. Segundo o Cardinal News, um membro do conselho chamou os resultados de \"assustadores\". O jornal informou que o relatório completo não estava disponível; os números aqui vêm da apresentação oficial."
+  ],
+  "harpia": "Os dados mostram em números um padrão que o Harpya acompanha: a IA chega à sala de aula antes da formação de quem ensina. A distância entre 78% de uso liberado e 15% de formação obrigatória é um retrato útil para pensar políticas de letramento também no Brasil.",
+  "fontes": [
+    {
+      "veiculo": "Virginia Department of Education",
+      "titulo": "Expanding Virginia's Approach to Artificial Intelligence (AI) in K-12 Education",
+      "url": "https://www.doe.virginia.gov/home/showpublisheddocument/86141"
+    },
+    {
+      "veiculo": "Cardinal News",
+      "titulo": "State study finds that most Virginia schools let students use AI, but many don't have clear policies around its place in the classroom",
+      "url": "https://cardinalnews.org/2026/12/04/state-study-finds-that-most-virginia-schools-let-students-use-ai-but-many-dont-have-clear-policies-around-its-place-in-the-classroom/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-04",
+  "verificado_em": "2026-12-04",
+  "ordem": 999
+}

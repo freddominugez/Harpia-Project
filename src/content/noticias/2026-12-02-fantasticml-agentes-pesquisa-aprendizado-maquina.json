@@ -1,0 +1,26 @@
+{
+  "titulo": "Agentes de IA superam o melhor método humano em 45 de 48 problemas de pesquisa do FantasticML, mas com pouca profundidade",
+  "resumo": "Preprint com 48 problemas escolhidos e revisados por especialistas mede sete modelos de ponta. Os avaliadores veem mais combinação de técnicas que ideias novas.",
+  "data": "2026-12-02",
+  "categoria": "pesquisa",
+  "icone": "maquina",
+  "corpo": [
+    "Um grupo de 75 autores, liderado por Bohan Lyu, publicou em 2 de dezembro o preprint do FantasticML, um conjunto de 48 problemas abertos de pesquisa em aprendizado de máquina. Cada problema foi escolhido e montado com pelo menos dois especialistas da área e reproduz os métodos concorrentes até o melhor resultado humano publicado: em média 11,4 métodos de referência por tarefa, contra 3,3 no teste anterior do mesmo grupo.",
+    "O desenho tenta impedir trapaça. O agente só pode mudar a parte do código ligada à pergunta, e um verificador separado guarda os dados de avaliação, roda o código num ambiente novo e esconde quais configurações contam. Segundo os autores, depois de rodadas de ataques simulados, nenhuma tentativa dos modelos mais fortes de burlar a nota deu certo.",
+    "Os resultados: sete modelos de ponta, usados como agentes de programação no maior esforço de raciocínio disponível, produziram um método acima do melhor resultado humano em 45 das 48 tarefas, com ao menos uma vitória em cada uma das sete áreas. A revisão dos especialistas encontrou algumas melhorias relevantes e poucos mecanismos novos, mas concluiu que a maioria dos métodos mostra mais amplitude que profundidade: combina técnicas existentes sem diagnosticar por que os métodos anteriores falham.",
+    "Há limites declarados. As notas medem avanço dentro de perguntas já formuladas pelos especialistas, e não a capacidade de propor problemas novos. Em alguns casos de recusa por segurança, entraram resultados de modelos mais antigos. O trabalho ainda não passou por revisão de pares, e todas as tarefas deixam espaço para melhorar."
+  ],
+  "harpia": "O estudo separa duas coisas que costumam vir juntas nas manchetes: bater um placar e fazer ciência nova. Para o Harpya, é um bom exemplo de avaliação que mede ganhos reais e, ao mesmo tempo, registra o que os números não mostram.",
+  "fontes": [
+    {
+      "veiculo": "alphaXiv (arXiv 2612.03329)",
+      "titulo": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "url": "https://www.alphaxiv.org/abs/2612.03329"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-04",
+  "verificado_em": "2026-12-04",
+  "ordem": 999
+}

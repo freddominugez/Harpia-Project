@@ -1,0 +1,31 @@
+{
+  "titulo": "DeepSeek publica política de risco que pode barrar a abertura dos pesos de seus modelos mais capazes",
+  "resumo": "Documento de 14 páginas cria três níveis por área de risco. No nível mais alto, os pesos só saem se a empresa registrar internamente uma margem de segurança.",
+  "data": "2026-12-03",
+  "categoria": "abertos",
+  "icone": "balanca",
+  "corpo": [
+    "A DeepSeek, empresa chinesa que publica os pesos de seus modelos sob licença MIT, divulgou um resumo de 14 páginas de sua política interna de gestão de riscos sistêmicos. O documento é datado de dezembro de 2026; segundo o blog de Pasquale Pillitteri, foi publicado em 3 de dezembro. A empresa afirma que continua comprometida com os pesos abertos e que a questão \"raramente é se publicar, mas por qual canal e em que termos\".",
+    "A política separa dois canais com avaliações próprias: a publicação dos pesos para download e o serviço que a própria DeepSeek opera na web e por API. Quatro tipos de risco são avaliados: ataques cibernéticos, armas químicas ou biológicas, manipulação em larga escala e perda de controle. Riscos radiológicos e nucleares ficam fora da avaliação independente, com a justificativa de que o gargalo está no acesso a material físico.",
+    "Cada modelo é classificado em três níveis por área de risco. No nível 1, abaixo do melhor modelo aberto de referência, a publicação é liberada. No nível 2, a publicação exige análise de linhas vermelhas, medidas de mitigação, teste com as salvaguardas removidas e aprovação explícita. No nível 3, igual ou acima da fronteira, a abertura dos pesos só pode seguir se a análise concluir com uma margem de segurança documentada internamente.",
+    "O teste sem salvaguardas existe porque, segundo o documento, as proteções do serviço não acompanham os pesos: quem baixa o modelo pode rodá-lo sem elas. A empresa diz contratar avaliações independentes de terceiros, mas a decisão final e a margem de segurança são registradas internamente, sem exigência de verificação externa. Os modelos já publicados continuam disponíveis."
+  ],
+  "harpia": "A DeepSeek é uma das principais fontes de modelos abertos de ponta. Ver por escrito em que condições ela deixaria de abrir pesos ajuda a entender o futuro do acesso livre a modelos capazes e quem decide sobre isso.",
+  "fontes": [
+    {
+      "veiculo": "DeepSeek",
+      "titulo": "DeepSeek AI Systemic Risk Management Policy Summary",
+      "url": "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf"
+    },
+    {
+      "veiculo": "Pasquale Pillitteri",
+      "titulo": "DeepSeek may stop releasing its riskiest models as open weights",
+      "url": "https://pasqualepillitteri.it/en/news/38995/deepseek-riskiest-models-open-weights-limits"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-04",
+  "verificado_em": "2026-12-04",
+  "ordem": 999
+}

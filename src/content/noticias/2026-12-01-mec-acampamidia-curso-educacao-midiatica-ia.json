@@ -1,0 +1,26 @@
+{
+  "titulo": "MEC lança Acampamídia, curso gratuito para alunos do 6º ao 9º ano que inclui como funcionam algoritmos e IA",
+  "resumo": "Primeiro curso da plataforma Avamec voltado a estudantes da educação básica tem 40 horas, certificado e foi desenhado a partir de uma escuta com 2,3 milhões de jovens.",
+  "data": "2026-12-01",
+  "categoria": "brasil",
+  "icone": "leitura",
+  "corpo": [
+    "O Ministério da Educação lançou em 1º de dezembro o Acampamídia, curso online e gratuito de educação midiática para estudantes dos anos finais do ensino fundamental, do 6º ao 9º ano. O anúncio foi feito durante a Digital Learning Week Brasil, no Museu de Arte do Rio. Segundo a Agência Brasil, é a primeira vez que a plataforma Avamec, usada até agora para formar professores, recebe um curso voltado aos próprios alunos.",
+    "O curso tem 40 horas, é feito no ritmo de cada participante e dá certificado. Os conteúdos vão da história do audiovisual ao funcionamento de algoritmos e de sistemas de inteligência artificial, com a proposta de preparar os adolescentes para analisar e produzir conteúdo na internet de forma crítica. O avanço é por etapas, com desafios e selos.",
+    "Segundo o coordenador-geral de ensino fundamental do MEC, Victor Eyng, o formato saiu de uma escuta nacional com 2,3 milhões de estudantes do 6º ao 9º ano, aprofundada por um grupo de dez adolescentes das cinco regiões. No lançamento, ele citou a preocupação com a \"dependência cognitiva\" no uso de IA generativa. O ministério também publicou um guia para educadores e outro para famílias.",
+    "Ainda não há dados de inscrição nem avaliação de resultados. O curso está disponível na Avamec."
+  ],
+  "harpia": "É uma das primeiras iniciativas federais de letramento em IA dirigidas diretamente a adolescentes, e não só a professores. Para o Harpya, vale acompanhar quantos alunos chegam ao fim e o que aprendem sobre algoritmos e IA.",
+  "fontes": [
+    {
+      "veiculo": "Agência Brasil",
+      "titulo": "MEC lança curso de educação digital para alunos do ensino básico",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/mec-lanca-curso-de-educacao-digital-para-alunos-da-ensino-basico"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-04",
+  "verificado_em": "2026-12-04",
+  "ordem": 999
+}
