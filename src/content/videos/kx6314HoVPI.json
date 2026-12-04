@@ -1,0 +1,16 @@
+{
+  "id": "kx6314HoVPI",
+  "titulo": "How Coding Agents Work: SWE-agent & Claude Code | Stanford CS329Z Lecture 15 with John Yang",
+  "canal": "Stanford Online",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Aula de Stanford que percorre agentes de código de ponta a ponta: arquiteturas do SWE-agent, Claude Code e OpenHands, e avaliação com SWE-bench. Para quem já usa LLMs e quer entender o desenho de agentes.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=kx6314HoVPI",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-04",
+  "verificado_em": "2026-12-04"
+}

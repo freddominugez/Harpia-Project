@@ -1,0 +1,16 @@
+{
+  "id": "hUCn9ZnXujQ",
+  "titulo": "Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
+  "canal": "AI Engineer",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Constrói um agente de código a partir de um laço vazio, acrescentando ferramentas, permissões, orçamento de uso e gestão de contexto, e roda o mesmo esqueleto com um modelo local. Para quem programa agentes.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=hUCn9ZnXujQ",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-04",
+  "verificado_em": "2026-12-04"
+}
