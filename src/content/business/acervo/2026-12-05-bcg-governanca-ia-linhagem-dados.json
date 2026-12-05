@@ -1,0 +1,28 @@
+{
+  "titulo": "Pesquisa da BCG encontra governança manual e lacunas de dados na adoção de IA",
+  "resumo": "Entre executivos consultados, 54% descrevem a governança de IA como estruturada, porém manual; só 6% acompanham a linhagem dos dados em todos os usos de IA.",
+  "fonte": "bcg",
+  "url": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
+  "tipo": "noticia",
+  "trilha": "estrategia",
+  "autores": "Rajeev Singh",
+  "data": "2026-12-04",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo integral da Boston Consulting Group em inglês, publicado em 4 de dezembro de 2026, com dados de pesquisa da BCG Platinion com executivos de alta direção.",
+  "evidencia": "Respostas declaradas de executivos sobre governança de arquitetura, qualidade e acesso a dados, linhagem e autonomia de agentes de IA.",
+  "limites": "O artigo não informa tamanho da amostra, seleção dos respondentes, ponderação nem intervalos de confiança suficientes para generalizar os percentuais a todas as empresas. A relação entre maturidade de governança e adoção de IA é associação observada, não prova causal de que um controle específico acelere projetos. As recomendações são da BCG, que presta consultoria na área; os dados não descrevem automaticamente o mercado brasileiro.",
+  "status": "publicado",
+  "justificativa": "Análise recente de governança de arquitetura e dados, com indicadores que ajudam a formular perguntas práticas de gestão sem confundir associação com causalidade.",
+  "revisor": "business_verify_05",
+  "revisado_em": "2026-12-05",
+  "corpo": [
+    "A Boston Consulting Group (BCG) publicou em 4 de dezembro uma análise de Rajeev Singh sobre governança de inteligência artificial. O texto usa uma pesquisa da BCG Platinion com executivos de alta direção. Entre os consultados, 49% disseram que a governança atrasa decisões de arquitetura e 54% descreveram seus processos como estruturados, porém manuais. São respostas à pesquisa, não medidas diretas do tempo gasto em projetos.",
+    "A qualidade e o acesso aos dados aparecem como obstáculos. Segundo o artigo, apenas 6% dos respondentes acompanham governança e linhagem dos dados em todos os casos de uso de IA, enquanto 52% relatam acesso aos dados conforme a necessidade, sem processo consistente. Outros 51% apontam a qualidade dos dados como o maior limite à velocidade. Cada porcentagem descreve uma pergunta da pesquisa; elas não devem ser somadas.",
+    "O artigo também registra que 42% dos executivos entrevistados esperam que suas empresas concedam autonomia a agentes de IA até 2030, mas somente 5% dizem já ter os controles críticos para isso. A BCG recomenda graduar controles conforme o risco, registrar origem e movimentação dos dados, limitar permissões dos agentes e medir o tempo até colocar soluções em produção. Essas são recomendações da consultoria, não resultados de um teste que tenha comprovado o efeito de cada medida.",
+    "A análise associa maturidade de governança e avanço no uso de IA, sem estabelecer que uma cause a outra. O artigo não apresenta detalhes suficientes de amostragem e ponderação para transportar os percentuais a todas as empresas ou ao Brasil. Para gestores, os dados servem como roteiro de diagnóstico: onde decisões ficam paradas, quem acessa quais dados e que controles existem antes de ampliar a autonomia de sistemas."
+  ],
+  "referencias": [
+    "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity"
+  ]
+}

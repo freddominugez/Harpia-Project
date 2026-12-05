@@ -1,29 +1,44 @@
 {
-  "titulo": "Ai2 abre os pesos do Molmo 3, modelo de visão que estima profundidade e localiza pontos em 3D",
-  "resumo": "Versões de 4 e 8 bilhões de parâmetros saem sob Apache 2.0. Os melhores resultados vêm de testes criados pela própria Ai2, ainda sem reprodução independente.",
+  "titulo": "Ai2 publica pesos do Molmo 3 para estimar profundidade e localizar pontos em 3D",
+  "resumo": "Modelos de 4 e 8 bilhões de parâmetros saem com pesos sob Apache 2.0. Os resultados de visão espacial são da Ai2; parte dos dados tem restrições de uso.",
   "data": "2026-12-03",
   "categoria": "abertos",
   "icone": "maquina",
   "corpo": [
-    "O Allen Institute for AI (Ai2) publicou em 3 de dezembro o Molmo 3, família de modelos que combina visão e linguagem, em tamanhos de 4 e 8 bilhões de parâmetros. Os pesos estão no Hugging Face. Segundo a ficha do modelo de 8 bilhões citada pelo Tech Times, a licença é Apache 2.0, com uso indicado para pesquisa e educação e parte dos dados de treino restrita a uso não comercial.",
-    "O modelo estima a distância até objetos, a orientação de superfícies e encontra o mesmo ponto em fotos tiradas de ângulos diferentes, inclusive quando ele está escondido. Também gera máscaras de segmentação sem um modelo separado. A Ai2 diz ter usado mais de 30 conjuntos de dados de origem e 22,32 milhões de exemplos únicos na segunda etapa de treino, e ter criado 11 novos conjuntos de dados.",
-    "Nas avaliações da Ai2, o Molmo 3 supera Gemini 4 Argon e GPT-6 Astra em estimativa de profundidade e de orientação de superfícies. O Tech Times observa que vários desses testes foram construídos pela própria Ai2, que ajustou os prompts dos concorrentes sem publicá-los. Em segmentação no conjunto SACo/Gold, o SAM 3 ficou à frente, 92,2 contra 84,0.",
-    "A Ai2 afirma liberar também dados e código de treino. Em 3 de dezembro, porém, o repositório no GitHub ainda dizia que o código viria em breve, segundo o Tech Times. A ficha indica placa de vídeo com pelo menos 16 GB de memória para a versão menor e 24 GB para a maior."
+    "O Allen Institute for AI (Ai2) apresentou em 3 de dezembro o Molmo 3, família de modelos de visão e linguagem com versões de 4 e 8 bilhões de parâmetros. Os pesos e as fichas estão no Hugging Face sob licença Apache 2.0. As fichas alertam que alguns conjuntos de dados de terceiros usados no treinamento têm condições próprias, incluindo uso acadêmico ou não comercial; a licença dos pesos não elimina essas restrições.",
+    "O Molmo 3 combina estimativa de profundidade, orientação de superfícies, localização do mesmo ponto em imagens de ângulos diferentes e segmentação em um único modelo. A Ai2 relata mais de 30 conjuntos de dados de origem, 22,32 milhões de exemplos únicos na segunda fase de treino e 11 conjuntos de dados novos para tarefas espaciais.",
+    "Nos testes divulgados pela própria Ai2, os modelos alcançaram bons resultados em profundidade e orientação de superfícies frente a comparadores fechados. Em segmentação no conjunto SACo/Gold, o SAM 3 ficou à frente: 92,2 contra 84,0. Esses números dependem dos conjuntos, prompts e configurações usados pelos autores; a notícia não reproduziu as avaliações.",
+    "O anúncio afirma disponibilizar dados e código. Na consulta de 5 de dezembro, porém, o README do repositório de treino ainda informava que o código viria em breve. As fichas apontam, como recomendação, GPU com pelo menos 16 GB de memória para a versão menor e 24 GB para a maior. Isso descreve o requisito indicado pelos autores, não uma medição de desempenho em hardware doméstico."
   ],
-  "harpia": "Um modelo de visão aberto que roda numa placa de vídeo comum permite estudar como máquinas entendem espaço. O caso também ensina a ler números: teste criado por quem lança o modelo precisa de confirmação de fora.",
+  "harpia": "Modelos com pesos abertos tornam possível estudar visão espacial e segmentação em 3D. O Molmo 3 também lembra que licença dos pesos, licença dos dados e disponibilidade efetiva do código são questões distintas.",
   "fontes": [
     {
-      "veiculo": "Hugging Face (Ai2)",
+      "veiculo": "Ai2",
       "titulo": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
       "url": "https://huggingface.co/blog/allenai/molmo3"
     },
     {
-      "veiculo": "Tech Times",
-      "titulo": "Ai2 Molmo 3 Vision Model Beats Gemini 4 Argon on Depth in Own Tests; Code Not Yet Posted",
-      "url": "https://www.techtimes.com/articles/332229/20261205/ai2-molmo-3-vision-model-beats-gemini-4-argon-depth-own-tests-code-not-yet-posted.htm"
+      "veiculo": "Ai2",
+      "titulo": "Molmo 3 technical report",
+      "url": "https://allenai.org/papers/molmo3"
+    },
+    {
+      "veiculo": "Ai2 no Hugging Face",
+      "titulo": "Molmo3-4B model card",
+      "url": "https://huggingface.co/allenai/Molmo3-4B"
+    },
+    {
+      "veiculo": "Ai2 no Hugging Face",
+      "titulo": "Molmo3-8B model card",
+      "url": "https://huggingface.co/allenai/Molmo3-8B"
+    },
+    {
+      "veiculo": "Ai2 no GitHub",
+      "titulo": "Repositório Molmo 3",
+      "url": "https://github.com/allenai/molmo3"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-05",
   "verificado_em": "2026-12-05",

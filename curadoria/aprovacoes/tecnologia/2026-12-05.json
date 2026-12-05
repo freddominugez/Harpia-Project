@@ -1,0 +1,206 @@
+{
+  "data": "2026-12-05",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-03-ai2-molmo-3-visao-3d-pesos-abertos.json",
+      "sha256": "ddbd5e92d6d9c24e9576f62e7a0995623a1bd6f54070dbceb1b93dd50fda32f4",
+      "pauta": {
+        "responsavel": "tech_pauta_05",
+        "justificativa": "Modelo de visão espacial com pesos abertos, fichas e relatório técnico; separar licença de pesos, restrições de dados, métricas próprias e situação do código."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_05",
+        "consultado_em": "2026-12-05",
+        "evidencias": [
+          "https://huggingface.co/blog/allenai/molmo3",
+          "https://allenai.org/papers/molmo3",
+          "https://huggingface.co/allenai/Molmo3-4B",
+          "https://huggingface.co/allenai/Molmo3-8B",
+          "https://github.com/allenai/molmo3"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Ai2 anunciou Molmo 3 em 3 de dezembro com modelos de 4 e 8 bilhões de parâmetros.",
+            "url": "https://huggingface.co/blog/allenai/molmo3",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e introdução."
+          },
+          {
+            "texto": "Molmo 3 une estimativa de profundidade, orientação de superfícies, localização entre vistas e segmentação.",
+            "url": "https://huggingface.co/blog/allenai/molmo3",
+            "resultado": "confirmada",
+            "local": "Bringing pointing and segmentation together e From recognizing objects to locating them."
+          },
+          {
+            "texto": "Ai2 relata mais de 30 conjuntos fonte, 22,32 milhões de exemplos únicos na segunda fase e 11 novos conjuntos.",
+            "url": "https://allenai.org/papers/molmo3",
+            "resultado": "confirmada",
+            "local": "Dados e método no relatório técnico."
+          },
+          {
+            "texto": "Ficha 4B registra licença Apache 2.0 e restrições próprias de alguns dados de terceiros.",
+            "url": "https://huggingface.co/allenai/Molmo3-4B",
+            "resultado": "qualificada",
+            "local": "License and Use e metadados da ficha."
+          },
+          {
+            "texto": "Ficha 8B registra licença Apache 2.0 e recomenda GPU de 24 GB para execução.",
+            "url": "https://huggingface.co/allenai/Molmo3-8B",
+            "resultado": "confirmada",
+            "local": "Metadados e Hardware requirements."
+          },
+          {
+            "texto": "Comparação SACo/Gold informa SAM 3 com 92,2 e Molmo 3 com 84,0 nos testes da Ai2.",
+            "url": "https://huggingface.co/blog/allenai/molmo3",
+            "resultado": "qualificada",
+            "local": "Evaluating 3D and spatial skills; avaliação dos autores."
+          },
+          {
+            "texto": "Blog anuncia código, mas README do repositório ainda informa Code coming soon na consulta de 5 de dezembro.",
+            "url": "https://github.com/allenai/molmo3",
+            "resultado": "qualificada",
+            "local": "README do repositório, confrontado com link Code no anúncio."
+          }
+        ],
+        "escopo": "Fontes originais consultadas por verificador independente; sem reprodução dos testes de modelos ou revisão do vídeo integral."
+      },
+      "selecao": {
+        "responsavel": "tech_select_05",
+        "nota": 4.5,
+        "justificativa": "Pesquisa aberta de visão espacial com licenças e limitações de código e benchmark explicitadas.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.7,
+          "utilidade": 4.6,
+          "atualidade": 4.7,
+          "clareza": 4.5
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_05",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "a1d7368a7d73f77f8736e1a308dcaec4846175f10096c7e2100e2d2c4ede0fe1"
+    },
+    {
+      "path": "src/content/noticias/2026-12-03-eua-revogam-orientacao-vies-ia-escolas.json",
+      "sha256": "cffb0c890639307b6d6fd7939700dfba8fb0967bf4dff1e7e3a4d9169651f668",
+      "pauta": {
+        "responsavel": "tech_pauta_05",
+        "justificativa": "Decisão pública sobre guia de uso discriminatório de IA na educação, com documento oficial e reportagem de contexto; esclarecer que 118 revogações abrangem período anterior."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_05",
+        "consultado_em": "2026-12-05",
+        "evidencias": [
+          "https://www.edweek.org/technology/trump-administration-scraps-biden-era-guidance-on-ai-bias-in-schools/2026/12",
+          "https://public-inspection.federalregister.gov/2026-24677.pdf"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Aviso federal reúne 118 documentos já rescindidos desde janeiro de 2025 ou rescindidos agora, com publicação prevista em 4 de dezembro de 2026.",
+            "url": "https://public-inspection.federalregister.gov/2026-24677.pdf",
+            "resultado": "confirmada",
+            "local": "Resumo e datas, página 0."
+          },
+          {
+            "texto": "O guia de 2024 Avoiding the Discriminatory Use of Artificial Intelligence consta na lista de orientações rescindidas.",
+            "url": "https://public-inspection.federalregister.gov/2026-24677.pdf",
+            "resultado": "confirmada",
+            "local": "Tabela do Office for Civil Rights, páginas 18–19."
+          },
+          {
+            "texto": "Departamento justifica retirada por exemplos hipotéticos especulativos e afirma que o OCR segue disponível para assistência técnica.",
+            "url": "https://public-inspection.federalregister.gov/2026-24677.pdf",
+            "resultado": "qualificada",
+            "local": "Justificativa do guia, páginas 18–19."
+          },
+          {
+            "texto": "Documentos de orientação não têm força de lei; retirada não equivale à revogação das leis de direitos civis.",
+            "url": "https://public-inspection.federalregister.gov/2026-24677.pdf",
+            "resultado": "confirmada",
+            "local": "Supplementary Information, página 1."
+          },
+          {
+            "texto": "Education Week descreve exemplos de tradução incorreta e devolutiva automática a alunos.",
+            "url": "https://www.edweek.org/technology/trump-administration-scraps-biden-era-guidance-on-ai-bias-in-schools/2026/12",
+            "resultado": "qualificada",
+            "local": "Reportagem de Alyson Klein de 3 de dezembro."
+          }
+        ],
+        "escopo": "Fontes originais consultadas por verificador independente; sem reprodução dos testes de modelos ou revisão do vídeo integral."
+      },
+      "selecao": {
+        "responsavel": "tech_select_05",
+        "nota": 4.5,
+        "justificativa": "Aviso governamental e cobertura contextual permitem informar mudança de orientação com data e alcance delimitados.",
+        "criterios": {
+          "rigor": 4.6,
+          "relevancia": 4.5,
+          "utilidade": 4.5,
+          "atualidade": 4.6,
+          "clareza": 4.4
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_05",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "d1179c98785332032fbc4763bcb4962422fd7e9678e5bf3f00822f7fb15b49c7"
+    },
+    {
+      "path": "src/content/artigos/2026-the-illusion-of-test-time-reasoning-in-multimodal.json",
+      "sha256": "325048c83b6e317880f8cebe3426dc73e0d901767a697e64a2c595f81f29e236",
+      "pauta": {
+        "responsavel": "tech_pauta_05",
+        "justificativa": "Preprint recente de recuperação multimodal em que raciocínio em tempo de teste é medido contra controles; relevante para embeddings e eficiência."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_05",
+        "consultado_em": "2026-12-05",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.04601"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint foi submetido em 2 de dezembro de 2026 por Zhang, Rajan, Han, Lee, Ganguly e Lee.",
+            "url": "https://arxiv.org/abs/2612.04601",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autores e Submission history."
+          },
+          {
+            "texto": "Autores comparam cinco embedders abertos com e sem raciocínio nas tarefas MMEB-V2.",
+            "url": "https://arxiv.org/abs/2612.04601",
+            "resultado": "confirmada",
+            "local": "Abstract."
+          },
+          {
+            "texto": "Ganhos foram pequenos e significativos para três de cinco modelos antes e dois de cinco após centralização média.",
+            "url": "https://arxiv.org/abs/2612.04601",
+            "resultado": "qualificada",
+            "local": "Abstract; resultados próprios em preprint sem revisão por pares."
+          }
+        ],
+        "escopo": "Fontes originais consultadas por verificador independente; sem reprodução dos testes de modelos ou revisão do vídeo integral."
+      },
+      "selecao": {
+        "responsavel": "tech_select_05",
+        "nota": 4.5,
+        "justificativa": "Estudo recente diretamente ligado a recuperação multimodal e custo de inferência, rotulado como prévia dos autores.",
+        "criterios": {
+          "rigor": 4.3,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.8,
+          "clareza": 4.3
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_05",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "6308846c5158496f4dcfaf0d4223204b9978357921795a01723f0eb7bce2b2a8"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "data": "2026-12-05",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-05-bcg-governanca-ia-linhagem-dados.json",
+      "sha256": "9e213200cbff8139b9670416a5604212a68c16054863cdf422b487e75e86285e",
+      "sha256_publicado": "5cc64eee16ad4ad48c6ec8ef0aeb60cf2780c770230301a05bc07411516f2f8d",
+      "pauta": "business_pauta_05",
+      "verificacao": {
+        "responsavel": "business_verify_05",
+        "consultado_em": "2026-12-05",
+        "escopo": "Artigo BCG integral e relatório BCG Platinion anterior consultados; cálculos não reproduzidos. Percentuais declarados por executivos, método/amostra insuficientes para generalização.",
+        "evidencias": [
+          "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity"
+        ],
+        "alegacoes": [
+          {
+            "texto": "BCG publicou artigo de Rajeev Singh em 4 de dezembro de 2026.",
+            "url": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, linhas 730–735."
+          },
+          {
+            "texto": "Pesquisa com executivos C-level relata correlação entre maturidade de governança e maturidade de IA, sem demonstrar causalidade.",
+            "url": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
+            "resultado": "qualificada",
+            "local": "Introdução, linha 754."
+          },
+          {
+            "texto": "49% dos executivos dizem que governança atrasa decisões de arquitetura e 54% descrevem processo estruturado mas manual.",
+            "url": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
+            "resultado": "confirmada",
+            "local": "Introdução, linhas 755–757."
+          },
+          {
+            "texto": "42% esperam autonomia de agentes até 2030 e 5% dizem ter controles críticos de avaliação e monitoramento.",
+            "url": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
+            "resultado": "confirmada",
+            "local": "Introdução, linha 758."
+          },
+          {
+            "texto": "6% acompanham e governam integralmente a linhagem de dados em casos de IA; 52% relatam acesso ad hoc a dados.",
+            "url": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
+            "resultado": "confirmada",
+            "local": "Build the Foundation First, linha 764."
+          },
+          {
+            "texto": "51% apontam qualidade dos dados como maior restrição à velocidade de implantação de IA.",
+            "url": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
+            "resultado": "confirmada",
+            "local": "Build the Foundation First, linha 764."
+          },
+          {
+            "texto": "BCG recomenda controles graduados por risco, registro de linhagem e definição de acesso de agentes aos dados.",
+            "url": "https://www.bcg.com/publications/2026/how-ai-governance-speeds-up-ai-maturity",
+            "resultado": "qualificada",
+            "local": "Build the Foundation First e Match Controls to Risk, linhas 769–780."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_05",
+        "nota": 8.3,
+        "justificativa": "Pauta atual e útil para governança de dados e agentes, com interpretação correlacional e limites de amostra e conflito de consultoria explícitos.",
+        "criterios": {
+          "rigor": 7.6,
+          "relevancia": 8.6,
+          "utilidade": 8.5,
+          "atualidade": 9.4,
+          "clareza": 8.8,
+          "conflitos": 7.2
+        }
+      },
+      "publicacao": "editorial_round_05"
+    }
+  ]
+}
