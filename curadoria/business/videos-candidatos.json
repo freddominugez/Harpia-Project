@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-04T19:27:25.384161+00:00",
+  "atualizado_em": "2026-12-05T18:58:07.152848+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -9,15 +9,15 @@
       "status": "ok",
       "itens": 2,
       "mensagem": "",
-      "verificado_em": "2026-12-04T19:27:25.384161+00:00"
+      "verificado_em": "2026-12-05T18:58:07.152848+00:00"
     },
     {
       "id": "UC8DhN1cJi0QklBQot5hv_kg",
       "fonte": "fgv",
       "status": "ok",
-      "itens": 3,
+      "itens": 2,
       "mensagem": "",
-      "verificado_em": "2026-12-04T19:27:25.384161+00:00"
+      "verificado_em": "2026-12-05T18:58:07.152848+00:00"
     },
     {
       "id": "UCWo4IA01TXzBeGJJKWHOG9g",
@@ -25,7 +25,7 @@
       "status": "ok",
       "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-04T19:27:25.384161+00:00"
+      "verificado_em": "2026-12-05T18:58:07.152848+00:00"
     },
     {
       "id": "UCk8n46m74K5XWfdeBzOXDfA",
@@ -33,15 +33,15 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-04T19:27:25.384161+00:00"
+      "verificado_em": "2026-12-05T18:58:07.152848+00:00"
     },
     {
       "id": "UC9aeQQ-NqjHS3nfiod2PMSA",
       "fonte": "insead",
       "status": "ok",
-      "itens": 2,
+      "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-12-04T19:27:25.384161+00:00"
+      "verificado_em": "2026-12-05T18:58:07.152848+00:00"
     },
     {
       "id": "UCRPKXKBG8n6r6vIXoxsD2pQ",
@@ -49,7 +49,7 @@
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-12-04T19:27:25.384161+00:00"
+      "verificado_em": "2026-12-05T18:58:07.152848+00:00"
     },
     {
       "id": "UC0wOrSaO_sBGGU9Jderpk7g",
@@ -57,7 +57,7 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-04T19:27:25.384161+00:00"
+      "verificado_em": "2026-12-05T18:58:07.152848+00:00"
     },
     {
       "id": "UCU9Z1eLsDa_meEfsmx-Ys0w",
@@ -65,7 +65,7 @@
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-12-04T19:27:25.384161+00:00"
+      "verificado_em": "2026-12-05T18:58:07.152848+00:00"
     }
   ],
   "itens": [
@@ -79,7 +79,7 @@
       "video_id": "mbK4fMHMf4g",
       "channel_id": "UC1fHbk7N11bB8UnL4tYg26A",
       "data": "2026-12-04",
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -94,7 +94,7 @@
       "video_id": "DDx7tFODgdw",
       "channel_id": "UC8DhN1cJi0QklBQot5hv_kg",
       "data": "2026-12-04",
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -109,7 +109,7 @@
       "video_id": "x3zAB2HPSqs",
       "channel_id": "UC9aeQQ-NqjHS3nfiod2PMSA",
       "data": "2026-12-03",
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -124,22 +124,7 @@
       "video_id": "bktn9E0df14",
       "channel_id": "UC8DhN1cJi0QklBQot5hv_kg",
       "data": "2026-12-02",
-      "verificado_em": "2026-12-04",
-      "status": "candidato",
-      "revisao_editorial": false,
-      "revisao_integral": false
-    },
-    {
-      "id": "d1db1c67e4d41ea60e41",
-      "ambiente": "business",
-      "tipo": "video",
-      "titulo": "FGV EAESP | Master in Management| Depoimento Alumna",
-      "url": "https://www.youtube.com/watch?v=pvV48XdjVY4",
-      "fonte": "fgv",
-      "video_id": "pvV48XdjVY4",
-      "channel_id": "UC8DhN1cJi0QklBQot5hv_kg",
-      "data": "2026-12-01",
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -154,7 +139,7 @@
       "video_id": "5blTvdIla7g",
       "channel_id": "UC1fHbk7N11bB8UnL4tYg26A",
       "data": "2026-11-27",
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -169,7 +154,7 @@
       "video_id": "ctEoY7hGYb0",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-11-26",
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -184,22 +169,7 @@
       "video_id": "-cZob5-S_k8",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-11-24",
-      "verificado_em": "2026-12-04",
-      "status": "candidato",
-      "revisao_editorial": false,
-      "revisao_integral": false
-    },
-    {
-      "id": "7da22594b6e5d1be89b1",
-      "ambiente": "business",
-      "tipo": "video",
-      "titulo": "Convenience Retail in Three Markets: SSUP! Team Guaki",
-      "url": "https://www.youtube.com/watch?v=MAZjMtCiZtU",
-      "fonte": "insead",
-      "video_id": "MAZjMtCiZtU",
-      "channel_id": "UC9aeQQ-NqjHS3nfiod2PMSA",
-      "data": "2026-11-21",
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -214,7 +184,7 @@
       "video_id": "xwalFe0v49o",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-11-18",
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -229,7 +199,7 @@
       "video_id": "BzspzfjwNEU",
       "channel_id": "UCRPKXKBG8n6r6vIXoxsD2pQ",
       "data": "2026-11-18",
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -244,7 +214,7 @@
       "video_id": "gmmvzYJZMGs",
       "channel_id": "UCU9Z1eLsDa_meEfsmx-Ys0w",
       "data": "2026-10-30",
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
