@@ -1,0 +1,26 @@
+{
+  "titulo": "MCTI destina R$ 4,4 milhões à Softex para plataforma de computação confidencial voltada ao treino de IA",
+  "resumo": "Acordo publicado no Diário Oficial em 3 de dezembro tem vigência de 20 meses. O extrato não diz qual arquitetura, capacidade ou modelos a plataforma usará.",
+  "data": "2026-12-03",
+  "categoria": "brasil",
+  "icone": "chip",
+  "corpo": [
+    "O Ministério da Ciência, Tecnologia e Inovação (MCTI) assinou em 2 de dezembro um acordo de cooperação com a Softex, associação de promoção do software brasileiro, para desenvolver uma plataforma de computação confidencial para treinar modelos de inteligência artificial. O extrato foi publicado no Diário Oficial da União em 3 de dezembro, segundo o Tele.Síntese.",
+    "O projeto, chamado PDI 22, tem orçamento de R$ 4.408.649,77 e vigência de 20 meses a partir da publicação, com possibilidade de prorrogação. Ele faz parte do Programa Prioritário Softex, ligado aos Programas e Projetos Prioritários de Informática, e foi firmado pela Secretaria de Ciência e Tecnologia para Transformação Digital do MCTI.",
+    "Computação confidencial é o conjunto de mecanismos que protege os dados enquanto estão sendo processados, e não só quando estão guardados ou em trânsito. Isso importa no treino de modelos com dados sensíveis.",
+    "O extrato não identifica a arquitetura da plataforma, a capacidade de computação, os fornecedores, os modelos de IA que serão treinados, o cronograma de desembolso nem as instituições participantes. Também não estabelece ligação operacional com outras iniciativas federais, como a Nuvem Brasileira para IA."
+  ],
+  "harpia": "Treinar modelos com dados públicos protegidos é um dos nós da IA feita no Brasil. Acompanhar o que esse dinheiro entrega, e com que transparência, é parte de entender a política nacional de IA.",
+  "fontes": [
+    {
+      "veiculo": "Tele.Síntese",
+      "titulo": "MCTI destina R$ 4,4 milhões à computação confidencial para treinamento de IA",
+      "url": "https://telesintese.com.br/mcti-destina-r-44-milhoes-a-computacao-confidencial-para-treinamento-de-ia/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-05",
+  "verificado_em": "2026-12-05",
+  "ordem": 999
+}

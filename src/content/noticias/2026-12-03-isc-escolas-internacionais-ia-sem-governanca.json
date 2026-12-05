@@ -1,0 +1,31 @@
+{
+  "titulo": "Pesquisa com 241 escolas internacionais em 64 países mostra uso de IA à frente das regras para governá-la",
+  "resumo": "Metade adotou oficialmente o Gemini, mas só 7% têm avaliação formal de risco de IA e uma em cada cinco oferece formação obrigatória aos professores.",
+  "data": "2026-12-03",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "A ISC Research, empresa de dados sobre o mercado de escolas internacionais, publicou o relatório Benchmarking AI Global Readiness 2026, feito com a Eblana Learning e a Faria Education Group. O estudo ouviu líderes de 241 escolas em 64 países, que avaliaram a própria escola em nove dimensões de preparo para IA, numa escala de 1 a 5.",
+    "A média do setor foi 2,34, e nenhuma dimensão chegou ao nível 3, chamado de estabelecido. Metade das escolas adotou oficialmente o Google Gemini, 37% o Canva Magic Studio e 36% o Microsoft Copilot. Só 7% têm avaliação formal de risco de IA e 2% mantêm um inventário dos aplicativos de IA em uso. Quase dois terços relatam pouca ou nenhuma participação do conselho escolar na estratégia.",
+    "A formação de professores teve a nota mais alta, 2,72, mas o Tes relata que o relatório a descreve como ampla e rasa: só uma em cada cinco escolas oferece treinamento estruturado e obrigatório, e 32 escolas não fizeram nenhuma formação em IA com a equipe. A contratação foi a pior dimensão, 1,59, e 53% das escolas não consideram competência em IA ao contratar.",
+    "Os números vêm de autoavaliação dos gestores, sem verificação externa, e o relatório completo é distribuído pela ISC Research. O estudo lembra que as exigências da lei europeia de IA para usos de alto risco na educação, como admissão e notas, passam a valer em dezembro de 2027."
+  ],
+  "harpia": "Os dados mostram escolas adotando ferramentas antes de formar quem as usa. É o tipo de lacuna que o letramento em IA tenta fechar, com professores que entendem o que a ferramenta faz e onde erra.",
+  "fontes": [
+    {
+      "veiculo": "Tes",
+      "titulo": "International schools are adopting AI at pace - but with little oversight",
+      "url": "https://www.tes.com/magazine/news/general/international-schools-are-adopting-ai-pace-little-oversight"
+    },
+    {
+      "veiculo": "Relocate Magazine",
+      "titulo": "International schools are adopting AI faster than they can govern it, first global benchmark finds",
+      "url": "https://www.relocatemagazine.com/international-schools-are-adopting-ai-faster-than-they-can-govern-it-isc-research-1226"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-05",
+  "verificado_em": "2026-12-05",
+  "ordem": 999
+}

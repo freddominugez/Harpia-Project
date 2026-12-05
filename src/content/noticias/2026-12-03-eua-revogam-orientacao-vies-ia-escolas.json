@@ -1,0 +1,31 @@
+{
+  "titulo": "Departamento de Educação dos EUA revoga orientação que tratava de discriminação causada por IA nas escolas",
+  "resumo": "Documento de 2024 descrevia quando o escritório de direitos civis investigaria danos de ferramentas de IA a alunos. Ele está entre 118 orientações revogadas.",
+  "data": "2026-12-03",
+  "categoria": "letramento",
+  "icone": "balanca",
+  "corpo": [
+    "O Departamento de Educação dos Estados Unidos revogou 118 documentos de orientação que considera desatualizados ou desnecessários, segundo aviso publicado para inspeção no Federal Register. Um deles é a orientação de 2024 sobre uso discriminatório de inteligência artificial nas escolas, informou a Education Week em 3 de dezembro.",
+    "A orientação revogada listava situações em que o escritório de direitos civis do departamento investigaria queixas ligadas a ferramentas de IA usadas por redes de ensino. Entre os exemplos estavam traduções incorretas feitas por aplicativos para famílias e correções automáticas que dariam retorno pior a alunos aprendendo inglês ou da educação especial.",
+    "Para justificar a revogação, o governo afirmou que nem todos os cenários vinham de queixas reais e chamou as situações de especulativas. Disse ainda que o escritório segue disponível para assistência técnica. A Education Week lembra que a maior parte das funções desse escritório está sendo transferida para o Departamento de Justiça, após cortes de pessoal.",
+    "Os documentos revogados continuam disponíveis na internet, com aviso de que perderam validade."
+  ],
+  "harpia": "Viés em ferramentas de IA usadas com alunos é um dos temas centrais do letramento em IA. Saber quem fiscaliza esses danos, e quando essa fiscalização recua, ajuda escolas a decidir o que conferir por conta própria.",
+  "fontes": [
+    {
+      "veiculo": "Education Week",
+      "titulo": "Trump Administration Scraps Biden-Era Guidance on AI Bias in Schools",
+      "url": "https://www.edweek.org/technology/trump-administration-scraps-biden-era-guidance-on-ai-bias-in-schools/2026/12"
+    },
+    {
+      "veiculo": "Federal Register",
+      "titulo": "Rescission of guidance documents, Department of Education (documento 2026-24677)",
+      "url": "https://public-inspection.federalregister.gov/2026-24677.pdf"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-05",
+  "verificado_em": "2026-12-05",
+  "ordem": 999
+}

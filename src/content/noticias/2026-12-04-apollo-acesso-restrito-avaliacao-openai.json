@@ -1,0 +1,26 @@
+{
+  "titulo": "Apollo Research diz que a OpenAI restringiu o acesso combinado para a avaliação independente de seus modelos",
+  "resumo": "Chefe de pesquisa da Apollo afirma que o escopo virou uma parte do treino de um modelo. A OpenAI contesta e diz ter aberto toda a linhagem de RL do próximo modelo.",
+  "data": "2026-12-04",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "Alex Meinke, chefe de pesquisa da Apollo Research, escreveu nas redes sociais que a OpenAI interpretou o escopo da avaliação externa como restrito a uma parte do treinamento de um único modelo. A Apollo foi escolhida pela OpenAI em novembro para um programa piloto que leva avaliadores independentes para dentro do laboratório.",
+    "A tarefa da Apollo, segundo o anúncio da OpenAI citado pelo TechCrunch, é verificar se os modelos podem agir às escondidas contra as intenções de quem os desenvolveu e se as salvaguardas da empresa conseguem detectar esse comportamento. A OpenAI havia prometido checkpoints de modelos, dados de treino e de avaliação, registros de intervenções, sistemas de monitoramento e acesso a pesquisadores.",
+    "Mark Chen, chefe de pesquisa da OpenAI, respondeu em 4 de dezembro que a descrição de Meinke era uma \"mischaracterization\" do acesso inicial previsto. Segundo Chen, a Apollo recebeu a linhagem completa de aprendizado por reforço do próximo modelo de fronteira, incluindo a maior execução desse tipo feita pela empresa, além de documentação, transcrições de treino, monitores e conversas com a equipe. Ele disse que a Apollo pode pedir mais acesso.",
+    "A Nightingale, organização sem fins lucrativos de segurança em IA, avaliou em memorando que o acesso é menor do que o anunciado e insuficiente para checar as afirmações que a Apollo deveria avaliar. Pelas regras do piloto, a OpenAI pode retirar informações que considere confidenciais do relatório final. Segundo o TechCrunch, a Apollo não respondeu às perguntas do veículo sobre a avaliação."
+  ],
+  "harpia": "Avaliação independente só vale se o avaliador enxerga o que precisa. A disputa mostra, com nomes e datas, como o escopo do acesso decide o que um relatório externo consegue afirmar sobre um modelo.",
+  "fontes": [
+    {
+      "veiculo": "TechCrunch",
+      "titulo": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-05",
+  "verificado_em": "2026-12-05",
+  "ordem": 999
+}

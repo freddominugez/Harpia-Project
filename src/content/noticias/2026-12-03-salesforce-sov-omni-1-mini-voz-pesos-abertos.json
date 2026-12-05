@@ -1,0 +1,31 @@
+{
+  "titulo": "Salesforce publica o SOV-Omni-1-Mini, modelo aberto que entende fala e executa tarefas, sob Apache 2.0",
+  "resumo": "Modelo de 31,4 bilhões de parâmetros junta um codificador de fala ao Gemma 4. As posições em rankings de voz foram divulgadas pela própria empresa.",
+  "data": "2026-12-03",
+  "categoria": "abertos",
+  "icone": "onda",
+  "corpo": [
+    "A Salesforce publicou em 3 de dezembro, no Hugging Face, os pesos do SOV-Omni-1-Mini sob licença Apache 2.0. O modelo recebe fala, raciocina sobre o pedido e chama ferramentas para executá-lo, como atualizar um registro de cliente por voz. Também pode conduzir conversas, com a resposta entregue por um modelo de síntese de voz à parte.",
+    "Segundo o SiliconANGLE, o modelo tem 31,4 bilhões de parâmetros e combina um codificador de fala com o Gemma 4 de 31 bilhões do Google. A empresa afirma que juntar reconhecimento e raciocínio num só modelo evita a perda de informação que ocorre quando a fala é primeiro convertida em texto por outro sistema.",
+    "A Salesforce diz que o modelo é o primeiro entre os de pesos abertos em três testes e o segundo em um quarto. No Audio MultiChallenge, da Scale AI, passou em 59,69% das conversas; no τ-Voice 2.0, da Artificial Analysis, resolveu 44,9% dos casos simulados de atendimento, 12º lugar no geral. As posições são da própria empresa, com data de 3 de dezembro.",
+    "A empresa não informou o hardware necessário para rodar o modelo. É o segundo modelo aberto da linha, depois do SOV-Transcribe-1, de transcrição, publicado em novembro."
+  ],
+  "harpia": "Modelos de voz abertos permitem testar assistentes falados sem mandar conversas para um serviço de terceiros. Para o Harpya, é material para discutir o que significa um modelo que ouve e age.",
+  "fontes": [
+    {
+      "veiculo": "Hugging Face (Salesforce)",
+      "titulo": "Welcome Salesforce SOV-Omni-1-Mini: An Open-Weight Speech Understanding & Reasoning Model",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
+    },
+    {
+      "veiculo": "SiliconANGLE",
+      "titulo": "Salesforce releases open-weight AI model that turns spoken requests into actions",
+      "url": "https://siliconangle.com/2026/12/03/salesforce-open-weight-ai-model-that-turns-spoken-requests-into-actions/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-05",
+  "verificado_em": "2026-12-05",
+  "ordem": 999
+}
