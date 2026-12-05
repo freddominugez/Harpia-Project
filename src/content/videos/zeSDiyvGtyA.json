@@ -1,0 +1,16 @@
+{
+  "id": "zeSDiyvGtyA",
+  "titulo": "Lecture 125: Formalizing PTX in lean",
+  "canal": "GPU MODE",
+  "modulo": 10,
+  "nivel": "Avançado",
+  "resumo": "Aula sobre a formalização do PTX, a linguagem intermediária das GPUs NVIDIA, no assistente de provas Lean. Para quem escreve ou verifica kernels de GPU e quer semântica precisa.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=zeSDiyvGtyA",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-05",
+  "verificado_em": "2026-12-05"
+}
