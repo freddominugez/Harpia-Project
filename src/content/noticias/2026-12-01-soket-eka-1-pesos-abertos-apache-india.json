@@ -1,0 +1,31 @@
+{
+  "titulo": "Indiana Soket AI publica pesos do EKA-1, modelo de 26 bilhões de parâmetros treinado do zero, sob licença Apache 2.0",
+  "resumo": "Modelo híbrido com 3,6 bilhões de parâmetros ativos por token foi financiado pela missão IndiaAI. Os resultados de teste são da própria empresa.",
+  "data": "2026-12-01",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A Soket AI, laboratório de Bengaluru, publicou em 1º de dezembro os pesos do EKA-1 no Hugging Face, junto com um relatório técnico. O repositório registra licença Apache 2.0, que permite uso comercial, e acesso sem cadastro prévio. No mesmo anúncio, a empresa informou uma rodada de US$ 27 milhões liderada pela missão IndiaAI, do Ministério de Eletrônica e Tecnologia da Informação da Índia.",
+    "Segundo a ficha do modelo, o EKA-1 tem 26,3 bilhões de parâmetros no total, dos quais 3,6 bilhões são usados a cada token. A arquitetura mistura 23 camadas Mamba-2, 23 camadas de mistura de especialistas e 6 camadas de atenção, num total de 52. A janela de contexto é de 65.536 tokens, e o treino somou 8,93 trilhões de tokens.",
+    "A empresa diz ter testado mais de 200 tokenizadores e afirma que o escolhido gera menos tokens que os concorrentes abertos na maioria das línguas indianas, o que barateia o uso nesses idiomas. Na tabela da própria Soket, o modelo vai bem em programação e fica atrás de modelos de porte parecido em vários testes de conhecimento geral e de seguir instruções.",
+    "A ficha avisa que o modelo tem \"limited safety measures\" e ainda não passou por treino de alinhamento. O suporte nativo no vLLM está em andamento; por enquanto, é preciso aplicar um remendo fornecido no repositório. Nenhuma avaliação independente dos resultados foi publicada até agora."
+  ],
+  "harpia": "É um modelo aberto feito fora dos grandes centros, com foco em línguas pouco atendidas e licença permissiva. Mostra um caminho que interessa ao Brasil, e a ficha honesta sobre limites é um bom exemplo do que pedir de qualquer modelo aberto.",
+  "fontes": [
+    {
+      "veiculo": "Soket AI",
+      "titulo": "Soket AI raises $27M Seed Round to build frontier AI from India",
+      "url": "https://soket.ai/news/eka-1-launch-and-seed-round"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "soketlabs/EKA-1",
+      "url": "https://huggingface.co/soketlabs/EKA-1"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-06",
+  "verificado_em": "2026-12-06",
+  "ordem": 999
+}

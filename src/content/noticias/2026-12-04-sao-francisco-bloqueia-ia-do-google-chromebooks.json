@@ -1,0 +1,26 @@
+{
+  "titulo": "Escolas públicas de São Francisco bloqueiam o chatbot e os resumos de IA do Google nos Chromebooks dos alunos",
+  "resumo": "A rede já tinha cortado ChatGPT e Claude em outubro. O bloqueio vale só nos Chromebooks da escola, e uma política completa de IA deve sair na primavera.",
+  "data": "2026-12-04",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "A rede pública de ensino de São Francisco, nos Estados Unidos, avisou os funcionários nesta semana que bloqueou o chatbot de IA do Google e os resumos gerados por IA que aparecem nas buscas, nos Chromebooks entregues aos alunos. A informação é do San Francisco Chronicle, publicada em 4 de dezembro.",
+    "Em outubro, a rede já tinha retirado desses aparelhos o acesso a chatbots independentes, como ChatGPT e Claude. Segundo o jornal, a direção justificou a nova restrição como forma de estimular o pensamento crítico, evitar que os alunos dependam de respostas simplificadas e preservar a escrita autoral e as habilidades básicas de pesquisa.",
+    "O bloqueio tem limites: vale apenas quando o aluno está conectado ao Chromebook distribuído pela escola, e não funciona em aparelhos pessoais nem em outros dispositivos da rede. A filtragem de conteúdo é feita pelo programa Securly, adotado em outubro com regras diferentes por idade.",
+    "A medida vem depois de uma petição de setembro, assinada por mais de 1.200 pessoas, que pedia limites ao tempo de tela e uma moratória para a IA generativa em sala, incluindo buscas com IA. O conselho escolar deve aprovar uma política completa sobre uso de IA na primavera americana. Los Angeles e Nova York já tinham restringido a IA em aparelhos escolares."
+  ],
+  "harpia": "Mais uma grande rede americana decide pelo bloqueio, e não pelo ensino guiado, da IA na busca. Acompanhar essas escolhas ajuda a pensar o que o letramento em IA precisa oferecer para que a escola não fique só entre liberar tudo e proibir.",
+  "fontes": [
+    {
+      "veiculo": "San Francisco Chronicle",
+      "titulo": "San Francisco schools block Google’s AI tools on student Chromebooks",
+      "url": "https://www.sfchronicle.com/sf/article/sfusd-ai-tools-blocked-google-chromebooks-22565129.php"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-06",
+  "verificado_em": "2026-12-06",
+  "ordem": 999
+}

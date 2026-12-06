@@ -1,0 +1,32 @@
+{
+  "titulo": "Pesquisa da Fundação Itaú mostra que 61% dos brasileiros dizem entender IA, mas a diferença entre classes chega a 34 pontos",
+  "resumo": "Levantamento com 3.180 pessoas, feito com apoio do Datafolha, mede entendimento declarado: 78% nas classes A e B e 44% nas classes D e E.",
+  "data": "2026-12-02",
+  "categoria": "letramento",
+  "icone": "leitura",
+  "corpo": [
+    "A Fundação Itaú divulgou em 2 de dezembro a segunda edição da pesquisa Consumo e Uso de Inteligência Artificial no Brasil, feita com apoio técnico do Datafolha. Foram 3.180 entrevistas presenciais com pessoas de 12 anos ou mais, em todas as regiões, entre 13 e 30 de outubro de 2026. Segundo a Agência Brasil, a margem de erro é de 2 pontos percentuais.",
+    "A parcela que já ouviu falar de IA passou de 82% em 2025 para 91% em 2026, e a que diz entender o que o termo significa subiu de 54% para 61%. O avanço é desigual: 78% nas classes A e B dizem entender a tecnologia, contra 44% nas classes D e E. Por escolaridade, são 83% entre quem tem ensino superior e 37% entre quem tem só o fundamental.",
+    "Entre quem já usa IA, 72% das classes A e B recorrem a ela no trabalho, ante 39% das classes D e E, de acordo com a Exame. Nos estudos, a diferença é de 67% contra 42%. Sete em cada dez usuários (71%) usam apenas versões gratuitas, e o ChatGPT foi citado por 52% nas classes A e B e por 14% nas classes D e E.",
+    "A coleta de dados pessoais sem controle é a preocupação mais citada (49%), seguida da geração de imagens falsas (42%). Ao mesmo tempo, 91% dizem que todos os estudantes deveriam aprender IA de forma consciente e 84% defendem formação de professores para usar a tecnologia no ensino.",
+    "Uma ressalva importante: a pesquisa mede o entendimento declarado pelos próprios entrevistados, não aplica um teste de conhecimento. A Exame também observa que os dados não permitem separar quanto da diferença vem da renda e quanto vem da escolaridade."
+  ],
+  "harpia": "É um retrato nacional de quem diz entender IA e de quem fica de fora, com recorte por classe e escolaridade. Para um projeto de letramento aberto, mostra onde a distância é maior e lembra que entender declarado não é o mesmo que entender medido.",
+  "fontes": [
+    {
+      "veiculo": "Agência Brasil",
+      "titulo": "IA: riscos ligados à privacidade lideram preocupações de brasileiros",
+      "url": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/ia-riscos-ligados-privacidade-lideram-preocupacoes-de-brasileiros"
+    },
+    {
+      "veiculo": "Exame",
+      "titulo": "Uso de IA no trabalho é quase duas vezes maior nas classes A e B, mostra pesquisa",
+      "url": "https://exame.com/inteligencia-artificial/uso-de-ia-no-trabalho-e-quase-duas-vezes-maior-nas-classes-a-e-b-mostra-pesquisa/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-06",
+  "verificado_em": "2026-12-06",
+  "ordem": 999
+}

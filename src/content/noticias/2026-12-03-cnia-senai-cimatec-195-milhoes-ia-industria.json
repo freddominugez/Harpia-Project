@@ -1,0 +1,31 @@
+{
+  "titulo": "MCTI e Finep formalizam R$ 195 milhões para o Centro Nacional de Inteligência Artificial para a Indústria, na Bahia",
+  "resumo": "O CNIA ficará no Senai Cimatec, em Salvador, e terá supercomputação, plataforma de IA e um espaço de dados industriais. A primeira etapa dura 24 meses.",
+  "data": "2026-12-03",
+  "categoria": "brasil",
+  "icone": "maquina",
+  "corpo": [
+    "O Ministério da Ciência, Tecnologia e Inovação (MCTI), por meio da Financiadora de Estudos e Projetos (Finep), formalizou em 3 de dezembro, em Salvador, o projeto do Centro Nacional de Inteligência Artificial para a Indústria (CNIA). Segundo o Senai Cimatec, que fará a execução técnica, a primeira etapa terá investimento de aproximadamente R$ 195 milhões.",
+    "De acordo com o Senai Cimatec, o projeto inclui uma plataforma nacional de IA, infraestrutura de supercomputação, formação de profissionais e um ambiente de compartilhamento de dados industriais, chamado Data Space, para que empresas troquem dados de forma governada. A primeira etapa tem duração prevista de 24 meses.",
+    "O centro integra o Plano Brasileiro de Inteligência Artificial (PBIA) 2024 a 2028. A Convergência Digital informa que a unidade terá parceria com a Confederação Nacional da Indústria (CNI) e cita a ministra Luciana Santos, para quem o investimento é sobre produtividade e \"soberania tecnológica\".",
+    "Os textos divulgados não detalham a capacidade da supercomputação, as regras de acesso ao espaço de dados, quem poderá usar a plataforma nem como os resultados serão avaliados. São informações a acompanhar na execução do convênio."
+  ],
+  "harpia": "É um dos maiores aportes recentes do PBIA num único centro. Interessa ao Harpya saber quem terá acesso a essa infraestrutura e aos dados, e se o que for desenvolvido ficará aberto para pesquisa e ensino.",
+  "fontes": [
+    {
+      "veiculo": "Senai Cimatec",
+      "titulo": "Brasil avança na inteligência artificial industrial com criação de Centro Nacional no SENAI CIMATEC",
+      "url": "https://senaicimatec.com.br/brasil-avanca-na-inteligencia-artificial-industrial-com-criacao-de-centro-nacional-no-senai-cimatec/"
+    },
+    {
+      "veiculo": "Convergência Digital",
+      "titulo": "Governo investe R$ 195 milhões em Centro Nacional de Inteligência Artificial na Bahia",
+      "url": "https://convergenciadigital.com.br/inovacao/governo-investe-r-195-milhoes-em-centro-nacional-de-inteligencia-artificial-na-bahia/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-06",
+  "verificado_em": "2026-12-06",
+  "ordem": 999
+}
