@@ -1,0 +1,16 @@
+{
+  "id": "QMtY2ZVLyUY",
+  "titulo": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained",
+  "canal": "AI Engineer",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Palestra que organiza oito padrões de agentes em gestão de contexto, memória, ferramentas de código, sandboxes e orquestração, e mostra onde tarefas longas falham. Para quem já monta agentes e quer desenhar verificação e coleta de traços.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=QMtY2ZVLyUY",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-06",
+  "verificado_em": "2026-12-06"
+}
