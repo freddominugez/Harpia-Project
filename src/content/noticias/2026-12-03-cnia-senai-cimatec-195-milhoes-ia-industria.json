@@ -1,6 +1,6 @@
 {
-  "titulo": "MCTI e Finep formalizam R$ 195 milhões para o Centro Nacional de Inteligência Artificial para a Indústria, na Bahia",
-  "resumo": "O CNIA ficará no Senai Cimatec, em Salvador, e terá supercomputação, plataforma de IA e um espaço de dados industriais. A primeira etapa dura 24 meses.",
+  "titulo": "Projeto de centro nacional de IA para a indústria prevê R$ 195 milhões na primeira etapa",
+  "resumo": "O CNIA ficará no Senai Cimatec, em Salvador, e terá supercomputação, plataforma de IA e um espaço de dados industriais. A primeira etapa tem duração prevista de 24 meses.",
   "data": "2026-12-03",
   "categoria": "brasil",
   "icone": "maquina",
@@ -10,7 +10,7 @@
     "O centro integra o Plano Brasileiro de Inteligência Artificial (PBIA) 2024 a 2028. A Convergência Digital informa que a unidade terá parceria com a Confederação Nacional da Indústria (CNI) e cita a ministra Luciana Santos, para quem o investimento é sobre produtividade e \"soberania tecnológica\".",
     "Os textos divulgados não detalham a capacidade da supercomputação, as regras de acesso ao espaço de dados, quem poderá usar a plataforma nem como os resultados serão avaliados. São informações a acompanhar na execução do convênio."
   ],
-  "harpia": "É um dos maiores aportes recentes do PBIA num único centro. Interessa ao Harpya saber quem terá acesso a essa infraestrutura e aos dados, e se o que for desenvolvido ficará aberto para pesquisa e ensino.",
+  "harpia": "A formalização cria uma pauta concreta para acompanhar a implantação do PBIA. Interessa ao Harpya saber quem terá acesso à infraestrutura e aos dados, e quais resultados ficarão disponíveis para pesquisa e ensino.",
   "fontes": [
     {
       "veiculo": "Senai Cimatec",
@@ -23,7 +23,7 @@
       "url": "https://convergenciadigital.com.br/inovacao/governo-investe-r-195-milhoes-em-centro-nacional-de-inteligencia-artificial-na-bahia/"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-06",
   "verificado_em": "2026-12-06",

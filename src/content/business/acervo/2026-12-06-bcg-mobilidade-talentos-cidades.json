@@ -1,0 +1,28 @@
+{
+  "titulo": "BCG coloca Dubai no topo de ranking de atração e influência de talentos entre cidades",
+  "resumo": "Índice da BCG combina ganho líquido de profissionais qualificados e conexões entre metrópoles. Na base analisada, a mobilidade transfronteiriça cresceu 4,3%, mas recuou no grupo de IA.",
+  "fonte": "bcg",
+  "url": "https://www.bcg.com/publications/2026/global-talent-mobility-how-cities-rank",
+  "tipo": "noticia",
+  "trilha": "gestao",
+  "autores": "Christophe Haesler, Johann Harnoss, Upasana Dey, Viacheslav Romanov, Christian Schwaerzler e Chafic Mourad",
+  "data": "2026-12-04",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo integral da Boston Consulting Group em inglês, publicado em 4 de dezembro de 2026, com método resumido e ranking de cidades.",
+  "evidencia": "BCG Top Talent Tracker usa dados públicos de redes profissionais referentes a 222 milhões de pessoas com graduação em mais de 200 destinos, na janela principal de 12 meses até 30 de junho de 2026.",
+  "limites": "Perfis públicos de redes profissionais podem não representar todos os profissionais qualificados, e habilidades declaradas não equivalem a competência medida. O artigo não publica base bruta nem margem de erro. Variações temporais não demonstram efeito causal de políticas migratórias. Os resultados são da BCG, que presta consultoria na área.",
+  "status": "publicado",
+  "justificativa": "O estudo propõe uma unidade de análise útil para empresas e governos: comparar cidades pelo saldo de talentos e pela conexão com outros polos, com método e limites explícitos.",
+  "revisor": "business_verify_06",
+  "revisado_em": "2026-12-06",
+  "corpo": [
+    "A Boston Consulting Group (BCG) publicou em 4 de dezembro uma atualização do Top Talent Tracker. O levantamento acompanha a mobilidade internacional de pessoas com pelo menos graduação, a partir de perfis públicos de redes profissionais. Para a janela de 12 meses encerrada em 30 de junho de 2026, a BCG analisou dados de 222 milhões de pessoas em mais de 200 destinos. Essa cobertura ampla não transforma os perfis acompanhados em um censo da população mundial qualificada.",
+    "Segundo a BCG, os movimentos transfronteiriços desse grupo cresceram 4,3% na janela, cerca de 135 mil movimentos adicionais. O artigo arredonda os totais de 3,1 milhões para 3,3 milhões. A recuperação foi desigual: a mobilidade de profissionais classificados como de IA caiu 1,3%, enquanto a de STEM cresceu 1,1% e a de pessoas com doutorado recuou 6,8%. Os grupos podem se sobrepor, e a classificação de IA depende das habilidades declaradas nos perfis.",
+    "A novidade é um índice para metrópoles que faz a média de duas posições: ganho líquido de profissionais em relação ao estoque qualificado local e influência na rede de fluxos entre cidades. Dubai lidera ambas as dimensões e ocupa o primeiro lugar geral; Hong Kong, Riad, Los Angeles e Singapura aparecem em seguida. O resultado não mede, isoladamente, qualidade de vida, produtividade ou salários, e depende da população capturada pelas redes usadas.",
+    "Para gestores, o estudo sugere comparar localidades pelo saldo de profissionais e pelas conexões com outros polos antes de escolher onde contratar ou instalar equipes. A BCG também relata forte entrada nos Estados Unidos no fim de 2025, anterior a mudanças migratórias de 2026. Essa sequência de datas não permite atribuir a variação a uma política específica. Como a base bruta e a margem de erro não foram publicadas no artigo, o ranking serve para orientar perguntas de planejamento, não para prever a oferta de talentos de cada cidade."
+  ],
+  "referencias": [
+    "https://www.bcg.com/publications/2026/global-talent-mobility-how-cities-rank"
+  ]
+}

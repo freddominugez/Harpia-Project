@@ -1,14 +1,14 @@
 {
-  "titulo": "Anthropic publica sua curva de perda no pré-treino e diz que uma métrica só não basta para frear o avanço da IA",
+  "titulo": "Anthropic publica curva de perda do Claude e debate como medir o avanço da IA",
   "resumo": "Em resposta à OpenAI, Jared Kaplan mostra dados internos e argumenta que limitar a perda empurraria os laboratórios para mais aprendizado por reforço.",
   "data": "2026-12-04",
   "categoria": "pesquisa",
   "icone": "lupa",
   "corpo": [
     "A Anthropic publicou em 4 de dezembro um texto de Jared Kaplan, seu cofundador e diretor científico, com a curva de perda do pré-treino dos modelos Claude ao longo do tempo. A perda mede o quanto um modelo prevê bem o próximo trecho de texto antes da segunda etapa de treino. Laboratórios raramente divulgam esse dado.",
-    "O texto responde a Jakub Pachocki, cientista-chefe da OpenAI, que no mês anterior publicou a curva da OpenAI e propôs que os laboratórios adotem limites comuns baseados nessa medida. Kaplan aponta três problemas: a perda não capta os ganhos do aprendizado por reforço, pode ser piorada sem enfraquecer o modelo final e, se fosse o único limite, levaria os laboratórios a fazer mais aprendizado por reforço.",
-    "Como exemplo, ele cita números da própria Anthropic: GPT-4.5 teve perda menor que o o3, mas pontuação mais baixa no índice interno de capacidade da empresa (137 contra 149). Kaplan também afirma que a maioria dos modelos Claude lançados em 2026 foi treinada com menos de 10 elevado a 26 operações de cálculo.",
-    "A proposta da Anthropic é combinar várias medidas: capacidade geral depois do treino, testes de quanto os modelos conseguem escapar de monitores e quanto a IA já acelera a própria pesquisa em IA, com avaliadores externos dentro dos laboratórios. Os gráficos e índices são da empresa, medidos em bases que não permitem comparar diretamente as escalas das duas companhias, e não foram verificados por terceiros."
+    "O texto responde a Jakub Pachocki, cientista-chefe da OpenAI, que em novembro publicou a curva da OpenAI e propôs limites comuns baseados em perda e outras medidas. Kaplan aponta três problemas de usar apenas a perda: ela não capta os ganhos do aprendizado por reforço, pode ser piorada sem enfraquecer o modelo final e criaria incentivo para ampliar o aprendizado por reforço.",
+    "Como exemplo, ele cita números calculados pela Anthropic: GPT-4.5 teve perda menor que o o3, mas pontuação mais baixa na versão interna da empresa do Epoch Capabilities Index (137 contra 149). Kaplan também afirma que a maioria dos modelos Claude lançados em 2026 foi treinada com menos de 10 elevado a 26 operações de cálculo.",
+    "A proposta da Anthropic é combinar várias medidas: capacidade geral depois do treino, testes de quanto os modelos conseguem escapar de monitores e quanto a IA já acelera a própria pesquisa em IA, com avaliadores externos dentro dos laboratórios. As pontuações AECI citadas são cálculos internos da Anthropic; o índice ECI de referência é da Epoch AI. As perdas são medidas em bases próprias de cada laboratório e suas escalas não são diretamente comparáveis. Os resultados internos não foram reproduzidos por terceiros."
   ],
   "harpia": "Dois laboratórios abrindo dados internos e discutindo em público como medir capacidade é raro. Para quem estuda IA, o texto explica de forma acessível por que um número só engana e o que uma avaliação de capacidade precisa cobrir.",
   "fontes": [
@@ -16,9 +16,14 @@
       "veiculo": "Anthropic",
       "titulo": "Measuring model capabilities for pacing the frontier",
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+    },
+    {
+      "veiculo": "OpenAI",
+      "titulo": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence/"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-06",
   "verificado_em": "2026-12-06",

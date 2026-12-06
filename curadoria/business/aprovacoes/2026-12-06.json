@@ -1,0 +1,72 @@
+{
+  "data": "2026-12-06",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-06-bcg-mobilidade-talentos-cidades.json",
+      "sha256": "73aed807db76eebee41d3c0dfda5b86e13bfcb0fa12ae3ebe0aaf57564e4cd32",
+      "sha256_publicado": "63a7d1f4264c26f4d5ea3d4741513c4cd37b9d74f1b3b20343e57279c786dd34",
+      "pauta": "business_pauta_06",
+      "verificacao": {
+        "responsavel": "business_verify_06",
+        "consultado_em": "2026-12-06",
+        "escopo": "Artigo BCG integral consultado; números e método confrontados no original. Base bruta e margem não publicadas; ranking sem reprodução independente.",
+        "evidencias": [
+          "https://www.bcg.com/publications/2026/global-talent-mobility-how-cities-rank"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Artigo BCG publicado em 4 de dezembro de 2026, com os seis autores registrados.",
+            "url": "https://www.bcg.com/publications/2026/global-talent-mobility-how-cities-rank",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e autoria, linhas 730–735."
+          },
+          {
+            "texto": "BCG Top Talent Tracker analisou dados públicos de redes profissionais referentes a 222 milhões de pessoas com graduação e mais de 200 destinos.",
+            "url": "https://www.bcg.com/publications/2026/global-talent-mobility-how-cities-rank",
+            "resultado": "confirmada",
+            "local": "About Our Research, linhas 836–843."
+          },
+          {
+            "texto": "Movimentos transfronteiriços aumentaram 4,3% em 12 meses até junho de 2026, cerca de 135 mil adicionais; totais 3,1 e 3,3 milhões são arredondados.",
+            "url": "https://www.bcg.com/publications/2026/global-talent-mobility-how-cities-rank",
+            "resultado": "confirmada",
+            "local": "Key Takeaways e introdução, linhas 739–757."
+          },
+          {
+            "texto": "Mobilidade do grupo IA caiu 1,3%; STEM cresceu 1,1%; grupo de doutorado recuou 6,8%.",
+            "url": "https://www.bcg.com/publications/2026/global-talent-mobility-how-cities-rank",
+            "resultado": "confirmada",
+            "local": "Different Trends for Talent Groups, linhas 791–797."
+          },
+          {
+            "texto": "Índice urbano faz a média de duas posições, saldo relativo e influência da rede; Dubai lidera, seguida de Hong Kong, Riad, Los Angeles e Singapura.",
+            "url": "https://www.bcg.com/publications/2026/global-talent-mobility-how-cities-rank",
+            "resultado": "confirmada",
+            "local": "City Talent Attractiveness & Influence, linhas 818–824."
+          },
+          {
+            "texto": "Cobertura de perfis públicos e habilidade declarada pode introduzir viés; artigo não publica base bruta e margem.",
+            "url": "https://www.bcg.com/publications/2026/global-talent-mobility-how-cities-rank",
+            "resultado": "qualificada",
+            "local": "About Our Research, linhas 836–843; limites editoriais inferidos."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_06",
+        "nota": 8.4,
+        "justificativa": "Pauta atual de gestão de talentos, com método rastreável, relevância para localização de equipes e limites de cobertura e causalidade descritos.",
+        "criterios": {
+          "rigor": 8.0,
+          "relevancia": 8.5,
+          "utilidade": 8.5,
+          "atualidade": 9.0,
+          "clareza": 9.0,
+          "conflitos": 7.0
+        }
+      },
+      "publicacao": "editorial_round_06"
+    }
+  ]
+}
