@@ -1,0 +1,79 @@
+{
+  "data": "2026-12-07",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-07-wharton-desigualdade-uso-digital.json",
+      "sha256": "30273df4b66f6af7fad789e8a509b75b66dbb178baf708358164d18e27a2621f",
+      "sha256_publicado": "26aa1cb27c704596e95f06c86e6eca8cd4f039cc6ce0cba18193d4aa7e12fa84",
+      "pauta": "business_pauta_07",
+      "verificacao": {
+        "responsavel": "business_verify_07",
+        "consultado_em": "2026-12-07",
+        "escopo": "Reportagem Wharton e artigo científico integral em PDF consultados. Dados de outubro de 2022 a março de 2023; telemetria consentida de dispositivos domésticos Windows nos EUA. Sem reprodução da análise estatística nem inferência causal.",
+        "evidencias": [
+          "https://knowledge.wharton.upenn.edu/article/the-digital-divide-has-moved-beyond-access/",
+          "https://www.nature.com/articles/s41467-026-78689-1_reference.pdf"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Knowledge at Wharton publicou reportagem de Seb Murray em 1º de dezembro de 2026 sobre pesquisa de Prasanna Tambe e coautores.",
+            "url": "https://knowledge.wharton.upenn.edu/article/the-digital-divide-has-moved-beyond-access/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autoria e introdução, linhas 78–100."
+          },
+          {
+            "texto": "Artigo científico em Nature Communications foi publicado em 9 de novembro de 2026 e tem autoria de Pereira, Greenstein, Sadun, Tambe e coautores.",
+            "url": "https://www.nature.com/articles/s41467-026-78689-1_reference.pdf",
+            "resultado": "confirmada",
+            "local": "Página 1, título, autores e histórico editorial."
+          },
+          {
+            "texto": "Pesquisa analisou cerca de 40 milhões de dispositivos domésticos Windows que optaram por compartilhar telemetria, em mais de 28 mil áreas de CEP dos EUA, com dados de outubro de 2022 a março de 2023.",
+            "url": "https://www.nature.com/articles/s41467-026-78689-1_reference.pdf",
+            "resultado": "confirmada",
+            "local": "Páginas 1–2 e Methods, página 6, linhas 53–58 e 319–326."
+          },
+          {
+            "texto": "Estudo construiu índices de uso cotidiano de aplicativos e de atividades de criação e computação, incluindo documentos, planilhas, programação e imagem.",
+            "url": "https://www.nature.com/articles/s41467-026-78689-1_reference.pdf",
+            "resultado": "confirmada",
+            "local": "Página 2 e Methods, linhas 55–56 e 327–340."
+          },
+          {
+            "texto": "Foram observadas diferenças de uso entre áreas urbanas e rurais e associações geográficas com renda e escolaridade após controles de infraestrutura.",
+            "url": "https://www.nature.com/articles/s41467-026-78689-1_reference.pdf",
+            "resultado": "qualificada",
+            "local": "Resultados e discussão, linhas 58, 70, 201–206 e 295–302."
+          },
+          {
+            "texto": "Wharton discute que empresas de serviços digitais podem ter informação insuficiente sobre a capacidade digital de clientes quando medem só acesso.",
+            "url": "https://knowledge.wharton.upenn.edu/article/the-digital-divide-has-moved-beyond-access/",
+            "resultado": "qualificada",
+            "local": "Seção What Closes the Digital Divide?, linhas 118–127."
+          },
+          {
+            "texto": "A base exclui smartphones e outros sistemas operacionais; os dados por área não medem habilidade individual nem demonstram causalidade.",
+            "url": "https://www.nature.com/articles/s41467-026-78689-1_reference.pdf",
+            "resultado": "qualificada",
+            "local": "Descrição da amostra, métodos e discussão das limitações."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_07",
+        "nota": 8.3,
+        "justificativa": "Pesquisa acadêmica revisada e reportagem institucional ajudam decisões sobre serviços digitais, com recorte temporal, seleção da telemetria e limites de interpretação expostos.",
+        "criterios": {
+          "rigor": 8.5,
+          "relevancia": 8.5,
+          "utilidade": 8.5,
+          "atualidade": 7.5,
+          "clareza": 9,
+          "conflitos": 8
+        }
+      },
+      "publicacao": "business_edit_07"
+    }
+  ]
+}

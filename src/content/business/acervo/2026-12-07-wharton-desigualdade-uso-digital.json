@@ -1,0 +1,31 @@
+{
+  "titulo": "Pesquisa da Wharton mostra desigualdade no uso digital mesmo onde há acesso",
+  "resumo": "Dados de 40 milhões de dispositivos Windows nos EUA, coletados em 2022 e 2023, mostram diferenças no uso básico e avançado entre regiões com acesso à internet.",
+  "fonte": "wharton",
+  "url": "https://knowledge.wharton.upenn.edu/article/the-digital-divide-has-moved-beyond-access/",
+  "tipo": "noticia",
+  "trilha": "estrategia",
+  "autores": "Seb Murray",
+  "data": "2026-12-01",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Matéria integral da Knowledge at Wharton, em inglês, publicada em 1º de dezembro de 2026; descreve estudo da Nature Communications com link ao original.",
+  "evidencia": "Estudo divulgado pela Wharton usa telemetria de outubro de 2022 a março de 2023 de 40 milhões de dispositivos domésticos Windows que optaram por compartilhar dados, em mais de 28 mil áreas de CEP dos Estados Unidos; constrói indicadores de uso cotidiano e avançado de aplicativos.",
+  "limites": "A base acompanha dispositivos domésticos Windows que optaram por compartilhar dados, sem smartphones, outros sistemas operacionais e dispositivos corporativos. Dados de 2022–2023 não medem o uso atual. O uso de aplicativos é indicador indireto, não prova individual de habilidade. As associações por área entre uso, localidade, renda e escolaridade não demonstram causa nem representam automaticamente o Brasil.",
+  "status": "publicado",
+  "justificativa": "Dados observados de uso ajudam empresas e governos a distinguir disponibilidade de acesso, frequência de tarefas e capacidade para serviços digitais.",
+  "revisor": "business_verify_07",
+  "revisado_em": "2026-12-07",
+  "corpo": [
+    "A Knowledge at Wharton publicou em 1º de dezembro uma reportagem de Seb Murray sobre pesquisa de Prasanna Tambe e coautores divulgada na Nature Communications. O estudo usa telemetria de outubro de 2022 a março de 2023 de 40 milhões de dispositivos domésticos com Windows em mais de 28 mil áreas de CEP dos Estados Unidos. Os pesquisadores observaram quais aplicativos eram usados e por quanto tempo; o conjunto não inclui celulares, outros sistemas operacionais nem dispositivos corporativos.",
+    "A equipe criou um indicador de atividades digitais cotidianas, como email, edição de documentos, planilhas e apresentações, e outro para tarefas avançadas, como programação e processamento de imagens. A matéria relata diferenças entre áreas urbanas e rurais e entre localidades com renda e escolaridade distintas, inclusive onde computadores e banda larga já estavam amplamente disponíveis. A força dessas associações varia entre os indicadores e não deve ser resumida por uma única proporção.",
+    "Esses números descrevem padrões de uso de dispositivos em 2022–2023, não medem diretamente a habilidade de cada pessoa nem o uso atual. As comparações por área também não permitem concluir que escolaridade ou renda causaram uma prática digital específica. A escolha de compartilhar telemetria e o recorte de Windows podem deixar de fora públicos relevantes, sobretudo os que usam smartphones; os resultados não representam automaticamente o Brasil.",
+    "Para gestores de serviços digitais, a pesquisa sugere uma pergunta prática: além de saber se o público tem conexão, quais tarefas ele consegue ou costuma realizar? Testar fluxos com pessoas de diferentes perfis pode revelar barreiras que uma métrica de acesso esconde. Essa aplicação é uma leitura editorial dos dados, não um efeito de intervenção demonstrado pelo estudo."
+  ],
+  "referencias": [
+    "https://knowledge.wharton.upenn.edu/article/the-digital-divide-has-moved-beyond-access/"
+  ],
+  "evidencias_revisao": [
+    "https://www.nature.com/articles/s41467-026-78689-1_reference.pdf"
+  ]
+}

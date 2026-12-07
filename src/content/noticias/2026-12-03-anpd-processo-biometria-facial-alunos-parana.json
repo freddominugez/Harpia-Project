@@ -11,7 +11,7 @@
     "Ao g1, a secretaria afirmou que os dados eram criptografados, que as imagens não formavam um banco de fotos e que o serviço foi descontinuado em junho. A nota chama o reconhecimento facial de \"uma solução tecnológica corriqueira\" e questiona a abertura do processo.",
     "Abrir o processo não significa punição imediata. Ao final, a ANPD pode aplicar ou não sanções como advertência, publicização da infração, eliminação de dados ou proibição do tratamento. A lei não prevê multa para órgãos públicos."
   ],
-  "harpia": "É um caso concreto de sistema de IA aplicado a crianças na escola sendo examinado pela autoridade que deve coordenar a regulação de IA no país. Mostra, na prática, as perguntas que o letramento em IA ensina a fazer: para que serve, é necessário e quem controla os dados.",
+  "harpia": "É um caso concreto de reconhecimento facial aplicado a estudantes e examinado pela autoridade de proteção de dados. Mostra perguntas essenciais sobre tecnologia na escola: para que serve, se é necessária e quem controla os dados biométricos.",
   "fontes": [
     {
       "veiculo": "ANPD",
@@ -24,7 +24,7 @@
       "url": "https://g1.globo.com/pr/parana/noticia/2026/12/03/seed-processo-anpd-reconhecimento-facial-frequencia-escolar.ghtml"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-07",
   "verificado_em": "2026-12-07",

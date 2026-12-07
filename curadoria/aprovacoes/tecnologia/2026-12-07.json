@@ -1,0 +1,252 @@
+{
+  "data": "2026-12-07",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-03-anpd-processo-biometria-facial-alunos-parana.json",
+      "sha256": "437165d3442456f624a97d8b469e75784fca201f81a1c86b8b7e95df1b27b2a2",
+      "pauta": {
+        "responsavel": "tech_pauta_07",
+        "justificativa": "Processo oficial de proteção de dados sobre reconhecimento facial de estudantes; distinguir alegações da ANPD, defesa da secretaria e ausência de sanção imediata."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_07",
+        "consultado_em": "2026-12-07",
+        "evidencias": [
+          "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes",
+          "https://g1.globo.com/pr/parana/noticia/2026/12/03/seed-processo-anpd-reconhecimento-facial-frequencia-escolar.ghtml"
+        ],
+        "alegacoes": [
+          {
+            "texto": "ANPD instaurou processo sancionador em 3 de dezembro contra a SEED/PR por biometria facial para frequência escolar, com defesa até 15 de dezembro.",
+            "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes",
+            "resultado": "confirmada",
+            "local": "Título, data e parágrafo inicial."
+          },
+          {
+            "texto": "A ANPD suspendeu preventivamente o registro em 6 de agosto e fiscalizava os dados de cerca de um milhão de estudantes desde 2024.",
+            "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes",
+            "resultado": "confirmada",
+            "local": "Parágrafos 2–3."
+          },
+          {
+            "texto": "A ANPD aponta possível desproporção e ausência de demonstração de controles de acesso, sem aplicação imediata de sanção.",
+            "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes",
+            "resultado": "qualificada",
+            "local": "Parágrafos 3–9."
+          },
+          {
+            "texto": "A coleta alcançou mais de 100 mil colaboradores; a legislação citada pela ANPD não prevê multa para entes públicos.",
+            "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes",
+            "resultado": "confirmada",
+            "local": "Parágrafos 7 e 10."
+          },
+          {
+            "texto": "A Secretaria de Educação alegou criptografia, ausência de banco de fotos e descontinuação do serviço em junho.",
+            "url": "https://g1.globo.com/pr/parana/noticia/2026/12/03/seed-processo-anpd-reconhecimento-facial-frequencia-escolar.ghtml",
+            "resultado": "qualificada",
+            "local": "Reportagem e nota da SEED/PR."
+          }
+        ],
+        "escopo": "Comunicado oficial e resposta da secretaria na reportagem consultados; sistema descrito como reconhecimento facial, sem comprovação específica de IA."
+      },
+      "selecao": {
+        "responsavel": "tech_select_07",
+        "nota": 4.5,
+        "justificativa": "Caso público e documentado sobre biometria de estudantes, com defesa e alcance da decisão corretamente delimitados.",
+        "criterios": {
+          "rigor": 4.6,
+          "relevancia": 4.7,
+          "utilidade": 4.5,
+          "atualidade": 4.3,
+          "clareza": 4.4
+        }
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_07",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "420bdc4c22d7041659e8beba2a28b02d2896c6c54effab96ab9666276c6e13ea"
+    },
+    {
+      "path": "src/content/noticias/2026-12-04-amazon-chronos-3-previsao-series-temporais-apache.json",
+      "sha256": "4f9adacddcc1ba6c12a27d47a81db6527c625fc582e7261dba29834517f506b3",
+      "pauta": {
+        "responsavel": "tech_pauta_07",
+        "justificativa": "Modelo de previsão com pesos abertos, cinco tamanhos e exemplo técnico; separar execução numérica local de orientação textual dependente de tradutor externo."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_07",
+        "consultado_em": "2026-12-07",
+        "evidencias": [
+          "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+          "https://huggingface.co/amazon/chronos-3-base"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Equipe Chronos anunciou o Chronos-3 em 4 de dezembro e disponibilizou pesos sob licença Apache 2.0.",
+            "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e parágrafos finais."
+          },
+          {
+            "texto": "Ficha registra cinco tamanhos de 25 milhões a 1,5 bilhão de parâmetros; tiny para CPU e contexto de 32.768 pontos.",
+            "url": "https://huggingface.co/amazon/chronos-3-base",
+            "resultado": "confirmada",
+            "local": "Overview, tabelas de modelos e configurações."
+          },
+          {
+            "texto": "Orientação por texto usa LLM para tradução a vocabulário restrito; exemplo oficial usa Claude no Bedrock.",
+            "url": "https://huggingface.co/amazon/chronos-3-base",
+            "resultado": "confirmada",
+            "local": "Forecasting with text."
+          },
+          {
+            "texto": "Equipe reporta redução média de erro de aproximadamente 30% no fev-text, benchmark próprio.",
+            "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+            "resultado": "qualificada",
+            "local": "Key takeaways e seção de avaliação."
+          },
+          {
+            "texto": "Autores relatam liderança em fev-bench, GIFT-Eval e TIME e agregação nativa de total, máximo e mínimo.",
+            "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+            "resultado": "qualificada",
+            "local": "Key takeaways e avaliação."
+          },
+          {
+            "texto": "Ficha informa corte de dados em janeiro de 2025, descontaminação declarada e fine-tuning ainda não disponível.",
+            "url": "https://huggingface.co/amazon/chronos-3-base",
+            "resultado": "qualificada",
+            "local": "Training data e Overview."
+          }
+        ],
+        "escopo": "Anúncio e ficha originais consultados; desempenho, velocidade e descontaminação declarados pela Amazon, sem reprodução independente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_07",
+        "nota": 4.4,
+        "justificativa": "Modelo aberto fora de chatbots, com aplicação prática e limites de infraestrutura, licença e benchmarks declarados.",
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.5,
+          "clareza": 4.3
+        }
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_07",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "2763dc6607b66d2c09860585976602d357bc9b7656cd1c80ceb76c61d8a221cc"
+    },
+    {
+      "path": "src/content/artigos/2026-chunkingvdr-bridging-page-level-and-token-level-vi.json",
+      "sha256": "f39f60cf5c2c12aa1c38433e1de340b822abf1b5c58508c5bd04f2a2b652ab11",
+      "pauta": {
+        "responsavel": "tech_pauta_07",
+        "justificativa": "Artigo aceito no AAAI-27 sobre recuperação visual com custo de armazenamento e latência medidos, relevante para busca vetorial."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_07",
+        "consultado_em": "2026-12-07",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.07150",
+          "https://arxiv.org/html/2612.07150v1",
+          "https://github.com/zellee1998/ChunkingVDR"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint submetido em 4 de dezembro de 2026 por Zeliang Li, Xiaofen Xing, Kailing Guo, JinChen Tang e Xiangmin Xu.",
+            "url": "https://arxiv.org/abs/2612.07150",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e submission history."
+          },
+          {
+            "texto": "Método combina pirâmide de blocos horizontais e verticais, adaptador residual e recuperação multiescala em duas rotas.",
+            "url": "https://arxiv.org/html/2612.07150v1",
+            "resultado": "confirmada",
+            "local": "Methodology e resumo."
+          },
+          {
+            "texto": "Autores relatam ganhos de 2,10 e 3,09 pontos no ViDoRe v3 e desempenho 95,90% do melhor modelo por token com 1,99% do armazenamento e 12,05% da latência.",
+            "url": "https://arxiv.org/abs/2612.07150",
+            "resultado": "qualificada",
+            "local": "Resumo e tabelas de resultados."
+          },
+          {
+            "texto": "Repositório dos autores lista código, instruções de avaliação e adaptadores 2B, 7B e 8B.",
+            "url": "https://github.com/zellee1998/ChunkingVDR",
+            "resultado": "confirmada",
+            "local": "README, Released checkpoints e Full ViDoRe v3 evaluation."
+          }
+        ],
+        "escopo": "Resumo, HTML do artigo e repositório consultados; benchmark não reproduzido nesta rodada. O texto v1 sobre checkpoints está desatualizado em relação ao README."
+      },
+      "selecao": {
+        "responsavel": "tech_select_07",
+        "nota": 4.3,
+        "justificativa": "Estudo recente de busca visual com comparações de qualidade e custo claramente identificadas como resultados dos autores.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.5,
+          "utilidade": 4.4,
+          "atualidade": 4.4,
+          "clareza": 4.1
+        }
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_07",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "f8db1fbaa6ba5c1aad85ccafb97ae37cf49f40796221799d29c73ed5323e5fe8"
+    },
+    {
+      "path": "src/content/videos/u-Gy1PQ4dYw.json",
+      "sha256": "105b8a28f3fc6cbb12084cb10ff79b4e1364cbebc8e347cb98aea1e0cc790900",
+      "pauta": {
+        "responsavel": "tech_pauta_07",
+        "justificativa": "Palestra técnica de engenharia de inferência para agentes de código, com identidade e temas de descrição oficial conferidos."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_07",
+        "consultado_em": "2026-12-07",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=u-Gy1PQ4dYw"
+        ],
+        "alegacoes": [
+          {
+            "texto": "YouTube oEmbed confirma o título registrado e o canal AI Engineer.",
+            "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+            "resultado": "confirmada",
+            "local": "oEmbed oficial: title e author_name."
+          },
+          {
+            "texto": "Descrição oficial menciona roteamento por custo e acerto, cache de prefixo, afinidade de sessão e otimização de kernels.",
+            "url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+            "resultado": "qualificada",
+            "local": "shortDescription do HTML oficial da página."
+          }
+        ],
+        "escopo": "oEmbed, página e descrição oficial verificados; vídeo integral não assistido nem transcrito."
+      },
+      "selecao": {
+        "responsavel": "tech_select_07",
+        "nota": 4.2,
+        "justificativa": "Card útil para o módulo de inferência, com resumo fiel ao escopo da descrição oficial da palestra.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.3,
+          "utilidade": 4.4,
+          "atualidade": 4.6,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_07",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "926bb3bf22e1b7d9789e94320cdb941e46643a061e9a578cf0eca7cd2e08677d"
+    }
+  ]
+}

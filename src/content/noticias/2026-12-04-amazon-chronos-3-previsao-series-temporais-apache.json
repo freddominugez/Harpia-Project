@@ -11,7 +11,7 @@
     "O modelo também prevê diretamente totais, máximos e mínimos de um período, algo que, segundo a equipe, outros modelos do tipo não fazem de forma nativa. A Amazon afirma que o Chronos-3 lidera os testes fev-bench, GIFT-Eval e TIME e que até a versão menor supera o Chronos-2.",
     "Os resultados são da Amazon e não foram reproduzidos por terceiros. A ficha informa corte de dados em janeiro de 2025 e remoção das séries de teste do treino; o ajuste fino ainda não está disponível."
   ],
-  "harpia": "Nem todo modelo aberto é um chatbot. Previsão de séries temporais aparece em energia, saúde e logística, e um modelo pequeno, com licença permissiva, que roda em CPU, permite estudar e usar essa técnica sem depender de nuvem.",
+  "harpia": "Nem todo modelo aberto é um chatbot. A versão pequena permite estudar e executar previsão numérica em CPU. A orientação por texto descrita pela Amazon exige um tradutor externo, usado no exemplo oficial via serviço de nuvem.",
   "fontes": [
     {
       "veiculo": "Amazon Science",
@@ -24,7 +24,7 @@
       "url": "https://huggingface.co/amazon/chronos-3-base"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-07",
   "verificado_em": "2026-12-07",
