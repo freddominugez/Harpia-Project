@@ -1,0 +1,16 @@
+{
+  "id": "u-Gy1PQ4dYw",
+  "titulo": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+  "canal": "AI Engineer",
+  "modulo": 10,
+  "nivel": "Avançado",
+  "resumo": "Palestra sobre engenharia de inferência para agentes de código: roteamento de modelos por custo e acerto, cache de prefixo, afinidade de sessão e otimização de kernels com perfil de carga. Para quem opera inferência.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=u-Gy1PQ4dYw",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-07",
+  "verificado_em": "2026-12-07"
+}

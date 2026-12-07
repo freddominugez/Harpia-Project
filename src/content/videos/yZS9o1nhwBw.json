@@ -1,0 +1,16 @@
+{
+  "id": "yZS9o1nhwBw",
+  "titulo": "Don't Train the Model, Evolve the Harness",
+  "canal": "Hugging Face",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Mostra um laço automático que reescreve só o harness (código, ferramentas e prompts) em volta de um modelo aberto congelado e quais mudanças pesaram no resultado. Para quem constrói agentes.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=yZS9o1nhwBw",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-07",
+  "verificado_em": "2026-12-07"
+}
