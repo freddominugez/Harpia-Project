@@ -1,0 +1,32 @@
+{
+  "titulo": "Amazon abre os pesos do Chronos-3, modelo de previsão de séries temporais que aceita avisos em texto, sob licença Apache 2.0",
+  "resumo": "Cinco tamanhos, de 25 milhões a 1,5 bilhão de parâmetros. O menor roda em CPU; a orientação por texto depende de um modelo de linguagem externo.",
+  "data": "2026-12-04",
+  "categoria": "abertos",
+  "icone": "onda",
+  "corpo": [
+    "A Amazon publicou em 4 de dezembro o Chronos-3, nova versão de sua família de modelos de base para previsão de séries temporais, como consumo de energia, vendas e uso de servidores. Os pesos estão no Hugging Face sob licença Apache 2.0, que permite uso comercial.",
+    "Segundo a ficha do modelo, são cinco tamanhos: 25 milhões, 46 milhões, 156 milhões, 473 milhões e 1,5 bilhão de parâmetros. O menor ocupa cerca de 50 MB e é indicado para CPU e aparelhos de borda; os dois maiores exigem GPU. O contexto máximo passou de 8.192 para 32.768 pontos.",
+    "A novidade é aceitar informação em texto, como um feriado ou uma mudança de operação. Um modelo de linguagem traduz o aviso para um vocabulário restrito que o Chronos-3 entende. No teste fev-text, criado pela própria equipe, o texto reduziu o erro em cerca de 30% em média. O exemplo oficial usa o Claude no Amazon Bedrock como tradutor, o que exige credenciais da AWS e um serviço fora dos pesos abertos.",
+    "O modelo também prevê diretamente totais, máximos e mínimos de um período, algo que, segundo a equipe, outros modelos do tipo não fazem de forma nativa. A Amazon afirma que o Chronos-3 lidera os testes fev-bench, GIFT-Eval e TIME e que até a versão menor supera o Chronos-2.",
+    "Os resultados são da Amazon e não foram reproduzidos por terceiros. A ficha informa corte de dados em janeiro de 2025 e remoção das séries de teste do treino; o ajuste fino ainda não está disponível."
+  ],
+  "harpia": "Nem todo modelo aberto é um chatbot. Previsão de séries temporais aparece em energia, saúde e logística, e um modelo pequeno, com licença permissiva, que roda em CPU, permite estudar e usar essa técnica sem depender de nuvem.",
+  "fontes": [
+    {
+      "veiculo": "Amazon Science",
+      "titulo": "Introducing Chronos-3: Steering forecasts with natural language",
+      "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "amazon/chronos-3-base",
+      "url": "https://huggingface.co/amazon/chronos-3-base"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-07",
+  "verificado_em": "2026-12-07",
+  "ordem": 999
+}

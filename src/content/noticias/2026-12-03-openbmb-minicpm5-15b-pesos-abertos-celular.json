@@ -1,0 +1,32 @@
+{
+  "titulo": "OpenBMB abre os pesos do MiniCPM5-15B-A2.5B, modelo para agentes que roda no celular com cerca de 3 GB de memória",
+  "resumo": "Modelo de 15 bilhões de parâmetros ativa só 2,5 bilhões por palavra e sai sob Apache 2.0, com versões para llama.cpp, Ollama e Mac.",
+  "data": "2026-12-03",
+  "categoria": "abertos",
+  "icone": "chip",
+  "corpo": [
+    "A ModelBest e a comunidade OpenBMB publicaram em 3 de dezembro o MiniCPM5-15B-A2.5B, modelo de mistura de especialistas feito para agentes que rodam no próprio aparelho. São 15 bilhões de parâmetros no total, com 2,5 bilhões ativados a cada token. Os pesos estão no Hugging Face e no ModelScope sob licença Apache 2.0.",
+    "A ficha lista 28 camadas, 160 especialistas e contexto de 524.288 tokens. Além dos pesos finais, saíram os pontos de verificação intermediários (base, meio do treino e só com ajuste supervisionado) e versões quantizadas em GGUF, MLX, GPTQ e LiteRT, o que facilita testar em llama.cpp, Ollama, LM Studio e computadores Apple.",
+    "Segundo a equipe, o modelo gera cerca de 52 tokens por segundo num iPhone 18 Pro Max sem restrição de memória e cerca de 30 tokens por segundo usando perto de 3 GB. A equipe também diz que ele supera o Qwen3.6-35B-A3B no conjunto de testes que escolheu e marca 11 no índice da Artificial Analysis.",
+    "A OpenBMB afirma que o modelo recebeu medalha de ouro oficial na final da Olimpíada Chinesa de Matemática de 2026, com 123 de 126 pontos. A nota de 32 na Olimpíada Internacional de Matemática de 2026 é uma autoavaliação da equipe, não um resultado certificado pelos organizadores.",
+    "As medidas de velocidade e as comparações vêm da própria empresa e não foram confirmadas por testes independentes."
+  ],
+  "harpia": "Modelos que cabem num celular ou notebook comum são a porta de entrada para quem quer estudar IA sem pagar por nuvem e sem mandar dados para fora. A publicação dos pontos intermediários do treino também ajuda quem pesquisa como esses modelos aprendem.",
+  "fontes": [
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "openbmb/MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"
+    },
+    {
+      "veiculo": "Pandaily",
+      "titulo": "ModelBest and OpenBMB Open-Source MiniCPM5-15B-A2.5B for On-Device Agents",
+      "url": "https://pandaily.com/modelbest-openbmb-minicpm5-15b-a2-5b-on-device"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-07",
+  "verificado_em": "2026-12-07",
+  "ordem": 999
+}

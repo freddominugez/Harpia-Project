@@ -1,0 +1,32 @@
+{
+  "titulo": "ANPD abre processo contra o governo do Paraná por usar reconhecimento facial para registrar a presença de alunos",
+  "resumo": "Agência aponta tratamento excessivo de dados biométricos de cerca de um milhão de estudantes. Secretaria de Educação contesta e tem até 15 de dezembro para se defender.",
+  "data": "2026-12-03",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "A Agência Nacional de Proteção de Dados (ANPD) informou em 3 de dezembro que instaurou um processo administrativo sancionador contra a Secretaria de Estado da Educação do Paraná. O motivo é a coleta da biometria facial de estudantes da rede pública para registrar a frequência escolar. O governo estadual tem até 15 de dezembro para apresentar defesa.",
+    "Segundo a ANPD, o processo resulta de uma fiscalização aberta em 2024 sobre dados sensíveis de aproximadamente um milhão de crianças e adolescentes. Em 6 de agosto, a agência já havia suspendido, como medida preventiva, o registro biométrico em todas as escolas da rede. O uso alcançou ainda mais de 100 mil funcionários.",
+    "Entre as possíveis infrações listadas no auto estão o tratamento de dados sensíveis em larga escala de forma desnecessária e desproporcional, o tratamento contrário ao melhor interesse de crianças e adolescentes e a falta de base legal adequada. A agência diz que a secretaria respondeu só parcialmente aos pedidos de informação e não demonstrou, por exemplo, como eram controlados os acessos às fotos tiradas por professores com os próprios celulares.",
+    "Ao g1, a secretaria afirmou que os dados eram criptografados, que as imagens não formavam um banco de fotos e que o serviço foi descontinuado em junho. A nota chama o reconhecimento facial de \"uma solução tecnológica corriqueira\" e questiona a abertura do processo.",
+    "Abrir o processo não significa punição imediata. Ao final, a ANPD pode aplicar ou não sanções como advertência, publicização da infração, eliminação de dados ou proibição do tratamento. A lei não prevê multa para órgãos públicos."
+  ],
+  "harpia": "É um caso concreto de sistema de IA aplicado a crianças na escola sendo examinado pela autoridade que deve coordenar a regulação de IA no país. Mostra, na prática, as perguntas que o letramento em IA ensina a fazer: para que serve, é necessário e quem controla os dados.",
+  "fontes": [
+    {
+      "veiculo": "ANPD",
+      "titulo": "ANPD instaura processo sancionador contra Governo do Paraná por coleta de biometria dos estudantes",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes"
+    },
+    {
+      "veiculo": "g1",
+      "titulo": "Secretaria de Educação do Paraná é alvo de processo administrativo da ANPD por uso de reconhecimento facial dos estudantes para registrar frequência",
+      "url": "https://g1.globo.com/pr/parana/noticia/2026/12/03/seed-processo-anpd-reconhecimento-facial-frequencia-escolar.ghtml"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-07",
+  "verificado_em": "2026-12-07",
+  "ordem": 999
+}

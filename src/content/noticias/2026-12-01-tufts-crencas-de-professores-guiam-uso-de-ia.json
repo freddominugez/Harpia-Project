@@ -1,0 +1,32 @@
+{
+  "titulo": "Estudo com 90 professores universitários mostra que crenças sobre aprender pesam mais que as regras da instituição no uso de IA",
+  "resumo": "Pesquisa da Tufts com docentes de química, física e astronomia encontra 78% usando IA, mas sem consenso sobre como usá-la no ensino.",
+  "data": "2026-12-01",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "Um estudo publicado na revista Physical Review Physics Education Research ouviu 90 professores em início de carreira de química, física e astronomia, ligados à comunidade Cottrell Scholars da Research Corporation for Science Advancement. A divulgação foi feita pela Universidade Tufts em 1º de dezembro.",
+    "Segundo os autores, liderados por Tim Atherton, da Tufts, cerca de 78% dos participantes disseram usar IA em pelo menos uma atividade, principalmente chatbots, para programar, analisar dados, escrever e preparar aulas. A decisão de usar ou não dependeu menos das políticas da instituição e mais da visão de cada docente sobre o papel do esforço no aprendizado.",
+    "Quem usava menos tendia a ver a dificuldade de resolver um problema como parte essencial de aprender. Quem usava mais via a IA como forma de delegar tarefas, desde que as pessoas continuassem a conferir e revisar o resultado. Os pesquisadores descrevem um contínuo de posições, não dois campos opostos.",
+    "Enquanto 64% relataram iniciativas estratégicas de IA na universidade, só 8% relataram iniciativas no próprio departamento, e essas iniciativas institucionais tiveram pouca relação com a prática em sala. Os autores sugerem conversas por disciplina e exercícios em que os alunos validem e corrijam o que a IA produz.",
+    "A amostra é pequena e formada por um grupo que tende a experimentar novidades cedo, o que limita a generalização. Atherton diz que pretende testar a abordagem com mais professores."
+  ],
+  "harpia": "O Harpya parte da ideia de que letramento em IA começa por entender o que se ganha e o que se perde ao delegar. O estudo sugere que formação de professores funciona melhor quando discute crenças sobre aprender, e não só regras de uso.",
+  "fontes": [
+    {
+      "veiculo": "Tufts Now",
+      "titulo": "How Higher Ed Faculty View AI",
+      "url": "https://now.tufts.edu/2026/12/01/how-higher-ed-faculty-view-ai"
+    },
+    {
+      "veiculo": "Physical Review Physics Education Research",
+      "titulo": "Faculty Orientations Shape Adoption of AI in Research and Teaching",
+      "url": "https://journals.aps.org/prper/accepted/10.1103/7qnc-52m6"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-07",
+  "verificado_em": "2026-12-07",
+  "ordem": 999
+}

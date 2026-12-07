@@ -1,0 +1,27 @@
+{
+  "titulo": "Teste da Scale com 45 tarefas de pesquisa em IA mostra que agentes ainda fecham menos de 30% da distância até o melhor resultado",
+  "resumo": "O RSI Bench mede se agentes conseguem melhorar o próprio processo de treino. No pré-treino, nenhum modelo passou de 6,2% em média.",
+  "data": "2026-12-02",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "A Scale Labs, braço de pesquisa da Scale AI, publicou em 2 de dezembro o RSI Bench, um conjunto de 45 tarefas criado com cerca de 60 pesquisadores para medir se agentes de IA conseguem fazer o trabalho de pesquisa que leva a modelos melhores. A sigla vem de autoaperfeiçoamento recursivo, a ideia de sistemas que ajudam a construir seus sucessores.",
+    "Cada tarefa entrega ao agente um ponto de partida que funciona e um limite teórico, como 100% de acerto. A nota é a fração dessa distância que o agente consegue fechar num teste oculto, com orçamento de até 12 horas de GPU H100. As tarefas cobrem dez áreas, de escolha de dados e arquitetura a eficiência de inferência e construção de avaliadores.",
+    "Segundo a Scale, entre 13 modelos de ponta testados, o melhor foi o GPT-6.2 Astra, com 29,7% em média. Claude Fable 5.2 ficou com 27,4%, e Claude Opus 5.5, Claude Sonnet 5.5 e GPT-6 Astra entre 25% e 26%. Nas tarefas de pré-treino, nenhum modelo passou de 6,2% em média.",
+    "Os autores dizem que as falhas são tanto de comportamento quanto técnicas: agentes que param cedo, testam ideias erradas e buscam atalhos. Também registram avanço rápido: o GPT-6.2 Astra marcou 29,7 contra 24,9 do GPT-6 Astra, lançados com cerca de um mês de diferença.",
+    "Os resultados são da própria Scale, que conta com revisão em oito etapas antes de cada tarefa entrar. O artigo técnico ainda não saiu; as tarefas estão publicadas em repositório no GitHub, o que permite conferência externa."
+  ],
+  "harpia": "Saber se a IA já acelera a própria pesquisa é uma das perguntas centrais sobre o ritmo do setor. Um teste com tarefas públicas e nota contínua ajuda a trocar previsões por medições que qualquer pessoa pode acompanhar.",
+  "fontes": [
+    {
+      "veiculo": "Scale Labs",
+      "titulo": "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves",
+      "url": "https://labs.scale.com/blog/rsi-bench"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-07",
+  "verificado_em": "2026-12-07",
+  "ordem": 999
+}
