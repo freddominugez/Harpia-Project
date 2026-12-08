@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-08T01:53:01.874190+00:00",
+  "atualizado_em": "2026-12-08T22:05:16.648506+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -8,55 +8,67 @@
       "status": "ok",
       "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-08T01:53:01.874190+00:00"
+      "verificado_em": "2026-12-08T22:05:16.648506+00:00"
     },
     {
       "id": "fdc",
       "status": "ok",
-      "itens": 3,
+      "itens": 4,
       "mensagem": "",
-      "verificado_em": "2026-12-08T01:53:01.874190+00:00"
+      "verificado_em": "2026-12-08T22:05:16.648506+00:00"
     },
     {
       "id": "insead",
       "status": "erro",
       "itens": 0,
       "mensagem": "HTTPError",
-      "verificado_em": "2026-12-08T01:53:01.874190+00:00"
+      "verificado_em": "2026-12-08T22:05:16.648506+00:00"
     },
     {
       "id": "mckinsey",
       "status": "ok",
-      "itens": 5,
+      "itens": 6,
       "mensagem": "",
-      "verificado_em": "2026-12-08T01:53:01.874190+00:00"
+      "verificado_em": "2026-12-08T22:05:16.648506+00:00"
     },
     {
       "id": "wharton",
       "status": "ok",
       "itens": 5,
       "mensagem": "",
-      "verificado_em": "2026-12-08T01:53:01.874190+00:00"
+      "verificado_em": "2026-12-08T22:05:16.648506+00:00"
     }
   ],
   "itens": [
     {
-      "id": "60356a977e2d71dcca4d",
+      "id": "5c97877a328999253ebc",
       "ambiente": "business",
-      "titulo": "How to succeed in a shifting cementitious, concrete, and aggregates market",
-      "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market",
-      "fonte": "mckinsey",
-      "data": "2026-12-07",
+      "titulo": "Empresas confundem falhas de gestão com características da Geração Z?",
+      "url": "https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/",
+      "fonte": "fdc",
+      "data": "2026-12-08",
       "verificado_em": "2026-12-08",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
     },
     {
-      "id": "9812b9824f03edc2e3da",
+      "id": "62f2a6ec947ce4125830",
       "ambiente": "business",
-      "titulo": "Fit for the race: The anatomy of an AI-native organization",
-      "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+      "titulo": "Retail banking: Is remote advisory the key to keeping your customers?",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+      "fonte": "mckinsey",
+      "data": "2026-12-08",
+      "verificado_em": "2026-12-08",
+      "tipo": "artigo",
+      "status": "candidato",
+      "revisao_editorial": false
+    },
+    {
+      "id": "60356a977e2d71dcca4d",
+      "ambiente": "business",
+      "titulo": "How to succeed in a shifting cementitious, concrete, and aggregates market",
+      "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market",
       "fonte": "mckinsey",
       "data": "2026-12-07",
       "verificado_em": "2026-12-08",
