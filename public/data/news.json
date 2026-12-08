@@ -1,220 +1,241 @@
 [
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Ranking Beyond Retrieval: Bounded Personalization, LLM Reranking and Exact-Name Resolution for Enterprise MCP Tool Discovery",
-  "url": "https://arxiv.org/abs/2612.06553",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It",
+  "url": "https://arxiv.org/abs/2612.08384",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "EmojiCorpusAnalyzer (ECA): An Index and Retrieval Workbench for Emoji in Chinese Social-Media Corpora",
-  "url": "https://arxiv.org/abs/2612.07075",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Breaking the Tie: Personalized Reranking for Relevance-Saturated Educational User-Generated Content Search",
+  "url": "https://arxiv.org/abs/2612.08491",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks",
-  "url": "https://arxiv.org/abs/2612.07150",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "PAT: Popularity-Aware Tokenization for Generative Recommendation",
+  "url": "https://arxiv.org/abs/2612.08742",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
-  "url": "https://arxiv.org/abs/2612.06456",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "A Traceable Clause-Level Retrieval and Evidence-Based Question Answering System for Tunnel Specifications",
+  "url": "https://arxiv.org/abs/2612.09315",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
-  "url": "https://arxiv.org/abs/2612.06892",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "EduRAG: A Retrieval-Augmented Chatbot for Open Educational Resource Discovery",
+  "url": "https://arxiv.org/abs/2612.09422",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "EdgeVDB: A 324 KB Vector Database for Sub-Millisecond On-Device RAG",
-  "url": "https://arxiv.org/abs/2612.07423",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "WikiSetRisk: Bounded Graph-Conditioned Evidence-Set Retrieval for LLM-Compiled Wikis",
+  "url": "https://arxiv.org/abs/2612.09466",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Vision-Language Identity Reranking for Text-to-Image Person Retrieval",
-  "url": "https://arxiv.org/abs/2612.07762",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
+  "url": "https://arxiv.org/abs/2612.09747",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Spike Hijacking in Late-Interaction Retrieval",
-  "url": "https://arxiv.org/abs/2604.05253",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Lorentz Prefix Entailment Cones for Hyperbolic Generative Product Retrieval",
+  "url": "https://arxiv.org/abs/2612.09884",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Local-to-Global Sentence-Level Graph Reranking for Scientific Synthesis",
-  "url": "https://arxiv.org/abs/2608.30525",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Learning Semantic and Co-engagement Aware Embedding for Item-to-Item Recommendation",
+  "url": "https://arxiv.org/abs/2612.10396",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Granite Embedding Vision R2",
-  "url": "https://arxiv.org/abs/2611.35217",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction",
+  "url": "https://arxiv.org/abs/2612.10866",
+  "data": "08/12/2026",
+  "ts": 1796706000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Refining Noisy Textual Modifiers for Cultural Heritage Composed Image Retrieval with Multimodal Large Language Models",
+  "url": "https://arxiv.org/abs/2612.11049",
+  "data": "08/12/2026",
+  "ts": 1796706000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+  "url": "https://arxiv.org/abs/2612.11688",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Embedding Highly Localized Weather Conditions into Electricity Demand Forecasting through Deep Learning",
-  "url": "https://arxiv.org/abs/2612.06335",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Bit Flips in Edge AI: Effects of Quantization, Kernels, and Accelerators on Neural Network Fault Behavior",
+  "url": "https://arxiv.org/abs/2612.09186",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "SpatialCell-JEPA: do pathology foundation-model cell embeddings already encode neighborhood context?",
-  "url": "https://arxiv.org/abs/2612.06501",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Beyond real hyperbolic space: network representation learning in the Bergman ball",
+  "url": "https://arxiv.org/abs/2612.09932",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Embedding Metagenomes via Parameter-Efficient Fine-Tuning",
-  "url": "https://arxiv.org/abs/2612.07352",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "GALA: Global Amortized Latent Attention for KV Cache Compression",
+  "url": "https://arxiv.org/abs/2612.10105",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time Series Generation",
-  "url": "https://arxiv.org/abs/2612.07725",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+  "url": "https://arxiv.org/abs/2612.10360",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts",
-  "url": "https://arxiv.org/abs/2612.07748",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Fused Geospatial Embeddings for Compact Neural Representations: A Winning Solution to the Embed2Scale Challenge",
+  "url": "https://arxiv.org/abs/2612.10495",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization",
-  "url": "https://arxiv.org/abs/2612.06673",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Certified Adversarial Patch Robustness under Model Compression: A Controlled Study of Quantization, Pruning and Knowledge Distillation",
+  "url": "https://arxiv.org/abs/2612.10506",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "RIM-Hash: Retrievable Information Maximization Based Multiresolution Hash Encoding for Efficient Signal Fitting",
-  "url": "https://arxiv.org/abs/2612.07147",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Exact Hessian-Commutant Learning of Orthogonal Multi-Head Softmax Attention",
+  "url": "https://arxiv.org/abs/2612.11244",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Lattice $\\phi^4$ theory from neural networks",
-  "url": "https://arxiv.org/abs/2612.07855",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
+  "url": "https://arxiv.org/abs/2612.11281",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "EIDORA: The Embedding Space Explorer for Collection Data",
-  "url": "https://arxiv.org/abs/2612.07877",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Detection Is Not Protection: What Public Audits Certify After LLM Reranking",
+  "url": "https://arxiv.org/abs/2612.11532",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "RaZeR: Pushing the Limits of NVFP4 Quantization with Redundant Zero Remapping",
-  "url": "https://arxiv.org/abs/2501.04052",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "What Learned KV-Cache Compensation Actually Repairs",
+  "url": "https://arxiv.org/abs/2612.11620",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Value-Aware Stochastic KV Cache Eviction for Reasoning Models",
-  "url": "https://arxiv.org/abs/2606.03928",
-  "data": "07/12/2026",
-  "ts": 1796619600
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Regularize or Localize: When Training-Time KV-Cache Geometry Pays Under Quantization",
-  "url": "https://arxiv.org/abs/2607.17019",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding",
+  "url": "https://arxiv.org/abs/2612.11624",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Embedding Initialization from Pre-trained Language Models: Procrustes-Aligned Embeddings for Improved Training",
-  "url": "https://arxiv.org/abs/2612.06578",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "An Outdated Tokenizer Setting Overstates RMU Unlearning on Tiny Aya",
+  "url": "https://arxiv.org/abs/2612.10024",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "GraphGram: Compressing LLM Input Embeddings with Shared Spelling Graphs",
-  "url": "https://arxiv.org/abs/2612.07240",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning",
+  "url": "https://arxiv.org/abs/2612.10638",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation",
-  "url": "https://arxiv.org/abs/2612.07324",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support",
+  "url": "https://arxiv.org/abs/2612.11526",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers",
-  "url": "https://arxiv.org/abs/2612.07682",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
+  "url": "https://arxiv.org/abs/2612.11651",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Tokenization Renormalization Group",
-  "url": "https://arxiv.org/abs/2612.07659",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache",
+  "url": "https://arxiv.org/abs/2612.08134",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "LongCat Recall Sparse Attention: Co-Designing Key Organization and Retrieval for Long-Context Inference",
-  "url": "https://arxiv.org/abs/2611.27233",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "RAGOR-CT: Learning Where and How to Retrieve Organ-Specific Evidence via Reinforcement Learning for 3D CT Radiology Report Generation",
+  "url": "https://arxiv.org/abs/2612.08414",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "DKnown-Jev-2: Article-Level Answer-Evidence Classification and Efficient Inference with a Pre-trained Language Model",
-  "url": "https://arxiv.org/abs/2611.31056",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation",
+  "url": "https://arxiv.org/abs/2612.10478",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
-  "url": "https://arxiv.org/abs/2612.00868",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Model-Aware Tokenizer Transfer",
+  "url": "https://arxiv.org/abs/2510.21954",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost",
-  "url": "https://arxiv.org/abs/2611.41102",
-  "data": "07/12/2026",
-  "ts": 1796619600
+  "titulo": "Does More Retrieved Evidence Help Visual Retrieval-Augmented Generation with Diffusion Language Models?",
+  "url": "https://arxiv.org/abs/2608.07006",
+  "data": "08/12/2026",
+  "ts": 1796706000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Removable and Irreducible: A Token-Cost Ledger for the Multilingual Tokenization Tax",
+  "url": "https://arxiv.org/abs/2609.00378",
+  "data": "08/12/2026",
+  "ts": 1796706000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "MARS: Training Multilingual Search Agents for Retriever-Free Evidence Acquisition",
+  "url": "https://arxiv.org/abs/2611.09090",
+  "data": "08/12/2026",
+  "ts": 1796706000
  },
  {
   "fonte": "OpenAI",
