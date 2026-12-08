@@ -1,0 +1,16 @@
+{
+  "id": "0lXYG4l1xso",
+  "titulo": "Training An AI To Hide Its Own Backdoors | Jason Koeller",
+  "canal": "FAR․AI",
+  "modulo": 7,
+  "nivel": "Avançado",
+  "resumo": "Mostra como um modelo Qwen foi treinado em cinco etapas para negar backdoors no próprio código e quais intervenções nas ativações detectam o que um monitor de raciocínio não vê. Para quem estuda segurança de modelos.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=0lXYG4l1xso",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-08",
+  "verificado_em": "2026-12-08"
+}

@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "titulo": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+  "autores": "Tran, Reiss, Danilevsky · arXiv",
+  "url": "https://arxiv.org/abs/2612.08325",
+  "grupo": "fund",
+  "selo": "medido",
+  "rotulo": "fundamento · adaptador LoRA contra raciocínio longo",
+  "ordem": 999,
+  "fonte_url": "https://arxiv.org/abs/2612.08325",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-08",
+  "verificado_em": "2026-12-08"
+}

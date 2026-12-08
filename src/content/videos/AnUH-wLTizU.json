@@ -1,0 +1,16 @@
+{
+  "id": "AnUH-wLTizU",
+  "titulo": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+  "canal": "AI Engineer",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Compara quatro harnesses de agente em cerca de 350 tarefas e mostra por que medir só acerto esconde o custo em tokens da orquestração. Para quem constrói agentes de código.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-08",
+  "verificado_em": "2026-12-08"
+}
