@@ -1,0 +1,31 @@
+{
+  "titulo": "Cohere publica os pesos do Transcribe 2, modelo de transcrição de fala em 14 línguas, incluindo português, sob licença Apache 2.0",
+  "resumo": "A versão principal tem cerca de 2 bilhões de parâmetros e a Nano, 450 milhões. Os números de precisão são da Cohere e do ranking aberto que ela cita.",
+  "data": "2026-12-07",
+  "categoria": "abertos",
+  "icone": "onda",
+  "corpo": [
+    "A Cohere lançou em 7 de dezembro o Transcribe 2 e o Transcribe 2 Nano, dois modelos que convertem fala em texto, com pesos publicados no Hugging Face sob a licença Apache 2.0, que permite uso comercial. Segundo a empresa, o Transcribe 2 tem 2 bilhões de parâmetros e o Nano, 450 milhões. A ficha no Hugging Face lista 14 línguas, entre elas o português.",
+    "As novidades declaradas são marcação de tempo palavra por palavra, detecção automática do idioma e dois modos de saída: transcrição literal, com hesitações, ou limpa. A empresa diz que os modelos podem rodar no próprio aparelho, na nuvem do usuário ou pela API da Cohere.",
+    "Pelos números da Cohere, o Transcribe 2 teve taxa média de erro de palavras de 4,39% em sete conjuntos públicos em inglês do Open ASR Leaderboard, ranking aberto mantido no Hugging Face, e de 2,55% em seis línguas europeias. Em português, a tabela da empresa mostra 2,57%, contra 4,21% do Whisper large-v3, da OpenAI. Na média dessas seis línguas, o modelo ainda fica atrás de um serviço fechado, o ElevenLabs Scribe v3, com 2,45%.",
+    "A empresa também relata avaliação com pessoas comparando transcrições, mas esses testes foram feitos pela própria Cohere e não por avaliadores independentes. Os números do ranking são os informados pela empresa na data do lançamento e podem mudar."
+  ],
+  "harpia": "Transcrever aulas, entrevistas e reuniões em português num computador próprio, sem mandar o áudio para fora, é um uso concreto de IA aberta. Um modelo pequeno, com licença permissiva e português entre as línguas treinadas, entra na lista do que dá para testar em casa.",
+  "fontes": [
+    {
+      "veiculo": "Cohere",
+      "titulo": "Introducing Transcribe 2: the new frontier for open-weight speech recognition",
+      "url": "https://cohere.com/blog/transcribe-2"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-08",
+  "verificado_em": "2026-12-08",
+  "ordem": 999
+}

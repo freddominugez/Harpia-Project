@@ -1,0 +1,36 @@
+{
+  "titulo": "Pesquisa encomendada pelo sindicato de professores de Massachusetts mostra 69% a favor de uma moratória de um ano para a IA nas escolas",
+  "resumo": "O levantamento ouviu 600 prováveis eleitores em novembro. A proposta vale para ferramentas de IA usadas diretamente pelos alunos nas escolas públicas.",
+  "data": "2026-12-07",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "A Massachusetts Teachers Association (MTA), sindicato que diz representar 117 mil profissionais da educação no estado americano, divulgou em 7 de dezembro uma pesquisa sobre uma moratória de um ano para a IA voltada aos alunos nas escolas públicas. Perguntados se queriam que seus deputados votassem a favor ou contra essa moratória, 69% disseram a favor.",
+    "Segundo o relatório do instituto Lake Research Partners, a pesquisa foi feita de 4 a 9 de novembro, por telefone e por mensagem com questionário on-line, com 600 prováveis eleitores e uma amostra extra de 100 pais. A margem de erro é de 4 pontos percentuais para o total e maior para os subgrupos. O apoio forte, de quem disse querer o voto a favor com convicção, foi de 57%.",
+    "O apoio passou de 60% na maioria dos grupos, com 77% entre democratas e 58% entre republicanos; o relatório avisa que os republicanos foram só cerca de 60 entrevistas. Entre os pais, 61% apoiaram e 28% rejeitaram. Para 82% dos entrevistados, a IA ameaça a saúde mental dos alunos quando eles passam a depender dela para conversar ou pedir conselhos, e 63% concordaram que as escolas não devem usar IA para corrigir provas.",
+    "A pesquisa foi encomendada por uma parte interessada, que defende a moratória, e parte das frases testadas eram argumentos a favor dela. O conselho da MTA recebe os dados completos em 11 e 12 de dezembro e deve decidir como agir."
+  ],
+  "harpia": "Nos Estados Unidos, o debate sobre IA na escola está indo para o bloqueio por lei. Para o Harpya, vale observar quem encomenda esses números e o que fica de fora quando a escolha é só entre liberar e proibir: ensinar os alunos a entender a ferramenta.",
+  "fontes": [
+    {
+      "veiculo": "Massachusetts Teachers Association",
+      "titulo": "Voters support moratorium of AI in schools",
+      "url": "https://www.massteacher.org/about-mta/media-center/press-releases/voters-support-moratorium-ai-schools"
+    },
+    {
+      "veiculo": "Lake Research Partners (para a MTA)",
+      "titulo": "Survey Research on Student-Facing AI in Massachusetts Public Schools",
+      "url": "https://www.massteacher.org/sites/mta/files/2026-12/ai-poll-mta.pdf"
+    },
+    {
+      "veiculo": "Boston Herald",
+      "titulo": "MTA poll: 69% support one-year AI moratorium in Massachusetts schools",
+      "url": "https://www.bostonherald.com/2026/12/07/mta-poll-69-support-one-year-ai-moratorium-in-massachusetts-schools/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-08",
+  "verificado_em": "2026-12-08",
+  "ordem": 999
+}

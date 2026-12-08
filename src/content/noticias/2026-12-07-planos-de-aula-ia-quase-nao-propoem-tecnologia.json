@@ -1,0 +1,31 @@
+{
+  "titulo": "Estudo com 3.161 atividades de oito chatbots mostra que planos de aula feitos por IA quase não propõem uso significativo de tecnologia",
+  "resumo": "Só 10% das atividades citavam alguma ferramenta digital, quase sempre para passar vídeo ou slides. Apenas dois chatbots sugeriram usos que puxam criação e pensamento crítico.",
+  "data": "2026-12-07",
+  "categoria": "letramento",
+  "icone": "leitura",
+  "corpo": [
+    "Os pesquisadores Torrey Trust e Robert Maloy analisaram planos de aula de educação cívica e governo gerados por oito chatbots, três de uso geral e cinco feitos para educação, e contaram como cada um sugeria usar tecnologia. Os resultados foram descritos por eles no The Conversation, republicado pelo Phys.org em 7 de dezembro, e vêm de um artigo científico publicado em 2026.",
+    "Das 3.161 atividades analisadas, só 10% mencionavam alguma ferramenta, aplicativo ou recurso digital. O ChatGPT incluiu tecnologia em 68 de 598 planos, todos para o professor passar um vídeo ou apresentar slides. O Gemini, do Google, citou tecnologia em menos de 1% dos planos, quase sempre em temas de educação midiática e liberdade de imprensa.",
+    "O Copilot, da Microsoft, foi o que mais sugeriu tecnologia, em cerca de 16% dos planos, metade deles para projetar slides ou vídeos. Os autores observam que, nos outros casos, o aplicativo sugerido muitas vezes só trocava algo que papel e caneta já fariam. Os chatbots específicos para educação, como MagicSchool, Eduaide, Padlet TA e Brisk, propuseram tecnologia em cerca de 14% dos planos.",
+    "Só dois dos oito sugeriram usos que os autores consideraram significativos, como pedir aos alunos que montem um site de notícias para aprender a avaliar informação. A análise se limita a um tema, educação cívica, e a classificação de uso significativo é dos próprios autores."
+  ],
+  "harpia": "Professores já usam IA para planejar aulas, e o estudo mostra que o plano pronto tende a repetir o modelo de aula expositiva. Saber pedir, revisar e discordar do que a ferramenta propõe é parte do letramento em IA de quem ensina.",
+  "fontes": [
+    {
+      "veiculo": "Phys.org (The Conversation)",
+      "titulo": "Many teachers use AI for lesson plans, which rarely suggest meaningful uses of technology for students",
+      "url": "https://phys.org/news/2026-12-teachers-ai-lesson-rarely-meaningful.html"
+    },
+    {
+      "veiculo": "The Conversation",
+      "titulo": "Many teachers use AI for lesson plans, which rarely suggest meaningful uses of technology for students",
+      "url": "https://theconversation.com/many-teachers-use-ai-for-lesson-plans-which-rarely-suggest-meaningful-uses-of-technology-for-students-295229"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-08",
+  "verificado_em": "2026-12-08",
+  "ordem": 999
+}

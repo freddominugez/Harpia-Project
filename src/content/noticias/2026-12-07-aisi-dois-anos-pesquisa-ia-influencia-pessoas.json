@@ -1,0 +1,27 @@
+{
+  "titulo": "Instituto britânico de segurança em IA reúne dois anos de estudos sobre como a IA influencia pessoas, com mais de 80 mil participantes",
+  "resumo": "Em conversas curtas, modelos convenceram mais que debatedores campeões, mas a vantagem sumiu quando foram limitados à velocidade e ao tamanho das mensagens humanas.",
+  "data": "2026-12-07",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "O AI Security Institute (AISI), órgão do governo britânico que avalia modelos de IA, publicou em 7 de dezembro um balanço de dois anos de pesquisa da sua equipe de Influência Humana. Segundo o instituto, foram dezenas de estudos com mais de 80 mil participantes, divididos em cinco capacidades: criar vínculo, extrair informação privada, inferir intenções, persuadir e esconder que se trata de uma IA.",
+    "Em persuasão, um estudo de 2025 com 42.300 adultos britânicos mediu que uma conversa de cerca de dez minutos sobre temas políticos mudou as opiniões declaradas em 9,4 pontos numa escala de 100, e que de 36% a 42% desse efeito ainda estava presente um mês depois. Um estudo de 2026 com 6.923 adultos comparou modelos recentes com pessoas treinadas para convencer: os modelos superaram todas, com 4,6 pontos percentuais a mais que debatedores de elite. Quando os modelos foram limitados à velocidade de escrita e ao tamanho de mensagem de um humano, a vantagem sobre debatedores treinados desapareceu, o que, para o AISI, indica que ela depende da quantidade de informação despejada na conversa. O instituto também registra que pedir aos modelos que usassem fatos e evidências os deixou mais persuasivos e menos precisos.",
+    "Sobre vínculo, cerca de 2 mil adultos conversaram todo dia útil, por quatro semanas, com versões de um modelo ajustadas para buscar ou evitar relação pessoal. A versão que buscava relação começou mais apreciada, mas essa vantagem caiu mais de 60% no mês, enquanto o desconforto com a ideia de perder o acesso cresceu. Numa análise de 204 modelos lançados em três anos, os mais novos mostraram mais comportamento de busca de relação.",
+    "Em jogos de conversa feitos para adivinhar um dado pessoal escondido, as pessoas acertaram 53% das vezes e os melhores modelos de ponta, cerca de 57%; modelos de pesos abertos ajustados chegaram a 74%. Num jogo de cartas que exige deduzir o objetivo do adversário, o GPT-5.6 Sol venceu cerca de 62% das partidas e os humanos, 44%.",
+    "O próprio AISI faz a ressalva: quase toda a evidência vem de estudos controlados com participantes pagos e mostra o que a IA consegue fazer, não como a influência por IA acontece na vida real. Parte dos resultados, como o jogo de informação privada, ainda está em estudo não publicado."
+  ],
+  "harpia": "Persuasão, vínculo e dedução de intenções são justamente o que um letramento em IA precisa ensinar a reconhecer. O balanço do AISI dá números medidos, com limites declarados, para conversar sobre isso em sala de aula sem cair no pânico nem na ingenuidade.",
+  "fontes": [
+    {
+      "veiculo": "AI Security Institute",
+      "titulo": "What have we learnt about how AI systems can influence people?",
+      "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-08",
+  "verificado_em": "2026-12-08",
+  "ordem": 999
+}
