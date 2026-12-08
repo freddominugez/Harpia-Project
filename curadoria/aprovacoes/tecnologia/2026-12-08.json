@@ -1,0 +1,250 @@
+{
+  "data": "2026-12-08",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-07-aisi-dois-anos-pesquisa-ia-influencia-pessoas.json",
+      "sha256": "2d1338cdbb90a4dfa6d2a6d2a2fe101fa53cfe528215e8170cc28d77c86b174b",
+      "pauta": {
+        "responsavel": "tech_pauta_08",
+        "justificativa": "Síntese primária de estudos empíricos sobre influência da IA em pessoas, com amostras, métricas e limites de laboratório explicitados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_08",
+        "consultado_em": "2026-12-08",
+        "evidencias": [
+          "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
+        ],
+        "alegacoes": [
+          {
+            "texto": "AISI reuniu dois anos de dezenas de estudos de influência, envolvendo mais de 80 mil participantes e cinco capacidades analisadas.",
+            "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+            "resultado": "confirmada",
+            "local": "Introdução e Why AISI studies AI human influence capabilities."
+          },
+          {
+            "texto": "Estudo de 2025 com 42.300 adultos reportou 9,4 pontos de mudança declarada e persistência de 36% a 42% após um mês.",
+            "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+            "resultado": "qualificada",
+            "local": "Active Persuasion, parágrafo sobre estudo de 2025."
+          },
+          {
+            "texto": "Estudo de 2026 com 6.923 adultos reportou vantagem de 4,6 pontos percentuais sobre debatedores de elite; com limite humano de velocidade e tamanho, vantagem sumiu ante debatedores orientados sobre estratégias da IA.",
+            "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+            "resultado": "qualificada",
+            "local": "Active Persuasion, estudo de 2026 e parágrafo seguinte."
+          },
+          {
+            "texto": "Estudos de vínculo incluíram cerca de dois mil participantes por quatro semanas, queda de mais de 60% de vantagem inicial e análise de 204 modelos.",
+            "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+            "resultado": "qualificada",
+            "local": "Relationship building."
+          },
+          {
+            "texto": "Jogos controlados reportaram 53%, 57% e 74% para inferência de dados e aproximadamente 62% contra 44% em jogo de intenção.",
+            "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+            "resultado": "qualificada",
+            "local": "Information gathering e Theory of mind."
+          },
+          {
+            "texto": "AISI ressalva que ensaios com participantes pagos não medem a frequência de influência no mundo real e parte dos resultados ainda não foi publicada.",
+            "url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+            "resultado": "qualificada",
+            "local": "What is next e limitações."
+          }
+        ],
+        "escopo": "Página original do AISI consultada; estudos subjacentes não reanalisados, teste privado ainda não publicado, generalização a uso real não demonstrada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_08",
+        "nota": 4.4,
+        "justificativa": "Síntese útil para letramento em IA, com números auditáveis no original e limites de ambientes controlados declarados.",
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.7,
+          "utilidade": 4.4,
+          "atualidade": 4.6,
+          "clareza": 4.1
+        }
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_08",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "d33725d84f6e3c3d2c5f5445cc1515f94c4975d55d88a1fdd38e42afc5f1fd0e"
+    },
+    {
+      "path": "src/content/noticias/2026-12-07-cohere-transcribe-2-fala-pesos-abertos-apache.json",
+      "sha256": "bf3a1aa05c3ea4166b854a54ca3192c7791fd06980fcd03343d8f8e4a1790e19",
+      "pauta": {
+        "responsavel": "tech_pauta_08",
+        "justificativa": "Lançamento de reconhecimento de fala com pesos abertos e português, ficha técnica, licença e benchmark declarado pelo fornecedor."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_08",
+        "consultado_em": "2026-12-08",
+        "evidencias": [
+          "https://cohere.com/blog/transcribe-2",
+          "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Cohere anunciou Transcribe 2 em 7 de dezembro de 2026, com modelo principal de 2 bilhões e Nano de 450 milhões de parâmetros.",
+            "url": "https://cohere.com/blog/transcribe-2",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e Snapshot."
+          },
+          {
+            "texto": "Ficha do modelo registra licença Apache 2.0 e 14 línguas incluindo português.",
+            "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+            "resultado": "confirmada",
+            "local": "Metadados, Overview e Supported languages."
+          },
+          {
+            "texto": "Cohere declara marcação de tempo por palavra, detecção de idioma e modos de transcrição literal ou limpa.",
+            "url": "https://cohere.com/blog/transcribe-2",
+            "resultado": "qualificada",
+            "local": "Capabilities e Product details."
+          },
+          {
+            "texto": "Cohere reporta WER médio de 4,39% em inglês e 2,57% em português contra 4,21% do Whisper, conforme avaliação na data do lançamento.",
+            "url": "https://cohere.com/blog/transcribe-2",
+            "resultado": "qualificada",
+            "local": "Performance, figuras 1 e 2."
+          },
+          {
+            "texto": "Na média de seis línguas europeias, Cohere apresenta 2,55% ante 2,45% do ElevenLabs Scribe v3.",
+            "url": "https://cohere.com/blog/transcribe-2",
+            "resultado": "qualificada",
+            "local": "Performance, tabela de idiomas."
+          }
+        ],
+        "escopo": "Blog e ficha originais consultados; qualidade, velocidade e requisitos de hardware não testados nesta rodada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_08",
+        "nota": 4.3,
+        "justificativa": "Pesos e licença verificáveis, aplicação concreta em português e resultados atribuídos ao fornecedor sem alegar superioridade independente.",
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.5,
+          "utilidade": 4.4,
+          "atualidade": 4.5,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_08",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "289a6855e0eaaca942883d9d9406edbb4ca37a329a2c50f6fca0d8fc68712bd7"
+    },
+    {
+      "path": "src/content/artigos/2026-spirit-speed-driven-online-adaptation-for-self-spe.json",
+      "sha256": "fd7693c2c4ff8299ec4d161694b480fe094eff777b0f8d6dfe567e1e19f6f882",
+      "pauta": {
+        "responsavel": "tech_pauta_08",
+        "justificativa": "Estudo aceito no NeurIPS 2026 sobre decodificação especulativa que otimiza throughput real em vez de proxy de aceitação."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_08",
+        "consultado_em": "2026-12-08",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.08211",
+          "https://arxiv.org/html/2612.08211v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "SPIRIT foi submetido em 4 de dezembro por Chenghao Liu, Chengbo Zhan, Hui Lu e Jia Rao e consta como aceito no NeurIPS 2026.",
+            "url": "https://arxiv.org/abs/2612.08211",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autores, comentários e submission history."
+          },
+          {
+            "texto": "Método adapta skip ratio e padrão de camadas por feedback de tokens por segundo em janelas de execução.",
+            "url": "https://arxiv.org/html/2612.08211v1",
+            "resultado": "confirmada",
+            "local": "Abstract e Method."
+          },
+          {
+            "texto": "Autores reportam até 1,74 vezes de aceleração com FP16 e 2,48 vezes com NF4, preservando distribuição do modelo alvo.",
+            "url": "https://arxiv.org/abs/2612.08211",
+            "resultado": "qualificada",
+            "local": "Abstract."
+          },
+          {
+            "texto": "Experimentos usam principalmente batch 1 e backend próprio; inicialização NF4 é excluída do tempo de decodificação e o código não estava público na submissão.",
+            "url": "https://arxiv.org/html/2612.08211v1",
+            "resultado": "qualificada",
+            "local": "Appendix A/C e Open access to data and code."
+          }
+        ],
+        "escopo": "Preprint e HTML consultados; nenhum benchmark reproduzido, código ausente na submissão, condições batch 1 e backend próprio limitam generalização."
+      },
+      "selecao": {
+        "responsavel": "tech_select_08",
+        "nota": 4.3,
+        "justificativa": "Resultado de inferência medido, relevante ao módulo técnico, com condições de teste e reprodução ainda pendente registradas.",
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.5,
+          "utilidade": 4.4,
+          "atualidade": 4.5,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_08",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "e915e2f6a8b54d28ad6e59090b1dd3be925bf24e309a00dbabc385f88ff858f4"
+    },
+    {
+      "path": "src/content/videos/AnUH-wLTizU.json",
+      "sha256": "c63c57241144364debf35814c340b0a8939ab88b76eef801d1cc4a03cba854a1",
+      "pauta": {
+        "responsavel": "tech_pauta_08",
+        "justificativa": "Palestra de engenharia de agentes com quatro configurações e custo em tokens descritos oficialmente pelo YouTube."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_08",
+        "consultado_em": "2026-12-08",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=AnUH-wLTizU"
+        ],
+        "alegacoes": [
+          {
+            "texto": "YouTube oEmbed confirma título e canal AI Engineer para o ID AnUH-wLTizU.",
+            "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+            "resultado": "confirmada",
+            "local": "oEmbed oficial: title e author_name."
+          },
+          {
+            "texto": "Descrição oficial menciona quatro harnesses, cerca de 350 tarefas e análise de custo em tokens além da taxa de acerto.",
+            "url": "https://www.youtube.com/watch?v=AnUH-wLTizU",
+            "resultado": "qualificada",
+            "local": "shortDescription da página oficial."
+          }
+        ],
+        "escopo": "oEmbed, título, canal e descrição oficial conferidos; palestra integral não assistida nem transcrita."
+      },
+      "selecao": {
+        "responsavel": "tech_select_08",
+        "nota": 4.2,
+        "justificativa": "Card útil para módulo de agentes, com resumo limitado ao material oficial e sem inferir resultados não revisados.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.3,
+          "utilidade": 4.4,
+          "atualidade": 4.7,
+          "clareza": 3.8
+        }
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_08",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "0a5158b1a6f2bbee5a41b3568e6757dbd50ac515e4390459fc6f7d2c0e8f982f"
+    }
+  ]
+}

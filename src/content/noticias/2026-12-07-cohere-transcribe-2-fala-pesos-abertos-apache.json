@@ -10,7 +10,7 @@
     "Pelos números da Cohere, o Transcribe 2 teve taxa média de erro de palavras de 4,39% em sete conjuntos públicos em inglês do Open ASR Leaderboard, ranking aberto mantido no Hugging Face, e de 2,55% em seis línguas europeias. Em português, a tabela da empresa mostra 2,57%, contra 4,21% do Whisper large-v3, da OpenAI. Na média dessas seis línguas, o modelo ainda fica atrás de um serviço fechado, o ElevenLabs Scribe v3, com 2,45%.",
     "A empresa também relata avaliação com pessoas comparando transcrições, mas esses testes foram feitos pela própria Cohere e não por avaliadores independentes. Os números do ranking são os informados pela empresa na data do lançamento e podem mudar."
   ],
-  "harpia": "Transcrever aulas, entrevistas e reuniões em português num computador próprio, sem mandar o áudio para fora, é um uso concreto de IA aberta. Um modelo pequeno, com licença permissiva e português entre as línguas treinadas, entra na lista do que dá para testar em casa.",
+  "harpia": "Transcrever aulas, entrevistas e reuniões em português num computador próprio pode preservar o áudio localmente. A versão Nano, com licença permissiva e português entre as línguas listadas, pode ser testada em hardware compatível; qualidade e velocidade dependem do aparelho e do áudio.",
   "fontes": [
     {
       "veiculo": "Cohere",
@@ -23,7 +23,7 @@
       "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-08",
   "verificado_em": "2026-12-08",

@@ -1,0 +1,78 @@
+{
+  "data": "2026-12-08",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-08-mckinsey-estrutura-empresas-nativas-ia.json",
+      "sha256": "0292fb11c5ed60e6d607ed264a2a34080613d72203eeae7559f28fe524f43bb3",
+      "sha256_publicado": "3c5589b163b4793f8496695104fc590ae55d8c8449e7badd26303fe228472308",
+      "pauta": "business_pauta_08",
+      "verificacao": {
+        "responsavel": "business_verify_08",
+        "consultado_em": "2026-12-08",
+        "escopo": "Corpo principal da análise McKinsey Quarterly consultado; quadro lateral About the research e base bruta não auditados. Comparação observacional, sem reprodução dos cálculos nem inferência causal.",
+        "evidencias": [
+          "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization"
+        ],
+        "alegacoes": [
+          {
+            "texto": "McKinsey Quarterly publicou em 7 de dezembro de 2026 análise em parceria com a Pave.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e introdução, linhas 1–13."
+          },
+          {
+            "texto": "A análise descreve 36 empresas nativas de IA, enquanto 11 mil empresas compõem a base mais ampla informada pela Pave.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+            "resultado": "confirmada",
+            "local": "Introdução, linhas 13–17."
+          },
+          {
+            "texto": "Gestores representam 14% dos empregados nas empresas nativas de IA ante 17% a 23% nos comparadores, e têm de um a dois subordinados diretos a mais em média.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+            "resultado": "confirmada",
+            "local": "Differentiate and elevate, linhas 19–23."
+          },
+          {
+            "texto": "Engenharia ocupa aproximadamente metade da força de trabalho no grupo nativo, ante 34% entre pares de tecnologia e 27% em outros setores.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+            "resultado": "confirmada",
+            "local": "Broaden the builders, linhas 28–31."
+          },
+          {
+            "texto": "Suporte ao cliente ocupa 3% da força de trabalho nas empresas nativas de IA, ante 7% a 8% nos grupos comparados.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+            "resultado": "confirmada",
+            "local": "Keep the human touch, linhas 35–40."
+          },
+          {
+            "texto": "Mais de metade das funções individuais nas empresas nativas são sêniores, cerca de 1,5 vez a participação dos grupos comparados.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+            "resultado": "confirmada",
+            "local": "Differentiate and elevate, linha 24."
+          },
+          {
+            "texto": "McKinsey reconhece juventude, crescimento e foco em software como explicações alternativas; os dados não revelam definitivamente por que a amplitude gerencial é maior.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+            "resultado": "qualificada",
+            "local": "Introdução, linha 17, e Differentiate and elevate, linhas 22–23."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_08",
+        "nota": 8.2,
+        "justificativa": "Comparação organizacional recente e útil para gestão, com tamanho da amostra, denominadores e hipóteses alternativas explícitos; método lateral inacessível e dados brutos não auditados.",
+        "criterios": {
+          "rigor": 7.7,
+          "relevancia": 9,
+          "utilidade": 8.5,
+          "atualidade": 9.5,
+          "clareza": 9,
+          "conflitos": 7
+        }
+      },
+      "publicacao": "business_edit_08"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "titulo": "McKinsey compara a estrutura de 36 empresas nativas de IA com outros negócios",
+  "resumo": "No grupo estudado, 14% dos empregados são gestores e cerca de metade trabalha em engenharia. A comparação descreve estruturas diferentes, sem provar que a IA causou a diferença.",
+  "fonte": "mckinsey",
+  "url": "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
+  "tipo": "noticia",
+  "trilha": "gestao",
+  "autores": "McKinsey Quarterly",
+  "data": "2026-12-07",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Texto principal do McKinsey Quarterly consultado em inglês, publicado em 7 de dezembro de 2026; análise produzida em parceria com a Pave. O quadro lateral de método não ficou acessível nesta revisão.",
+  "evidencia": "Comparação observacional de 36 empresas nativas de IA com pares de tecnologia e de outros setores, com dados de composição da força de trabalho e amplitude de gestão. A Pave informa uma base mais ampla de 11 mil empresas, que não é a amostra das 36 analisadas.",
+  "limites": "A amostra de 36 empresas nativas de IA é pequena; grupos diferem também por idade, crescimento e foco em software. A comparação não demonstra que o uso de IA causou menos gestores ou equipes de suporte. O quadro lateral de método não ficou acessível nesta revisão, e a base bruta não foi auditada. A McKinsey presta consultoria em transformação organizacional.",
+  "status": "publicado",
+  "justificativa": "A análise oferece números para discutir desenho organizacional e gestão de equipes, desde que usados como comparação descritiva e não como meta automática de corte.",
+  "revisor": "business_verify_08",
+  "revisado_em": "2026-12-08",
+  "corpo": [
+    "O McKinsey Quarterly publicou em 7 de dezembro uma análise feita com a Pave sobre a composição de 36 empresas criadas em torno de IA. A consultoria compara esse grupo com empresas de tecnologia que não nasceram com IA no centro do negócio e com organizações de outros setores. A Pave informa manter dados de 11 mil companhias em sua plataforma; esse número descreve a base da parceira, não a amostra de 36 empresas nativas examinadas no estudo.",
+    "Entre as empresas nativas de IA da amostra, 14% dos empregados ocupam funções de gestão, contra 17% a 23% nos grupos de comparação. Os gestores têm, em média, um ou dois subordinados diretos a mais. A engenharia reúne aproximadamente metade da força de trabalho nesse grupo, ante 34% nas empresas de tecnologia comparadas e 27% no conjunto de outros setores.",
+    "O suporte a clientes representa 3% da força de trabalho nas empresas nativas de IA, ante 7% a 8% nos grupos comparados. Esses percentuais são participações em cada grupo, não uma medida de produtividade por empregado nem uma projeção de quantas vagas qualquer empresa pode eliminar. O artigo também descreve maior peso de profissionais experientes em funções individuais, mas não estabelece que agentes de IA produziram a diferença observada.",
+    "A própria McKinsey ressalta que juventude, crescimento rápido e foco em software também podem explicar parte das estruturas mais enxutas. Para gestores, a utilidade está em examinar como o trabalho é distribuído, que tarefas podem ser automatizadas e que supervisão continua necessária antes de redesenhar funções. Tratar a amostra como meta de redução de pessoal extrapolaria os dados apresentados."
+  ],
+  "referencias": [
+    "https://www.mckinsey.com/capabilities/people-and-organization/fit-for-the-race-the-anatomy-of-an-ai-native-organization"
+  ]
+}
