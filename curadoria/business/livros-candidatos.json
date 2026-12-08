@@ -1,27 +1,27 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-01T01:51:59.283399+00:00",
+  "atualizado_em": "2026-12-08T01:53:05.180524+00:00",
   "politica": "descoberta_bibliografica_sem_publicacao_automatica",
   "fontes": [
     {
       "id": "marketing strategy",
       "status": "ok",
-      "verificado_em": "2026-12-01T01:51:59.283399+00:00"
+      "verificado_em": "2026-12-08T01:53:05.180524+00:00"
     },
     {
       "id": "consumer behavior",
       "status": "ok",
-      "verificado_em": "2026-12-01T01:51:59.283399+00:00"
+      "verificado_em": "2026-12-08T01:53:05.180524+00:00"
     },
     {
       "id": "brand management",
       "status": "ok",
-      "verificado_em": "2026-12-01T01:51:59.283399+00:00"
+      "verificado_em": "2026-12-08T01:53:05.180524+00:00"
     },
     {
       "id": "marketing management",
       "status": "ok",
-      "verificado_em": "2026-12-01T01:51:59.283399+00:00"
+      "verificado_em": "2026-12-08T01:53:05.180524+00:00"
     }
   ],
   "itens": [
