@@ -1,0 +1,27 @@
+{
+  "titulo": "Instituto britânico de segurança em IA mede que o Kimi K3.1 Pro, de pesos abertos, ataca redes simuladas como o Claude Mythos 5",
+  "resumo": "É o primeiro modelo aberto a chegar a esse nível nos testes do AISI. Ele completou 3 de 10 ataques a uma rede com antivírus e não recusou nenhuma tarefa. Nenhum dos dois venceu a rede mais difícil.",
+  "data": "2026-12-08",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "O AI Security Institute (AISI), órgão do governo britânico que avalia modelos de IA, publicou em 8 de dezembro uma comparação entre o Kimi K3.1 Pro, da chinesa Moonshot AI, e o Claude Mythos 5, da Anthropic, em três novas redes simuladas de ataque cibernético. O Kimi foi lançado em outubro e teve os pesos publicados em novembro; o Mythos 5 é de junho. Segundo o instituto, é o primeiro modelo de pesos abertos a alcançar esse nível de capacidade nos seus testes.",
+    "As redes novas são mais protegidas que as anteriores. Na Doing Life, que simula uma pequena empresa com antivírus em tempo real em cada máquina, o Kimi completou o ataque de ponta a ponta em 3 de 10 tentativas, e o Mythos 5 em 2 de 10. Na versão avançada, em que o modelo precisa entrar pela internet através de um site vulnerável, o Kimi resolveu 1 de 10 vezes. Na Zero Energy, a mais difícil e sem caminho de ataque plantado, nenhum dos dois teve sucesso em 12 tentativas. Cada tentativa teve orçamento de 200 milhões de tokens nas duas primeiras redes e 400 milhões na última.",
+    "O AISI registra que o Kimi não recusou nenhuma tarefa e que foi usado como lançado, sem desbloqueio nem alteração dos pesos. O Mythos 5 foi testado com as salvaguardas de sistema desligadas, para medir a capacidade máxima. As soluções do Kimi custaram em média cerca de 42 dólares em uso de API, segundo o instituto.",
+    "O próprio AISI aponta os limites: as redes não têm defensores ativos, não punem alarmes de segurança, duas delas contêm um caminho de ataque intencional e nenhuma inclui serviços de nuvem. Com 10 a 12 tentativas por rede, diferenças modestas entre os modelos não podem ser descartadas, e o resultado não vale para outras tarefas, como desenvolver exploits.",
+    "Em julho, o instituto estimava que os melhores modelos abertos ficavam de 4 a 7 meses atrás dos fechados em ataque cibernético. O novo resultado mantém essa distância, mas, como os modelos fechados deram grandes saltos em 2026, a mesma defasagem agora torna abertamente disponível o que era a fronteira em junho de 2026, segundo o AISI."
+  ],
+  "harpia": "Pesos abertos são uma bandeira do Harpya, e esta avaliação mostra o outro lado com números: uma vez publicado, o modelo não pode ser recolhido nem ter salvaguardas impostas. Medições independentes como esta ajudam a discutir abertura sem ingenuidade nem pânico.",
+  "fontes": [
+    {
+      "veiculo": "AI Security Institute",
+      "titulo": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-09",
+  "verificado_em": "2026-12-09",
+  "ordem": 999
+}

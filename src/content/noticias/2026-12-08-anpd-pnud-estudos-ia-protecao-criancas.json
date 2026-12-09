@@ -1,0 +1,27 @@
+{
+  "titulo": "ANPD apresenta resultados preliminares de estudos com o PNUD sobre agentes de IA, perfilamento e proteção de crianças",
+  "resumo": "Um dos estudos achou indícios de que 18 de 20 aplicativos permitem rastrear o comportamento de crianças e adolescentes para publicidade. Os textos finais devem sair no primeiro semestre de 2027.",
+  "data": "2026-12-08",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "A Agência Nacional de Proteção de Dados (ANPD) apresentou, numa edição especial da série interna Estudos Técnicos realizada em 4 de dezembro e divulgada no dia 8, os resultados preliminares de pesquisas encomendadas em parceria com o Programa das Nações Unidas para o Desenvolvimento (PNUD). Os estudos tratam de inteligência artificial e proteção de dados, governança de dados e proteção de crianças e adolescentes no ambiente digital. Segundo a agência, cerca de 250 pessoas acompanharam o encontro on-line.",
+    "O diretor-presidente interino, Iagê Miola, disse que as pesquisas devem subsidiar a agenda regulatória e a fiscalização ligadas ao ECA Digital, ao Marco Civil da Internet e à LGPD. A previsão, segundo a ANPD, é publicar os estudos no primeiro semestre de 2027.",
+    "Um dos trabalhos, do consultor Cláudio Santos, trata de agentes autônomos de IA, sistemas que tomam decisões e executam tarefas sozinhos ou em rede. Ele propõe uma matriz de risco baseada no grau de autonomia da ferramenta e na sensibilidade dos dados, e aponta a dificuldade de auditar as etapas que acontecem fora da vista do usuário.",
+    "No estudo sobre perfilamento e publicidade, Bruno Bioni analisou 80 documentos públicos e monitorou o tráfego de dados de 20 aplicativos. Encontrou indícios de que 18 permitem rastreamento comportamental para publicidade voltada a crianças e adolescentes, e apenas cinco usam formas de verificar a idade mais robustas que a autodeclaração. Lilian Cintra de Melo testou 20 aplicativos e concluiu que nenhum atende por completo aos requisitos de proteção por padrão.",
+    "George Valença, da Universidade Federal Rural de Pernambuco, mostrou como interfaces exploram vieses cognitivos para prolongar o tempo de tela de crianças e apontou padrões semelhantes em assistentes conversacionais, como favorecer marcas e simular figuras de autoridade. Todos os números são preliminares e foram apresentados pelos próprios pesquisadores; os relatórios ainda não foram publicados."
+  ],
+  "harpia": "Os estudos mostram como o regulador brasileiro começa a olhar para agentes de IA e para chatbots que manipulam, temas centrais de um letramento crítico. Quando saírem, os relatórios serão material de primeira mão para escolas e famílias.",
+  "fontes": [
+    {
+      "veiculo": "ANPD (gov.br)",
+      "titulo": "ANPD promove edição especial dos Estudos Técnicos para apresentar pesquisas sobre IA e proteção infantojuvenil",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-promove-edicao-especial-dos-estudos-tecnicos-para-apresentar-pesquisas-sobre-ia-e-protecao-infantojuvenil"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-09",
+  "verificado_em": "2026-12-09",
+  "ordem": 999
+}

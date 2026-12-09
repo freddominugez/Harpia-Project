@@ -1,0 +1,26 @@
+{
+  "titulo": "Conselho de educação de Maryland aprova 14 diretrizes que pedem formação em IA para professores e menos telas nos anos iniciais",
+  "resumo": "A resolução orienta as redes locais a limitar o tempo de tela até o 2º ano e a evitar IA generativa voltada aos alunos nos anos iniciais. O departamento estadual volta ao tema em junho.",
+  "data": "2026-12-08",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "O Conselho Estadual de Educação de Maryland, nos Estados Unidos, aprovou por unanimidade em 8 de dezembro uma resolução com 14 diretrizes sobre inteligência artificial e tempo de tela nas escolas, segundo a emissora WBAL-TV. O texto não impõe regras: serve de referência para que as redes de ensino locais escrevam as próprias políticas.",
+    "Entre as orientações estão limitar bastante o tempo de tela individual dos alunos da pré-escola ao 2º ano, garantir formação em letramento em IA para os educadores, desencorajar ferramentas de IA generativa usadas diretamente pelos alunos nos anos iniciais e exigir que todo uso de tecnologia tenha um propósito pedagógico claro.",
+    "O presidente do conselho, Joshua Michael, disse que o órgão está definindo princípios e convidando as redes locais a participar da construção do marco. A superintendente estadual, Carey Wright, afirmou que a ideia é rever o aumento do uso de tecnologia em sala que começou na pandemia e dar mais peso ao contato entre pessoas.",
+    "Segundo a reportagem, o Departamento de Educação do estado está revisando as práticas em todas as redes e deve apresentar um relatório ao conselho em junho. O conselho afirma que as recomendações se apoiam em pesquisas recentes sobre o uso de IA por estudantes, mas a reportagem não identifica esses estudos."
+  ],
+  "harpia": "Maryland trata formação de professores e uso por crianças pequenas como coisas separadas: letramento para quem ensina, cautela com a IA diante de quem está começando a aprender. É um desenho que interessa às redes brasileiras que agora escrevem suas regras.",
+  "fontes": [
+    {
+      "veiculo": "WBAL-TV",
+      "titulo": "Maryland board pushes AI literacy training and limits screen time for young students",
+      "url": "https://www.wbaltv.com/article/maryland-education-ai-policy-screen-time-resolution/74643644"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-09",
+  "verificado_em": "2026-12-09",
+  "ordem": 999
+}
