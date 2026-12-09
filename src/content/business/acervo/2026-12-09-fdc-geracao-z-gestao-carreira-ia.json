@@ -1,0 +1,31 @@
+{
+  "titulo": "FDC compara percepções de jovens e gestores sobre carreira, integração e IA",
+  "resumo": "Em duas amostras de 51 pessoas, jovens e gestores divergem sobre carreira e uso de IA. Os dados descrevem percepções e não representam toda a Geração Z.",
+  "fonte": "fdc",
+  "url": "https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/",
+  "tipo": "noticia",
+  "trilha": "gestao",
+  "autores": "Redação, Seja Relevante / Fundação Dom Cabral",
+  "data": "2026-12-08",
+  "data_precisa": true,
+  "idioma": "pt",
+  "acesso": "Artigo integral da Fundação Dom Cabral consultado em 9 de dezembro de 2026. A página de apresentação do estudo da Dartz também foi consultada; o relatório completo requer formulário e não foi examinado nesta revisão.",
+  "evidencia": "Síntese editorial da pesquisa FDC/Dartz com dois questionários respondidos por amostras independentes de 51 jovens e 51 gestores. O artigo apresenta resultados sobre expectativas de carreira, uso de IA, integração e feedback.",
+  "limites": "As duas amostras são pequenas, de conveniência e não representativas dos jovens ou gestores brasileiros. As respostas são autodeclaradas e o corte é transversal; as diferenças de percepção não provam que práticas de gestão causaram rotatividade ou outros comportamentos. O relatório completo não foi auditado.",
+  "status": "publicado",
+  "justificativa": "Os resultados ajudam gestores a investigar integração, carreira e uso de IA sem converter percepções de uma pequena amostra em características de uma geração inteira.",
+  "revisor": "business_verify_09",
+  "revisado_em": "2026-12-09",
+  "corpo": [
+    "A Fundação Dom Cabral publicou em 8 de dezembro uma síntese do estudo O Perfil das Novas Gerações no Mercado de Trabalho 2026, feito com a Dartz. Foram aplicados dois questionários a grupos independentes: 51 profissionais jovens, com idade média de 24 anos, e 51 gestores, com média de 41 anos. A comparação identifica diferenças de percepção entre os participantes; essas amostras de conveniência não representam toda a Geração Z nem todos os gestores brasileiros.",
+    "No grupo de jovens, 66,7% veem a inteligência artificial como ferramenta para aumentar produtividade e valor profissional. Entre os gestores, 43,1% temem que ela funcione como atalho que prejudica o desenvolvimento do pensamento crítico. As perguntas registram avaliações de dois grupos distintos, e não uma medida de efeito da IA no desempenho ou no pensamento crítico.",
+    "Sobre carreira, 47,1% dos jovens apontam a falta de clareza no plano de crescimento como obstáculo. Um terço diz não ter recebido treinamento de integração; outros 35,3% consideram o processo positivo, mas insuficiente em acompanhamento humano nos primeiros meses. Em relação ao feedback, 51% preferem uma cadência mensal estruturada, enquanto 11,8% desejam retornos diários ou em tempo real.",
+    "A leitura útil para empresas é revisar o desenho da integração, explicar critérios de progressão e conversar sobre o uso de IA antes de atribuir uma dificuldade à idade do empregado. O artigo da FDC ressalva que o levantamento não permite estabelecer causalidade entre o onboarding e comportamentos posteriores. As respostas são autodeclaradas, o relatório completo não foi auditado nesta revisão e os resultados não devem ser extrapolados para a população brasileira."
+  ],
+  "referencias": [
+    "https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/"
+  ],
+  "evidencias_revisao": [
+    "https://lp.assetz.com.br/lp-de-lancamento-pesquisa-novas-geracoes-2026"
+  ]
+}

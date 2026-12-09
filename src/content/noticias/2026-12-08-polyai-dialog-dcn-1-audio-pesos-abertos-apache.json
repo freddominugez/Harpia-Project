@@ -6,11 +6,11 @@
   "icone": "onda",
   "corpo": [
     "A PolyAI, empresa que desenvolve agentes de voz, publicou em 8 de dezembro os pesos e o código do Dialog-DCN-1, um modelo de decisão para áudio. Em vez de gerar texto, ele recebe o áudio à medida que chega, junto com perguntas de múltipla escolha escritas em linguagem comum, e devolve a probabilidade de cada opção, atualizando as respostas cerca de 10 vezes por segundo.",
-    "O modelo sai em três tamanhos: 7B, 30B-A3B e E4B. Segundo as fichas no Hugging Face, todos estão sob a licença Apache 2.0, que permite uso comercial, e foram ajustados a partir de modelos abertos de outras empresas: Qwen2.5-Omni-7B, Qwen3-Omni-30B-A3B e Gemma 4 E4B. Há também versões comprimidas em 4 bits. A empresa diz que o 7B roda numa única GPU pequena e que uma API hospedada virá depois.",
+    "O modelo sai em três tamanhos: 7B, 30B-A3B e E4B. Segundo a PolyAI, código e pesos dos três tamanhos estão sob a licença Apache 2.0, que permite uso comercial. Eles foram ajustados a partir de modelos abertos de outras empresas: Qwen2.5-Omni-7B, Qwen3-Omni-30B-A3B e Gemma 4 E4B. Há também versões comprimidas em 4 bits. A empresa diz que o 7B roda numa única GPU pequena e que uma API hospedada virá depois.",
     "A proposta é ouvir o que a transcrição perde: quem está falando, o tom, as pausas e outros sons. Nos exemplos da PolyAI, o modelo percebe quando a pessoa terminou de falar, reconhece música de espera num atendimento telefônico, detecta um espirro e distingue qual palavra o cliente enfatizou ao corrigir uma reserva.",
-    "Junto com o modelo, a empresa lançou o EARS-bench, conjunto de 15.218 perguntas sobre ligações, reuniões, música e outros sons. Nele, os três tamanhos superam os demais modelos comparados, mas o teste é da própria PolyAI. Nos quatro testes públicos da tabela, outro modelo fica em primeiro lugar em cada um. Até a publicação, nenhuma avaliação independente tinha sido divulgada."
+    "Junto com o modelo, a empresa lançou o EARS-bench, conjunto de 15.218 perguntas sobre ligações, reuniões, música e outros sons. Nele, os três tamanhos superam os demais modelos comparados, mas o teste é da própria PolyAI. Nos quatro testes públicos da tabela, outro modelo fica em primeiro lugar em cada um. A matéria não reproduziu os testes nem encontrou uma avaliação independente do lançamento."
   ],
-  "harpia": "Um modelo aberto que entende áudio além das palavras e roda numa GPU modesta amplia o que se pode estudar e montar em casa ou numa escola. O caso também ensina a ler anúncios: o teste em que ele vence foi criado pela mesma empresa que o lançou.",
+  "harpia": "Um modelo aberto que entende áudio além das palavras pode ampliar o que se estuda e monta em casa ou numa escola, se os requisitos de hardware declarados pela empresa se confirmarem. O caso também ensina a ler anúncios: o teste em que ele vence foi criado pela mesma empresa que o lançou.",
   "fontes": [
     {
       "veiculo": "PolyAI",
@@ -23,7 +23,7 @@
       "url": "https://huggingface.co/PolyAI/Dialog-DCN-1-7B"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-09",
   "verificado_em": "2026-12-09",

@@ -1,0 +1,207 @@
+{
+  "data": "2026-12-09",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-08-polyai-dialog-dcn-1-audio-pesos-abertos-apache.json",
+      "sha256": "3ccf708e0fb5b4a409b7c63d5f667faf1bb453c7cd6497a8eb4b882cf0462be6",
+      "pauta": {
+        "responsavel": "tech_pauta_09",
+        "justificativa": "Lançamento de pesos abertos para análise de áudio com benchmarks próprios e limites declarados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_09",
+        "consultado_em": "2026-12-09",
+        "evidencias": [
+          "https://poly.ai/dialog-dcn-1",
+          "https://huggingface.co/PolyAI/Dialog-DCN-1-7B"
+        ],
+        "alegacoes": [
+          {
+            "texto": "PolyAI lançou em 8/12 três tamanhos para áudio em streaming com cerca de dez atualizações por segundo.",
+            "url": "https://poly.ai/dialog-dcn-1",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e introdução."
+          },
+          {
+            "texto": "A ficha do modelo 7B confirma licença Apache 2.0; a empresa declara a mesma licença para os três tamanhos.",
+            "url": "https://huggingface.co/PolyAI/Dialog-DCN-1-7B",
+            "resultado": "qualificada",
+            "local": "Metadados da ficha e página de lançamento."
+          },
+          {
+            "texto": "O EARS-bench tem 15.218 perguntas e é avaliação da própria PolyAI; outros modelos lideram os quatro testes públicos listados.",
+            "url": "https://poly.ai/dialog-dcn-1",
+            "resultado": "qualificada",
+            "local": "Seção de benchmarks e tabelas."
+          }
+        ],
+        "escopo": "Páginas originais consultadas; benchmarks e requisitos de hardware não reproduzidos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_09",
+        "nota": 4.4,
+        "justificativa": "Pesos e licença verificáveis, aplicação útil e resultados atribuídos ao fornecedor sem alegar teste independente.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.8,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_09",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "c4b83ac952c994586903cd9068e4d8ec09e15e83a38146ef2441e5dd2958f5b6"
+    },
+    {
+      "path": "src/content/noticias/2026-12-08-anpd-pnud-estudos-ia-protecao-criancas.json",
+      "sha256": "9405f27b5bcbeb5ddf9064b7e253125fca326bfeaf95c29a87aad5f600a59de7",
+      "pauta": {
+        "responsavel": "tech_pauta_09",
+        "justificativa": "Estudos preliminares oficiais sobre IA, perfilamento e proteção infantojuvenil no Brasil."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_09",
+        "consultado_em": "2026-12-09",
+        "evidencias": [
+          "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-promove-edicao-especial-dos-estudos-tecnicos-para-apresentar-pesquisas-sobre-ia-e-protecao-infantojuvenil"
+        ],
+        "alegacoes": [
+          {
+            "texto": "ANPD divulgou em 8/12 resultados preliminares de encontro de 4/12 com cerca de 250 pessoas on-line.",
+            "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-promove-edicao-especial-dos-estudos-tecnicos-para-apresentar-pesquisas-sobre-ia-e-protecao-infantojuvenil",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e abertura."
+          },
+          {
+            "texto": "Pesquisa examinou 80 documentos e 20 aplicativos; 18 apresentaram indícios de rastreamento para publicidade.",
+            "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-promove-edicao-especial-dos-estudos-tecnicos-para-apresentar-pesquisas-sobre-ia-e-protecao-infantojuvenil",
+            "resultado": "qualificada",
+            "local": "Descrição da pesquisa de Bruno Bioni."
+          },
+          {
+            "texto": "A publicação dos estudos foi prevista para o primeiro semestre de 2027.",
+            "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-promove-edicao-especial-dos-estudos-tecnicos-para-apresentar-pesquisas-sobre-ia-e-protecao-infantojuvenil",
+            "resultado": "qualificada",
+            "local": "Fecho do comunicado oficial."
+          }
+        ],
+        "escopo": "Comunicado original consultado; relatórios integrais ainda não publicados."
+      },
+      "selecao": {
+        "responsavel": "tech_select_09",
+        "nota": 4.3,
+        "justificativa": "Fonte oficial e interesse brasileiro, com números descritos como preliminares até publicação dos estudos.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.5,
+          "utilidade": 4.2,
+          "atualidade": 4.7,
+          "clareza": 4.1
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_09",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "9b52b7a421d1d9378a0c856a683e5a633810eb553c4b51732fd3e234a43061c9"
+    },
+    {
+      "path": "src/content/artigos/2026-specter3-embeddings-for-scientific-search-and-pate.json",
+      "sha256": "e273d3e43569a83711803ecaf1a44c0c0d2d7a765e139ec7b1874f3633d1b058",
+      "pauta": {
+        "responsavel": "tech_pauta_09",
+        "justificativa": "Lançamento Ai2 de embeddings para busca científica e patentes com dados, código e avaliação."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_09",
+        "consultado_em": "2026-12-09",
+        "evidencias": [
+          "https://huggingface.co/blog/allenai/specter3"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Ai2 publicou o post SPECTER3 em 8/12/2026, assinado por Kyle Wiggers.",
+            "url": "https://huggingface.co/blog/allenai/specter3",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e autoria."
+          },
+          {
+            "texto": "Post apresenta quatro modelos de 270 milhões a 4 bilhões de parâmetros e links para relatório, modelos, dados e código.",
+            "url": "https://huggingface.co/blog/allenai/specter3",
+            "resultado": "qualificada",
+            "local": "Introdução e recursos de lançamento."
+          }
+        ],
+        "escopo": "Blog técnico original consultado; resultados são dos autores e não foram reproduzidos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_09",
+        "nota": 4.4,
+        "justificativa": "Recursos úteis para busca e evidência primária; card identifica post de lançamento sem alegar revisão independente.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.7,
+          "utilidade": 4.6,
+          "atualidade": 4.7,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_09",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "457cfdd4b6e4de6a39ea5c2f62149f1d8dcdcdb1715a5a61da7f3fc000720741"
+    },
+    {
+      "path": "src/content/videos/8YHbaulLXAM.json",
+      "sha256": "9a09112cb2898f86989eff5b3c7e81f08ddd0fc9d713b4a4e1586b63ae35c140",
+      "pauta": {
+        "responsavel": "tech_pauta_09",
+        "justificativa": "Vídeo recente sobre conversão de documentos para RAG com ID, título e canal conferidos."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_09",
+        "consultado_em": "2026-12-09",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=8YHbaulLXAM"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed oficial confirma título e canal Sam Witteveen para o vídeo 8YHbaulLXAM.",
+            "url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
+            "resultado": "confirmada",
+            "local": "Metadados title e author_name do oEmbed."
+          },
+          {
+            "texto": "Descrição oficial cita modelos Granite Docling 2B e 500M e conjunto de 110 páginas.",
+            "url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
+            "resultado": "qualificada",
+            "local": "Descrição da página oficial do vídeo."
+          }
+        ],
+        "escopo": "oEmbed e descrição consultados; vídeo integral não assistido."
+      },
+      "selecao": {
+        "responsavel": "tech_select_09",
+        "nota": 4.1,
+        "justificativa": "Resumo fica restrito à descrição oficial e oferece aplicação útil para documentos e RAG.",
+        "criterios": {
+          "rigor": 3.8,
+          "relevancia": 4.4,
+          "utilidade": 4.2,
+          "atualidade": 4.6,
+          "clareza": 4.1
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_09",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "148b4c7e19b34d0c90d6fda533785fee9127b5f01f49433d96269be98fbbe7ea"
+    }
+  ]
+}

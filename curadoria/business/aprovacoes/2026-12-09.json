@@ -1,0 +1,67 @@
+{
+  "data": "2026-12-09",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-09-fdc-geracao-z-gestao-carreira-ia.json",
+      "sha256": "a9c6ad87345dc5fc76f9b1a1ff34c2a4fd4931142b8ad1771177d570d2784c29",
+      "sha256_publicado": "2b6caec454b31ba74a6a549432d36e6bdc6656d161596cba467db14dbf6d1c2f",
+      "pauta": "business_pauta_09",
+      "verificacao": {
+        "responsavel": "business_verify_09",
+        "consultado_em": "2026-12-09",
+        "escopo": "Artigo original FDC e página de apresentação da pesquisa consultados; relatório integral requer formulário e não foi auditado. Amostras de conveniência, respostas autodeclaradas e ausência de causalidade impedem generalização.",
+        "evidencias": [
+          "https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/",
+          "https://lp.assetz.com.br/lp-de-lancamento-pesquisa-novas-geracoes-2026"
+        ],
+        "alegacoes": [
+          {
+            "texto": "FDC publicou em 8 de dezembro síntese da pesquisa FDC/Dartz com grupos independentes de 51 jovens e 51 gestores.",
+            "url": "https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e seção A pesquisa aplicou."
+          },
+          {
+            "texto": "Entre jovens, 66,7% veem IA como produtividade e valor; entre gestores, 43,1% receiam atalho para pensamento crítico.",
+            "url": "https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/",
+            "resultado": "qualificada",
+            "local": "Seção Na IA."
+          },
+          {
+            "texto": "Falta de plano de carreira foi citada por 47,1% dos jovens; 33,3% relataram ausência de treinamento de integração.",
+            "url": "https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/",
+            "resultado": "qualificada",
+            "local": "Seções Quando questionados e Como a integração."
+          },
+          {
+            "texto": "Preferência de 51% por feedback mensal estruturado refere-se aos participantes jovens, não à população brasileira.",
+            "url": "https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/",
+            "resultado": "qualificada",
+            "local": "Seção Estereótipos."
+          },
+          {
+            "texto": "O original declara amostras de conveniência e ausência de inferência causal.",
+            "url": "https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/",
+            "resultado": "qualificada",
+            "local": "Fecho e seção de integração."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_09",
+        "nota": 8,
+        "justificativa": "Pauta brasileira útil a gestores, com números verificáveis no artigo e limites claros de amostra pequena e relatório integral inacessível.",
+        "criterios": {
+          "rigor": 7.3,
+          "relevancia": 8.6,
+          "utilidade": 8.4,
+          "atualidade": 9.5,
+          "clareza": 8.8,
+          "conflitos": 7.2
+        }
+      },
+      "publicacao": "editorial_round_09"
+    }
+  ]
+}
