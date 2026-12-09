@@ -1,0 +1,16 @@
+{
+  "id": "8YHbaulLXAM",
+  "titulo": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
+  "canal": "Sam Witteveen",
+  "modulo": 3,
+  "nivel": "Intermediário",
+  "resumo": "Testa os modelos Granite Docling 2B e 500M na conversão de páginas em documento estruturado, com equações, manuscritos e um conjunto de 110 páginas. Para quem prepara documentos para RAG.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=8YHbaulLXAM",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-09",
+  "verificado_em": "2026-12-09"
+}

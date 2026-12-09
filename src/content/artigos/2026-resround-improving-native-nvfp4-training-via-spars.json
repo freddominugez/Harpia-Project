@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "titulo": "ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding",
+  "autores": "Zhang, Yang, Shi · arXiv",
+  "url": "https://arxiv.org/abs/2612.11732",
+  "grupo": "fund",
+  "selo": "medido",
+  "rotulo": "fundamento · caminho 6, resíduo esparso e arredondamento em 4 bits",
+  "ordem": 999,
+  "fonte_url": "https://arxiv.org/abs/2612.11732",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-09",
+  "verificado_em": "2026-12-09"
+}

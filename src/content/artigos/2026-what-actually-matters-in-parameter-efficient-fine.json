@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "titulo": "What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget",
+  "autores": "Malpani · arXiv",
+  "url": "https://arxiv.org/abs/2612.11733",
+  "grupo": "fund",
+  "selo": "medido",
+  "rotulo": "fundamento · onde vale o orçamento do fine-tuning eficiente",
+  "ordem": 999,
+  "fonte_url": "https://arxiv.org/abs/2612.11733",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-09",
+  "verificado_em": "2026-12-09"
+}

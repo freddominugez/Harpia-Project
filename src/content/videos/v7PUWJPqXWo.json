@@ -1,0 +1,16 @@
+{
+  "id": "v7PUWJPqXWo",
+  "titulo": "Linear Discriminant Analysis (LDA): Concepts and Code",
+  "canal": "StatQuest with Josh Starmer",
+  "modulo": 0,
+  "nivel": "Iniciante",
+  "resumo": "Explica a análise discriminante linear, que projeta os dados em poucos eixos para separar classes, com conceito e código. Para quem está começando em redução de dimensão.",
+  "catalogo": null,
+  "trilha": "mat",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=v7PUWJPqXWo",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-09",
+  "verificado_em": "2026-12-09"
+}
