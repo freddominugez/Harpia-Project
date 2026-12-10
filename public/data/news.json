@@ -1,213 +1,199 @@
 [
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search",
-  "url": "https://arxiv.org/abs/2612.12974",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking",
+  "url": "https://arxiv.org/abs/2612.13986",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Biolab at TREC 2026 RAG Track: Evidence Preparation and Generator Choice After Retrieval",
-  "url": "https://arxiv.org/abs/2612.12984",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries",
+  "url": "https://arxiv.org/abs/2612.14076",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Noesis: Enterprise Knowledge Retrieval Without Confabulation -- Conversations, Cross-Domain Synthesis, and Numerical Reasoning at Any Model Scale",
-  "url": "https://arxiv.org/abs/2612.13449",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval",
+  "url": "https://arxiv.org/abs/2612.14861",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval",
-  "url": "https://arxiv.org/abs/2612.11751",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "Learning-Free Attribute Hypergraphs for Relational Retrieval",
+  "url": "https://arxiv.org/abs/2612.15128",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Discourse Boundaries Shape Context Retrieval in Language Models",
-  "url": "https://arxiv.org/abs/2612.12193",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
+  "url": "https://arxiv.org/abs/2612.14246",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Influence Is Not Support: Detect Disagreement, Verify Support in Retrieval-Gated Medical QA",
-  "url": "https://arxiv.org/abs/2612.12552",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+  "url": "https://arxiv.org/abs/2612.15097",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
-  "url": "https://arxiv.org/abs/2612.13444",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2612.15364",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Token-Level Credit Assignment Optimization for Generative Document Retrieval",
-  "url": "https://arxiv.org/abs/2608.12049",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction",
+  "url": "https://arxiv.org/abs/2612.10866",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Matryoshka Hash Representations for Model-Aware Compact Semantic Retrieval",
-  "url": "https://arxiv.org/abs/2609.07276",
-  "data": "09/12/2026",
-  "ts": 1796792400
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "IntentGR: Enhancing Intent for End-to-End Personalized Generative Retrieval in Search",
-  "url": "https://arxiv.org/abs/2611.22788",
-  "data": "09/12/2026",
-  "ts": 1796792400
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "LLM-based Embeddings: Attention Values Encode Sentence Semantics Better Than Hidden States",
-  "url": "https://arxiv.org/abs/2602.01572",
-  "data": "09/12/2026",
-  "ts": 1796792400
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "How Much of a Retrieval Gain Is Noise?",
-  "url": "https://arxiv.org/abs/2612.10224",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "Cartridges at Scale: Training Modular KV Caches over Large Document Collections",
+  "url": "https://arxiv.org/abs/2606.04557",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Physics-informed unit-normalized selective embedding with harmonic loss for fault identification using vibration and acoustic signals",
-  "url": "https://arxiv.org/abs/2612.11731",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
+  "url": "https://arxiv.org/abs/2612.14019",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks",
-  "url": "https://arxiv.org/abs/2612.11878",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "X-PEC: eXplainable & eXecutable Pairwise Embedding Comparison",
+  "url": "https://arxiv.org/abs/2612.14257",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning",
-  "url": "https://arxiv.org/abs/2612.11932",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+  "url": "https://arxiv.org/abs/2612.15379",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "How Pairwise Feature Geometry Drives Curvature in Hyperbolic Neural Networks",
-  "url": "https://arxiv.org/abs/2612.12062",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs",
+  "url": "https://arxiv.org/abs/2609.09867",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Tokenized Neural Fields: Structured Representations of Continuous Signals",
-  "url": "https://arxiv.org/abs/2612.12185",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement",
+  "url": "https://arxiv.org/abs/2612.13712",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Quantized Models That Think Too Long: A Think-Budget Remedy for Speedup Dilution",
-  "url": "https://arxiv.org/abs/2612.12635",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
+  "url": "https://arxiv.org/abs/2612.13790",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "APPv2: Adaptive Patch Tokenization for Joint Operator Learning of Ship Flow and Hull Pressure",
-  "url": "https://arxiv.org/abs/2612.11789",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Compression",
+  "url": "https://arxiv.org/abs/2607.00760",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions",
-  "url": "https://arxiv.org/abs/2612.12440",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "Approximation Limits of Spectral Graph Neural Networks on Periodic Lattices",
+  "url": "https://arxiv.org/abs/2610.22713",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation",
-  "url": "https://arxiv.org/abs/2612.12668",
-  "data": "09/12/2026",
-  "ts": 1796792400
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Combining Sequence Alignments and Protein Embeddings Before Clustering: a Species-Aware Graph Reweighting",
-  "url": "https://arxiv.org/abs/2612.12705",
-  "data": "09/12/2026",
-  "ts": 1796792400
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
-  "url": "https://arxiv.org/abs/2612.12957",
-  "data": "09/12/2026",
-  "ts": 1796792400
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits",
-  "url": "https://arxiv.org/abs/2612.13263",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "Faster than FP8 Without FP4 Hardware: 4-bit KV-Cache Decoding on Hopper GPUs",
+  "url": "https://arxiv.org/abs/2611.30027",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
-  "url": "https://arxiv.org/abs/2612.11742",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+  "url": "https://arxiv.org/abs/2612.13750",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
-  "url": "https://arxiv.org/abs/2612.12935",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+  "url": "https://arxiv.org/abs/2612.14376",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Hyperbolic Embedding Layers for Language Modeling",
-  "url": "https://arxiv.org/abs/2612.13362",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "Exact Request Reuse for Regression Testing in Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2612.14597",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization",
-  "url": "https://arxiv.org/abs/2612.13150",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "Sparse Vocabulary-Grounded Representations for Lexical Semantics",
+  "url": "https://arxiv.org/abs/2612.14889",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Inspicio: Open-Vocabulary, LLM-Based Sense Retrieval for Historical Languages",
-  "url": "https://arxiv.org/abs/2609.00998",
-  "data": "09/12/2026",
-  "ts": 1796792400
+  "titulo": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval",
+  "url": "https://arxiv.org/abs/2612.14996",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
-  "fonte": "Hugging Face",
-  "titulo": "SPECTER3: Embeddings for scientific search and patent retrieval",
-  "url": "https://huggingface.co/blog/allenai/specter3",
-  "data": "08/12/2026",
-  "ts": 1796760381
+  "fonte": "arXiv cs.CL",
+  "titulo": "Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English",
+  "url": "https://arxiv.org/abs/2612.15075",
+  "data": "10/12/2026",
+  "ts": 1796878800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools",
+  "url": "https://arxiv.org/abs/2612.14857",
+  "data": "10/12/2026",
+  "ts": 1796878800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "GlitchPatch: Repairing Glitch Tokens in Frozen Language Models via Local Retokenization",
+  "url": "https://arxiv.org/abs/2610.04399",
+  "data": "10/12/2026",
+  "ts": 1796878800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
+  "url": "https://arxiv.org/abs/2611.23386",
+  "data": "10/12/2026",
+  "ts": 1796878800
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+  "url": "https://arxiv.org/abs/2611.40377",
+  "data": "10/12/2026",
+  "ts": 1796878800
  },
  {
   "fonte": "OpenAI",
