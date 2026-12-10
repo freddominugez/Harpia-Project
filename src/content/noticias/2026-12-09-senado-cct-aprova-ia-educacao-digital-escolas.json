@@ -1,0 +1,31 @@
+{
+  "titulo": "Comissão do Senado aprova incluir a inteligência artificial entre os temas da educação digital nas escolas",
+  "resumo": "O PL 731/2025 muda a LDB para tratar a IA de forma transversal no ensino fundamental e médio. O texto ainda passa pela Comissão de Educação antes de ir à Câmara.",
+  "data": "2026-12-09",
+  "categoria": "brasil",
+  "icone": "escola",
+  "corpo": [
+    "A Comissão de Ciência e Tecnologia (CCT) do Senado aprovou na quarta-feira, 9 de dezembro, o Projeto de Lei 731/2025, que inclui de forma expressa a inteligência artificial entre os temas da educação digital nas escolas. Segundo a Agência Senado, o texto segue para votação final na Comissão de Educação (CE); de acordo com a Folha de S.Paulo, se for aprovado lá, vai para a Câmara dos Deputados.",
+    "O projeto original, do ex-senador Mecias de Jesus (RR), criava uma disciplina específica de IA. O relator, senador Jorge Seif (PL-SC), mudou a proposta: a IA passa a fazer parte do conjunto da educação digital previsto na Lei de Diretrizes e Bases da Educação Nacional, ao lado de computação, programação e robótica.",
+    "Pelo parecer aprovado, descrito pela Folha, o tema deve ser tratado de forma transversal, integrado às áreas do conhecimento, e apresentado aos poucos, conforme a idade e a etapa de ensino. O texto também prevê que o Estado incentive o uso crítico da IA por alunos de escolas públicas.",
+    "Para o relator, os estudantes já usam essas ferramentas, mas precisam entender como funcionam, para que servem e quais riscos trazem. Seif disse que o aprendizado pode formar \"consumidores e criadores de tecnologia mais conscientes\"."
+  ],
+  "harpia": "O projeto põe a IA na LDB como parte do letramento digital, e não como disciplina isolada. O desenho transversal e progressivo é o mesmo que o Harpya defende para formar leitores críticos de IA desde a escola.",
+  "fontes": [
+    {
+      "veiculo": "Agência Senado",
+      "titulo": "CCT aprova ênfase em inteligência artificial na educação digital das escolas",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/cct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas"
+    },
+    {
+      "veiculo": "Folha de S.Paulo",
+      "titulo": "Senado avança com projeto que inclui IA no currículo digital das escolas",
+      "url": "https://www1.folha.uol.com.br/educacao/2026/12/senado-avanca-com-projeto-que-inclui-ia-no-curriculo-digital-das-escolas.shtml"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-10",
+  "verificado_em": "2026-12-10",
+  "ordem": 999
+}

@@ -1,0 +1,31 @@
+{
+  "titulo": "Weight Space Labs abre os pesos do Theta, modelo treinado com os pesos de 50 mil redes neurais, sob licença MIT",
+  "resumo": "O Theta transforma os pesos de uma rede num código compacto e reconstrói a rede a partir dele. Sai em três tamanhos, de 200 milhões a 3 bilhões de parâmetros.",
+  "data": "2026-12-08",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A Weight Space Labs publicou em 8 de dezembro o Theta, que a empresa descreve como um modelo de base de redes neurais. Em vez de aprender com texto ou imagem, ele aprende com os próprios pesos de outros modelos: codifica esses pesos num espaço compacto e depois os decodifica de volta em redes que funcionam. O trabalho é assinado por 11 autores, entre eles Boris Knyazev e Damian Borth.",
+    "Há três tamanhos no Hugging Face: 200 milhões, 1 bilhão e 3 bilhões de parâmetros. Segundo a ficha do modelo, a versão maior foi treinada com 50 mil modelos de pesos abertos, escolhidos entre mais de 3,2 milhões hospedados no Hugging Face. Os pesos e o código no GitHub usam a licença MIT, que permite uso comercial, e a versão de 3 bilhões pode ser baixada sem cadastro.",
+    "Os resultados divulgados são da própria empresa. Na média de seis redes de imagem, cuja precisão original é de 77,7%, o Theta-3B reconstrói redes com 55,0% de acerto, e 65,3% depois de dez passos de ajuste. Uma ResNet-50 treinada no ImageNet volta com 60,4%, e 67,4% após o ajuste, contra 76,3% da original.",
+    "Os números também mostram limites. Para uma rede ViT-S do ImageNet, com 79,4% de acerto original, a reconstrução direta fica em 0,8% e só chega a 30,6% depois do ajuste. Usado para treinar redes pequenas, o Theta-3B chegou à mesma precisão com, em média, 1,46 vez menos passos que o otimizador Adam em três tarefas de teste; o ganho variou de 1,20 a 2,11 vezes conforme a tarefa."
+  ],
+  "harpia": "Tratar pesos como dados é uma ideia que só existe porque milhões de modelos foram publicados abertamente. O Theta mostra o valor desse acervo comum para a pesquisa e vem com licença que permite estudar e reutilizar.",
+  "fontes": [
+    {
+      "veiculo": "Weight Space Labs",
+      "titulo": "Theta: A Foundation Model of Neural Networks",
+      "url": "https://weightspacelabs.ai/theta/"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "weightspacelabs/theta-3B",
+      "url": "https://huggingface.co/weightspacelabs/theta-3B"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-10",
+  "verificado_em": "2026-12-10",
+  "ordem": 999
+}
