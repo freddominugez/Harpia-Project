@@ -1,0 +1,28 @@
+{
+  "titulo": "BCG mapeia 33 métodos para antecipar cenários e examina onde a IA pode ajudar",
+  "resumo": "A análise reúne 8,6 mil artigos científicos, pesquisa com 500 empresas e entrevistas. Ela classifica técnicas pelo papel da IA, sem provar melhora nas decisões.",
+  "fonte": "bcg",
+  "url": "https://www.bcg.com/publications/2026/ai-transforming-strategic-foresight",
+  "tipo": "noticia",
+  "trilha": "estrategia",
+  "autores": "Wendi Backler, Alan Iny, Alice Chen e Moe Turner · BCG Institute",
+  "data": "2026-12-07",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo integral em inglês e quadro Our Methodology da BCG Institute consultados em 10 de dezembro de 2026; figuras e exemplos foram lidos no contexto do artigo.",
+  "evidencia": "A BCG descreve revisão de cerca de 8.600 artigos científicos publicados de 2000 ao primeiro semestre de 2026, pesquisa com 500 empresas de setores diferentes, aproximadamente 30 entrevistas e análise de startups. Com BERTopic e julgamento de especialistas, agrupou a literatura em cinco elementos e 33 métodos de antecipação de cenários.",
+  "limites": "A classificação dos métodos como nativos de IA, ampliados por IA ou opcionais é da própria BCG; não mede adoção nas empresas nem demonstra eficácia ou retorno causal. Os dados brutos da pesquisa, a lista integral dos artigos e as transcrições das entrevistas não foram auditados nesta revisão. A BCG vende consultoria em estratégia e IA, tema de seu próprio artigo.",
+  "status": "publicado",
+  "justificativa": "Oferece um mapa de métodos e perguntas úteis para líderes avaliarem a qualidade das informações antes de automatizar decisões estratégicas.",
+  "revisor": "business_verify_10",
+  "revisado_em": "2026-12-10",
+  "corpo": [
+    "A BCG Institute publicou em 7 de dezembro uma análise de ferramentas usadas para antecipar cenários e orientar decisões. Wendi Backler, Alan Iny, Alice Chen e Moe Turner descrevem uma revisão de aproximadamente 8.600 artigos científicos publicados entre 2000 e o primeiro semestre de 2026, uma pesquisa com 500 empresas de vários setores, cerca de 30 entrevistas com especialistas e um levantamento de startups. O artigo expõe essas fontes e o modo de agrupamento, mas não divulga os dados brutos para reprodução nesta leitura.",
+    "Com uma técnica de agrupamento de temas chamada BERTopic e julgamento de especialistas, a equipe organizou o campo em cinco partes, da detecção de sinais até a adaptação de decisões. Identificou 33 métodos e os classificou conforme o papel da IA: alguns dependem dela, outros são técnicas anteriores que podem ser ampliadas, e outros podem funcionar sem IA. Essas categorias são uma interpretação da BCG sobre a literatura, não uma medição de quantas empresas adotaram cada método.",
+    "A análise sugere que sistemas automatizados podem reunir sinais dispersos, simular cenários e encurtar o intervalo entre uma mudança observada e uma resposta operacional. Ao mesmo tempo, os autores dizem que o uso de agentes para conectar análise e execução ainda tem poucos exemplos avançados. Para um gestor, o mapa serve para escolher que incertezas merecem acompanhamento, quem confere a origem dos dados e quais decisões precisam continuar sob responsabilidade humana.",
+    "A BCG ressalta limites da previsão em ambientes complexos: dados ruidosos, acontecimentos sem precedente e decisões que alteram o próprio cenário previsto. O artigo propõe reservar espaço para decisões de longo prazo mesmo quando ajustes de curto prazo ficam mais rápidos. Sua classificação não prova que aplicar IA melhore resultados ou gere retorno financeiro. A consultoria atua comercialmente em estratégia e IA; por isso, seus exemplos e conclusões devem ser lidos como análise interessada, sujeita a comparação com outras evidências."
+  ],
+  "referencias": [
+    "https://www.bcg.com/publications/2026/ai-transforming-strategic-foresight"
+  ]
+}

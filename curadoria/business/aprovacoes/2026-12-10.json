@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-10",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-10-bcg-ia-prospeccao-cenarios-estrategia.json",
+      "sha256": "9732ed930477072a522a0059581787500c1c61cf32ebabc1c3584283282423f3",
+      "sha256_publicado": "5ed82e9a20ee0e23a77aae4c023d7c7a1b39c4648371ddfbd27e16fd0f366a96",
+      "pauta": "business_pauta_10",
+      "verificacao": {
+        "responsavel": "business_verify_10",
+        "consultado_em": "2026-12-10",
+        "escopo": "Artigo original e quadro Our Methodology da BCG Institute consultados; dados brutos, lista integral da literatura e transcrições não auditados. Taxonomia e recomendações são análise própria de consultoria comercial, sem prova causal de eficácia.",
+        "evidencias": [
+          "https://www.bcg.com/publications/2026/ai-transforming-strategic-foresight"
+        ],
+        "alegacoes": [
+          {
+            "texto": "BCG publicou em 7 de dezembro artigo de Wendi Backler, Alan Iny, Alice Chen e Moe Turner sobre prospecção estratégica e IA.",
+            "url": "https://www.bcg.com/publications/2026/ai-transforming-strategic-foresight",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autoria e data."
+          },
+          {
+            "texto": "Método declarado inclui aproximadamente 8.600 artigos de 2000 ao primeiro semestre de 2026, pesquisa com 500 empresas e cerca de 30 entrevistas.",
+            "url": "https://www.bcg.com/publications/2026/ai-transforming-strategic-foresight",
+            "resultado": "confirmada",
+            "local": "Quadro Our Methodology."
+          },
+          {
+            "texto": "BCG agrupou a literatura com BERTopic e julgamento de especialistas em cinco elementos e 33 métodos.",
+            "url": "https://www.bcg.com/publications/2026/ai-transforming-strategic-foresight",
+            "resultado": "qualificada",
+            "local": "Quadro Our Methodology e seção de mapeamento."
+          },
+          {
+            "texto": "Categorias AI-native, AI-augmented e AI-optional são taxonomia analítica da BCG, não medidas de adoção pelas empresas.",
+            "url": "https://www.bcg.com/publications/2026/ai-transforming-strategic-foresight",
+            "resultado": "qualificada",
+            "local": "Seção de classificação dos métodos."
+          },
+          {
+            "texto": "Artigo ressalva incerteza, dados ruidosos e necessidade de julgamento humano; BCG atua comercialmente em estratégia e IA.",
+            "url": "https://www.bcg.com/publications/2026/ai-transforming-strategic-foresight",
+            "resultado": "qualificada",
+            "local": "Seções finais e apresentação dos serviços BCG."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_10",
+        "nota": 8.2,
+        "justificativa": "Mapa recente e útil de métodos de prospecção, com método descrito e limitações explícitas; evidência é da consultoria e não demonstra eficácia causal.",
+        "criterios": {
+          "rigor": 7.5,
+          "relevancia": 8.8,
+          "utilidade": 8.3,
+          "atualidade": 9.2,
+          "clareza": 8.7,
+          "conflitos": 7
+        }
+      },
+      "publicacao": "business_edit_10"
+    }
+  ]
+}

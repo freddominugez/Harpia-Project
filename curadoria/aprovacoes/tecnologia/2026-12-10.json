@@ -1,0 +1,215 @@
+{
+  "data": "2026-12-10",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-09-senado-cct-aprova-ia-educacao-digital-escolas.json",
+      "sha256": "f5cc59805bdbae12052ba1a51be9f2d556da04d51fd2362cafb2fe1af1d67197",
+      "pauta": {
+        "responsavel": "tech_pauta_10",
+        "justificativa": "Parecer federal recém-aprovado sobre IA na educação básica, relevante ao letramento digital e ainda em tramitação."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_10",
+        "consultado_em": "2026-12-10",
+        "evidencias": [
+          "https://www12.senado.leg.br/noticias/materias/2026/12/09/cct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas",
+          "https://www25.senado.leg.br/web/atividade/materias/-/materia/167398",
+          "https://legis.senado.gov.br/sdleg-getter/documento/download/9487c3df-4bf5-49e0-b6c6-c889ae433353"
+        ],
+        "alegacoes": [
+          {
+            "texto": "CCT aprovou em 9 de dezembro de 2026 parecer favorável ao PL 731/2025, que seguirá à Comissão de Educação e Cultura.",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/167398",
+            "resultado": "confirmada",
+            "local": "Documento P.S. 738/2026 e tramitação."
+          },
+          {
+            "texto": "Emenda aprovada propõe IA no parágrafo 11 do artigo 26 da LDB, com abordagem transversal e progressiva.",
+            "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9487c3df-4bf5-49e0-b6c6-c889ae433353",
+            "resultado": "confirmada",
+            "local": "Parecer nº 738/2026, páginas 4–5."
+          },
+          {
+            "texto": "Agência Senado relata autoria Mecias de Jesus, relatoria Jorge Seif e incentivo ao uso crítico da IA na escola pública.",
+            "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/cct-aprova-enfase-em-inteligencia-artificial-na-educacao-digital-das-escolas",
+            "resultado": "confirmada",
+            "local": "Corpo da notícia de 9/12."
+          }
+        ],
+        "escopo": "Notícia e parecer oficiais consultados; texto é proposta em tramitação, sem efeito de lei vigente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_10",
+        "nota": 4.5,
+        "justificativa": "Pauta diretamente ligada ao projeto; documento legislativo primário confirma o estágio e o conteúdo, sem antecipar aprovação final.",
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.8,
+          "utilidade": 4.6,
+          "atualidade": 4.9,
+          "clareza": 4.1
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_10",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "56361b34e19ee8150eecfa5f7cd5a95f9cfbc3d2e7b8e05fe65c2334e4c5b0c6"
+    },
+    {
+      "path": "src/content/noticias/2026-12-09-anthropic-dados-pre-treino-desalinhamento.json",
+      "sha256": "0d44f215d680ea1e437971950abfce1ba7231b365af74e4b3e484d90472d89b9",
+      "pauta": {
+        "responsavel": "tech_pauta_10",
+        "justificativa": "Experimentos primários da Anthropic sobre dados de pré-treino e segurança, com condições de teste e limites divulgados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_10",
+        "consultado_em": "2026-12-10",
+        "evidencias": [
+          "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Anthropic publicou em 9/12/2026 estudo sobre contribuição do pré-treino a comportamentos desalinhados.",
+            "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autoria e introdução."
+          },
+          {
+            "texto": "Filtro de 3% dos tokens reduziu saídas medidas nos modelos de pesquisa, mas resultados não foram consistentes em outros testes de agente.",
+            "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+            "resultado": "qualificada",
+            "local": "Seção 2.2.2 e achados principais."
+          },
+          {
+            "texto": "Taxa de cerca de 16% pertence ao modelo base filtrado antes do ajuste final, em avaliação induzida; após treino, média de outras três avaliações caiu de 12% a 9%.",
+            "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+            "resultado": "qualificada",
+            "local": "Seção 2.2.4 e método de avaliação."
+          }
+        ],
+        "escopo": "Post original consultado; experimentos e taxas são da empresa em testes induzidos, sem reprodução nem inferência sobre uso comum."
+      },
+      "selecao": {
+        "responsavel": "tech_select_10",
+        "nota": 4.3,
+        "justificativa": "Experimento relevante e fonte original acessível, com taxas atribuídas a cenários induzidos e limitações de generalização explícitas.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.6,
+          "utilidade": 4.4,
+          "atualidade": 4.8,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_10",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "8aa38f4bf221d2982c020c9a2f012f90d0c073f44b1bfc3d3000214a2e7193c3"
+    },
+    {
+      "path": "src/content/noticias/2026-12-08-weight-space-labs-theta-modelo-de-pesos-mit.json",
+      "sha256": "fcaae90254f570b8d80c0cb4ef6a1706666387b841b529c28b81d60a49cabcce",
+      "pauta": {
+        "responsavel": "tech_pauta_10",
+        "justificativa": "Lançamento de modelo de pesos com código e fichas disponíveis, medição própria e perdas de precisão declaradas."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_10",
+        "consultado_em": "2026-12-10",
+        "evidencias": [
+          "https://weightspacelabs.ai/theta/",
+          "https://huggingface.co/weightspacelabs/theta-3B"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Weight Space Labs lançou Theta em 8/12/2026, com três variantes, treinando 3B em 50 mil modelos de um pool de mais de 3,2 milhões.",
+            "url": "https://weightspacelabs.ai/theta/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autoria e TL;DR."
+          },
+          {
+            "texto": "Ficha do Theta-3B confirma licença MIT e média de 55,0% de acerto direto em seis redes ante 77,7% originais.",
+            "url": "https://huggingface.co/weightspacelabs/theta-3B",
+            "resultado": "qualificada",
+            "local": "Ficha, licença e tabelas de reconstrução."
+          },
+          {
+            "texto": "Em ViT-S, a reconstrução direta fica em 0,8% e chega a 30,6% após refinamento, versus 79,4% original.",
+            "url": "https://huggingface.co/weightspacelabs/theta-3B",
+            "resultado": "qualificada",
+            "local": "Tabela ImageNet da ficha."
+          }
+        ],
+        "escopo": "Lançamento e ficha oficiais consultados; benchmarks são dos autores, sem reprodução independente e com fortes perdas em parte dos modelos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_10",
+        "nota": 4.3,
+        "justificativa": "Pesos sob MIT e medidas publicadas permitem estudo; texto mostra tanto resultados favoráveis quanto perdas de precisão.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.5,
+          "clareza": 4.1
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_10",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "c3bfeb78f11a9048d2b5d11585b8ba0b51754d53ac210f93763f76309db933f9"
+    },
+    {
+      "path": "src/content/artigos/2026-can-your-agent-s-memory-find-the-answer-introducin.json",
+      "sha256": "49bd591868a51dd8889da46fa7134d6176559d7aef9b325f394256430919e209",
+      "pauta": {
+        "responsavel": "tech_pauta_10",
+        "justificativa": "Benchmark aberto de memória de agentes com dados e avaliador, explicitamente criado pelos autores de sua própria ferramenta."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_10",
+        "consultado_em": "2026-12-10",
+        "evidencias": [
+          "https://huggingface.co/blog/recall-eval"
+        ],
+        "alegacoes": [
+          {
+            "texto": "David Corvoysier publicou recall-eval em 9/12/2026, com 676 perguntas em seis conjuntos e três idiomas.",
+            "url": "https://huggingface.co/blog/recall-eval",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e seção Six sets."
+          },
+          {
+            "texto": "Post liga criação do benchmark à ferramenta funes da própria equipe e fornece dados, scorer e baseline.",
+            "url": "https://huggingface.co/blog/recall-eval",
+            "resultado": "qualificada",
+            "local": "Introdução e seções de avaliação."
+          }
+        ],
+        "escopo": "Post original consultado; benchmark dos próprios criadores da ferramenta, sem revisão ou reprodução independente desta curadoria."
+      },
+      "selecao": {
+        "responsavel": "tech_select_10",
+        "nota": 4.2,
+        "justificativa": "Dados e scorer abertos têm utilidade prática, mas a motivação e avaliação são da equipe criadora do funes.",
+        "criterios": {
+          "rigor": 3.9,
+          "relevancia": 4.5,
+          "utilidade": 4.5,
+          "atualidade": 4.7,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_10",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "5e185f91c3c27e2de2e12abb13bf33cfcb9eb0c8c6b72d9fea745dd7473c44b8"
+    }
+  ]
+}
