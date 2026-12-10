@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "titulo": "MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking",
+  "autores": "Sladojevic, Arsenović · arXiv",
+  "url": "https://arxiv.org/abs/2612.13986",
+  "grupo": "busca",
+  "selo": "medido",
+  "rotulo": "busca vetorial · reranqueamento em int4",
+  "ordem": 999,
+  "fonte_url": "https://arxiv.org/abs/2612.13986",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-10",
+  "verificado_em": "2026-12-10"
+}

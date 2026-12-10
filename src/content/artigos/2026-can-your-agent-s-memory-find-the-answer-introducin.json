@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "titulo": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "autores": "Corvoysier · Hugging Face, blog Hugging Face",
+  "url": "https://huggingface.co/blog/recall-eval",
+  "grupo": "busca",
+  "selo": "teste",
+  "rotulo": "agentes · avaliação de memória",
+  "ordem": 999,
+  "fonte_url": "https://huggingface.co/blog/recall-eval",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-10",
+  "verificado_em": "2026-12-10"
+}
