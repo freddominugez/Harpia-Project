@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-10T01:06:56.680621+00:00",
+  "atualizado_em": "2026-12-11T03:52:38.718594+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -8,38 +8,50 @@
       "status": "ok",
       "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-10T01:06:56.680621+00:00"
+      "verificado_em": "2026-12-11T03:52:38.718594+00:00"
     },
     {
       "id": "fdc",
       "status": "ok",
       "itens": 4,
       "mensagem": "",
-      "verificado_em": "2026-12-10T01:06:56.680621+00:00"
+      "verificado_em": "2026-12-11T03:52:38.718594+00:00"
     },
     {
       "id": "insead",
       "status": "erro",
       "itens": 0,
       "mensagem": "HTTPError",
-      "verificado_em": "2026-12-10T01:06:56.680621+00:00"
+      "verificado_em": "2026-12-11T03:52:38.718594+00:00"
     },
     {
       "id": "mckinsey",
       "status": "ok",
       "itens": 6,
       "mensagem": "",
-      "verificado_em": "2026-12-10T01:06:56.680621+00:00"
+      "verificado_em": "2026-12-11T03:52:38.718594+00:00"
     },
     {
       "id": "wharton",
       "status": "ok",
       "itens": 5,
       "mensagem": "",
-      "verificado_em": "2026-12-10T01:06:56.680621+00:00"
+      "verificado_em": "2026-12-11T03:52:38.718594+00:00"
     }
   ],
   "itens": [
+    {
+      "id": "231d236d66e2fe0d189d",
+      "ambiente": "business",
+      "titulo": "The future of marketing: Unlocking enterprise growth with AI",
+      "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+      "fonte": "mckinsey",
+      "data": "2026-12-10",
+      "verificado_em": "2026-12-11",
+      "tipo": "artigo",
+      "status": "candidato",
+      "revisao_editorial": false
+    },
     {
       "id": "62f2a6ec947ce4125830",
       "ambiente": "business",
@@ -47,7 +59,7 @@
       "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
       "fonte": "mckinsey",
       "data": "2026-12-08",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -59,7 +71,7 @@
       "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market",
       "fonte": "mckinsey",
       "data": "2026-12-07",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -71,7 +83,7 @@
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
       "fonte": "mckinsey",
       "data": "2026-12-07",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -83,7 +95,7 @@
       "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
       "fonte": "mckinsey",
       "data": "2026-12-03",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -95,7 +107,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-brand-loyalty-through-product-and-community/",
       "fonte": "wharton",
       "data": "2026-12-03",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -107,7 +119,7 @@
       "url": "https://sejarelevante.fdc.org.br/rh-possui-um-negocio-avalia-telma-borges/",
       "fonte": "fdc",
       "data": "2026-12-02",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -119,7 +131,7 @@
       "url": "https://www.ama.org/2026/12/01/are-marketing-certifications-worth-it/",
       "fonte": "ama",
       "data": "2026-12-01",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -131,7 +143,7 @@
       "url": "https://sejarelevante.fdc.org.br/profissionais-mudam-mais-rapido-que-as-organizacoes/",
       "fonte": "fdc",
       "data": "2026-11-30",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -143,7 +155,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/jensen-huangs-return-and-the-power-of-a-ceos-brand/",
       "fonte": "wharton",
       "data": "2026-11-25",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -155,19 +167,7 @@
       "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-new-consolidation-m-and-a-shifts-in-european-consumer-tech-and-media",
       "fonte": "mckinsey",
       "data": "2026-11-20",
-      "verificado_em": "2026-12-10",
-      "tipo": "artigo",
-      "status": "candidato",
-      "revisao_editorial": false
-    },
-    {
-      "id": "89b699cf00058b738e3d",
-      "ambiente": "business",
-      "titulo": "Author Talks: Defining customer needs locally to create global value",
-      "url": "https://www.mckinsey.com/featured-insights/mckinsey-on-books/author-talks-defining-customer-needs-locally-to-create-global-value",
-      "fonte": "mckinsey",
-      "data": "2026-11-19",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -179,7 +179,7 @@
       "url": "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/",
       "fonte": "ama",
       "data": "2026-11-05",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -191,7 +191,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-a-modern-western-lifestyle-brand/",
       "fonte": "wharton",
       "data": "2026-11-05",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -203,7 +203,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/why-record-holiday-sales-may-not-tell-the-whole-story/",
       "fonte": "wharton",
       "data": "2026-10-28",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -215,7 +215,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/why-your-best-customers-can-be-your-best-marketers/",
       "fonte": "wharton",
       "data": "2026-10-22",
-      "verificado_em": "2026-12-10",
+      "verificado_em": "2026-12-11",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
