@@ -1,0 +1,32 @@
+{
+  "titulo": "Irlanda publica segunda versão do guia de IA nas escolas, com usos proibidos e de alto risco pela lei europeia",
+  "resumo": "O Ministério da Educação irlandês atualizou o guia de 2025. O texto separa usos vetados pela Lei de IA da União Europeia de usos de alto risco e traz uma tabela do que fazer e do que evitar.",
+  "data": "2026-12-10",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "O Departamento de Educação e Juventude da Irlanda publicou em 10 de dezembro a segunda versão do seu guia sobre inteligência artificial nas escolas. O anúncio foi feito pela ministra Hildegarde Naughton na terceira reunião de um grupo consultivo externo sobre IA nas escolas, criado em maio. O documento foi preparado com apoio da Oide Technology in Education e substitui a primeira versão, de outubro de 2025.",
+    "Segundo o governo, a nova versão resume o marco regulatório que se aplica às escolas, incluindo trechos da Lei de IA da União Europeia, e traz exemplos práticos que separam usos proibidos de usos que podem ser de alto risco. Também amplia os casos de uso no planejamento de aulas, no ensino e na gestão escolar, e acrescenta uma tabela do que fazer e do que evitar.",
+    "O jornal Irish Examiner leu o documento e destacou alguns pontos. As escolas não devem usar IA para inferir emoções de pessoas, salvo por razão médica ou de segurança. Professores e diretores não devem inserir dados pessoais ou sigilosos em sistemas de IA que não tenham sido autorizados para isso. E um uso proibido não se torna permitido só porque há revisão humana ou uma avaliação de risco.",
+    "O guia afirma que a IA deve ser usada com propósito pedagógico claro e diz, segundo o jornal, \"don't use AI simply because it is available\" (não use IA só porque ela está disponível). Entre os exemplos de uso aceito estão o planejamento de uma sequência de aulas e a criação de perguntas que ajudem o aluno a revisar o próprio texto, em vez de a IA produzir o retorno no lugar do professor.",
+    "Outro ponto registrado pelo Irish Examiner: desenvolver letramento em IA não exige que os alunos usem diretamente essas plataformas. O governo diz que o guia será atualizado de forma regular e que um relatório do grupo consultivo deve sair nas próximas semanas."
+  ],
+  "harpia": "É um exemplo concreto de como um país traduz a lei europeia de IA para o cotidiano da escola, separando o que é vetado do que pede cuidado. A ideia de que letramento em IA não depende de pôr o aluno diante da ferramenta interessa a quem pensa formação de professores no Brasil depois das diretrizes do CNE.",
+  "fontes": [
+    {
+      "veiculo": "Governo da Irlanda (gov.ie)",
+      "titulo": "Minister Naughton publishes updated guidance on AI in schools",
+      "url": "https://www.gov.ie/en/department-of-education/press-releases/minister-naughton-publishes-updated-guidance-on-ai-in-schools/"
+    },
+    {
+      "veiculo": "Irish Examiner",
+      "titulo": "AI can be used by schools across teaching, learning, and admin, new guidelines",
+      "url": "https://www.irishexaminer.com/news/arid-41949085.html"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-11",
+  "verificado_em": "2026-12-11",
+  "ordem": 999
+}

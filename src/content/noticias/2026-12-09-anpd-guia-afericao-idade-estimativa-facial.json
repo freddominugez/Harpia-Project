@@ -1,0 +1,27 @@
+{
+  "titulo": "ANPD publica guia de aferição de idade e diz que estimativa por traços faciais só vale com desempenho testado e margem de segurança",
+  "resumo": "O guia do ECA Digital proíbe a autodeclaração para conteúdos vetados a menores, define três níveis de risco e dá às plataformas até 17 de março de 2027 para se adaptar.",
+  "data": "2026-12-09",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "A Autoridade Nacional de Proteção de Dados publicou em 9 de dezembro o Guia Orientativo sobre os Mecanismos de Aferição de Idade, que detalha como as empresas devem cumprir o Estatuto Digital da Criança e do Adolescente, o ECA Digital. Uma versão preliminar passou por consulta e recebeu 74 contribuições entre maio e julho. As plataformas têm até 17 de março de 2027 para se adaptar, e a fiscalização com base no guia começa em 18 de março.",
+    "O guia separa três níveis de risco. Nos de alto risco, como pornografia, venda de bebidas alcoólicas e caixas de recompensa em jogos, a verificação de idade precisa ter alto grau de confiabilidade antes de liberar o acesso. A autodeclaração e a simples informação de um número de documento não bastam para esses casos, segundo a ANPD.",
+    "O texto distingue verificação, estimativa e inferência de idade. A estimativa analisa características biométricas, de comportamento ou testes para chegar a uma faixa etária provável, como no caso de sistemas que leem traços do rosto. A ANPD diz que esse método só substitui a verificação se tiver desempenho conhecido, testado e documentado, e se usar margens de segurança: quando o resultado ficar perto do limite de idade, é preciso recorrer a outro método.",
+    "A inferência feita pela observação do uso ao longo do tempo só pode ser complementar, porque nesse intervalo crianças ficariam expostas. O guia põe a primeira aferição nas lojas de aplicativos e nos sistemas operacionais, que repassam aos demais serviços apenas um sinal de faixa etária, sem data de nascimento nem identidade. Em caso de divergência, vale a informação que indica a menor idade.",
+    "Para a diretora Miriam Wimmer, relatora do guia, a aferição de idade \"não constitui um fim em si mesma\", e serve para viabilizar outras proteções previstas em lei. O documento também recomenda que as empresas expliquem aos usuários como o mecanismo funciona e permitam contestar resultados errados."
+  ],
+  "harpia": "A estimativa de idade por rosto é um sistema automatizado que erra, e o guia exige que esse erro seja medido e compensado com margem de segurança. É um caso brasileiro de regra que pede desempenho testado e documentado, não só promessa do fornecedor, e afeta todo jovem que usa aplicativos no país.",
+  "fontes": [
+    {
+      "veiculo": "ANPD",
+      "titulo": "ANPD publica Guia sobre Mecanismos de Aferição de Idade e estende prazo para plataformas se adaptarem",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-11",
+  "verificado_em": "2026-12-11",
+  "ordem": 999
+}

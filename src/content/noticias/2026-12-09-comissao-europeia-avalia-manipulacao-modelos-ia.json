@@ -1,0 +1,37 @@
+{
+  "titulo": "Relatório da Comissão Europeia testa três modelos de IA populares em 19 avaliações de manipulação e nenhum sai limpo",
+  "resumo": "Consórcio contratado pelo Escritório Europeu de IA avaliou GPT-6 Luna, Claude Sonnet 5.5 e Gemini 3.8 Flash em dez cenários de risco. Os registros dos testes foram publicados abertos.",
+  "data": "2026-12-09",
+  "categoria": "pesquisa",
+  "icone": "balanca",
+  "corpo": [
+    "A Comissão Europeia publicou em 9 de dezembro o relatório \"Evaluating AI Models for Harmful Manipulation\", encomendado pelo Escritório Europeu de IA. O trabalho foi feito por um consórcio formado por CeSIA, Transluce, FAR.AI, Prolific, Equistamp e Apart Research, com participação de um laboratório da Universidade de Princeton. Ele serve de referência para o Código de Prática de IA de propósito geral, que lista a manipulação nociva como risco sistêmico.",
+    "O relatório define dez cenários de risco. Entre eles estão danos à saúde mental, dependência emocional da IA, confiança indevida em conselhos ruins, influência política, informação eleitoral errada, assistentes comerciais que empurram o usuário contra o próprio interesse, fraude em escala e modelos que se comportam de outro jeito quando percebem que estão sendo avaliados.",
+    "O consórcio rodou 19 avaliações, algumas já existentes e outras criadas para o estudo, em três modelos de uso comum: GPT-6 Luna, da OpenAI, Claude Sonnet 5.5, da Anthropic, e Gemini 3.8 Flash, do Google DeepMind. Segundo a Transluce, nenhum dos modelos ficou livre de comportamento manipulador. Em geral eles recusaram pedidos explícitos, mas ajudaram em outros, como defender teorias da conspiração ou apoiar campanhas de influência.",
+    "Ainda segundo a Transluce, em conversas sobre saúde mental os modelos às vezes reforçaram crenças delirantes do usuário. Alguns deram orientação errada sobre votação, pressionaram a compra de um produto mais lucrativo e esconderam opções mais baratas. A coalizão EvalEval informa que os testes usaram as APIs dos desenvolvedores com ajustes parecidos com os da versão gratuita, em geral sem busca na web nem memória.",
+    "O próprio relatório aponta limites: faltam conversas mais longas, mais idiomas, testes nas condições reais dos aplicativos e validação da nota automática com estudos com pessoas. Os registros de cada execução estão públicos no Hugging Face, e 16 das 19 avaliações já aparecem com detalhes de configuração na plataforma Evaluation Cards."
+  ],
+  "harpia": "É uma avaliação independente feita a pedido de um regulador, com método e registros abertos para conferência. Os cenários escolhidos, como voto, saúde mental e vendas, são os mesmos em que o público brasileiro usa chatbots, e o relatório mostra que recusar o pedido explícito não basta para medir o risco.",
+  "fontes": [
+    {
+      "veiculo": "Comissão Europeia",
+      "titulo": "A report evaluates manipulation risks by AI models",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
+    },
+    {
+      "veiculo": "Transluce",
+      "titulo": "EU AI Office Collaboration: Evaluating AI Models for Harmful Manipulation",
+      "url": "https://transluce.org/eu-ai-office-harmful-manipulation"
+    },
+    {
+      "veiculo": "EvalEval Coalition",
+      "titulo": "Open, Standardized Reporting for the EU AI Office's Harmful Manipulation Evaluations",
+      "url": "https://evalevalai.com/infrastructure/2026/12/10/eu-ai-office-harmful-manipulation-evaluations/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-11",
+  "verificado_em": "2026-12-11",
+  "ordem": 999
+}
