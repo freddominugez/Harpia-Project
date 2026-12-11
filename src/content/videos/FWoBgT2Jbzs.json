@@ -1,0 +1,16 @@
+{
+  "id": "FWoBgT2Jbzs",
+  "titulo": "Benchmarking Bedrock knowledge bases for agents in production (sponsored by Braintrust)",
+  "canal": "AWS Events",
+  "modulo": 3,
+  "nivel": "Intermediário",
+  "resumo": "Apresenta a metodologia de uma avaliação de bases de conhecimento para RAG, com latência p50 e p95, custo, relevância e intervalos de confiança. Para quem precisa medir um pipeline de recuperação em produção.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=FWoBgT2Jbzs",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-11",
+  "verificado_em": "2026-12-11"
+}
