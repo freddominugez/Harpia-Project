@@ -1,38 +1,38 @@
 {
   "ambiente": "business",
   "publication_policy": "trusted_institutional_rss_metadata_only",
-  "checked_at": "2026-12-10T23:22:35.444109+00:00",
-  "last_successful_at": "2026-12-10T23:22:35.444109+00:00",
+  "checked_at": "2026-12-11T15:37:52.685391+00:00",
+  "last_successful_at": "2026-12-11T15:37:52.685391+00:00",
   "sources": [
     {
       "id": "ama",
       "status": "ok",
       "item_count": 3,
-      "checked_at": "2026-12-10T23:22:35.444109+00:00"
+      "checked_at": "2026-12-11T15:37:52.685391+00:00"
     },
     {
       "id": "fdc",
       "status": "ok",
-      "item_count": 4,
-      "checked_at": "2026-12-10T23:22:35.444109+00:00"
+      "item_count": 3,
+      "checked_at": "2026-12-11T15:37:52.685391+00:00"
     },
     {
       "id": "insead",
       "status": "error",
       "item_count": 0,
-      "checked_at": "2026-12-10T23:22:35.444109+00:00"
+      "checked_at": "2026-12-11T15:37:52.685391+00:00"
     },
     {
       "id": "mckinsey",
       "status": "ok",
       "item_count": 6,
-      "checked_at": "2026-12-10T23:22:35.444109+00:00"
+      "checked_at": "2026-12-11T15:37:52.685391+00:00"
     },
     {
       "id": "wharton",
       "status": "ok",
       "item_count": 5,
-      "checked_at": "2026-12-10T23:22:35.444109+00:00"
+      "checked_at": "2026-12-11T15:37:52.685391+00:00"
     }
   ],
   "items": [
@@ -43,7 +43,7 @@
       "summary": "",
       "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
       "published_at": "2026-12-10T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -53,7 +53,7 @@
       "summary": "",
       "url": "https://sejarelevante.fdc.org.br/empresas-confundem-falhas-de-gestao-com-perfil-da-geracao-z/",
       "published_at": "2026-12-08T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "pt"
     },
     {
@@ -63,7 +63,7 @@
       "summary": "",
       "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
       "published_at": "2026-12-08T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -73,7 +73,7 @@
       "summary": "",
       "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market",
       "published_at": "2026-12-07T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -83,7 +83,7 @@
       "summary": "",
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
       "published_at": "2026-12-07T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -93,7 +93,7 @@
       "summary": "",
       "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/ai-is-changing-the-way-consumers-shop-are-cmos-ready",
       "published_at": "2026-12-03T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -103,7 +103,7 @@
       "summary": "",
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-brand-loyalty-through-product-and-community/",
       "published_at": "2026-12-03T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -113,7 +113,7 @@
       "summary": "",
       "url": "https://sejarelevante.fdc.org.br/rh-possui-um-negocio-avalia-telma-borges/",
       "published_at": "2026-12-02T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "pt"
     },
     {
@@ -123,7 +123,7 @@
       "summary": "",
       "url": "https://www.ama.org/2026/12/01/are-marketing-certifications-worth-it/",
       "published_at": "2026-12-01T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -133,7 +133,7 @@
       "summary": "",
       "url": "https://www.ama.org/2026/11/30/redirecting-social-media-conversations-to-improve-customer-sentiment/",
       "published_at": "2026-11-30T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -143,17 +143,7 @@
       "summary": "",
       "url": "https://sejarelevante.fdc.org.br/profissionais-mudam-mais-rapido-que-as-organizacoes/",
       "published_at": "2026-11-30T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
-      "idioma": "pt"
-    },
-    {
-      "id": "7e59896cc80a072c1a45",
-      "source_id": "fdc",
-      "title": "O futuro do trabalho das PMEs pode estar escondido no funil de vendas",
-      "summary": "",
-      "url": "https://sejarelevante.fdc.org.br/o-futuro-do-trabalho-das-pmes-pode-estar-no-funil-de-vendas/",
-      "published_at": "2026-11-27T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "pt"
     },
     {
@@ -163,7 +153,7 @@
       "summary": "",
       "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/jensen-huangs-return-and-the-power-of-a-ceos-brand/",
       "published_at": "2026-11-25T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -173,7 +163,7 @@
       "summary": "",
       "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-new-consolidation-m-and-a-shifts-in-european-consumer-tech-and-media",
       "published_at": "2026-11-20T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -183,7 +173,7 @@
       "summary": "",
       "url": "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/",
       "published_at": "2026-11-05T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -193,7 +183,7 @@
       "summary": "",
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-a-modern-western-lifestyle-brand/",
       "published_at": "2026-11-05T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     },
     {
@@ -203,7 +193,7 @@
       "summary": "",
       "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/why-record-holiday-sales-may-not-tell-the-whole-story/",
       "published_at": "2026-10-28T00:00:00+00:00",
-      "verified_at": "2026-12-10T23:22:35.444109+00:00",
+      "verified_at": "2026-12-11T15:37:52.685391+00:00",
       "idioma": "en"
     }
   ]
