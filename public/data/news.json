@@ -1,199 +1,192 @@
 [
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels for ColBERT-Style Reranking",
-  "url": "https://arxiv.org/abs/2612.13986",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing",
+  "url": "https://arxiv.org/abs/2612.16054",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries",
-  "url": "https://arxiv.org/abs/2612.14076",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance",
+  "url": "https://arxiv.org/abs/2612.16177",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "SpreadRAG: Evidence Spread as a Difficulty Axis for Multi-Evidence Retrieval",
-  "url": "https://arxiv.org/abs/2612.14861",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "When Should Retrieval Trust Its Imagination? From Generated Visual Queries to Retrieval Utility",
+  "url": "https://arxiv.org/abs/2601.20391",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Learning-Free Attribute Hypergraphs for Relational Retrieval",
-  "url": "https://arxiv.org/abs/2612.15128",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Benchmarking Expertise Retrieval for Peer Review: Evaluating Statistical and Neural Representations for the Reviewer Assignment Problem",
+  "url": "https://arxiv.org/abs/2605.18752",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection",
-  "url": "https://arxiv.org/abs/2612.14246",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "AlbumFill: Album-Guided Reasoning and Retrieval for Personalized Image Completion",
+  "url": "https://arxiv.org/abs/2605.02892",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-  "url": "https://arxiv.org/abs/2612.15097",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale",
+  "url": "https://arxiv.org/abs/2608.25735",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
-  "url": "https://arxiv.org/abs/2612.15364",
-  "data": "10/12/2026",
-  "ts": 1796878800
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Efficient yet Effective: Visual Document Retrieval via Plug-and-Play Reconstructive Late Interaction",
-  "url": "https://arxiv.org/abs/2612.10866",
-  "data": "10/12/2026",
-  "ts": 1796878800
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Cartridges at Scale: Training Modular KV Caches over Large Document Collections",
-  "url": "https://arxiv.org/abs/2606.04557",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "RATIO: A Benchmark for Retrieval Across Typed Ideation Operations in Scientific Literature",
+  "url": "https://arxiv.org/abs/2608.27394",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression",
-  "url": "https://arxiv.org/abs/2612.14019",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Healing Unlocks Deep Cross-Layer KV Cache Compression",
+  "url": "https://arxiv.org/abs/2612.15818",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "X-PEC: eXplainable & eXecutable Pairwise Embedding Comparison",
-  "url": "https://arxiv.org/abs/2612.14257",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+  "url": "https://arxiv.org/abs/2612.15928",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
-  "url": "https://arxiv.org/abs/2612.15379",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+  "url": "https://arxiv.org/abs/2612.16243",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs",
-  "url": "https://arxiv.org/abs/2609.09867",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Trans-KV: Geometry-Decoupled Dual-Regime Streaming Quantization for Heterogeneous Long-Context KV Caches",
+  "url": "https://arxiv.org/abs/2612.16389",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Large Multimodal Model-based V2X Communication with Quantized Feature Enhancement",
-  "url": "https://arxiv.org/abs/2612.13712",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks",
+  "url": "https://arxiv.org/abs/2612.16402",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores",
-  "url": "https://arxiv.org/abs/2612.13790",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Lattice-Aware Evidence Fusion for Robust Event-Based Visible-Infrared Perception",
+  "url": "https://arxiv.org/abs/2612.16403",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Compression",
-  "url": "https://arxiv.org/abs/2607.00760",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Latent Quantization and Entropy Coding for CSI Feedback in Time-Varying Massive MIMO",
+  "url": "https://arxiv.org/abs/2612.15879",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Approximation Limits of Spectral Graph Neural Networks on Periodic Lattices",
-  "url": "https://arxiv.org/abs/2610.22713",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving",
+  "url": "https://arxiv.org/abs/2612.16196",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Faster than FP8 Without FP4 Hardware: 4-bit KV-Cache Decoding on Hopper GPUs",
-  "url": "https://arxiv.org/abs/2611.30027",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Improved Cross Tokenizer Distillation via Sequence Alignment Maximization",
+  "url": "https://arxiv.org/abs/2612.16905",
+  "data": "11/12/2026",
+  "ts": 1796965200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Softmax Transformers Adaptively Learn Heterogeneous Functions in In-Context Nonparametric Regression",
+  "url": "https://arxiv.org/abs/2612.17155",
+  "data": "11/12/2026",
+  "ts": 1796965200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "TT-FSI: Scalable Faithful Shapley Interactions via Tensor-Train",
+  "url": "https://arxiv.org/abs/2601.01903",
+  "data": "11/12/2026",
+  "ts": 1796965200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Hyperbolic Concept Bottleneck Models",
+  "url": "https://arxiv.org/abs/2605.06440",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
-  "url": "https://arxiv.org/abs/2612.13750",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Outlier-Preserved Quantization for Speculative Decoding",
+  "url": "https://arxiv.org/abs/2612.16478",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
-  "url": "https://arxiv.org/abs/2612.14376",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Cross-Lingual Parity in Candidate-Job Matching: Twin-Rank Evaluation of Multilingual Resume Retrieval",
+  "url": "https://arxiv.org/abs/2612.16923",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Exact Request Reuse for Regression Testing in Retrieval-Augmented Generation",
-  "url": "https://arxiv.org/abs/2612.14597",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models",
+  "url": "https://arxiv.org/abs/2612.17062",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Sparse Vocabulary-Grounded Representations for Lexical Semantics",
-  "url": "https://arxiv.org/abs/2612.14889",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
+  "url": "https://arxiv.org/abs/2612.17109",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval",
-  "url": "https://arxiv.org/abs/2612.14996",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Disentangled Deepfake Source Verification: Unified Formulation and Hyperbolic Embedding Framework",
+  "url": "https://arxiv.org/abs/2612.17114",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English",
-  "url": "https://arxiv.org/abs/2612.15075",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Retrieving Biblical Intertextual References in Karen Blixen's Seven Gothic Tales",
+  "url": "https://arxiv.org/abs/2609.35765",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools",
-  "url": "https://arxiv.org/abs/2612.14857",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Reranking Answers of Large Language Models with Knowledge Graphs",
+  "url": "https://arxiv.org/abs/2610.25185",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "GlitchPatch: Repairing Glitch Tokens in Frozen Language Models via Local Retokenization",
-  "url": "https://arxiv.org/abs/2610.04399",
-  "data": "10/12/2026",
-  "ts": 1796878800
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
-  "url": "https://arxiv.org/abs/2611.23386",
-  "data": "10/12/2026",
-  "ts": 1796878800
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
-  "url": "https://arxiv.org/abs/2611.40377",
-  "data": "10/12/2026",
-  "ts": 1796878800
+  "titulo": "Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents",
+  "url": "https://arxiv.org/abs/2611.39694",
+  "data": "11/12/2026",
+  "ts": 1796965200
  },
  {
   "fonte": "OpenAI",
@@ -201,12 +194,5 @@
   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
   "data": "15/11/2026",
   "ts": 1794780001
- },
- {
-  "fonte": "Hugging Face",
-  "titulo": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
-  "url": "https://huggingface.co/blog/token-pooling",
-  "data": "11/11/2026",
-  "ts": 1794355200
  }
 ]
