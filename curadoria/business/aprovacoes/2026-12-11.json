@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-11",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-11-mckinsey-marketing-ia-asia-pacifico.json",
+      "sha256": "c80178ea0ea69c404fb2c8ee4583447a1b61b22090995faa2003f04ccbc22e33",
+      "sha256_publicado": "550c5a8329ce1ba21928885f384260106777ce21c36e79872f0d3bd90dd5bf82",
+      "pauta": "business_pauta_11",
+      "verificacao": {
+        "responsavel": "business_verify_11",
+        "consultado_em": "2026-12-11",
+        "escopo": "Artigo HTML original e quadro Our methodology consultados; o PDF de 22 páginas, respostas individuais, seleção e ponderação da amostra não foram auditados. Percentuais são autorrelatos de líderes na Ásia-Pacífico, sem demonstração causal; a McKinsey presta serviços de marketing e IA.",
+        "evidencias": [
+          "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai"
+        ],
+        "alegacoes": [
+          {
+            "texto": "McKinsey publicou em 10 de dezembro de 2026 artigo assinado por Julien Boudet, Lalit Bhagia, Rohit Razdan, Stephan Zimmermann e Ted Ahn.",
+            "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e About the authors, linhas 4–18."
+          },
+          {
+            "texto": "A pesquisa APAC CMO ouviu mais de 600 líderes em dez mercados e sete setores; a síntese inclui mais de 50 entrevistas.",
+            "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+            "resultado": "confirmada",
+            "local": "Our methodology, linhas 23–32."
+          },
+          {
+            "texto": "Apenas 3% das organizações representadas relatam IA como núcleo do marketing, e 13% a incorporaram em muitas atividades.",
+            "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+            "resultado": "qualificada",
+            "local": "Companies are still using AI selectively or in pilot mode, linhas 100–104."
+          },
+          {
+            "texto": "Entre os respondentes, 47% citam qualidade, disponibilidade ou preparo de dados quando perguntados por que iniciativas de IA entregaram menos que o esperado.",
+            "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+            "resultado": "qualificada",
+            "local": "The barriers to scaling AI, linhas 108–110."
+          },
+          {
+            "texto": "Seis por cento dos respondentes relatam melhora de eficiência de marketing acima de 20% atribuída à IA nos últimos 12 meses.",
+            "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+            "resultado": "qualificada",
+            "local": "AI-readiness is a work in progress, linhas 94–95."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_11",
+        "nota": 8.2,
+        "justificativa": "Pesquisa regional recente com método e denominadores verificáveis, útil para separar experimentação de adoção; autorrelatos, amostra não auditada e interesse comercial limitam generalização.",
+        "criterios": {
+          "rigor": 7.5,
+          "relevancia": 8.7,
+          "utilidade": 8.5,
+          "atualidade": 9.4,
+          "clareza": 8.5,
+          "conflitos": 7.1
+        }
+      },
+      "publicacao": "business_edit_11"
+    }
+  ]
+}

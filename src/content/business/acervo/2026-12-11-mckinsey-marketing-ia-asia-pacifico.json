@@ -1,0 +1,28 @@
+{
+  "titulo": "McKinsey: só 3% dos líderes consultados relatam IA no centro do marketing na Ásia-Pacífico",
+  "resumo": "Na pesquisa com mais de 600 líderes de marketing, só 3% relataram IA como núcleo da função; 47% citaram problemas de dados em iniciativas abaixo do esperado.",
+  "fonte": "mckinsey",
+  "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai",
+  "tipo": "noticia",
+  "trilha": "gestao",
+  "autores": "Julien Boudet, Lalit Bhagia, Rohit Razdan, Stephan Zimmermann e Ted Ahn · McKinsey",
+  "data": "2026-12-10",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo integral em inglês e quadro Our methodology consultados no site da McKinsey em 11 de dezembro de 2026. O PDF de 22 páginas e as respostas individuais não foram auditados nesta revisão.",
+  "evidencia": "A McKinsey sintetiza uma pesquisa com mais de 600 líderes seniores de marketing, crescimento e digital de sete setores em dez mercados da Ásia-Pacífico, mais de 50 entrevistas e sua experiência de consultoria. Os percentuais publicados são respostas dos participantes sobre adoção, eficiência e obstáculos.",
+  "limites": "Os resultados são autorrelatos em mercados da Ásia-Pacífico; não descrevem o Brasil nem demonstram que a IA causou ganhos de eficiência. O artigo consultado não detalha seleção e ponderação da amostra nem oferece respostas individuais para auditoria. Os casos de clientes são ilustrativos e não são controles experimentais. A McKinsey vende serviços de transformação de marketing e IA.",
+  "status": "publicado",
+  "justificativa": "A pesquisa ajuda gestores a distinguir experimentos de incorporação operacional da IA e a examinar barreiras de dados antes de atribuir ganhos à tecnologia.",
+  "revisor": "business_verify_11",
+  "revisado_em": "2026-12-11",
+  "corpo": [
+    "A McKinsey publicou em 10 de dezembro uma análise sobre inteligência artificial no marketing da Ásia-Pacífico, assinada por Julien Boudet, Lalit Bhagia, Rohit Razdan, Stephan Zimmermann e Ted Ahn. O artigo reúne respostas de mais de 600 líderes seniores de marketing, crescimento e digital em dez mercados e sete setores, além de mais de 50 entrevistas com executivos e da experiência da própria consultoria. O recorte é regional e não inclui o Brasil.",
+    "Entre as organizações representadas na pesquisa, apenas 3% relataram que a IA está no centro do marketing e 13% disseram tê-la incorporado em muitas atividades. Ao avaliar iniciativas que entregaram menos do que o esperado, 47% dos respondentes citaram qualidade, disponibilidade ou preparo dos dados. A proporção de entrevistados que declarou melhora de eficiência de marketing superior a 20% no último ano foi de 6%. São respostas dos participantes, não medições independentes do efeito da IA.",
+    "A análise distingue experimentar ferramentas de mudar processos de ponta a ponta. A McKinsey descreve maior uso em produção criativa, planejamento de mídia e personalização, com menor adoção na escolha de ofertas. Como orientação, propõe coordenar dados, decisões, execução e supervisão humana antes de ampliar sistemas de agentes. Para um gestor, os resultados servem como perguntas de diagnóstico sobre dados, responsabilidades e critérios de sucesso, não como previsão de retorno para uma empresa específica.",
+    "O artigo não informa, no texto HTML consultado, como a amostra foi selecionada ou ponderada, e as respostas individuais não foram auditadas nesta revisão. As entrevistas e os casos de clientes ilustram possibilidades, mas não isolam causas dos resultados. A McKinsey atua comercialmente em marketing e transformação com IA; suas recomendações precisam ser confrontadas com dados próprios e com pesquisas independentes antes de orientar investimento."
+  ],
+  "referencias": [
+    "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/the-future-of-marketing-unlocking-enterprise-growth-with-ai"
+  ]
+}

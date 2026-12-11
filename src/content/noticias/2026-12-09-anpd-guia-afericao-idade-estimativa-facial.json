@@ -1,6 +1,6 @@
 {
   "titulo": "ANPD publica guia de aferição de idade e diz que estimativa por traços faciais só vale com desempenho testado e margem de segurança",
-  "resumo": "O guia do ECA Digital proíbe a autodeclaração para conteúdos vetados a menores, define três níveis de risco e dá às plataformas até 17 de março de 2027 para se adaptar.",
+  "resumo": "O guia explica por que autodeclaração não basta para conteúdos proibidos a menores, define três níveis de risco e dá prazo até 17 de março de 2027 para adaptação.",
   "data": "2026-12-09",
   "categoria": "brasil",
   "icone": "balanca",
@@ -11,15 +11,20 @@
     "A inferência feita pela observação do uso ao longo do tempo só pode ser complementar, porque nesse intervalo crianças ficariam expostas. O guia põe a primeira aferição nas lojas de aplicativos e nos sistemas operacionais, que repassam aos demais serviços apenas um sinal de faixa etária, sem data de nascimento nem identidade. Em caso de divergência, vale a informação que indica a menor idade.",
     "Para a diretora Miriam Wimmer, relatora do guia, a aferição de idade \"não constitui um fim em si mesma\", e serve para viabilizar outras proteções previstas em lei. O documento também recomenda que as empresas expliquem aos usuários como o mecanismo funciona e permitam contestar resultados errados."
   ],
-  "harpia": "A estimativa de idade por rosto é um sistema automatizado que erra, e o guia exige que esse erro seja medido e compensado com margem de segurança. É um caso brasileiro de regra que pede desempenho testado e documentado, não só promessa do fornecedor, e afeta todo jovem que usa aplicativos no país.",
+  "harpia": "A estimativa de idade por rosto é um sistema automatizado que erra, e o guia exige que esse erro seja medido e compensado com margem de segurança. É um caso brasileiro de orientação que pede desempenho testado e documentado, não só promessa do fornecedor, para proteger menores em serviços digitais.",
   "fontes": [
     {
       "veiculo": "ANPD",
       "titulo": "ANPD publica Guia sobre Mecanismos de Aferição de Idade e estende prazo para plataformas se adaptarem",
       "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes"
+    },
+    {
+      "veiculo": "ANPD",
+      "titulo": "Guia Orientativo sobre os Mecanismos de Aferição de Idade (PDF)",
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@display-file/file"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-11",
   "verificado_em": "2026-12-11",

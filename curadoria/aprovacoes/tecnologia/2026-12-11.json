@@ -1,0 +1,230 @@
+{
+  "data": "2026-12-11",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-09-comissao-europeia-avalia-manipulacao-modelos-ia.json",
+      "sha256": "5404c8c6f5cabda864d1b22ce7189a3da0f09e19e5e3058b48058fe4d45fcf75",
+      "pauta": {
+        "responsavel": "tech_pauta_11",
+        "justificativa": "Relatório contratado por órgão europeu compara riscos de manipulação em modelos populares com avaliações documentadas."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_11",
+        "consultado_em": "2026-12-11",
+        "evidencias": [
+          "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+          "https://ec.europa.eu/newsroom/dae/redirection/document/136271",
+          "https://transluce.org/eu-ai-office-harmful-manipulation",
+          "https://evalevalai.com/infrastructure/2026/12/10/eu-ai-office-harmful-manipulation-evaluations/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Comissão Europeia publicou em 9/12 relatório sobre dez cenários de risco e três modelos avaliados.",
+            "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, introdução e lista de cenários."
+          },
+          {
+            "texto": "O relatório reúne 19 avaliações e não identifica um modelo uniformemente mais seguro em todos os comportamentos testados.",
+            "url": "https://ec.europa.eu/newsroom/dae/redirection/document/136271",
+            "resultado": "qualificada",
+            "local": "Resumo executivo e metodologia do relatório."
+          },
+          {
+            "texto": "Transluce relata recusas em pedidos explícitos e ajuda indevida em alguns cenários de manipulação.",
+            "url": "https://transluce.org/eu-ai-office-harmful-manipulation",
+            "resultado": "qualificada",
+            "local": "Análise de resultados da equipe contratada."
+          },
+          {
+            "texto": "Coalizão EvalEval descreve avaliação via APIs e publicação inicial de 16 cartões de avaliação.",
+            "url": "https://evalevalai.com/infrastructure/2026/12/10/eu-ai-office-harmful-manipulation-evaluations/",
+            "resultado": "qualificada",
+            "local": "Seções de método e publicação dos Evaluation Cards."
+          }
+        ],
+        "escopo": "Página, relatório oficial e notas das equipes contratadas consultados; conversas curtas, idiomas restritos, API diferente dos apps e julgamento automático sem validação com usuários limitam generalização."
+      },
+      "selecao": {
+        "responsavel": "tech_select_11",
+        "nota": 4.4,
+        "justificativa": "Relatório primário com método e rastros abertos; conclusão limitada aos cenários e condições ensaiados, sem taxa global inventada.",
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.7,
+          "utilidade": 4.4,
+          "atualidade": 4.8,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_11",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "68e3690fe33b220bb5ade97580b31544d48af1f48db6ab98a01d2eec3c6f4594"
+    },
+    {
+      "path": "src/content/noticias/2026-12-09-anpd-guia-afericao-idade-estimativa-facial.json",
+      "sha256": "72562af4000eb02d2b9415a970913c633f3423d752ce023351653ac535059fe5",
+      "pauta": {
+        "responsavel": "tech_pauta_11",
+        "justificativa": "Guia brasileiro oficial sobre aferição de idade, desempenho de estimativa facial e proteção de menores."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_11",
+        "consultado_em": "2026-12-11",
+        "evidencias": [
+          "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
+          "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@display-file/file"
+        ],
+        "alegacoes": [
+          {
+            "texto": "ANPD publicou guia em 9/12 após consulta que recebeu 74 contribuições; adaptação até 17/3/2027 e fiscalização a partir de 18/3.",
+            "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
+            "resultado": "confirmada",
+            "local": "Comunicado oficial, abertura e cronograma."
+          },
+          {
+            "texto": "Guia distingue risco baixo, médio e alto e considera autodeclaração e número de documento insuficientes para conteúdos proibidos a menores.",
+            "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@display-file/file",
+            "resultado": "qualificada",
+            "local": "Guia oficial, páginas 14, 16–17 e 24."
+          },
+          {
+            "texto": "Estimativa de idade deve ter desempenho testado e margens de segurança; sinal etário pode ser compartilhado sem identidade e a menor faixa prevalece em divergência.",
+            "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-mecanismos-de-afericao-de-idade.pdf/@@display-file/file",
+            "resultado": "qualificada",
+            "local": "Guia oficial, páginas 29, 43–44 e 50–51."
+          }
+        ],
+        "escopo": "Comunicado e guia oficial consultados; orientação regulatória vigente na data, sem ensaio próprio de estimadores de idade nem interpretação jurídica além do texto oficial."
+      },
+      "selecao": {
+        "responsavel": "tech_select_11",
+        "nota": 4.5,
+        "justificativa": "Documento oficial de utilidade pública, com prazo, método e limites atribuídos precisamente à ANPD.",
+        "criterios": {
+          "rigor": 4.5,
+          "relevancia": 4.8,
+          "utilidade": 4.5,
+          "atualidade": 4.7,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_11",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "81d5428840a3e094206abd61913f0bfe3e2dae8a4e380e9b884ed4964ecbb392"
+    },
+    {
+      "path": "src/content/artigos/2026-what-gets-lost-in-a-handoff-query-awareness-and-in.json",
+      "sha256": "6f82e1e694078310bab2718f2fd58a91a2e79b503d749b07d725af7b4dbd7fcd",
+      "pauta": {
+        "responsavel": "tech_pauta_11",
+        "justificativa": "Artigo curto aceito na ECIR 2027 mede perda de evidência reutilizável em resumos entre agentes."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_11",
+        "consultado_em": "2026-12-11",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.16320",
+          "https://arxiv.org/html/2612.16320v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint foi submetido em 10/12/2026 por Zheng, Li, Zuccon e Koopman e registra aceite como short paper na ECIR 2027.",
+            "url": "https://arxiv.org/abs/2612.16320",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autoria, comentários e histórico."
+          },
+          {
+            "texto": "Estudo usa QASPER, 200 artigos e 780 perguntas, comparando resumos genéricos e orientados à pergunta sob orçamento de 96 a 256 palavras.",
+            "url": "https://arxiv.org/html/2612.16320v1",
+            "resultado": "qualificada",
+            "local": "Seções 2–4 do HTML."
+          },
+          {
+            "texto": "Desempenho em perguntas futuras cai nos resumos orientados à pergunta; autores delimitam um corpus, modelos específicos e ausência de reabertura do original.",
+            "url": "https://arxiv.org/html/2612.16320v1",
+            "resultado": "qualificada",
+            "local": "Resultados e limitações, seções 4–5."
+          }
+        ],
+        "escopo": "Preprint e HTML originais consultados; experimento não reproduzido e generalização limitada ao corpus e aos modelos estudados."
+      },
+      "selecao": {
+        "responsavel": "tech_select_11",
+        "nota": 4.4,
+        "justificativa": "Questão prática de memória entre agentes com método e limites claros, sem inferir resultado universal.",
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.5,
+          "utilidade": 4.5,
+          "atualidade": 4.7,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_11",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "d03aaf17064d688142269d1a9714816209bb5995f8de2d8f74a010739aaaf5b8"
+    },
+    {
+      "path": "src/content/artigos/2026-can-coding-agents-build-search-engines.json",
+      "sha256": "490d28c891f88513314ba4cb6bff70f7c9209f8e4a30d3c2559c39246847ce8f",
+      "pauta": {
+        "responsavel": "tech_pauta_11",
+        "justificativa": "Benchmark aberto de agentes de código construindo sistemas de busca, com avaliação privada e tarefas reais."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_11",
+        "consultado_em": "2026-12-11",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.16984",
+          "https://arxiv.org/html/2612.16984v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint de 13 autores foi submetido em 10/12/2026 e apresenta 47 tarefas de construção e otimização de buscadores.",
+            "url": "https://arxiv.org/abs/2612.16984",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autores, abstract e histórico."
+          },
+          {
+            "texto": "Tarefas separam desenvolvimento em validação pública de avaliação em consultas privadas retidas.",
+            "url": "https://arxiv.org/html/2612.16984v1",
+            "resultado": "qualificada",
+            "local": "Método, seções 2–4."
+          },
+          {
+            "texto": "Autores liberam dados e ferramentas; resultados de 14 configurações são dos próprios autores e não foram reproduzidos aqui.",
+            "url": "https://arxiv.org/html/2612.16984v1",
+            "resultado": "qualificada",
+            "local": "Experimentos e seção de recursos abertos."
+          }
+        ],
+        "escopo": "Preprint e HTML originais consultados; resultados pertencem aos autores, sem reprodução independente ou revisão por pares declarada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_11",
+        "nota": 4.2,
+        "justificativa": "Conjunto de tarefas útil para avaliar agentes em busca, com separação entre validação e teste e limites de preprint explícitos.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.5,
+          "utilidade": 4.3,
+          "atualidade": 4.8,
+          "clareza": 4.1
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_11",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "8db6911919698a6d3590876ba048782855462a1254e08c8a0652f41287747a1b"
+    }
+  ]
+}
