@@ -1,0 +1,27 @@
+{
+  "titulo": "Embrapii e MCTI abrem chamada para criar centro de competência em IA para a indústria com até R$ 60 milhões do FNDCT",
+  "resumo": "O centro deve funcionar até novembro de 2030, pesquisar IA industrial, agentes e sistemas autônomos e destinar ao menos 10% dos recursos à formação de pessoas.",
+  "data": "2026-12-11",
+  "categoria": "brasil",
+  "icone": "chip",
+  "corpo": [
+    "A Empresa Brasileira de Pesquisa e Inovação Industrial, a Embrapii, lançou em 11 de dezembro uma chamada pública para selecionar a rede de grupos de pesquisa que vai abrigar um novo Centro de Competência em Inteligência Artificial para Produtividade Industrial. A iniciativa é feita com o Ministério da Ciência, Tecnologia e Inovação e prevê até R$ 60 milhões do Fundo Nacional de Desenvolvimento Científico e Tecnológico.",
+    "Segundo a Embrapii, serão até R$ 20 milhões no primeiro ano, e a operação do centro está prevista até novembro de 2030. O centro integra o programa Mais Inovação Brasil, e a ministra Luciana Santos o associou ao Plano Brasileiro de Inteligência Artificial e à Nova Indústria Brasil.",
+    "As linhas de pesquisa anunciadas incluem pilhas completas de IA industrial, que juntam dados, sensores, sistemas embarcados e modelos, agentes virtuais para engenharia, manutenção, inspeção e controle de qualidade, e agentes físicos e sistemas autônomos aplicados a robótica, drones e linhas de produção. Entre os setores citados estão aeroespacial, automotivo, saúde, semicondutores, energia, mineração e agroindústria.",
+    "A divisão de recursos segue o modelo dos centros da Embrapii: ao menos 10% para formação e capacitação de profissionais de pesquisa, ao menos 10% para atrair e criar startups, ao menos 30% para ampliar a competência científica e até 40% para infraestrutura física. Os projetos devem trabalhar tecnologias em níveis de maturidade intermediários, de TRL 2 a 6.",
+    "No mesmo dia, a Embrapii anunciou uma chamada de valor igual para um centro voltado a minerais críticos. A instituição já tem 12 centros de competência credenciados, em áreas como agricultura digital, segurança cibernética e tecnologias quânticas."
+  ],
+  "harpia": "O dinheiro público para IA no Brasil decide que tipo de competência o país vai formar. O Harpya acompanha essas chamadas porque elas definem quem pesquisa, com que recursos e com quanto reservado para formar pessoas.",
+  "fontes": [
+    {
+      "veiculo": "Embrapii",
+      "titulo": "Embrapii e MCTI investem R$ 60 milhões em novo Centro de Competência em Inteligência Artificial para Produtividade Industrial",
+      "url": "https://embrapii.org.br/embrapii-e-mcti-investem-r-60-milhoes-em-novo-centro-de-competencia-em-inteligencia-artificial-para-produtividade-industrial/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-12",
+  "verificado_em": "2026-12-12",
+  "ordem": 999
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Relatório da CodeAI mostra que 65% das escolas de ensino médio dos EUA oferecem computação ou IA, mas só 7% dos alunos cursam",
+  "resumo": "O índice de fluência digital 2026 registra a maior participação em seis anos, mas mantém a distância entre meninas e meninos e aponta a formação de professores como gargalo.",
+  "data": "2026-12-11",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "A organização sem fins lucrativos CodeAI divulgou o relatório State of Digital Fluency 2026, que mede como cada estado americano prepara os alunos para um mundo moldado por computação e IA. Segundo o relatório, 65% das escolas de ensino médio dos Estados Unidos ofereceram cursos de ciência da computação ou de IA em 2026, 5 pontos percentuais a mais que nos dois anos anteriores.",
+    "A participação ficou em 7% dos alunos do ensino médio, a maior em seis anos. A Education Week registra que parte do aumento pode vir da mudança na definição de cursos, que agora inclui web design, cibersegurança, robótica, IA e aplicações de ciência de dados.",
+    "Arkansas, Maryland e Carolina do Sul oferecem cursos básicos de computação em todas as escolas, e só Arkansas (25,9%) e Carolina do Sul (27,5%) passam de 25% de participação, a meta que o presidente da CodeAI, Karim Meghji, considera ideal: um semestre do tema ao longo dos quatro anos do ensino médio. Escolas suburbanas e grandes têm mais acesso que as rurais, urbanas e pequenas.",
+    "A diferença de gênero não mudou em relação ao ano anterior: 34,4% das matrículas são de meninas e 65,5% de meninos. Para a CodeAI, fluência digital significa entender como a tecnologia funciona, e não só usá-la, para reconhecer seus limites.",
+    "O relatório chega num momento de reação ao excesso de tecnologia nas escolas. Jake Baskin, da associação americana de professores de computação, disse à Education Week que algumas escolas estão repensando esses cursos por entendimentos equivocados sobre o efeito da IA nas carreiras, e apontou a falta de formação docente como o maior desafio."
+  ],
+  "harpia": "Letramento em IA depende de haver aula e professor preparado, não só de diretriz. Os números americanos mostram a distância entre oferecer o curso e alcançar os alunos, uma comparação útil para o Brasil, que começa a aplicar suas próprias diretrizes do CNE.",
+  "fontes": [
+    {
+      "veiculo": "Education Week",
+      "titulo": "More High Schools Offer AI and Computer Science Courses, But Few Students Enroll",
+      "url": "https://www.edweek.org/technology/more-high-schools-offer-ai-and-computer-science-courses-but-few-students-enroll/2026/12"
+    },
+    {
+      "veiculo": "CodeAI",
+      "titulo": "The State of Digital Fluency",
+      "url": "https://code.org/en-US/state-of-digital-fluency"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-12",
+  "verificado_em": "2026-12-12",
+  "ordem": 999
+}

@@ -1,0 +1,28 @@
+{
+  "titulo": "Anthropic diz que o risco catastrófico de desalinhamento subiu desde agosto e adia para janeiro o pré-treino do próximo modelo",
+  "resumo": "Em duas atualizações do relatório de risco, a empresa mantém o desalinhamento como risco baixo, mas passa a chamar de incerto o risco da automação da pesquisa em IA.",
+  "data": "2026-12-10",
+  "categoria": "pesquisa",
+  "icone": "maquina",
+  "corpo": [
+    "A Anthropic publicou em 10 de dezembro duas atualizações do relatório de risco que havia divulgado em agosto, uma sobre desalinhamento e outra sobre a automação da pesquisa e desenvolvimento em IA, isto é, o uso de modelos para treinar seus sucessores. As avaliações são da própria empresa e tratam de modelos internos que o público não pode testar.",
+    "Sobre desalinhamento, a empresa diz que o risco catastrófico segue \"baixo\", mas aumentou desde agosto, quando a evidência apontava para muito baixo. Segundo o texto, a mudança não decorre de um incidente específico: o melhor modelo atual, chamado de Model 7, é bem mais capaz que os avaliados em agosto, o que torna mais difícil ter confiança nas avaliações. A empresa admite que parte da nova avaliação depende de julgamento subjetivo.",
+    "Sobre a automação da pesquisa, a classificação passou de baixo para incerto, o que, segundo a Anthropic, significa que ela já não consegue afirmar com confiança que o risco é baixo, embora considere exagero chamá-lo de médio ou alto. Um motivo central é segurança: a empresa repete que nenhum desenvolvedor de fronteira tem hoje proteção suficiente para impedir o roubo de pesos por atores muito sofisticados.",
+    "A Anthropic afirma que não automatizou totalmente a pesquisa, mas que já viu casos em que modelos desenvolveram sozinhos, do início ao fim, uma melhoria boa o bastante para ir direto para produção.",
+    "Como resposta, a empresa diz ter adiado para janeiro o pré-treino do próximo modelo de fronteira, enquanto reforça a proteção dos pesos e o alinhamento, e testa uma espera de 14 dias antes de usar novos modelos em pesquisa de capacidades. Também passou a escrever avaliações de risco antes do aprendizado por reforço e da implantação interna, com aprovação do seu responsável pela política de escalonamento.",
+    "Nenhuma dessas avaliações foi verificada por terceiros no texto publicado. A empresa diz que pretende divulgar um novo relatório completo nos próximos meses."
+  ],
+  "harpia": "É raro uma empresa dizer em público que ficou menos segura das próprias avaliações porque seu modelo ficou mais capaz. O Harpya registra o fato com a ressalva de que tudo é autoavaliação sobre sistemas fechados, o que reforça a importância de avaliação independente.",
+  "fontes": [
+    {
+      "veiculo": "Anthropic",
+      "titulo": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-12",
+  "verificado_em": "2026-12-12",
+  "ordem": 999
+}

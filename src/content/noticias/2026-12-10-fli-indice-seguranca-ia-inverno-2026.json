@@ -1,0 +1,32 @@
+{
+  "titulo": "Índice do Future of Life Institute rebaixa notas de segurança de Anthropic, Google DeepMind e OpenAI e dá no máximo D- em risco existencial",
+  "resumo": "Na edição de inverno de 2026, um painel independente deu C à Anthropic, D+ a Google DeepMind e OpenAI e F à SpaceXSI, com 11 empresas avaliadas em seis domínios.",
+  "data": "2026-12-10",
+  "categoria": "pesquisa",
+  "icone": "balanca",
+  "corpo": [
+    "O Future of Life Institute, organização sem fins lucrativos, divulgou a edição de inverno de 2026 do AI Safety Index, em que um painel de especialistas dá notas a 11 empresas de IA em seis domínios: avaliação de risco, estruturas de segurança, danos atuais, segurança existencial, governança e prestação de contas e compartilhamento de informação. A GovInfoSecurity noticiou o índice em 10 de dezembro.",
+    "A Anthropic manteve a maior nota geral, mas caiu de C+ na edição de verão para C, com 2,20 pontos. Google DeepMind (1,66) e OpenAI (1,58) recuaram de C para D+, e a OpenAI passou para o terceiro lugar. Seguem Z.ai (D), Meta (D), Alibaba (D), Tencent e Mistral (D-), Moonshot AI e DeepSeek (D-) e SpaceXSI, antiga xAI, única com F.",
+    "Segurança existencial foi o pior domínio: nenhuma empresa passou de D- e sete das 11 receberam F. Segundo o relatório, nenhuma tem um plano quantitativo para evitar a perda de controle dos sistemas que tenta construir. As três primeiras também recuaram de compromissos anteriores de pausar sozinhas caso certos limites de risco fossem ultrapassados.",
+    "Os avaliadores apontam que, fora as três primeiras e a Meta, as empresas raramente ligam resultados de avaliação a algum limite de risco, e que mesmo entre as líderes a avaliação externa não é totalmente independente. Parte das empresas que subiram, como a Mistral, melhorou sobretudo por divulgar mais informações ao responder ao questionário do instituto.",
+    "O índice reuniu evidências até 3 de novembro de 2026 e, segundo a própria página, não inclui fatos mais recentes. As notas seguem a escala americana de médias escolares e resultam do julgamento do painel, que inclui pesquisadores como David Krueger, Sharon Li e Tegan Maharaj."
+  ],
+  "harpia": "Um boletim externo, com critérios publicados, ajuda o leitor a comparar empresas que se descrevem cada uma do seu jeito. O Harpya registra as notas junto com o limite do método: são julgamentos de um painel sobre documentos e fatos até novembro.",
+  "fontes": [
+    {
+      "veiculo": "Future of Life Institute",
+      "titulo": "AI Safety Index: Winter 2026",
+      "url": "https://futureoflife.org/ai-safety-index-winter-2026/"
+    },
+    {
+      "veiculo": "GovInfoSecurity",
+      "titulo": "AI Safety Scores Fall as Industry Races for Dominance",
+      "url": "https://www.govinfosecurity.com/ai-safety-scores-fall-as-industry-races-for-dominance-a-33680"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-12",
+  "verificado_em": "2026-12-12",
+  "ordem": 999
+}

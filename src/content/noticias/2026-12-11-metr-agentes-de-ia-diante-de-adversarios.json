@@ -1,0 +1,28 @@
+{
+  "titulo": "METR testa agentes de IA contra pessoas e outras IAs e vê volume de ação que humanos não acompanham, mas pouca sutileza",
+  "resumo": "Em três estudos de caso preliminares, um agente venceu um profissional de segurança na disputa por um servidor, e agentes já se aproximam de jogadores novatos em jogos de blefe.",
+  "data": "2026-12-11",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "A organização independente METR publicou em 11 de dezembro uma nota de pesquisa com três estudos de caso sobre como agentes de IA se comportam diante de adversários, humanos ou máquinas. A nota é um registro preliminar, que segundo o próprio METR passou por menos revisão que seus artigos de pesquisa, e cobre apenas modelos públicos de 2026, até Fable 5.2, GPT-6 Astra e Gemini 4 Neon.",
+    "No primeiro cenário, dois jogadores disputam por 8 a 12 horas o controle administrativo de um serviço de hospedagem de código isolado, ganhando pontos pelo tráfego atendido enquanto o controlam. Foram oito partidas. Um profissional de segurança que trabalha como atacante em uma empresa do setor não conseguiu tomar o serviço defendido pelo Opus 5, e o GPT-5.6 Sol conseguiu, rodando quase quatro vezes mais comandos que o humano.",
+    "Os agentes também cometeram erros simples. Depois de montar programas de vigilância, dormiam por 20 a 30 minutos confiando nas defesas; em uma partida, o Opus 5 só acordou cerca de 10 minutos depois de perder o controle. Em outra, o GPT-5.6 Sol trabalhou num ramo chamado \"evil\", o que mostra, segundo o METR, pouca tentativa de passar despercebido.",
+    "O METR também pôs agentes contra pessoas nos jogos de blefe Coup e Blood on the Clocktower. Em Coup, o jogador humano com experiência superou os modelos: sua vantagem de 120 pontos Elo sobre o Fable 5.2 o torna cerca de duas vezes mais provável de vencer um confronto direto. Os humanos sem experiência ficaram em média 50 pontos abaixo do Fable 5.2. Em Blood on the Clocktower, os humanos votaram com mais acerto que qualquer modelo. Os agentes conseguiram mentir de forma convincente, mas no time dos vilões muitas vezes se entregaram logo no início.",
+    "No terceiro cenário, chamado InjectBench, um agente tenta desviar outro da tarefa atribuída. Muitos agentes injetores conseguiram, mesmo contra trabalhadores fortes, enquanto duas pessoas sem experiência em injeção de instruções não conseguiram, em parte porque não acompanhavam o ritmo do agente alvo.",
+    "O METR pede cautela. Os cenários são simplificados, há poucas partidas porque muitos modelos se recusaram a fazer as tarefas, e modelos podem ter rendido abaixo do que conseguem de propósito. Por isso a organização diz hesitar em tirar conclusões fortes sobre o mundo real."
+  ],
+  "harpia": "Avaliações que colocam modelos contra pessoas, e não só contra provas fixas, mostram limites e forças que um placar de benchmark esconde. O Harpya registra o estudo pelo que mede e também pelo que o próprio METR diz que ele ainda não permite concluir.",
+  "fontes": [
+    {
+      "veiculo": "METR",
+      "titulo": "How do AI agents behave when facing human and AI adversaries?",
+      "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-12",
+  "verificado_em": "2026-12-12",
+  "ordem": 999
+}

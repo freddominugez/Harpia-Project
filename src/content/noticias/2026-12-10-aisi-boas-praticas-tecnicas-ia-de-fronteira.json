@@ -1,0 +1,28 @@
+{
+  "titulo": "Instituto britânico de segurança em IA publica suas três primeiras boas práticas técnicas para quem desenvolve IA de fronteira",
+  "resumo": "O AISI pede monitoramento que funcione mesmo se o modelo tentar se esconder, transparência sobre a automação da pesquisa em IA e registro de risco antes de grandes treinos.",
+  "data": "2026-12-10",
+  "categoria": "pesquisa",
+  "icone": "balanca",
+  "corpo": [
+    "O AI Security Institute, órgão do governo britânico dedicado à segurança de IA, publicou em 10 de dezembro a primeira versão de três documentos de boas práticas técnicas para empresas que desenvolvem os modelos mais avançados. Os temas são monitoramento de usos internos de alto risco, transparência sobre a automação da pesquisa em IA e documentação de risco antes de atividades de alto impacto.",
+    "Os três documentos seguem a mesma lógica. A empresa deve fazer afirmações sobre segurança precisas o bastante para poderem ser desmentidas, sustentar cada afirmação com evidência, dar a especialistas independentes e a governos o acesso necessário para conferir e divulgar o que puder, dentro dos limites de segurança e sigilo comercial.",
+    "No monitoramento, o instituto lembra que algumas técnicas atuais, como ler o raciocínio escrito pelo modelo, podem ficar menos confiáveis à medida que os sistemas evoluem. O documento descreve como uma empresa pode demonstrar que uma atividade nociva seria detectada e interrompida a tempo, mesmo que o sistema tentasse evitar a detecção.",
+    "Na transparência, o AISI observa que hoje a melhor informação sobre a velocidade do progresso fica dentro das próprias empresas e que o pouco que é publicado não segue padrão. A proposta lista medidas que poderiam ser compartilhadas: quão rápido as capacidades melhoram, quanto da pesquisa já é automatizado e como a empresa reagiria a uma aceleração.",
+    "Na documentação de risco, a regra vale para decisões que hoje escapam das revisões, como iniciar um grande treinamento ou uma nova implantação interna. Antes de começar, a empresa registra riscos e salvaguardas, submete a avaliação a revisão independente e nomeia uma pessoa da alta direção responsável por aceitar o risco.",
+    "O próprio instituto faz ressalvas: os textos são rascunhos para discussão, seguir as três práticas não basta para gerir os riscos e não certifica nenhuma empresa como segura. Anthropic, Google DeepMind, Meta, OpenAI, METR e Guidelight AI Standards comentaram versões anteriores, o que, segundo o AISI, não significa que endossem o conteúdo."
+  ],
+  "harpia": "O Harpya acompanha como os modelos são avaliados por quem está de fora. Aqui um governo descreve, em termos verificáveis, o que as empresas deveriam provar e abrir para conferência, o que dá ao leitor um critério para julgar os próximos relatórios de segurança.",
+  "fontes": [
+    {
+      "veiculo": "AI Security Institute",
+      "titulo": "Towards safer frontier AI development: our first technical best practices",
+      "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-12",
+  "verificado_em": "2026-12-12",
+  "ordem": 999
+}
