@@ -1,0 +1,16 @@
+{
+  "id": "vmDIcUcMjHE",
+  "titulo": "SearchEvo Explained: The 7-Layer Self-Evolving Loop That Fixes AI Search Agents",
+  "canal": "Discover AI",
+  "modulo": 8,
+  "nivel": "Avançado",
+  "resumo": "Explica o SearchEvo, que melhora agentes de busca editando camada por camada o harness, sem treinar pesos, e compara com seis harnesses externos em DRACO e BrowseComp. Para quem já monta agentes.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=vmDIcUcMjHE",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-12",
+  "verificado_em": "2026-12-12"
+}

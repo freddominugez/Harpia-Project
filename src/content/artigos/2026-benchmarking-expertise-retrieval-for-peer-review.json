@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "titulo": "Benchmarking Expertise Retrieval for Peer Review: Evaluating Statistical and Neural Representations for the Reviewer Assignment Problem",
+  "autores": "Amado Olivo, Jerabkova, Klencki, Carpenter, Malički, Patat, Strolger, Kerzendorf · arXiv",
+  "url": "https://arxiv.org/abs/2605.18752",
+  "grupo": "busca",
+  "selo": "medido",
+  "rotulo": "TF-IDF contra embeddings · módulo 2",
+  "ordem": 999,
+  "fonte_url": "https://arxiv.org/abs/2605.18752",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-12",
+  "verificado_em": "2026-12-12"
+}

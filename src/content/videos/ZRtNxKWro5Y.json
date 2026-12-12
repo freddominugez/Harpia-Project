@@ -1,0 +1,16 @@
+{
+  "id": "ZRtNxKWro5Y",
+  "titulo": "How Looped Transformers Think Longer Without Getting Bigger",
+  "canal": "Jia-Bin Huang",
+  "modulo": 11,
+  "nivel": "Intermediário",
+  "resumo": "Constrói desde o início a ideia de transformers em laço, que reusam as mesmas camadas para ganhar passos de cálculo sem novos parâmetros, e discute custo e limites em escala. Para quem já conhece o transformer.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=ZRtNxKWro5Y",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-12",
+  "verificado_em": "2026-12-12"
+}
