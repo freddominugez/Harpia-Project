@@ -1,0 +1,213 @@
+{
+  "data": "2026-12-12",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-11-embrapii-mcti-centro-competencia-ia-industrial.json",
+      "sha256": "776ef89c37b0898823dc52890803a60cc2c2e7deb5b6cca34b36d8fb0c254f22",
+      "pauta": {
+        "responsavel": "tech_pauta_12",
+        "justificativa": "Chamada pública brasileira de IA industrial com valor, prazo e escopo definidos em fonte oficial."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_12",
+        "consultado_em": "2026-12-12",
+        "evidencias": [
+          "https://embrapii.org.br/embrapii-e-mcti-investem-r-60-milhoes-em-novo-centro-de-competencia-em-inteligencia-artificial-para-produtividade-industrial/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Embrapii publicou a chamada em 11/12/2026 com até R$ 60 milhões do FNDCT, até R$ 20 milhões no primeiro ano e operação prevista até novembro de 2030.",
+            "url": "https://embrapii.org.br/embrapii-e-mcti-investem-r-60-milhoes-em-novo-centro-de-competencia-em-inteligencia-artificial-para-produtividade-industrial/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e abertura, parágrafos 1–2."
+          },
+          {
+            "texto": "As linhas incluem IA industrial, agentes virtuais e físicos; alocação mínima de 10% para formação, 10% para startups, 30% para competência científica e até 40% para infraestrutura.",
+            "url": "https://embrapii.org.br/embrapii-e-mcti-investem-r-60-milhoes-em-novo-centro-de-competencia-em-inteligencia-artificial-para-produtividade-industrial/",
+            "resultado": "confirmada",
+            "local": "Seções de pesquisa, talentos e inovação aberta."
+          },
+          {
+            "texto": "Projetos miram TRL 2 a 6; ganhos de produtividade ainda são objetivo da chamada, não resultado medido.",
+            "url": "https://embrapii.org.br/embrapii-e-mcti-investem-r-60-milhoes-em-novo-centro-de-competencia-em-inteligencia-artificial-para-produtividade-industrial/",
+            "resultado": "qualificada",
+            "local": "Seções de inovação aberta e objetivos da iniciativa."
+          }
+        ],
+        "escopo": "Comunicado institucional consultado; valores e resultados futuros são previsões da chamada, sem auditoria da execução."
+      },
+      "selecao": {
+        "responsavel": "tech_select_12",
+        "nota": 4.5,
+        "justificativa": "Comunicado oficial recente permite informar uma oportunidade concreta de pesquisa aplicada no Brasil, sem atribuir resultados ainda não medidos.",
+        "criterios": {
+          "rigor": 4.3,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.8,
+          "clareza": 4.4
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_12",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "ceac8e2dad9243bc99766f630bd86e905c7bdd484ba03f5a7fb6e1f912c87146"
+    },
+    {
+      "path": "src/content/noticias/2026-12-11-metr-agentes-de-ia-diante-de-adversarios.json",
+      "sha256": "19aef514fcd26dfb7274e17328ea04168028d88d40f9e632772ad65953ce28d7",
+      "pauta": {
+        "responsavel": "tech_pauta_12",
+        "justificativa": "Nota de pesquisadores sobre três cenários adversariais de agentes, com método e limites explícitos."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_12",
+        "consultado_em": "2026-12-12",
+        "evidencias": [
+          "https://metr.org/notes/2026-12-11-agents-vs-adversaries/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Rowan Huang e Manish Shetty publicaram nota preliminar em 11/12 com três estudos de caso e menos revisão que um artigo de pesquisa.",
+            "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, nota editorial e introdução."
+          },
+          {
+            "texto": "O cenário de controle de serviço teve oito rodadas, só uma com profissional humano; o agente que tomou o serviço o fez em rodada separada.",
+            "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+            "resultado": "confirmada",
+            "local": "Seção 1 e apêndice de métodos."
+          },
+          {
+            "texto": "Os cenários são artificiais e limitados por recusas dos modelos, baixo número de partidas e possível subdesempenho; autores hesitam em generalizar.",
+            "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+            "resultado": "qualificada",
+            "local": "Introdução, Caveats e apêndice."
+          }
+        ],
+        "escopo": "Nota original consultada; não foram reproduzidos os jogos nem inferida eficácia no mundo real."
+      },
+      "selecao": {
+        "responsavel": "tech_select_12",
+        "nota": 4.2,
+        "justificativa": "A nota traz evidência rara sobre interação adversarial entre pessoas e agentes, com ressalvas essenciais sobre amostra pequena e cenários artificiais.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.8,
+          "utilidade": 4.4,
+          "atualidade": 4.8,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_12",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "517a714821ec4dad66f7ff4dad08c1ec2ded99c636d2d909991728e519805a01"
+    },
+    {
+      "path": "src/content/artigos/2026-when-should-retrieval-trust-its-imagination-from.json",
+      "sha256": "12aa3069cbe5f65679063adc6c7a86d62e0838864ba755e5da69b00241ca2431",
+      "pauta": {
+        "responsavel": "tech_pauta_12",
+        "justificativa": "Versão substancialmente revisada de preprint sobre busca multimodal e custo de síntese visual."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_12",
+        "consultado_em": "2026-12-12",
+        "evidencias": [
+          "https://arxiv.org/abs/2601.20391",
+          "https://arxiv.org/html/2601.20391v2"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint de Zijun Long e oito coautores foi submetido em 28/01/2026 e substancialmente revisado e renomeado em 10/12/2026.",
+            "url": "https://arxiv.org/abs/2601.20391",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, comentários e histórico de versões."
+          },
+          {
+            "texto": "Resumo descreve GA-VisDial de 1,36 milhão de triplas e latência de síntese visual quase 2.000 vezes a da busca textual.",
+            "url": "https://arxiv.org/abs/2601.20391",
+            "resultado": "confirmada",
+            "local": "Resumo da versão 2 e seção 1 do HTML."
+          },
+          {
+            "texto": "Resultados sugerem síntese mais útil em turnos finais e poupança de gerações sem grande perda de recall; são resultados dos autores em corpus específico.",
+            "url": "https://arxiv.org/abs/2601.20391",
+            "resultado": "qualificada",
+            "local": "Resumo e discussão da versão 2."
+          }
+        ],
+        "escopo": "Resumo e HTML da versão 2 consultados; preprint sem revisão por pares declarada e resultados não reproduzidos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_12",
+        "nota": 4.2,
+        "justificativa": "Revisão recente de experimento útil para decisões de busca multimodal; a data original e os limites do corpus ficam explícitos no registro.",
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.4,
+          "utilidade": 4.3,
+          "atualidade": 4.3,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_12",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "bfc0b65ba26120941f41ae99e1a91938321e9fe6bde2628e12ddf437c4ce7401"
+    },
+    {
+      "path": "src/content/videos/ZRtNxKWro5Y.json",
+      "sha256": "f8dac547ffa50b0c5e59a8194d78960ba11fb53fb5a254f4ff385a0511636ee6",
+      "pauta": {
+        "responsavel": "tech_pauta_12",
+        "justificativa": "Aula recente sobre transformers em laço, com descrição e capítulos técnicos fornecidos pelo canal."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_12",
+        "consultado_em": "2026-12-12",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=ZRtNxKWro5Y"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed confirma o título How Looped Transformers Think Longer Without Getting Bigger e o canal Jia-Bin Huang.",
+            "url": "https://www.youtube.com/watch?v=ZRtNxKWro5Y",
+            "resultado": "confirmada",
+            "local": "YouTube oEmbed para o ID do vídeo."
+          },
+          {
+            "texto": "Descrição do autor apresenta reuso das camadas, cálculo no teste e capítulo Costs and limitations em 28:31.",
+            "url": "https://www.youtube.com/watch?v=ZRtNxKWro5Y",
+            "resultado": "qualificada",
+            "local": "Descrição publicada na página do vídeo e marcações de capítulos."
+          }
+        ],
+        "escopo": "Metadados oEmbed e descrição/capítulos consultados; vídeo não assistido integralmente e conteúdo falado não auditado."
+      },
+      "selecao": {
+        "responsavel": "tech_select_12",
+        "nota": 4.1,
+        "justificativa": "Aula de fundamentos e custos com referências e capítulos identificáveis; agrega uma explicação ampla às implementações específicas já na fila.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.3,
+          "utilidade": 4.3,
+          "atualidade": 4.5,
+          "clareza": 4.1
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_12",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "bc73180b0ea0ee346151defa942a1a25dcca7ed031906d7900d3573912afa626"
+    }
+  ]
+}

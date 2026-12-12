@@ -1,0 +1,28 @@
+{
+  "titulo": "McKinsey propõe assessoria bancária por vídeo com humano e IA de apoio",
+  "resumo": "Artigo da McKinsey propõe atendimento por vídeo com assessor humano e IA de apoio; pesquisa de preferências e um caso bancário ilustram a ideia, sem provar retorno geral.",
+  "fonte": "mckinsey",
+  "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+  "tipo": "noticia",
+  "trilha": "clientes",
+  "autores": "Boris Georgiev, Christoph F. Schneider, David Tan e Max Flötotto, com Anne Katrine Heintzelmann-Troelsen · McKinsey",
+  "data": "2026-12-08",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo HTML original e descrições textuais dos gráficos consultados no site da McKinsey em 12 de dezembro de 2026. O PDF de 11 páginas e os microdados da pesquisa não foram auditados nesta revisão.",
+  "evidencia": "Análise da Financial Services Practice apoiada em gráficos da McKinsey Global Banking Annual Review Global Survey 2026, declarada com 46 mil respondentes, e em exemplos de implementação bancária apresentados pela consultoria. O texto define assessoria remota como conversa de vídeo em tempo real com um assessor humano.",
+  "limites": "O artigo é uma perspectiva de consultoria, não um ensaio causal da assessoria por vídeo. O texto HTML não oferece questionário completo, seleção da amostra ou microdados para auditoria dos percentuais. A melhoria de até 40% em reuniões por assessor vem de um único banco europeu, é ilustrativa e não estima o efeito para o setor. Os três perfis de clientes são fictícios. A McKinsey presta serviços ao setor financeiro.",
+  "status": "publicado",
+  "justificativa": "O artigo distingue atendimento humano por vídeo de chatbot e oferece uma estrutura operacional para testar acesso, produtividade, consentimento e supervisão de IA em bancos.",
+  "revisor": "business_verify_12",
+  "revisado_em": "2026-12-12",
+  "corpo": [
+    "Em artigo publicado em 8 de dezembro, Boris Georgiev, Christoph F. Schneider, David Tan e Max Flötotto, com Anne Katrine Heintzelmann-Troelsen, defendem que bancos de varejo ampliem a assessoria remota. Para a McKinsey, isso significa uma conversa por vídeo, em tempo real, na qual o cliente vê e ouve um assessor humano. Telefonema, chatbot e troca de mensagens ficam fora dessa definição; a IA pode apoiar o profissional antes, durante e depois da reunião.",
+    "A proposta parte de preferências declaradas, não de um teste de eficácia do canal. Nos gráficos da pesquisa bancária global de 2026, apresentada com 46 mil participantes, 18% dos usuários de IA disseram que a tecnologia oferece aconselhamento melhor que o humano e 25% consideraram os dois equivalentes. Entre os usuários de IA bancária perguntados sobre orientação para investimentos, 34% preferiram um banqueiro humano, 42% disseram aceitar ambos e 24% preferiram IA. Esses grupos e perguntas não autorizam concluir que a maioria dos clientes já queira substituir o assessor.",
+    "A McKinsey sugere usar IA para organizar informações que o cliente concordou em compartilhar, preparar resumos, encaminhar a pessoa ao especialista certo, modelar cenários e documentar próximos passos. O texto afirma que um banco europeu elevou em até 40% o número de reuniões por assessor após mudanças que incluíram ferramentas de IA, preparação e horários. A própria nota do artigo qualifica o resultado como ilustrativo de uma implementação específica, sem oferecer grupo de comparação ou estimativa de retorno para outros bancos.",
+    "Os três clientes usados para descrever jornadas são personagens fictícios, não casos observados. Para gestores, a hipótese prática é medir se o vídeo com assessor melhora acesso e qualidade da orientação em situações complexas, mantendo revisão humana das recomendações, consentimento e proteção de dados. O artigo não publica microdados nem método completo de amostragem no HTML consultado e vem de uma consultoria que atende bancos; a decisão de investimento depende de testes próprios e de resultados observados."
+  ],
+  "referencias": [
+    "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers"
+  ]
+}

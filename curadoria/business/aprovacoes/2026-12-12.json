@@ -1,0 +1,72 @@
+{
+  "data": "2026-12-12",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-12-mckinsey-assessoria-bancaria-remota-humana.json",
+      "sha256": "279de8142303a664ce2ee07b28f730b9078df7924a8568eabb4c314472988465",
+      "sha256_publicado": "b4cbec240fee73f43f24290214dff95a93e02ffc4fa7a32b240435d3a387bd7d",
+      "pauta": "business_pauta_12",
+      "verificacao": {
+        "responsavel": "business_verify_12",
+        "consultado_em": "2026-12-12",
+        "escopo": "Artigo HTML original e descrições textuais dos gráficos consultados. PDF de 11 páginas e microdados não auditados. A pesquisa é de preferências declaradas e a análise consultiva não isola efeito causal do vídeo ou da IA; McKinsey presta serviços ao setor financeiro.",
+        "evidencias": [
+          "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers"
+        ],
+        "alegacoes": [
+          {
+            "texto": "O artigo de 8/12/2026 representa a Financial Services Practice e foi assinado por Boris Georgiev, Christoph F. Schneider, David Tan e Max Flötotto, com Anne Katrine Heintzelmann-Troelsen.",
+            "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e About the authors, linhas 4–18."
+          },
+          {
+            "texto": "A definição de assessoria remota é interação em vídeo em tempo real com assessor humano; telefonema, chatbot e texto ficam fora.",
+            "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+            "resultado": "confirmada",
+            "local": "Definição explícita, linhas 21–24."
+          },
+          {
+            "texto": "Na pesquisa McKinsey Global Banking Annual Review Global Survey 2026, n=46 mil, 18% dos usuários de IA disseram que ela aconselha melhor que humanos e 25% disseram equivalente.",
+            "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+            "resultado": "qualificada",
+            "local": "Descrição textual do gráfico 1, linhas 36–43; percentuais se referem a usuários de IA."
+          },
+          {
+            "texto": "Entre usuários de IA bancária, em orientação para investimento, 34% preferem humano, 42% aceitam ambos e 24% preferem IA.",
+            "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+            "resultado": "qualificada",
+            "local": "Descrição textual do gráfico 2, linhas 44–50; pergunta e recorte específicos."
+          },
+          {
+            "texto": "O ganho de até 40% em reuniões por assessor é de um banco europeu e é qualificado como ilustrativo de implementação específica, sem estimativa setorial.",
+            "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+            "resultado": "qualificada",
+            "local": "Parágrafo e nota metodológica, linhas 51–54."
+          },
+          {
+            "texto": "Os três perfis de clientes são exemplos imaginários; a consultoria recomenda supervisão humana e proteção de dados.",
+            "url": "https://www.mckinsey.com/industries/financial-services/our-insights/retail-banking-is-remote-advisory-the-key-to-keeping-your-customers",
+            "resultado": "qualificada",
+            "local": "Introdução aos exemplos, linhas 60–80, e governança, linhas 98–119."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_12",
+        "nota": 8.0,
+        "justificativa": "A fonte primária identifica autores, universo da pesquisa e recortes dos gráficos; a proposta operacional é útil, mas os resultados são ilustrativos e a consultoria tem interesse comercial.",
+        "criterios": {
+          "rigor": 7.2,
+          "relevancia": 8.5,
+          "utilidade": 8.3,
+          "atualidade": 8.6,
+          "clareza": 8.4,
+          "conflitos": 7.0
+        }
+      },
+      "publicacao": "business_edit_12"
+    }
+  ]
+}
