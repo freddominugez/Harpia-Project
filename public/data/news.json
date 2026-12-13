@@ -1,54 +1,5 @@
 [
  {
-  "fonte": "arXiv cs.IR",
-  "titulo": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing",
-  "url": "https://arxiv.org/abs/2612.16054",
-  "data": "12/12/2026",
-  "ts": 1797051600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance",
-  "url": "https://arxiv.org/abs/2612.16177",
-  "data": "12/12/2026",
-  "ts": 1797051600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "When Should Retrieval Trust Its Imagination? From Generated Visual Queries to Retrieval Utility",
-  "url": "https://arxiv.org/abs/2601.20391",
-  "data": "12/12/2026",
-  "ts": 1797051600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Benchmarking Expertise Retrieval for Peer Review: Evaluating Statistical and Neural Representations for the Reviewer Assignment Problem",
-  "url": "https://arxiv.org/abs/2605.18752",
-  "data": "12/12/2026",
-  "ts": 1797051600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "AlbumFill: Album-Guided Reasoning and Retrieval for Personalized Image Completion",
-  "url": "https://arxiv.org/abs/2605.02892",
-  "data": "12/12/2026",
-  "ts": 1797051600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale",
-  "url": "https://arxiv.org/abs/2608.25735",
-  "data": "12/12/2026",
-  "ts": 1797051600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "RATIO: A Benchmark for Retrieval Across Typed Ideation Operations in Scientific Literature",
-  "url": "https://arxiv.org/abs/2608.27394",
-  "data": "12/12/2026",
-  "ts": 1797051600
- },
- {
   "fonte": "OpenAI",
   "titulo": "A step toward defining the Standard Model on a lattice",
   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
