@@ -1,0 +1,72 @@
+{
+  "data": "2026-12-13",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-13-mckinsey-proposito-decisoes-adocao-ia.json",
+      "sha256": "f9bb5dddb9523f3c3193c062f7c6463998f8890ab177e5723a7a359bfa5684a8",
+      "sha256_publicado": "7763080761843734232174176fc25adaf26581bed0faf0ef1d0f74e52c4130ac",
+      "pauta": "business_pauta_13",
+      "verificacao": {
+        "responsavel": "business_verify_13",
+        "consultado_em": "2026-12-13",
+        "escopo": "Artigo HTML original consultado; PDF de nove páginas e estudos numéricos citados não auditados. Entrevistas sem número, seleção ou roteiro publicados; exemplos ilustram escolhas relatadas, sem demonstrar impacto causal. McKinsey vende serviços de transformação organizacional e IA.",
+        "evidencias": [
+          "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Artigo publicado em 11/12/2026 por Brooke Weddle e Ramesh Srinivasan, com Carmen James e Claire Lomas.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, linhas 2–7."
+          },
+          {
+            "texto": "McKinsey relata entrevistas em profundidade com dirigentes de diferentes setores e regiões, sem informar número ou seleção dos entrevistados.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+            "resultado": "qualificada",
+            "local": "Método e nota de rodapé, linhas 24–27."
+          },
+          {
+            "texto": "A análise organiza recomendações em clareza, comprometimento, velocidade e competências, dimensões do modelo operacional da própria consultoria.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+            "resultado": "confirmada",
+            "local": "Modelo e quatro dimensões, linhas 24–27."
+          },
+          {
+            "texto": "Warby Parker é exemplo relatado de escolha de tecnologia ligada ao atendimento clínico; Evidence Action encerrou iniciativa após estudo maior não confirmar benefício esperado.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+            "resultado": "qualificada",
+            "local": "Exemplos, linhas 17–19, 40–44 e 49–53."
+          },
+          {
+            "texto": "Boehringer Ingelheim usa resumo de confirmação das prioridades antes de agir, segundo relato de um dirigente.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+            "resultado": "qualificada",
+            "local": "Speed: Set direction, then trust people to act, linhas 59–61."
+          },
+          {
+            "texto": "O texto não apresenta teste causal do propósito nem método para as pesquisas numéricas separadas que cita; a consultoria atua comercialmente em transformação organizacional e IA.",
+            "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+            "resultado": "qualificada",
+            "local": "Método de entrevistas e links para pesquisas externas, linhas 21–26, 35."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_13",
+        "nota": 7.8,
+        "justificativa": "Ensaio recente oferece exemplos concretos de prioridades e responsabilidade na adoção de IA; método de entrevistas pouco detalhado e interesse comercial limitam força da evidência.",
+        "criterios": {
+          "rigor": 6.8,
+          "relevancia": 8.2,
+          "utilidade": 8.1,
+          "atualidade": 9,
+          "clareza": 8.7,
+          "conflitos": 6.8
+        }
+      },
+      "publicacao": "business_edit_13"
+    }
+  ]
+}

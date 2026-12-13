@@ -1,0 +1,181 @@
+{
+  "data": "2026-12-13",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-11-cisco-pii-scanner-dados-pessoais-pesos-abertos.json",
+      "sha256": "f92fb39943b88f9e87cdb9d0424acd0b4dffd0950baf0a46b745636a7507383f",
+      "pauta": {
+        "responsavel": "tech_pauta_13",
+        "justificativa": "Liberação de modelo pequeno para identificar dados pessoais, com definições, pesos e conjunto de treino acessíveis."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_13",
+        "consultado_em": "2026-12-13",
+        "evidencias": [
+          "https://blogs.cisco.com/ai/introducing-pii-scanner-detecting-more-useful-identifiers-at-a-fraction-of-the-cost",
+          "https://huggingface.co/cisco-ai/pii-scanner",
+          "https://arxiv.org/abs/2610.22597"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Cisco anunciou os pesos do PII Scanner em 11/12/2026; o paper original foi submetido em 15/10/2026.",
+            "url": "https://blogs.cisco.com/ai/introducing-pii-scanner-detecting-more-useful-identifiers-at-a-fraction-of-the-cost",
+            "resultado": "confirmada",
+            "local": "Cabeçalho do blog e histórico do arXiv."
+          },
+          {
+            "texto": "O modelo tem 141 milhões de parâmetros, doze categorias de identificadores e aproximadamente 1,12 milhão de exemplos reunidos de mais de setenta bases.",
+            "url": "https://blogs.cisco.com/ai/introducing-pii-scanner-detecting-more-useful-identifiers-at-a-fraction-of-the-cost",
+            "resultado": "confirmada",
+            "local": "Broad definitions, diverse data e A tiny, single-pass model."
+          },
+          {
+            "texto": "Ficha do modelo informa pesos sob Apache 2.0 e artefatos para uso e inspeção.",
+            "url": "https://huggingface.co/cisco-ai/pii-scanner",
+            "resultado": "confirmada",
+            "local": "Cabeçalho da ficha e arquivos."
+          },
+          {
+            "texto": "Resultados de 11/14 e 9/14 comparações, ganho de 2–10 vezes em vazão e 94–97% menos memória de GPU são medições publicadas pela Cisco sob FPR de 0,1%.",
+            "url": "https://blogs.cisco.com/ai/introducing-pii-scanner-detecting-more-useful-identifiers-at-a-fraction-of-the-cost",
+            "resultado": "confirmada",
+            "local": "A tiny, single-pass model e avaliação; resultados sem reprodução independente."
+          }
+        ],
+        "escopo": "Blog, ficha e resumo/histórico do paper consultados; benchmark da Cisco não reproduzido e não há garantia de desempenho em cada idioma ou domínio."
+      },
+      "selecao": {
+        "responsavel": "tech_select_13",
+        "nota": 4.4,
+        "justificativa": "Lançamento com pesos, definições e método abertos, útil para avaliar detecção de dados pessoais; desempenho fica atribuído ao fornecedor.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.7,
+          "clareza": 4.4
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_13",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "073804413226c4a4d227878896a2e7b9331f85991563bdf984a4d3b37e2cd503"
+    },
+    {
+      "path": "src/content/noticias/2026-12-11-cloudflare-clef-2-modelo-de-decisao-pesos-apache.json",
+      "sha256": "60f413a466f1ceaa131b3d6b5782a279eae1f3ffd706f79c6688a0f30768aade",
+      "pauta": {
+        "responsavel": "tech_pauta_13",
+        "justificativa": "Modelo de decisão de pesos abertos com limites de entrada, preço e avaliação própria documentados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_13",
+        "consultado_em": "2026-12-13",
+        "evidencias": [
+          "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+          "https://huggingface.co/Cloudflare/clef-2"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Cloudflare anunciou Clef 2 em 11/12/2026 no Workers AI e aponta pesos Apache 2.0.",
+            "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+            "resultado": "confirmada",
+            "local": "Changelog, cabeçalho e abertura."
+          },
+          {
+            "texto": "Workers AI aceita até 32 imagens e 64 perguntas por pedido, sem áudio ou vídeo; a ficha local descreve processamento de quadros de vídeo.",
+            "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+            "resultado": "confirmada",
+            "local": "What is new, Up to 32 images e limites da API; ficha do modelo Images and video."
+          },
+          {
+            "texto": "Ficha dos pesos informa cerca de 57 bilhões de parâmetros e arquitetura Qwen4 mistura de especialistas.",
+            "url": "https://huggingface.co/Cloudflare/clef-2",
+            "resultado": "confirmada",
+            "local": "Model e arquitetura na ficha."
+          },
+          {
+            "texto": "Preço de US$ 0,24 por milhão de tokens de entrada, latência típica de 100 ms e vantagem de até 2,7 vezes são declarações da Cloudflare.",
+            "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+            "resultado": "qualificada",
+            "local": "What is new e Faster; números dependem da carga e do tamanho da entrada."
+          },
+          {
+            "texto": "Comparações de desempenho reúnem medidas da Cloudflare e placares públicos de terceiros, sem protocolo uniforme independente.",
+            "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+            "resultado": "qualificada",
+            "local": "Benchmarks, notas metodológicas abaixo das tabelas."
+          }
+        ],
+        "escopo": "Changelog e ficha original consultados; sem execução local dos 57 bilhões de parâmetros ou reprodução de latência e benchmarks."
+      },
+      "selecao": {
+        "responsavel": "tech_select_13",
+        "nota": 4.2,
+        "justificativa": "Pesos e interface pública permitem teste próprio de decisões estruturadas; preços e benchmarks são apenas declarações do fornecedor.",
+        "criterios": {
+          "rigor": 3.9,
+          "relevancia": 4.5,
+          "utilidade": 4.3,
+          "atualidade": 4.8,
+          "clareza": 4.3
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_13",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "f6ef42c740a5609b43b3c7b6bbef9ba993eb096a82710ebe8b773254020f3463"
+    },
+    {
+      "path": "src/content/videos/vPkUT6X-HU8.json",
+      "sha256": "e693918e3f94f85202eba94c5d26e3be6e243151c71a09d9a46fabf96ed8ceef",
+      "pauta": {
+        "responsavel": "tech_pauta_13",
+        "justificativa": "Aula manual de transformer com matrizes pequenas, distinta de vídeos introdutórios já publicados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_13",
+        "consultado_em": "2026-12-13",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=vPkUT6X-HU8",
+          "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=vPkUT6X-HU8&format=json"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed confirma título The Pen-and-Paper LLM: Building a Transformer by Hand, No Code e canal Vizuara.",
+            "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=vPkUT6X-HU8&format=json",
+            "resultado": "confirmada",
+            "local": "Resposta oEmbed para o ID vPkUT6X-HU8."
+          },
+          {
+            "texto": "Descrição publicada pelo canal informa vocabulário de 100 tokens, vetores de quatro números, Q/K/V, matrizes e capítulos da aula.",
+            "url": "https://www.youtube.com/watch?v=vPkUT6X-HU8",
+            "resultado": "confirmada",
+            "local": "Descrição e capítulos na página do vídeo."
+          }
+        ],
+        "escopo": "Título, canal, data, descrição e capítulos conferidos; vídeo não assistido integralmente e explicação falada não auditada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_13",
+        "nota": 4.1,
+        "justificativa": "Aula longa e detalhada percorre as contas de uma frase com matrizes, acrescentando um exemplo manual aos vídeos básicos existentes.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.1,
+          "utilidade": 4.4,
+          "atualidade": 4.4,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_13",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "f86d321bf68a2bf8c7919b1d7a778168de211b053444b3eccaf808e9109552d0"
+    }
+  ]
+}

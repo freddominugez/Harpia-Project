@@ -7,7 +7,7 @@
   "corpo": [
     "A Cloudflare lançou em 11 de dezembro o Clef 2, segunda geração dos seus modelos de decisão. Em vez de gerar texto palavra por palavra, esse tipo de modelo recebe uma situação e perguntas com respostas fechadas, como sim ou não, uma escolha entre opções ou uma nota, e devolve a probabilidade de cada resposta de uma só vez. A primeira versão, Clef, saiu em outubro.",
     "Os pesos estão no Hugging Face sob licença Apache 2.0, que permite uso comercial. Segundo a ficha do repositório, o modelo tem cerca de 57 bilhões de parâmetros e usa uma base do tipo mistura de especialistas da família Qwen4. Quem não quiser rodar por conta própria pode usar a versão hospedada no Workers AI, a US$ 0,24 por milhão de tokens de entrada, sem cobrança pelos tokens de saída.",
-    "O Clef 2 aceita texto, JSON e até 32 imagens por pedido, contra 4 na versão anterior, e até 64 perguntas por vez. Áudio e vídeo ficam de fora. A Cloudflare diz que a resposta típica leva cerca de 100 milissegundos e que o modelo é até 2,7 vezes mais rápido que o Clef em entradas longas.",
+    "No Workers AI, o Clef 2 aceita texto, JSON e até 32 imagens por pedido, contra 4 na versão anterior, e até 64 perguntas por vez; áudio e vídeo não são aceitos nesse serviço. A ficha dos pesos abertos descreve processamento local de quadros de vídeo. A Cloudflare diz que a resposta típica leva cerca de 100 milissegundos e que o modelo é até 2,7 vezes mais rápido que o Clef em entradas longas.",
     "Na tabela da empresa, o Clef 2 lidera a maioria dos 12 testes listados, mas perde em alguns, como o de busca de ferramentas ToolRet, em que fica atrás da própria primeira versão. Todos esses números foram medidos ou compilados pela Cloudflare e ainda não há avaliação independente publicada.",
     "A ficha no Hugging Face indica que o modelo roda com as bibliotecas Transformers e vLLM, mas a empresa não informou quanta memória de vídeo é preciso para executá-lo localmente."
   ],
@@ -22,14 +22,9 @@
       "veiculo": "Hugging Face",
       "titulo": "Cloudflare/clef-2",
       "url": "https://huggingface.co/Cloudflare/clef-2"
-    },
-    {
-      "veiculo": "MarkTechPost",
-      "titulo": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
-      "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-13",
   "verificado_em": "2026-12-13",

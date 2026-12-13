@@ -1,0 +1,28 @@
+{
+  "titulo": "McKinsey propõe usar propósito para orientar decisões na adoção de IA",
+  "resumo": "Brooke Weddle e Ramesh Srinivasan defendem que o propósito de uma organização oriente prioridades, autonomia e desenvolvimento de pessoas quando a IA amplia o que pode ser automatizado. O artigo reúne entrevistas com dirigentes e exemplos de decisões concretas, mas não informa a seleção dos entrevistados nem mede o efeito dessas práticas.",
+  "fonte": "mckinsey",
+  "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+  "tipo": "artigo",
+  "trilha": "gestao",
+  "autores": "Brooke Weddle e Ramesh Srinivasan, com Carmen James e Claire Lomas · McKinsey",
+  "data": "2026-12-11",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo HTML original em inglês consultado no site da McKinsey em 13 de dezembro de 2026; o PDF de nove páginas e as pesquisas separadas citadas pelo artigo não foram auditados nesta revisão.",
+  "evidencia": "Ensaio de gestão baseado em entrevistas em profundidade com dirigentes de diferentes setores e regiões. O artigo descreve decisões e práticas relatadas por líderes, organizadas em quatro resultados do modelo operacional da McKinsey: clareza, comprometimento, velocidade e competências.",
+  "limites": "O artigo não informa quantidade, critérios de seleção nem roteiro das entrevistas. Os exemplos são relatos de dirigentes apresentados pela consultoria, sem teste comparativo de impacto. Os percentuais e razões de desempenho citados remetem a pesquisas separadas e não sustentam causalidade da tese deste artigo. A McKinsey vende serviços de transformação organizacional e IA.",
+  "status": "publicado",
+  "justificativa": "A fonte permite discutir como uma empresa pode transformar uma declaração de propósito em critérios observáveis de prioridade, autonomia e responsabilidade na adoção de IA, com os limites metodológicos explícitos.",
+  "revisor": "business_verify_13",
+  "revisado_em": "2026-12-13",
+  "corpo": [
+    "Brooke Weddle e Ramesh Srinivasan, com Carmen James e Claire Lomas, publicaram em 11 de dezembro um artigo da McKinsey sobre o papel do propósito organizacional na adoção de IA. A tese é que, quando a tecnologia amplia as opções de automação, líderes precisam deixar claro quais resultados vale perseguir e quais decisões continuam exigindo julgamento humano. É um ensaio de gestão, não um experimento que mediu o efeito do propósito.",
+    "Os autores dizem ter feito entrevistas em profundidade com dirigentes de setores e regiões diferentes, mas não informam quantos participaram nem como foram escolhidos. A partir desses relatos, organizam recomendações em quatro dimensões do modelo operacional da própria McKinsey: clareza de prioridades, comprometimento com escolhas difíceis, velocidade para agir com autonomia e desenvolvimento de competências.",
+    "Como exemplos, o texto relata que a Warby Parker vincula escolhas de tecnologia ao atendimento clínico, que a Evidence Action encerrou um programa após um estudo maior não confirmar o benefício esperado e que uma unidade da Boehringer Ingelheim usa um resumo de confirmação para conferir se as equipes entenderam missão e prioridades. Esses relatos ilustram decisões que os dirigentes associam ao propósito; o artigo não compara seu desempenho com organizações que adotaram outras práticas.",
+    "Para um gestor, a utilidade está em formular critérios verificáveis antes de ampliar a IA: quais decisões cabem aos agentes, quem assume a responsabilidade por consequências, que prioridades devem ser mantidas e quando interromper uma iniciativa. As razões de desempenho numéricas mencionadas pela McKinsey vêm de outras pesquisas não auditadas nesta revisão. A consultoria presta serviços de transformação organizacional e IA, e a eficácia das recomendações precisa ser testada no contexto de cada empresa."
+  ],
+  "referencias": [
+    "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters"
+  ]
+}
