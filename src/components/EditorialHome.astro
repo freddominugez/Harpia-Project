@@ -17,7 +17,10 @@ import '../styles/business-home.css';
 import { getCollection } from "astro:content";
 import { trilhas, ARTIGOS_DESTAQUE } from "../data/home";
 import { PAUTAS } from "../lib/pautas";
-import { VIDEOS, selecaoDaSemana } from "../lib/videos";
+import { VIDEOS, vitrineDeVideos } from "../lib/videos";
+import { ARTIGOS, type ReferenciaEditorial } from "../lib/conteudo";
+import { porCuradoria } from "../lib/curadoria.mjs";
+import ArtigosNovos from "../components/ArtigosNovos.astro";
 import { dataCurta, ROTULO_ESTATUTO } from "../lib/format";
 import { NOTICIAS } from '../lib/noticias';
 
@@ -37,7 +40,8 @@ const artigosHome = model ? model.estudos : artigos.map(({ c, imagem, tags }) =>
   titulo: c.data.titulo, resumo: c.data.resumo, proximo: c.data.proximo_teste,
   parar: c.data.parar_se, arte: c.data.arte_previa, dataISO: c.data.atualizado,
 }));
-const destaque = model ? selecaoDaSemana(new Date(), 3, model.videos, model.modulos) : selecaoDaSemana();
+const destaque = model ? vitrineDeVideos(model.videos, model.modulos) : vitrineDeVideos();
+const artigosRecentes = (porCuradoria(model ? model.artigos : ARTIGOS) as ReferenciaEditorial[]).slice(0, 3);
 ---
 <Base home titulo={business ? "Harpya Business" : undefined} descricao={business ? "Marketing, estratégia e administração com pesquisa e fontes de referência." : undefined}>
   <Hero {...model?.hero} />
@@ -58,6 +62,13 @@ const destaque = model ? selecaoDaSemana(new Date(), 3, model.videos, model.modu
         <section class="ref-section" aria-labelledby="h-artigos">
           <div class="ref-section-title">
             <div><h2 id="h-artigos">Artigos Recentes</h2></div>
+            <a href={`${prefixo}/biblioteca/#artigos`}>Ver a biblioteca <span aria-hidden="true">→</span></a>
+          </div>
+          <ArtigosNovos artigos={artigosRecentes} />
+        </section>
+        <section class="ref-section" aria-labelledby="h-estudos">
+          <div class="ref-section-title">
+            <div><h2 id="h-estudos">Estudos em Destaque</h2></div>
             <a href={`${prefixo}/estudos/`}>Ver todos os estudos <span aria-hidden="true">→</span></a>
           </div>
           <div class="ref-articles">
@@ -72,7 +83,7 @@ const destaque = model ? selecaoDaSemana(new Date(), 3, model.videos, model.modu
             <div><h2 id="h-video">Vídeos em Destaque</h2></div>
             <a href={`${prefixo}/videos/`}>Ver os {model ? model.videos.length : VIDEOS.length} vídeos <span aria-hidden="true">→</span></a>
           </div>
-          <VideoFeature videos={destaque} />
+          <VideoFeature videos={destaque.videos} novos={destaque.novos} />
         </section>
         <section class="ref-section" aria-labelledby="h-comecando">
           <div class="ref-section-title">

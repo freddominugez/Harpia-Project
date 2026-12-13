@@ -14,6 +14,29 @@ O schema em `src/content.config.ts` e `src/lib/business-schema.ts` prevalece. No
 
 Todos os cards devem ser conferidos em 320, 768 e 1440 px. O corte visual de CSS não substitui um resumo bem escrito. O texto essencial deve caber no início do resumo. Imagens de terceiros só entram com origem, crédito e condição de uso documentados. As notícias usam a ilustração SVG temática gerada no build.
 
+## Metas por rodada
+
+As metas orientam a busca e nunca baixam a régua: nota mínima, fonte aberta e manifesto continuam obrigatórios. Meta não cumprida por falta de item qualificado é um resultado aceitável, desde que o motivo fique registrado.
+
+| Ambiente | Formato | Meta por dia |
+|---|---|---|
+| Tecnologia | Notícias | até 2 |
+| Tecnologia | Artigos | até 2 |
+| Tecnologia | Vídeos | até 2 |
+| Business | Notícia | até 1 |
+| Business | Vídeo ou artigo | até 1, além da notícia |
+| Ambos | Livro ou filme | avaliar candidatos uma vez por semana, às segundas |
+
+**De onde tirar os itens.** Avalie primeiro os rascunhos do dia. Se faltar item para a meta, siga para a fila acumulada: rascunhos de `src/content/videos/` e `src/content/artigos/`, começando pelos mais recentes, e, no Business, `curadoria/business/videos-candidatos.json` e `curadoria/business/candidatos.json`. Varie módulos e canais: a fila de vídeos se concentra em agentes (módulo 8) e inferência (módulo 10).
+
+**Item da fila acumulada.** Reabra a fonte original e confira de novo título, autoria e disponibilidade. Atualize `adicionado_em` e `verificado_em` para a data da rodada antes de calcular o `sha256` do manifesto: a vitrine do site ordena por `adicionado_em`, e um item com data antiga não aparece como novidade. No Business, o campo equivalente é `revisado_em`.
+
+**Descarte.** Rascunho vencido, repetido ou abaixo da régua continua como `rascunho` e entra no registro do dia com a URL e o motivo, para não ser reavaliado. Não apague arquivos.
+
+**Vídeos.** O critério é título e canal conferidos por oEmbed e resumo sustentado pela descrição e pelos capítulos publicados pelo canal. Declare no `escopo` que o vídeo não foi assistido integralmente. Sem descrição suficiente, não publique.
+
+**Registro obrigatório.** Todo registro diário termina com uma tabela "Metas da rodada": formato, meta, publicados, avaliados da fila e motivo quando a meta não foi atingida.
+
 ## Ciclo diário
 
 1. Sincronize com `origin/main`. Preserve qualquer alteração local; use outro checkout se houver trabalho de outra sessão.
@@ -26,7 +49,7 @@ Todos os cards devem ser conferidos em 320, 768 e 1440 px. O corte visual de CSS
 8. Faça commit dos arquivos de conteúdo e manifestos no mesmo commit, envie a `main`, espere o deploy de produção ficar `READY` e confira as URLs públicas. Se o deploy não ficar pronto, trate a rodada como incompleta e investigue.
 9. Relate fontes consultadas, candidatos, recusas, itens publicados, URLs e falhas. Dia sem item qualificado não gera publicação fictícia nem commit vazio.
 
-O build executa `scripts/verificar_publicacoes_editoriais.mjs`: publicações recentes de notícias, artigos e acervo Business só entram no site quando o arquivo publicado corresponde ao hash de um manifesto com verificação, evidências, seleção e edição. O antigo workflow `noticias-publicar.yml` foi removido porque promovia rascunhos por pontuação textual sem essa aprovação. A página de entrada e os cards mostram a data da curadoria; a data da fonte original continua na matéria. A tarefa busca todas as seções, mas só publica formatos com fonte e revisão suficientes. A ausência de filmes aprovados é registrada, sem preenchimento artificial.
+O build executa `scripts/verificar_publicacoes_editoriais.mjs`: publicações recentes de notícias, artigos, vídeos e acervo Business só entram no site quando o arquivo publicado corresponde ao hash de um manifesto com verificação, evidências, seleção e edição. O antigo workflow `noticias-publicar.yml` foi removido porque promovia rascunhos por pontuação textual sem essa aprovação. Essa regra vale também para o painel: um item recente publicado à mão, sem manifesto, faz o build falhar e o site permanece na versão anterior. A página de entrada e os cards mostram a data da curadoria; a data da fonte original continua na matéria. A tarefa busca todas as seções, mas só publica formatos com fonte e revisão suficientes. A ausência de filmes aprovados é registrada, sem preenchimento artificial.
 
 ## Comandos dos portões
 

@@ -1,0 +1,31 @@
+# Atualiza o radar oficial de IA a cada 6 horas. Regras em docs/RADAR_IA.md.
+name: radar-ia
+on:
+  schedule:
+    - cron: "47 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar-ia
+  cancel-in-progress: false
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt
+      - run: python -m unittest discover -s scripts -p test_radar_ia.py
+      - run: python scripts/coletar_radar_ia.py
+      - name: Commit da coleta
+        run: |
+          git config user.name "harpya-bot"
+          git config user.email "harpya-bot@users.noreply.github.com"
+          git add public/data/radar-ia.json
+          git diff --cached --quiet && echo "sem novidade" && exit 0
+          git commit -m "radar: atualizar anúncios oficiais de IA"
+          git pull --rebase origin main
+          git push

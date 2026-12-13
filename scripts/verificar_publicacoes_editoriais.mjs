@@ -8,6 +8,7 @@ const inicio = '2026-11-19';
 const regras = [
   { pasta: 'src/content/noticias', manifestos: 'curadoria/aprovacoes/tecnologia', campo: 'adicionado_em' },
   { pasta: 'src/content/artigos', manifestos: 'curadoria/aprovacoes/tecnologia', campo: 'adicionado_em' },
+  { pasta: 'src/content/videos', manifestos: 'curadoria/aprovacoes/tecnologia', campo: 'adicionado_em' },
   { pasta: 'src/content/business/acervo', manifestos: 'curadoria/business/aprovacoes', campo: 'revisado_em' },
 ];
 

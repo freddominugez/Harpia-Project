@@ -3,10 +3,10 @@
 // cada um com miniatura real, nível, título, resumo e canal.
 import VideoList from "./VideoList.astro";
 import type { Video } from "../lib/videos";
-interface Props { videos: Video[] }
-const { videos } = Astro.props;
+interface Props { videos: Video[]; novos?: number }
+const { videos, novos = 0 } = Astro.props;
 ---
 <div class="ref-feature-video">
-  <span class="ref-video-label"><span class="ref-vid-tag">Seleção da semana</span><span>um vídeo por nível</span></span>
+  <span class="ref-video-label"><span class="ref-vid-tag">{novos > 0 ? "Novos na curadoria" : "Seleção da semana"}</span><span>{novos > 0 ? "mais recentes primeiro" : "um vídeo por nível"}</span></span>
   <VideoList videos={videos} />
 </div>

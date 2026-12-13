@@ -1,8 +1,9 @@
 // Catálogo de vídeos: tipos, ordem dos níveis e a seleção semanal da página inicial.
 import { lista } from "./conteudo";
+import { comReserva, novidades } from "./curadoria.mjs";
 
 export type Nivel = "Iniciante" | "Intermediário" | "Avançado";
-export type Video = { id: string; titulo: string; canal: string; modulo: number; nivel: Nivel; resumo: string; catalogo: number | null; trilha: string; idioma?: string; dublagem_pt?: boolean; href?: string };
+export type Video = { id: string; titulo: string; canal: string; modulo: number; nivel: Nivel; resumo: string; catalogo: number | null; trilha: string; idioma?: string; dublagem_pt?: boolean; href?: string; adicionado_em?: string; curadoria_em?: string };
 export type Modulo = { numero: number; titulo: string; subtitulo: string; icone: string };
 
 export const VIDEOS = lista<Video & { status?: string; ordem?: number }>(import.meta.glob("../content/videos/*.json", { eager: true }))
@@ -45,4 +46,10 @@ export function selecaoDaSemana(hoje = new Date(), quantos = 3, catalogo: Video[
     }
   }
   return out;
+}
+
+/** Vitrine da home: vídeos que a curadoria publicou nos últimos 30 dias; sem novidade, a seleção da semana. */
+export function vitrineDeVideos(catalogo: Video[] = VIDEOS, modulos: Modulo[] = MODULOS, quantos = 3, hoje = new Date()): { videos: Video[]; novos: number } {
+  const novos = novidades(catalogo, quantos, hoje) as Video[];
+  return { videos: comReserva(novos, selecaoDaSemana(hoje, quantos, catalogo, modulos), quantos) as Video[], novos: novos.length };
 }

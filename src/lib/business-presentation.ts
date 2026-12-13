@@ -17,7 +17,7 @@ export async function getBusinessPresentation() {
   const artigos: ReferenciaEditorial[] = referencias.map(a => ({
     ano: a.data.ano_publicacao ?? (a.data.data ? Number(a.data.data.slice(0, 4)) : null), tipo: a.data.tipo === 'relatorio' ? 'RELATÓRIO' : 'ARTIGO', titulo: a.data.titulo, autores: a.data.autores,
     url: a.data.url, idioma: a.data.idioma, grupo: a.data.trilha,
-    selo: 'arte', rotulo: a.data.evidencia, resumo: a.data.resumo,
+    selo: 'arte', rotulo: a.data.evidencia, resumo: a.data.resumo, curadoria_em: a.data.revisado_em,
   }));
   const livros: Livro[] = acervo.filter(a => a.data.tipo === 'livro').map((a,i) => ({
     titulo: a.data.titulo, autores: a.data.autores, nota: a.data.limites,
@@ -31,7 +31,7 @@ export async function getBusinessPresentation() {
     id: a.data.video_id!, titulo: a.data.titulo, href: recursoPublicadoPath(a.id,a.data.tipo),
     canal: fontes.find(f => f.id === a.data.fonte)?.data.canais.find(c => c.id === a.data.channel_id)?.nome ?? fonteNome(a.data.fonte),
     modulo: TRILHAS_BUSINESS.findIndex(t => t.id === a.data.trilha), nivel: a.data.nivel,
-    resumo: a.data.resumo, catalogo: null, trilha: a.data.trilha, idioma: a.data.idioma,
+    resumo: a.data.resumo, catalogo: null, trilha: a.data.trilha, idioma: a.data.idioma, curadoria_em: a.data.revisado_em,
   }));
   const categorias: Record<string, Categoria> = { fundamentos: 'mercado', consumidor: 'consumidor', estrategia: 'mercado', marcas: 'mercado', clientes: 'consumidor', crescimento: 'mercado', mensuracao: 'mensuracao', gestao: 'gestao' };
   const noticias: Noticia[] = acervo.filter(a => a.data.tipo === 'noticia').map(a => ({
