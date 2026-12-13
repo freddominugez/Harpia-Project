@@ -1,0 +1,31 @@
+{
+  "titulo": "Meta publica Universal Brain, modelo que lê cinco tipos de registro cerebral, com licença só para pesquisa",
+  "resumo": "Treinado em cerca de 113 mil horas de dados públicos de EEG, MEG, fMRI e outros, o modelo tem versões de 46 a 130 milhões de parâmetros, mas a maior ainda não saiu.",
+  "data": "2026-12-11",
+  "categoria": "abertos",
+  "icone": "maquina",
+  "corpo": [
+    "O laboratório de pesquisa fundamental em IA da Meta, o FAIR, colocou no Hugging Face o Universal Brain Model, um único codificador treinado para ler cinco tipos de registro da atividade cerebral: EEG, MEG, EEG intracraniano, ressonância magnética funcional e fNIRS. Hoje cada um desses formatos costuma exigir um modelo próprio. A Technology.org noticiou o lançamento em 11 de dezembro; a ficha de uma das versões no Hugging Face foi criada em 2 de dezembro.",
+    "Segundo a reportagem, o treino usou cerca de 113 mil horas de gravações públicas de 526 estudos e mais de 35 mil participantes. O método esconde 75% dos trechos do sinal e ensina o modelo a preencher as lacunas.",
+    "Há quatro versões disponíveis, de 46 milhões a 130 milhões de parâmetros. A licença é CC BY-NC 4.0, que permite pesquisa mas proíbe uso comercial. Ainda de acordo com a Technology.org, as versões publicadas foram treinadas com só parte dos estudos, e o modelo grande, que está por trás dos melhores resultados divulgados, aparece como previsto para depois.",
+    "A Meta afirma que a família ficou em primeiro lugar nos cinco tipos de registro no NeuralBench, conjunto de testes criado pela própria empresa. Entre os números citados estão 79% de acerto na classificação de fases do sono e 75% das crises epilépticas detectadas com um alarme falso por hora. Essas medições são da empresa e ainda precisam de confirmação independente."
+  ],
+  "harpia": "Modelos abertos para dados cerebrais podem baratear pesquisa em saúde e interfaces cérebro-computador, mas aqui \"aberto\" tem limite: a licença veda uso comercial e o modelo dos melhores resultados não foi publicado. Ler a licença faz parte do letramento em IA.",
+  "fontes": [
+    {
+      "veiculo": "Technology.org",
+      "titulo": "Meta Releases Universal Brain, One Open Model for Five Kinds of Brain Recordings",
+      "url": "https://www.technology.org/2026/12/11/meta-fair-universal-brain-model-eeg-meg-fmri-fnirs/"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "facebook/universal-brain-tiny",
+      "url": "https://huggingface.co/facebook/universal-brain-tiny"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-13",
+  "verificado_em": "2026-12-13",
+  "ordem": 999
+}

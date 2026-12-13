@@ -1,0 +1,31 @@
+{
+  "titulo": "Cisco abre modelo pequeno que detecta dados pessoais em texto e publica as regras do que ele procura",
+  "resumo": "O PII Scanner tem 141 milhões de parâmetros, roda até em CPU e sai sob Apache 2.0 com os dados de treino e as definições de cada uma das 12 categorias.",
+  "data": "2026-12-11",
+  "categoria": "abertos",
+  "icone": "chip",
+  "corpo": [
+    "A Cisco publicou em 11 de dezembro o PII Scanner, um modelo de pesos abertos que encontra identificadores pessoais em textos, como e-mail, telefone, endereço IP, número de passaporte e dados bancários. O modelo está no Hugging Face sob licença Apache 2.0, junto com o conjunto de exemplos de treino e um artigo no arXiv que descreve o método.",
+    "O modelo tem cerca de 141 milhões de parâmetros, é multilíngue e, segundo a Cisco, é leve o bastante para rodar em CPU. Ele foi ajustado a partir do codificador mmBERT-small e marca, numa só passada, quais categorias aparecem no texto e onde está cada trecho.",
+    "A aposta da equipe foi escrever antes uma definição detalhada para cada uma das 12 categorias, chamada de constituição, e só então rotular os dados. Com essas definições, a empresa juntou mais de 70 conjuntos públicos num único corpo de cerca de 1,12 milhão de exemplos. As definições vêm publicadas no repositório, o que permite saber de antemão o que o modelo foi feito para detectar.",
+    "Na comparação feita pela própria Cisco com três detectores de uso comercial, da NVIDIA, da Fastino e da OpenAI, o PII Scanner teve a maior taxa de acerto em 11 de 14 comparações pelos rótulos da empresa e em 9 de 14 pelos rótulos originais dos testes. A Cisco diz ainda que ele processa de 2 a 10 vezes mais texto e usa de 94% a 97% menos memória de GPU. Esses resultados não foram verificados por terceiros."
+  ],
+  "harpia": "Ferramentas abertas para achar dados pessoais ajudam quem precisa cumprir leis como a LGPD antes de mandar textos para sistemas de IA. Publicar as definições de cada categoria é uma prática de transparência que vale observar em outros modelos.",
+  "fontes": [
+    {
+      "veiculo": "Cisco Blogs",
+      "titulo": "Introducing PII Scanner: Detecting More Useful Identifiers at a Fraction of the Cost",
+      "url": "https://blogs.cisco.com/ai/introducing-pii-scanner-detecting-more-useful-identifiers-at-a-fraction-of-the-cost"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "cisco-ai/pii-scanner",
+      "url": "https://huggingface.co/cisco-ai/pii-scanner"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-13",
+  "verificado_em": "2026-12-13",
+  "ordem": 999
+}

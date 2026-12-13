@@ -1,0 +1,32 @@
+{
+  "titulo": "Mais de 50 entidades de educação pedem ao Google que escolas possam desligar os resumos de IA sem perder a busca",
+  "resumo": "Carta enviada a Sundar Pichai em 10 de dezembro, liderada pela ISTE, diz que a decisão sobre IA em sala é dos educadores e que o Google abalou a confiança das escolas.",
+  "data": "2026-12-10",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "Uma coalizão de mais de 50 organizações de educação dos Estados Unidos enviou em 10 de dezembro uma carta ao presidente do Google, Sundar Pichai, pedindo que as redes de ensino possam desativar os resumos gerados por IA na busca sem perder o acesso à busca tradicional. Segundo o Chalkbeat, assinam entidades de superintendentes, sindicatos de professores, grupos de pais e associações de tecnologia educacional. A carta foi coordenada pela ISTE, organização que forma educadores para o uso de tecnologia.",
+    "O impasse começou em 3 de novembro, quando o Google anunciou mudanças em seus produtos de educação. De acordo com a Newsweek, as ferramentas administrativas não permitem desligar os recursos de IA embutidos na busca, como AI Overviews e AI Mode, mantendo a busca comum. As mudanças devem valer no início de 2027.",
+    "A carta afirma que decidir quando e como introduzir tecnologias na sala de aula cabe aos educadores e às famílias. \"In ignoring their feedback, Google has eroded the trust of the education community\", diz o texto, citado pelo Chalkbeat. A coalizão também pede que a empresa faça sessões de escuta com professores e mostre como usa esse retorno nos produtos.",
+    "Enquanto isso, redes grandes agem por conta própria. O distrito de São Francisco disse à Newsweek que desativou os dois recursos nos Chromebooks dos alunos, e o de Los Angeles informou que os suspendeu temporariamente enquanto revê sua política.",
+    "Em nota aos dois veículos, o Google disse compartilhar a preocupação com alunos que usam IA para pular etapas do aprendizado e citou o piloto de um recurso de aprendizagem guiada na busca. A empresa não respondeu se vai mudar a política ou se reunir com a coalizão."
+  ],
+  "harpia": "O caso mostra que letramento em IA também é poder de escolha: escolas querem decidir quando a IA entra na pesquisa dos alunos, em vez de recebê-la como padrão de fábrica. É uma discussão que redes brasileiras, que usam as mesmas ferramentas, também terão de fazer.",
+  "fontes": [
+    {
+      "veiculo": "Chalkbeat",
+      "titulo": "Education groups call on Google to let schools disable AI overviews and use Search",
+      "url": "https://www.chalkbeat.org/2026/12/10/education-groups-ask-google-to-let-schools-disable-ai-overviews/"
+    },
+    {
+      "veiculo": "Newsweek",
+      "titulo": "School Districts Block Google AI as Education Groups Demand Changes",
+      "url": "https://www.newsweek.com/school-districts-block-google-ai-as-education-groups-demand-changes-12819302"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-13",
+  "verificado_em": "2026-12-13",
+  "ordem": 999
+}
