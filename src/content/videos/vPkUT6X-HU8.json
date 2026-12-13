@@ -1,0 +1,16 @@
+{
+  "id": "vPkUT6X-HU8",
+  "titulo": "The Pen-and-Paper LLM: Building a Transformer by Hand, No Code",
+  "canal": "Vizuara",
+  "modulo": 4,
+  "nivel": "Iniciante",
+  "resumo": "Calcula à mão, no quadro, uma frase inteira passando por um transformer no estilo GPT, com vocabulário de 100 tokens e vetores de 4 números: tokenização, embeddings, posição, consultas, chaves e valores. Para quem quer ver cada matriz.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=vPkUT6X-HU8",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-13",
+  "verificado_em": "2026-12-13"
+}
