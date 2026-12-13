@@ -1,0 +1,19 @@
+---
+// Lista compacta de artigos do acervo, com a data da curadoria. Usada na home e na biblioteca.
+import { dataCurta } from "../lib/format";
+import { dataCuradoria } from "../lib/curadoria.mjs";
+import type { ReferenciaEditorial } from "../lib/conteudo";
+interface Props { artigos: ReferenciaEditorial[] }
+const { artigos } = Astro.props;
+---
+<ul class="novos-artigos" role="list">
+  {artigos.map((a) => (
+    <li>
+      <a href={a.href ?? a.url} target={a.href ? undefined : "_blank"} rel={a.href ? undefined : "noopener noreferrer"}>
+        <small>{dataCuradoria(a) && <time datetime={dataCuradoria(a)}>Curadoria: {dataCurta(dataCuradoria(a))}</time>}<span>{a.rotulo}</span></small>
+        <b>{a.titulo}</b>
+        <span class="novos-autores">{a.autores}</span>
+      </a>
+    </li>
+  ))}
+</ul>

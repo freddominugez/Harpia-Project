@@ -104,12 +104,13 @@ O commit dispara o build da Vercel. Confirme que o deploy ficou READY e que a
 home mostra a fonte correta antes de registrar sucesso. Não altere código,
 anúncios, outros conteúdos, regras de acesso ou automações.
 
-## Agendamento no ChatGPT
+## Agendamento
 
-Página privada de acompanhamento:
-https://chatgpt.com/space/page_ad176a70b8708191aa7fcde7cb973e87.
-A tarefa de monitoramento está ativa às 00h37, 06h37, 12h37 e 18h37,
-no fuso America/Fortaleza, e mantém o registro de fonte, notícia, commit,
-publicação e falhas. O controlador da página cuida do registro; a tarefa de
-monitoramento faz as consultas e publica os JSONs, sem solicitar aprovação
-novamente para conteúdo que satisfaça esta autorização.
+O workflow `.github/workflows/radar-ia.yml` executa o coletor a cada 6 horas (minuto 47, UTC),
+roda `test_radar_ia.py` antes e grava somente `public/data/radar-ia.json`. Também pode ser
+disparado à mão na aba Actions. Um canal com erro mantém os anúncios válidos anteriores.
+
+Histórico: até 16 de novembro de 2026 a atualização era feita por uma tarefa do ChatGPT,
+acompanhada em https://chatgpt.com/space/page_ad176a70b8708191aa7fcde7cb973e87. Se ela ainda
+existir, desative-a para não haver duas rotinas gravando o mesmo arquivo. A chamada em português
+de `radar-curadoria.json` continua opcional; sem ela, o site usa o título original.

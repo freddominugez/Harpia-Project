@@ -5,6 +5,7 @@ import PageIntro from "./PageIntro.astro";
 import VideoCard from "./VideoCard.astro";
 import Tag from "./Tag.astro";
 import { VIDEOS as DEFAULT_VIDEOS, MODULOS as DEFAULT_MODULOS, NIVEIS, NIVEL_SLUG, rotuloModulo, type Video, type Modulo } from "../lib/videos";
+import { novidades } from "../lib/curadoria.mjs";
 
 interface Props {
   videos?: Video[]; modulos?: Modulo[]; titulo?: string; lead?: string; criterios?: string[];
@@ -13,6 +14,7 @@ const { videos: VIDEOS = DEFAULT_VIDEOS, modulos: MODULOS = DEFAULT_MODULOS,
   titulo = "LLMs de ponta a ponta, em vídeo", lead, criterios } = Astro.props;
 
 const porModulo = MODULOS.map((m) => ({ m, videos: VIDEOS.filter((v) => v.modulo === m.numero) })).filter((g) => g.videos.length);
+const novos = novidades(VIDEOS, 6) as Video[];
 const canais = new Set(VIDEOS.map((v) => v.canal)).size;
 const contaNivel = (n: string) => VIDEOS.filter((v) => v.nivel === n).length;
 const nPt = VIDEOS.filter((v) => v.idioma === "pt").length;
@@ -36,6 +38,13 @@ const nDub = VIDEOS.filter((v) => v.dublagem_pt).length;
 
   <div class="container page-layout">
     <div class="article" data-catalogo>
+      {novos.length > 0 && (
+        <section class="surface novos-faixa" id="novos" aria-labelledby="h-novos">
+          <h2 id="h-novos">Novos na curadoria</h2>
+          <p>Os vídeos que entraram no catálogo nos últimos 30 dias, do mais novo ao mais antigo.</p>
+          <div class="novos-videos">{novos.map((v) => <VideoCard v={v} />)}</div>
+        </section>
+      )}
       <div class="vfilters surface" role="search" aria-label="Filtrar o catálogo">
         <div class="vfilter-group">
           <span class="vfilter-label" id="rot-nivel">Nível</span>

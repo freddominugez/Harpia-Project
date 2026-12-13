@@ -8,10 +8,25 @@ import { PORTAL_DESCRICAO } from '../lib/ambientes';
 import { NOTICIAS, dataEditorial, urlNoticia } from '../lib/noticias';
 import { getBusinessPresentation } from '../lib/business-presentation';
 import { dataCurta } from '../lib/format';
-const recentes = [
-  { ambiente: 'Tecnologia e Matemática', noticia: NOTICIAS[0] },
-  { ambiente: 'Business', noticia: (await getBusinessPresentation()).noticias[0] },
-].filter(item => item.noticia);
+import { ARTIGOS } from '../lib/conteudo';
+import { VIDEOS } from '../lib/videos';
+import { dataCuradoria, ehNovidade, porCuradoria } from '../lib/curadoria.mjs';
+type Card = { ambiente: string; tipo: string; titulo: string; resumo: string; href: string; data: string; cta: string };
+const business = await getBusinessPresentation();
+const cardNoticia = (ambiente: string, n?: typeof NOTICIAS[number]): Card[] => n ? [{ ambiente, tipo: 'Notícia', titulo: n.titulo, resumo: n.resumo, href: urlNoticia(n), data: dataEditorial(n), cta: 'Leia a matéria' }] : [];
+// O vídeo ou artigo mais novo de cada ambiente. Leva à faixa "Novos na curadoria" enquanto ela existir.
+function cardAcervo(ambiente: string, prefixo: string, videos: typeof VIDEOS, artigos: typeof business.artigos): Card[] {
+  const card = (item: { titulo: string; resumo?: string; autores?: string; canal?: string } | undefined, tipo: string, pagina: string, cta: string): Card[] => item && dataCuradoria(item) ? [{
+    ambiente, tipo, titulo: item.titulo, resumo: item.resumo ?? `${item.autores}. Referência na biblioteca, com link para o original.`,
+    href: `${prefixo}/${pagina}/${ehNovidade(item) ? '#novos' : ''}`, data: dataCuradoria(item), cta,
+  }] : [];
+  return [...card(porCuradoria(videos)[0], 'Vídeo', 'videos', 'Ver nos vídeos'), ...card(porCuradoria(artigos)[0], 'Artigo', 'biblioteca', 'Ver na biblioteca')]
+    .sort((a, b) => b.data.localeCompare(a.data)).slice(0, 1);
+}
+const recentes: Card[] = [
+  ...cardNoticia('Tecnologia e Matemática', NOTICIAS[0]), ...cardNoticia('Business', business.noticias[0]),
+  ...cardAcervo('Tecnologia e Matemática', '', VIDEOS, ARTIGOS), ...cardAcervo('Business', '/business', business.videos, business.artigos),
+];
 ---
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><GoogleTag /><Seo tituloCompleto="Harpya · Dois horizontes, o mesmo rigor" descricao={PORTAL_DESCRICAO} /><link rel="preload" as="image" href="/img/ambientes/harpia-tecnologia.png" /><link rel="preload" as="image" href="/img/ambientes/harpia-business.png" /></head>
@@ -35,7 +50,7 @@ const recentes = [
     </div>
     <section class="portal-recentes" aria-labelledby="portal-recentes-titulo">
       <div class="portal-recentes-cabecalho"><div><span class="eyebrow">Publicações verificadas</span><h2 id="portal-recentes-titulo">Últimas da curadoria</h2></div><p>Data da curadoria editorial. A data da publicação original aparece na matéria.</p></div>
-      <div class="portal-recentes-grade">{recentes.map(({ ambiente, noticia }) => <a class="portal-recente" href={urlNoticia(noticia)}><span>{ambiente}</span><time datetime={dataEditorial(noticia)}>Curadoria: {dataCurta(dataEditorial(noticia))}</time><h3>{noticia.titulo}</h3><p>{noticia.resumo}</p><b>Leia a matéria <span aria-hidden="true">↗</span></b></a>)}</div>
+      <div class="portal-recentes-grade">{recentes.map((c) => <a class="portal-recente" href={c.href}><span>{c.ambiente} · {c.tipo}</span><time datetime={c.data}>Curadoria: {dataCurta(c.data)}</time><h3>{c.titulo}</h3><p>{c.resumo}</p><b>{c.cta} <span aria-hidden="true">↗</span></b></a>)}</div>
     </section>
     <div class="portal-preference"><p>Ao entrar, você pode escolher um ambiente para abrir automaticamente nas próximas visitas. Use “Trocar ambiente” para voltar a esta página.</p><button id="reset-environment">Redefinir preferência de entrada</button></div><p class="portal-status" id="portal-status" role="status" aria-live="polite"></p>
     <section class="portal-about" id="sobre-ambientes" aria-label="Sobre os ambientes"><div><h2>Uma plataforma. Dois acervos.</h2><p>Os mesmos recursos de estudo, leitura e comunidade, com conteúdos e fontes próprios de cada área.</p></div><div><h2>Curadoria com procedência</h2><p>Autoria, referências e limites visíveis. No Business, fontes acadêmicas e executivas do Brasil, dos Estados Unidos e da Europa.</p></div><div><h2>Conhecimento para continuar</h2><p>Trilhas, vídeos, biblioteca e discussões organizados para aprofundar o estudo e formular perguntas melhores.</p></div></section>

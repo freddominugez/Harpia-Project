@@ -2,6 +2,8 @@
 // Item de vídeo do catálogo, empilhado na coluna do seu nível: miniatura real do YouTube, título, canal, idioma e resumo.
 import { thumb, urlVideo, NIVEL_SLUG, type Video } from "../lib/videos";
 import { IDIOMAS } from "../lib/conteudo";
+import { dataCurta } from "../lib/format";
+import { dataCuradoria } from "../lib/curadoria.mjs";
 interface Props { v: Video }
 const { v } = Astro.props;
 const idioma = v.idioma ?? "en";
@@ -14,7 +16,7 @@ const rotuloIdioma = idioma === "pt" ? "Em português" : `Em ${IDIOMAS[idioma].t
   </span>
   <span class="vcard-body">
     <b>{v.titulo}</b>
-    <small>{v.canal} · <span class={`vcard-idioma i-${idioma}`}>{rotuloIdioma}</span></small>
+    <small>{v.canal} · <span class={`vcard-idioma i-${idioma}`}>{rotuloIdioma}</span>{dataCuradoria(v) && <> · <time datetime={dataCuradoria(v)}>curadoria {dataCurta(dataCuradoria(v))}</time></>}</small>
     <span class="vcard-resumo">{v.resumo}</span>
   </span>
 </a>

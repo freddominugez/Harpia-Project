@@ -13,7 +13,7 @@ import { SITE } from "../config";
 interface Props { atual: Noticia; tituloNoH1?: boolean; noticias?: Noticia[]; prefixo?: string; lead?: string; periodicidade?: string; negocios?: boolean }
 const { atual, tituloNoH1 = false, noticias: NOTICIAS = DEFAULT_NOTICIAS, prefixo = '', negocios = false,
   lead = 'O que mudou em inteligência artificial, contado com fonte: letramento, regulação, modelos abertos e pesquisa. Cada matéria aponta para onde a informação pode ser conferida.',
-  periodicidade = 'a cada 2 dias' } = Astro.props;
+  periodicidade = 'diária' } = Astro.props;
 const c = cat(atual.categoria);
 const i = NOTICIAS.findIndex((n) => n.slug === atual.slug);
 const maisRecente = i > 0 ? NOTICIAS[i - 1] : undefined;

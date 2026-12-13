@@ -2,6 +2,9 @@
 import PageIntro from "./PageIntro.astro";
 import Tag from "./Tag.astro";
 import { LIVROS as DEFAULT_LIVROS, ARTIGOS as DEFAULT_ARTIGOS, FONTES_POR_GRUPO as DEFAULT_FONTES, CATEGORIAS_LIVRO as DEFAULT_CATEGORIAS, IDIOMAS, type Livro, type ReferenciaEditorial } from "../lib/conteudo";
+import ArtigosNovos from "./ArtigosNovos.astro";
+import { dataCurta } from "../lib/format";
+import { dataCuradoria, novidades, porCuradoria } from "../lib/curadoria.mjs";
 interface Props {
   livros?: Livro[]; artigos?: ReferenciaEditorial[]; fontes?: typeof DEFAULT_FONTES; categorias?: [string, string][];
   prefixo?: string; lead?: string; livrosDescricao?: string; artigosTitulo?: string; artigosDescricao?: string;
@@ -22,13 +25,23 @@ const nTraduzidos = livros.filter((l) => l.edicao_pt || l.idioma === "pt").lengt
 const idiomasArtigos = [...new Set(artigos.map((a) => a.idioma ?? "en"))].sort((a, b) => (a === "pt" ? -1 : b === "pt" ? 1 : a.localeCompare(b)));
 const contaIdiomaArtigo = (i: string) => artigos.filter((a) => (a.idioma ?? "en") === i).length;
 const nFontes = fontes.reduce((s, g) => s + g.itens.length, 0);
-const ordenados = [...artigos].sort((a, b) => (b.ano ?? 0) - (a.ano ?? 0) || a.titulo.localeCompare(b.titulo));
+// Ano mais recente primeiro; dentro do mesmo ano, o que entrou por último na curadoria.
+const ordenados = (porCuradoria([...artigos].sort((a, b) => a.titulo.localeCompare(b.titulo))) as ReferenciaEditorial[]).sort((a, b) => (b.ano ?? 0) - (a.ano ?? 0));
+const novos = novidades(artigos, 6) as ReferenciaEditorial[];
 ---
   <PageIntro trilha={[{ rotulo: "Biblioteca" }]} eyebrow="Biblioteca" titulo="Livros, artigos e onde pesquisar" lead={lead ?? `${livros.length} livros com capa, resenha curta e onde encontrar. ${nOnline} têm edição online oficial, publicada pelos autores ou pela editora.`}>
     <div class="tag-row">
       <Tag href="#livros">{livros.length} livros</Tag><Tag href="#artigos">{artigos.length} artigos</Tag><Tag href={`${prefixo}/biblioteca/fontes/`}>{nFontes} fontes</Tag><Tag href={`${prefixo}/biblioteca/glossario/`}>Glossário</Tag>
     </div>
   </PageIntro>
+
+  {novos.length > 0 && <section class="section" id="novos" aria-labelledby="h-novos">
+    <div class="container"><div class="surface novos-faixa">
+      <h2 id="h-novos">Novos na curadoria</h2>
+      <p>Os artigos que entraram na biblioteca nos últimos 30 dias, do mais novo ao mais antigo.</p>
+      <ArtigosNovos artigos={novos} />
+    </div></div>
+  </section>}
 
   <section class="section" id="livros">
     <div class="container">
@@ -91,7 +104,7 @@ const ordenados = [...artigos].sort((a, b) => (b.ano ?? 0) - (a.ano ?? 0) || a.t
             <div class="ano">{p.ano ?? "s.d."}</div>
             <div>
               <a href={p.pdf_url ?? p.url} target="_blank" rel="noopener noreferrer">{p.titulo}</a>{p.pdf_url && <span class="paper-pdf">PDF</span>}
-              <div class="v">{p.autores} · {IDIOMAS[p.idioma ?? "en"]}{p.pdf_url && p.pdf_url !== p.url && <> · <a class="paper-pagina" href={p.url} target="_blank" rel="noopener noreferrer">resumo e versões<span class="sr-only">: {p.titulo}</span></a></>}</div>
+              <div class="v">{p.autores} · {IDIOMAS[p.idioma ?? "en"]}{p.pdf_url && p.pdf_url !== p.url && <> · <a class="paper-pagina" href={p.url} target="_blank" rel="noopener noreferrer">resumo e versões<span class="sr-only">: {p.titulo}</span></a></>}{dataCuradoria(p) && <> · <time datetime={dataCuradoria(p)}>curadoria {dataCurta(dataCuradoria(p))}</time></>}</div>
             </div>
             <span class={`tag ${p.selo}`}>{p.rotulo}</span>
           </div>

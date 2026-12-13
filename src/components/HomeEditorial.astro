@@ -4,11 +4,14 @@ import { NOTICIAS, type Noticia } from '../lib/noticias';
 import { ARTIGOS, type ReferenciaEditorial } from '../lib/conteudo';
 import { ANALISES, urlAnalise, type Analise } from '../data/analises';
 import { RADAR, RADAR_FEATURED, RADAR_SOURCES, RADAR_LAST_SUCCESS, radarDate, type RadarItem, type SourceStatus } from '../lib/radar';
+import { porCuradoria } from '../lib/curadoria.mjs';
 interface Props { noticias?: Noticia[]; analise?: Analise | null; artigos?: ReferenciaEditorial[]; radar?: RadarItem[]; destaque?: RadarItem | null; fontes?: SourceStatus[]; ultimoSucesso?: string | null; prefixo?: string; negocios?: boolean; automatico?: boolean }
 const { noticias = NOTICIAS, analise: analysis = ANALISES[0], artigos = ARTIGOS,
   radar = RADAR, destaque = RADAR_FEATURED, fontes = RADAR_SOURCES, ultimoSucesso = RADAR_LAST_SUCCESS,
   prefixo = '', negocios = false, automatico = false } = Astro.props;
-const references: ReferenciaEditorial[] = [...artigos].sort((a,b) => (b.ano ?? 0) - (a.ano ?? 0)).slice(0, 6);
+const porData = porCuradoria(artigos) as ReferenciaEditorial[];
+// Os 3 primeiros já abrem a home, em Artigos Recentes; um acervo pequeno repete itens para completar os 6 cards.
+const references = porData.length >= 9 ? porData.slice(3, 9) : porData.slice(0, 6);
 const companies = new Set<string>();
 const diverse = radar.filter(item => { if (item.id === destaque?.id || companies.has(item.source_id)) return false; companies.add(item.source_id); return true; });
 const selected = [...diverse, ...radar.filter(item => item.id !== destaque?.id && !diverse.some(other => other.id === item.id))].slice(0, 9);
