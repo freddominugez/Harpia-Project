@@ -1,14 +1,14 @@
 {
-  "titulo": "Teste com 41 problemas abertos de física mede agentes de IA avançando em 30 deles, melhor em provas do que em criar soluções novas",
-  "resumo": "O OpenPhysics-Bench, pré-print com 73 autores, usa verificadores automáticos para medir progresso real onde a resposta ótima ainda é desconhecida.",
+  "titulo": "Preprint avalia agentes de IA em 41 problemas abertos de física e relata avanços em 30 deles",
+  "resumo": "O OpenPhysics-Bench usa verificadores programáticos em 50 tarefas de pesquisa; os avanços são resultados dos autores e ainda dependem de avaliação externa.",
   "data": "2026-12-11",
   "categoria": "pesquisa",
   "icone": "lupa",
   "corpo": [
-    "Um grupo de 73 pesquisadores publicou no arXiv, em 11 de dezembro, o OpenPhysics-Bench, um teste que tenta medir se agentes de IA conseguem avançar em problemas de física que ninguém resolveu. São 50 tarefas de pesquisa em sete áreas da física, das quais 41 são problemas em aberto. O trabalho é um pré-print e ainda não passou por revisão de pares.",
+    "Um grupo de 73 pesquisadores publicou no arXiv, em 11 de dezembro, o OpenPhysics-Bench, um teste que tenta medir se agentes de IA conseguem avançar em problemas de física sem solução ótima conhecida. São 50 tarefas de pesquisa em sete áreas da física, das quais 41 são problemas em aberto. O trabalho é um pré-print e ainda não passou por revisão de pares.",
     "A dificuldade de avaliar pesquisa de fronteira é que não existe gabarito. Para contornar isso, cada tarefa parte de um resultado de referência tirado da literatura e usa um verificador automático, escrito em código, que confere se a nova resposta vai além dele. Os autores dizem ter validado o teste com revisão de especialistas, tentativas deliberadas de enganar os verificadores e auditoria das trajetórias dos agentes.",
     "Foram avaliadas 20 combinações de modelo e ambiente de execução, em 1.200 rodadas autônomas, com seis horas de prazo por tarefa. Segundo o artigo, os agentes superaram a referência em 30 dos 41 problemas abertos. Eles se saíram melhor quando o caminho era uma prova rigorosa ou um cálculo certificado do que quando precisavam inventar uma construção nova ou otimizar uma solução.",
-    "Os autores relatam 35 resultados científicos novos, identificados por verificação independente e comparação com a literatura. Entre eles estão distâncias ótimas para sete entradas de tabelas de códigos quânticos de correção de erro, a prova da existência de órbitas periódicas do problema de três corpos e uma configuração de cinco cargas positivas iguais com mais pontos de equilíbrio do que Maxwell havia conjecturado. Esses resultados ainda dependem da avaliação de outros físicos."
+    "Os autores relatam 35 resultados científicos novos, identificados por uma rechecagem interna com outro agente, revisão por especialistas no protocolo e comparação com a literatura. Entre eles estão distâncias ótimas para sete entradas de tabelas de códigos quânticos de correção de erro, a prova da existência de órbitas periódicas do problema de três corpos e uma configuração de cinco cargas positivas iguais com mais pontos de equilíbrio do que Maxwell havia conjecturado. Esses resultados, relatados pelos autores no pré-print, ainda dependem de avaliação externa pela comunidade de física."
   ],
   "harpia": "Medir o que agentes de IA conseguem fazer em pesquisa, e onde falham, é mais útil do que repetir promessas sobre ciência automatizada. O desenho com verificadores e auditoria mostra um caminho para avaliar limites de forma pública e conferível.",
   "fontes": [
@@ -18,7 +18,7 @@
       "url": "https://arxiv.org/abs/2612.18501"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-14",
   "verificado_em": "2026-12-14",

@@ -74,7 +74,7 @@ const novos = novidades(artigos, 6) as ReferenciaEditorial[];
               {l.edicao_pt && <p class="livro-pt"><b>Em português:</b> <cite>{l.edicao_pt.titulo}</cite> ({l.edicao_pt.editora}{l.edicao_pt.ano ? `, ${l.edicao_pt.ano}` : ""})</p>}
               <p class="livro-links">
                 {l.url && <a class="online" href={l.url} target="_blank" rel="noopener noreferrer">Ler online<span class="sr-only"> {l.titulo}</span></a>}
-                {l.compra_url && <a href={l.compra_url} target="_blank" rel="noopener noreferrer">{l.compra_rotulo ?? "Amazon"}{l.edicao_pt ? " (inglês)" : ""}<span class="sr-only">: {l.titulo}</span></a>}
+                {l.compra_url && <a href={l.compra_url} target="_blank" rel="noopener noreferrer">{l.compra_rotulo ?? (new URL(l.compra_url).hostname.includes("amazon") ? "Amazon" : "Consultar na editora")}{l.edicao_pt ? " (inglês)" : ""}<span class="sr-only">: {l.titulo}</span></a>}
                 {l.edicao_pt && !l.edicao_pt.editora.startsWith("edição do autor") && <a href={`https://www.amazon.com.br/s?k=${encodeURIComponent(`${l.edicao_pt.titulo.split(":")[0]} ${l.autores.split(",")[0]}`)}`} target="_blank" rel="noopener noreferrer">Amazon (português)<span class="sr-only">: {l.edicao_pt.titulo}</span></a>}
               </p>
             </div>

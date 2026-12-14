@@ -1,17 +1,17 @@
 {
-  "titulo": "Anthropic publica 490 mil entrevistas sobre o que usuários querem da IA; no Brasil, pedido por IA mais segura fica abaixo da média",
-  "resumo": "Pesquisa feita em 180 países com usuários do Claude mostra que países mais ricos pedem segurança e os mais pobres pedem acesso. A amostra não representa a população.",
+  "titulo": "Anthropic analisa 490 mil entrevistas de usuários do Claude; brasileiros na amostra pedem segurança menos que a média global",
+  "resumo": "Entre voluntários do Claude em 180 países, pedidos por segurança predominam em países mais ricos e pedidos por acesso em países mais pobres; a amostra não representa a população.",
   "data": "2026-12-10",
   "categoria": "letramento",
   "icone": "globo",
   "corpo": [
     "O Anthropic Institute, braço de pesquisa da Anthropic, publicou em 10 de dezembro a análise de 490.074 entrevistas sobre o que as pessoas esperam da inteligência artificial. As conversas duraram cerca de 15 minutos, foram feitas entre 29 de setembro e 7 de outubro de 2026 e reuniram respostas de 180 países. Com autorização dos participantes, 187.098 transcrições foram tornadas públicas para consulta e download.",
-    "As entrevistas foram conduzidas pelo Anthropic Interviewer, ferramenta que usa o próprio Claude para fazer as perguntas, e só puderam participar usuários do Claude.ai e do Claude Code com conta de pelo menos duas semanas. Segundo a TechCrunch, a empresa reconhece que os participantes não formam uma amostra representativa da população e que a adesão voluntária cria viés de autosseleção. A classificação das respostas também foi feita pelo Claude, a partir de categorias criadas com 19.100 entrevistas e depois revisadas à mão pela equipe.",
+    "As entrevistas foram conduzidas pelo Anthropic Interviewer, ferramenta que usa o próprio Claude para fazer as perguntas, e só puderam participar usuários do Claude.ai e do Claude Code com conta de pelo menos duas semanas. A metodologia da Anthropic reconhece que os participantes não formam uma amostra representativa da população e que a adesão voluntária cria viés de autosseleção. A classificação das respostas também foi feita pelo Claude, a partir de categorias criadas com 19.100 entrevistas e depois revisadas à mão pela equipe.",
     "Perguntados sobre o que a Anthropic deveria fazer, 32% pediram uma IA desenvolvida com mais segurança, 27% pediram mais acesso, por preço menor ou limites de uso maiores, e 20% pediram que a tecnologia ajude as pessoas e a sociedade. Segurança foi o pedido principal na América do Norte, na Europa, no Leste Asiático e na Oceania; acesso liderou na África, na América Latina, no Oriente Médio e no Sul e Sudeste da Ásia. A empresa calcula correlação de 0,886 entre a riqueza do país e a parcela que pede mais segurança.",
-    "No Brasil, foram 31.907 entrevistas. Delas, 21,1% pediram IA mais segura, abaixo da média global, e 4,5% disseram que a IA é cara demais. Na América Latina, a educação foi a área que mais gente quer ver transformada pela IA, como na África e no Sul da Ásia.",
+    "No Brasil, foram 31.907 entrevistas. Delas, 21,1% pediram IA mais segura, abaixo da média global dos entrevistados, e 4,5% disseram que a IA é cara demais. Na América Latina, a educação foi a área que mais gente quer ver transformada pela IA, como na África e no Sul da Ásia.",
     "Entre as pessoas que disseram que a IA mudou sua situação econômica, 76% relataram melhora e 24% relataram prejuízo, segundo a análise. Profissionais de áreas criativas foram os que mais disseram ter perdido trabalho ou clientes. Muitos entrevistados também disseram temer perder a capacidade de pensar por conta própria. Os números são da Anthropic e não passaram por verificação externa."
   ],
-  "harpia": "É um dos maiores retratos de como pessoas comuns entendem e usam IA, com dados por país, incluindo o Brasil, e transcrições abertas para pesquisa. Os limites da amostra, só usuários do Claude e por adesão, precisam acompanhar qualquer uso desses números em aula ou em política pública.",
+  "harpia": "É um dos maiores retratos de como usuários voluntários do Claude entendem e usam IA, com dados por país, incluindo o Brasil, e transcrições abertas para pesquisa. Os limites da amostra, só usuários do Claude e por adesão, precisam acompanhar qualquer uso desses números em aula ou em política pública.",
   "fontes": [
     {
       "veiculo": "Anthropic Institute",
@@ -24,12 +24,12 @@
       "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/"
     },
     {
-      "veiculo": "TechCrunch",
-      "titulo": "Claude users' biggest request is AI safety",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      "veiculo": "Anthropic Institute",
+      "titulo": "What half a million people want from AI (relatório em PDF)",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/what-half-a-million-people-want-from-ai.pdf"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-14",
   "verificado_em": "2026-12-14",

@@ -1,0 +1,29 @@
+{
+  "titulo": "BCG: 21% das organizações consultadas relatam manipulação de seus sistemas de IA",
+  "resumo": "Pesquisa com mil líderes registra 21% de relatos de manipulação da própria IA e 32% de exposição de dados por ferramentas ou pipelines; são respostas declaradas.",
+  "fonte": "bcg",
+  "url": "https://www.bcg.com/press/8december2026-attackers-new-target-organizations-ai",
+  "tipo": "noticia",
+  "trilha": "gestao",
+  "autores": "Boston Consulting Group · Center for Leadership in Cyber Strategy",
+  "data": "2026-12-08",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Comunicado original de 8 de dezembro e relatório integral de 40 páginas consultados em 14 de dezembro de 2026. Microdados, questionário completo e incidentes individuais não foram auditados.",
+  "evidencia": "Pesquisa BCG Cyber x AI 2026 com 1.000 líderes de uma rede profissional por convite, entrevistados entre 27 de agosto e 5 de outubro. O relatório informa bases de 883 e 887 respostas de organizações usuárias ou fornecedoras para as duas perguntas sobre a própria IA.",
+  "limites": "A amostra por convite e os resultados autorrelatados não estimam a incidência global nem comprovam cada incidente. Os 59% de aumento de ataques bem-sucedidos e os 80% de maior sofisticação tratam de ataques cibernéticos em geral, não somente de IA. Comparações entre grupos são associativas e não causais. A BCG presta serviços de estratégia, IA e segurança.",
+  "status": "publicado",
+  "justificativa": "Separa riscos sobre sistemas de IA de ataques cibernéticos gerais e oferece perguntas verificáveis sobre inventário, testes, contenção e responsabilidade executiva.",
+  "revisor": "business_verify_14",
+  "revisado_em": "2026-12-14",
+  "corpo": [
+    "A Boston Consulting Group publicou em 8 de dezembro o relatório Cyber x AI 2026 sobre riscos e defesa de sistemas de inteligência artificial. A pesquisa ouviu mil líderes entre 27 de agosto e 5 de outubro, recrutados em uma rede profissional por convite e verificados quanto à identidade. Trata-se de respostas dos participantes, não de uma medição independente de incidentes ou de uma amostra representativa de todas as empresas.",
+    "Entre organizações usuárias ou fornecedoras de IA e segurança que responderam às perguntas, 21% relataram manipulação da própria IA, como injeção de instruções ou envenenamento de dados, e 32% relataram exposição de informações sensíveis por ferramentas ou pipelines de IA. As bases foram, respectivamente, 883 e 887 respostas. O relatório define própria IA como sistemas que a organização usa ou desenvolve; as respostas não identificam a gravidade nem confirmam cada evento por auditoria externa.",
+    "Outros dois percentuais do estudo medem questão diferente: 59% dos líderes dizem que ataques cibernéticos bem-sucedidos contra sua organização aumentaram nos 12 meses anteriores, e 80% percebem ataques mais sofisticados. As perguntas abrangem todos os ataques, não apenas os que usam ou atingem IA. O grupo que declarou ter programa financiado de defesa também relatou mais inventário e testes de controles, mas a comparação é observacional e não demonstra que o programa causou a diferença.",
+    "Para um gestor, a BCG recomenda mapear onde a IA opera e a que dados tem acesso, testar controles com cenários realistas, ensaiar a interrupção de um sistema em execução e designar uma pessoa responsável pelos riscos. Essas são recomendações da consultoria, que vende serviços de estratégia e segurança. Cada organização precisa testar os controles e registrar seus próprios incidentes antes de usar os percentuais da pesquisa para decidir investimentos."
+  ],
+  "referencias": [
+    "https://www.bcg.com/press/8december2026-attackers-new-target-organizations-ai",
+    "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf"
+  ]
+}

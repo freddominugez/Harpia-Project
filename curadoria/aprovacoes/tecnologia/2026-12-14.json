@@ -1,0 +1,396 @@
+{
+  "data": "2026-12-14",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-10-anthropic-490-mil-entrevistas-o-que-pessoas-querem-da-ia.json",
+      "sha256": "302e8834a9d9b1b1a9606a8fd34e5822755cdf64168eb12f6b7784bd804614b0",
+      "pauta": {
+        "responsavel": "tech_pauta_14",
+        "justificativa": "Pesquisa qualitativa primária com grande volume e recorte brasileiro, exigindo transparência sobre adesão voluntária e população observada."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_14",
+        "consultado_em": "2026-12-14",
+        "evidencias": [
+          "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+          "https://institute.anthropic.com/your-thoughts-on-ai/about/",
+          "https://institute.anthropic.com/your-thoughts-on-ai/analysis/what-half-a-million-people-want-from-ai.pdf"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A Anthropic analisou 490.074 entrevistas de usuários voluntários do Claude entre 29/9 e 7/10 e publicou 187.098 transcrições autorizadas.",
+            "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+            "resultado": "confirmada",
+            "local": "Analysis, abertura e How we set up this study."
+          },
+          {
+            "texto": "Método usa entrevistas do Claude, codificação auxiliada por modelo e amostra de adesão voluntária, sem representar a população.",
+            "url": "https://institute.anthropic.com/your-thoughts-on-ai/about/",
+            "resultado": "confirmada",
+            "local": "About this study, entrevistas, análise e Study limitations."
+          },
+          {
+            "texto": "Tabela da fonte registra 31.907 entrevistas do Brasil, 21,1% pedindo mais segurança e 4,5% citando custo, abaixo da média global dos entrevistados para segurança.",
+            "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/what-half-a-million-people-want-from-ai.pdf",
+            "resultado": "confirmada",
+            "local": "PDF, figuras e tabelas das páginas 4–5."
+          },
+          {
+            "texto": "Os 76% de impacto econômico positivo são proporção de relatos de participantes que mencionaram efeito na própria situação, não de todos os entrevistados.",
+            "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/",
+            "resultado": "qualificada",
+            "local": "Analysis, Figure 6 e denominadores de relatos."
+          }
+        ],
+        "escopo": "Análise, metodologia e PDF primários consultados; classificação da Anthropic não reproduzida, dados limitados a usuários voluntários do Claude."
+      },
+      "selecao": {
+        "responsavel": "tech_select_14",
+        "nota": 4.3,
+        "justificativa": "Base qualitativa extensa com recorte brasileiro, desde que denominadores, viés de seleção e natureza autorrelatada acompanhem cada número.",
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.6,
+          "utilidade": 4.3,
+          "atualidade": 4.5,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_14",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "751bb49157fc1149d95a368e1a0bee1156f65eac7733c88f053ecaaa40ed66f8"
+    },
+    {
+      "path": "src/content/noticias/2026-12-11-openphysics-bench-agentes-ia-problemas-abertos-fisica.json",
+      "sha256": "58aafefadc4acc9dd6ca41951688b0c34cd2b9fac7906461aa25d16adf75b9d4",
+      "pauta": {
+        "responsavel": "tech_pauta_14",
+        "justificativa": "Preprint de avaliação de agentes em problemas físicos abertos, com verificadores programáticos e limites de confirmação externa."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_14",
+        "consultado_em": "2026-12-14",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.18501",
+          "https://arxiv.org/html/2612.18501v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint de Yixiong Chen e 72 coautores foi submetido em 11/12/2026, sem revisão por pares declarada.",
+            "url": "https://arxiv.org/abs/2612.18501",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autores e histórico."
+          },
+          {
+            "texto": "Benchmark contém 50 tarefas em sete áreas, 41 problemas abertos, 20 configurações e 1.200 rodadas com seis horas por tarefa.",
+            "url": "https://arxiv.org/abs/2612.18501",
+            "resultado": "confirmada",
+            "local": "Resumo e seções de método."
+          },
+          {
+            "texto": "Autores relatam avanços além da referência em 30/41 problemas e 35 resultados considerados inéditos no seu protocolo.",
+            "url": "https://arxiv.org/html/2612.18501v1",
+            "resultado": "confirmada",
+            "local": "Seções de avaliação e 5.4; resultados atribuídos aos autores."
+          },
+          {
+            "texto": "Rechecagem independente é etapa interna com outro agente e revisão por especialistas, não validação externa da comunidade científica.",
+            "url": "https://arxiv.org/html/2612.18501v1",
+            "resultado": "qualificada",
+            "local": "Seção 5.4 e apêndice; funil dos resultados."
+          }
+        ],
+        "escopo": "Resumo e HTML do preprint consultados; experimentos e provas não reproduzidos e resultados físicos não validados externamente nesta curadoria."
+      },
+      "selecao": {
+        "responsavel": "tech_select_14",
+        "nota": 4.2,
+        "justificativa": "Método e verificadores são informativos para avaliar agentes de pesquisa, mas os avanços são alegações de preprint que exigem revisão externa.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.6,
+          "utilidade": 4.2,
+          "atualidade": 4.6,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_14",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "debe034b90bef22c5e148ef0ccc17ecacc7b01c1241c91da75338f7a096a940e"
+    },
+    {
+      "path": "src/content/artigos/2026-configuring-project-then-quantize-embedding-compre.json",
+      "sha256": "8a87d1a0ccb8fe393fd81a540c8d97c3dcb41382c34660ea79b2b6ea26bc44d3",
+      "pauta": {
+        "responsavel": "tech_pauta_14",
+        "justificativa": "Estudo original de compressão de embeddings com lei de distorção, previsão de recall e hipóteses explícitas."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_14",
+        "consultado_em": "2026-12-14",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.17664",
+          "https://arxiv.org/html/2612.17664v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint de Mariano Tepper, Tommaso Teofili e Thomas Veasey foi submetido em 10/12/2026.",
+            "url": "https://arxiv.org/abs/2612.17664",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e histórico arXiv."
+          },
+          {
+            "texto": "Lei de distorção é exata em média sobre rotações aleatórias, não para cada rotação específica.",
+            "url": "https://arxiv.org/html/2612.17664v1",
+            "resultado": "confirmada",
+            "local": "Resumo, formulação teórica e seção 6."
+          },
+          {
+            "texto": "Experimentos cobrem 16 conjuntos; erro mediano de distorção 0,3% e erro médio de recall 0,6 ponto percentual apenas em configurações com recall de pelo menos 80%.",
+            "url": "https://arxiv.org/abs/2612.17664",
+            "resultado": "confirmada",
+            "local": "Resumo e resultados."
+          },
+          {
+            "texto": "Latência de consulta, índice e rotações estruturadas não são demonstrados no ensaio.",
+            "url": "https://arxiv.org/html/2612.17664v1",
+            "resultado": "qualificada",
+            "local": "Limitações nas seções 6 e 8."
+          }
+        ],
+        "escopo": "Abs e HTML originais consultados; preprint sem reprodução independente dos experimentos nem garantia de recall fora das hipóteses."
+      },
+      "selecao": {
+        "responsavel": "tech_select_14",
+        "nota": 4.4,
+        "justificativa": "Método combina resultado teórico e teste em 16 bases, útil para escolhas de dimensão e bits, com domínio de validade registrado.",
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.5,
+          "utilidade": 4.5,
+          "atualidade": 4.4,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_14",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "fe8cf6a3e8ce98f3bf4184672c22e36ce1263631edea81332ce4dedc3bb22dab"
+    },
+    {
+      "path": "src/content/artigos/2026-starved-by-attention-mitigating-silent-expert-deat.json",
+      "sha256": "570c2135b35f5ef6e12852592881e6bc63ef820775b04e0d3297e5f026153a9e",
+      "pauta": {
+        "responsavel": "tech_pauta_14",
+        "justificativa": "Estudo de falha silenciosa de especialistas MoE e correção temporária com resultados e limites quantificados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_14",
+        "consultado_em": "2026-12-14",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.17604",
+          "https://arxiv.org/html/2612.17604v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint de Hongye Jin e nove coautores foi submetido em 10/12/2026.",
+            "url": "https://arxiv.org/abs/2612.17604",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e histórico arXiv."
+          },
+          {
+            "texto": "Perda auxiliar temporária de previsão do próximo token na primeira camada MoE é removida após começo do treino, sem custo permanente de inferência declarado.",
+            "url": "https://arxiv.org/html/2612.17604v1",
+            "resultado": "confirmada",
+            "local": "Resumo e seção do método."
+          },
+          {
+            "texto": "Autores relatam menos de 0,4% FLOPs extras e 1,20 vezes eficiência segundo lei de escala ajustada pelos autores.",
+            "url": "https://arxiv.org/abs/2612.17604",
+            "resultado": "confirmada",
+            "local": "Resumo e resultados."
+          },
+          {
+            "texto": "Os ensaios usam backbone Pre-Norm e poucos seeds; generalização para outras arquiteturas e regimes fica em aberto.",
+            "url": "https://arxiv.org/html/2612.17604v1",
+            "resultado": "qualificada",
+            "local": "Seção 6, limitações."
+          }
+        ],
+        "escopo": "Abs e HTML do preprint consultados; treinamento de 60–180B não reproduzido e resultados não revisados por pares nesta curadoria."
+      },
+      "selecao": {
+        "responsavel": "tech_select_14",
+        "nota": 4.3,
+        "justificativa": "Falha de treinamento relevante para MoE e intervenção simples, com custos e limites relatados sem tratar ajuste de escala como ganho universal.",
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.5,
+          "utilidade": 4.3,
+          "atualidade": 4.5,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_14",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "ddb8887d7ebe2ab7309c75df0fbc4081c2c0161e202c8e5da00587c5e2de5826"
+    },
+    {
+      "path": "src/content/videos/RqDxHjiGmdQ.json",
+      "sha256": "52ca66af8c7e21b552411d7eb21074af869a4969044b5bf101aefa6e35b9a378",
+      "pauta": {
+        "responsavel": "tech_pauta_14",
+        "justificativa": "Sessão técnica da PyTorch sobre reuso de prefixo KV em Android com aparelhos, modelos e medições descritos."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_14",
+        "consultado_em": "2026-12-14",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=RqDxHjiGmdQ"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed confirma título e canal PyTorch Foundation para o ID RqDxHjiGmdQ.",
+            "url": "https://www.youtube.com/watch?v=RqDxHjiGmdQ",
+            "resultado": "confirmada",
+            "local": "YouTube oEmbed e página watch."
+          },
+          {
+            "texto": "Descrição publicada pelo canal cita Android, Dimensity 9500s, LFM2.5/SmolLM3 e tempos de prefill.",
+            "url": "https://www.youtube.com/watch?v=RqDxHjiGmdQ",
+            "resultado": "qualificada",
+            "local": "Descrição e capítulos da página do vídeo."
+          }
+        ],
+        "escopo": "oEmbed, descrição e capítulos consultados; vídeo não assistido integralmente e medições não reproduzidas."
+      },
+      "selecao": {
+        "responsavel": "tech_select_14",
+        "nota": 4.2,
+        "justificativa": "Demonstração de caso mensurado em dispositivo real, distinta dos vídeos gerais de cache KV, com detalhes técnicos na descrição.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.3,
+          "utilidade": 4.4,
+          "atualidade": 4.4,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_14",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "914e4adeee59765d7bb67efd73d194b62397f8c490612e2041f1cee223fa7612"
+    },
+    {
+      "path": "src/content/videos/xteTyvYX4G0.json",
+      "sha256": "d0cfbd10716046e64e9255ca6512ca0f97bff7822b0a1fe5717dc5914d96b6a2",
+      "pauta": {
+        "responsavel": "tech_pauta_14",
+        "justificativa": "Comparação técnica de FSDP2 e ZeRO com modelo, dados e GPUs nomeados em sessão PyTorch."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_14",
+        "consultado_em": "2026-12-14",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=xteTyvYX4G0"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed confirma título e canal PyTorch Foundation para o ID xteTyvYX4G0.",
+            "url": "https://www.youtube.com/watch?v=xteTyvYX4G0",
+            "resultado": "confirmada",
+            "local": "YouTube oEmbed e página watch."
+          },
+          {
+            "texto": "Descrição informa mesmo modelo de 3B e dados, A100x4/L4x4, memória e vazão comparadas.",
+            "url": "https://www.youtube.com/watch?v=xteTyvYX4G0",
+            "resultado": "qualificada",
+            "local": "Descrição e capítulos da página do vídeo."
+          }
+        ],
+        "escopo": "oEmbed, descrição e capítulos consultados; vídeo não assistido integralmente e comparação não reproduzida."
+      },
+      "selecao": {
+        "responsavel": "tech_select_14",
+        "nota": 4.2,
+        "justificativa": "Comparação de treinamento com controles de modelo e dados descritos, útil a quem escolhe infraestrutura; não generaliza a todo hardware.",
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.3,
+          "utilidade": 4.4,
+          "atualidade": 4.4,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_14",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "5f10146a0e53958e0cc89099838694109f734ca622e42cbfe70bda8ecb6fea3c"
+    },
+    {
+      "path": "src/content/livros/ai-engineering-chip-huyen-oreilly.json",
+      "sha256": "60c0abe09da0ad678dcf321b1c1242d55c0fa847eea92de2e49471419bc1d21e",
+      "pauta": {
+        "responsavel": "tech_pauta_14",
+        "justificativa": "Avaliação semanal de livro de engenharia de IA; autoria oficial e sumário disponíveis, acesso integral comercial."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_14",
+        "consultado_em": "2026-12-14",
+        "evidencias": [
+          "https://huyenchip.com/books/",
+          "https://github.com/chiphuyen/aie-book",
+          "https://github.com/chiphuyen/aie-book/blob/main/ToC.md"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Autora Chip Huyen identifica AI Engineering como livro da O’Reilly de 2025 sobre aplicações com modelos de fundação.",
+            "url": "https://huyenchip.com/books/",
+            "resultado": "confirmada",
+            "local": "Página oficial Books da autora."
+          },
+          {
+            "texto": "Sumário e materiais oficiais da autora abrangem avaliação, RAG, agentes, ajuste fino, custo e latência.",
+            "url": "https://github.com/chiphuyen/aie-book/blob/main/ToC.md",
+            "resultado": "confirmada",
+            "local": "ToC.md e README do repositório autoral."
+          },
+          {
+            "texto": "A ficha do Harpya não oferece livro integral gratuito nem usa capa de terceiro; o link comercial identifica a edição.",
+            "url": "https://huyenchip.com/books/",
+            "resultado": "qualificada",
+            "local": "Página Books da autora e links para compra."
+          }
+        ],
+        "escopo": "Página e sumário oficiais da autora consultados; catálogo O’Reilly consultado para ISBN/edição, mas bloqueia verificação HTTP automática; livro integral não lido e nenhuma capa de terceiro reutilizada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_14",
+        "nota": 4.2,
+        "justificativa": "Livro de referência com autoria e sumário oficiais, card útil às trilhas e sem resenha que simule leitura integral ou imagem sem licença.",
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.5,
+          "utilidade": 4.5,
+          "atualidade": 3.6,
+          "clareza": 4.3
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_14",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "b9207486d7fde19bfba7a64a162ff54ba9d11dc540b3e754f2dfafaf44598fb1"
+    }
+  ]
+}

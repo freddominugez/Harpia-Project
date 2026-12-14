@@ -1,0 +1,122 @@
+{
+  "data": "2026-12-14",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-14-bcg-seguranca-sistemas-ia-pesquisa-lideres.json",
+      "sha256": "d5dea54991a09417da2d1acd81419b466187d919b41e121298b1689a7c20d3e9",
+      "sha256_publicado": "a672bd918059a3281d88d7cea4ecb309cc5347059a551eaf2070cc843ab001ed",
+      "pauta": "business_pauta_14",
+      "verificacao": {
+        "responsavel": "business_verify_14",
+        "consultado_em": "2026-12-14",
+        "escopo": "Relatório original de 40 páginas e comunicado da BCG consultados. Pesquisa declaratória, por convite em rede profissional e sem auditoria independente de incidentes; percentuais de ataque cibernético geral não são percentuais de ataque à IA. Recomendações da consultoria têm interesse comercial. Não se atribui causalidade à comparação entre grupos.",
+        "evidencias": [
+          "https://www.bcg.com/press/8december2026-attackers-new-target-organizations-ai",
+          "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A BCG publicou o relatório Cyber x AI 2026 em dezembro de 2026 e o comunicado em 8 de dezembro.",
+            "url": "https://www.bcg.com/press/8december2026-attackers-new-target-organizations-ai",
+            "resultado": "confirmada",
+            "local": "Título e data do comunicado; capa do PDF, p. 1."
+          },
+          {
+            "texto": "A pesquisa ouviu 1.000 líderes de 27 de agosto a 5 de outubro de 2026 em rede profissional por convite; resultados são autodeclarados.",
+            "url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+            "resultado": "confirmada",
+            "local": "Metodologia, PDF p. 3."
+          },
+          {
+            "texto": "21% relataram manipulação da própria IA entre 883 respostas e 32% exposição de dados por ferramentas ou pipelines entre 887 respostas.",
+            "url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+            "resultado": "qualificada",
+            "local": "Gráficos e bases por pergunta, PDF p. 8; sem validação externa dos incidentes."
+          },
+          {
+            "texto": "59% relataram aumento de ataques bem-sucedidos e 80% ataques mais sofisticados, em perguntas sobre ataques cibernéticos gerais.",
+            "url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+            "resultado": "qualificada",
+            "local": "Resumo e gráficos, PDF pp. 4 e 7; não restritos a IA."
+          },
+          {
+            "texto": "A comparação de práticas de organizações com programa financiado de defesa é observacional e não estabelece causalidade.",
+            "url": "https://web-assets.bcg.com/d5/dc/5206179d46da972c2994f411bc10/2026-cs-ai-report-dec-2026.pdf",
+            "resultado": "qualificada",
+            "local": "Comparação entre grupos e metodologia do relatório; não há experimento de intervenção."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_14",
+        "nota": 8.2,
+        "justificativa": "Pesquisa recente e diretamente aplicável à gestão de risco de IA, com amostra, datas e denominadores descritos; ressalvas sobre autorrelato, seleção por convite e interesse comercial estão explícitas.",
+        "criterios": {
+          "rigor": 7.8,
+          "relevancia": 8.8,
+          "utilidade": 8.5,
+          "atualidade": 8.8,
+          "clareza": 8.7,
+          "conflitos": 7.0
+        }
+      },
+      "publicacao": "business_edit_14"
+    },
+    {
+      "path": "src/content/business/acervo/2026-12-14-wharton-building-trustworthy-consumer-ai.json",
+      "sha256": "386ade2c98aa6108611aa46c1df51b6615652abacac05ddfc39a8da45537c839",
+      "sha256_publicado": "0fc26d3ae131066651465451c23368f585e4a5a369ace8aa1cf0f6cb925254d1",
+      "pauta": "business_pauta_14",
+      "verificacao": {
+        "responsavel": "business_verify_14",
+        "consultado_em": "2026-12-14",
+        "escopo": "Metadados, oEmbed, videoDetails e descrição oficial do vídeo e do canal Wharton School consultados. A palestra não foi assistida integralmente. Apenas identidade, data, duração e tema anunciado foram verificados; nenhuma fala interna, slide ou resultado empírico é atestado.",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=gmmvzYJZMGs",
+          "https://www.youtube.com/channel/UCU9Z1eLsDa_meEfsmx-Ys0w"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A Wharton School publicou Building Trustworthy Consumer AI em seu canal institucional do YouTube.",
+            "url": "https://www.youtube.com/watch?v=gmmvzYJZMGs",
+            "resultado": "confirmada",
+            "local": "Título, canal e descrição na página e metadados do vídeo."
+          },
+          {
+            "texto": "O vídeo foi publicado em 30 de outubro de 2026 e dura 2.441 segundos.",
+            "url": "https://www.youtube.com/watch?v=gmmvzYJZMGs",
+            "resultado": "confirmada",
+            "local": "videoDetails da página oficial do vídeo; duração 40min41s."
+          },
+          {
+            "texto": "A descrição identifica Faye Iosotaluno e apresenta confiança, agência e bem-estar em IA para consumidores como tema da palestra.",
+            "url": "https://www.youtube.com/watch?v=gmmvzYJZMGs",
+            "resultado": "qualificada",
+            "local": "Descrição oficial do vídeo; temas anunciados, sem revisão integral da fala."
+          },
+          {
+            "texto": "O Channel ID institucional informado para a Wharton School é UCU9Z1eLsDa_meEfsmx-Ys0w.",
+            "url": "https://www.youtube.com/channel/UCU9Z1eLsDa_meEfsmx-Ys0w",
+            "resultado": "confirmada",
+            "local": "Identidade do canal YouTube e metadados do vídeo."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_14",
+        "nota": 7.4,
+        "justificativa": "Palestra institucional com autora identificada e tema relevante para gestores de produto de IA; o card limita-se ao tema anunciado e informa que o audiovisual não foi revisado integralmente nem apresenta estudo empírico na descrição.",
+        "criterios": {
+          "rigor": 6.8,
+          "relevancia": 8.0,
+          "utilidade": 7.7,
+          "atualidade": 7.2,
+          "clareza": 8.1,
+          "conflitos": 7.2
+        }
+      },
+      "publicacao": "business_edit_14"
+    }
+  ]
+}
