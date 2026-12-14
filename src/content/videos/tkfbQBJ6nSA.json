@@ -1,0 +1,16 @@
+{
+  "id": "tkfbQBJ6nSA",
+  "titulo": "TorchTitan for Post-Training: RL, Multimodal, and Small Open Models - Tianyu Liu, Meta",
+  "canal": "PyTorch Foundation",
+  "modulo": 7,
+  "nivel": "Avançado",
+  "resumo": "Apresenta o TorchTitan como pilha única de pós-treino: RL com motor de inferência usando o mesmo código de modelo, LoRA e treino em baixa precisão. Para quem faz RL e ajuste fino em modelos abertos.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=tkfbQBJ6nSA",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-14",
+  "verificado_em": "2026-12-14"
+}

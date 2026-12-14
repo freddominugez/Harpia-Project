@@ -1,0 +1,16 @@
+{
+  "id": "xteTyvYX4G0",
+  "titulo": "FSDP2 vs DeepSpeed ZeRO, Measured: Where Distributed Training Memory and Throughput... - S. Tanaka",
+  "canal": "PyTorch Foundation",
+  "modulo": 6,
+  "nivel": "Intermediário",
+  "resumo": "Compara FSDP2 e DeepSpeed ZeRO no mesmo modelo de 3B e nos mesmos dados, em clusters A100 e L4, medindo memória e vazão. Para quem treina ou adapta modelos em infraestrutura própria.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=xteTyvYX4G0",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-14",
+  "verificado_em": "2026-12-14"
+}

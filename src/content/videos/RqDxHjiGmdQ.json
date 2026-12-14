@@ -1,0 +1,16 @@
+{
+  "id": "RqDxHjiGmdQ",
+  "titulo": "When the KV Cache Cannot Roll Back: Prefix Reuse on Android - Alpha Romer Coma & Arjhine Ty",
+  "canal": "PyTorch Foundation",
+  "modulo": 10,
+  "nivel": "Avançado",
+  "resumo": "Mostra como reaproveitar o prefixo do cache KV num celular Android quando o runtime não permite desfazer parte do cache, com tempos de prefill medidos em aparelho real. Para quem roda agentes em dispositivo.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=RqDxHjiGmdQ",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-14",
+  "verificado_em": "2026-12-14"
+}

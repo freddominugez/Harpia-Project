@@ -1,0 +1,16 @@
+{
+  "id": "noevEaH5PUQ",
+  "titulo": "Rethinking Model Loading: safetensors, Portability, and IBM Spyre - Takeshi Yoshimura, IBM Research",
+  "canal": "PyTorch Foundation",
+  "modulo": 10,
+  "nivel": "Intermediário",
+  "resumo": "Explica o custo de carregar checkpoints safetensors e as conversões de tipo e de layout exigidas por aceleradores, a partir do fastsafetensors. Para quem cuida de deploy e tempo de partida de modelos.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=noevEaH5PUQ",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-14",
+  "verificado_em": "2026-12-14"
+}
