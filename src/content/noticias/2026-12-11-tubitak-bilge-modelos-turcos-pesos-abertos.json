@@ -1,0 +1,36 @@
+{
+  "titulo": "Centro público de pesquisa da Turquia abre os pesos do Bilge, família de modelos treinada do zero com prioridade para o turco",
+  "resumo": "O Bilge-9B tem 9 bilhões de parâmetros e sai no Hugging Face sob licença própria baseada na Apache 2.0, com termos extras e acesso mediante aceite.",
+  "data": "2026-12-11",
+  "categoria": "abertos",
+  "icone": "globo",
+  "corpo": [
+    "O TÜBİTAK BİLGEM, centro de pesquisa ligado ao conselho científico do governo turco, liberou no Hugging Face três modelos da família Bilge, voltada ao idioma turco. As fichas dos modelos foram atualizadas em 11 de dezembro, mesmo dia em que o site ShiftDelete.Net noticiou a liberação para download.",
+    "O principal é o Bilge-9B-base, com cerca de 9,03 bilhões de parâmetros e a mesma arquitetura do Qwen3. Segundo a ficha publicada, ele foi treinado do zero com dados em turco, inglês, matemática e código. É um modelo base: completa textos, mas não segue instruções em formato de conversa. Junto com ele saíram o Bilge-embedding-1B, para busca e comparação de textos, e o Bilge-gemma3-27b-translate, de tradução, construído sobre o Gemma 3 27B do Google.",
+    "A licença não é a Apache 2.0 pura. O Bilge-9B e o modelo de embeddings usam a Bilge Community License, que, segundo a ficha, incorpora a Apache 2.0 com termos adicionais, incluindo regras de uso aceitável e uma política de marca. Para baixar é preciso aceitar esses termos no Hugging Face. O modelo de tradução segue também os termos de uso do Gemma. Na página de perguntas frequentes, o BİLGEM diz que o uso é gratuito para pessoas, universidades e instituições.",
+    "Nos testes divulgados pelo próprio BİLGEM, o Bilge-9B-base tem média de 59,29 em quatro avaliações traduzidas para o turco, contra 58,91 do gemma-2-9b e 58,45 do Qwen3-8B-Base. Em matemática escolar (GSM8K em turco), porém, fica com 51,48, abaixo dos 66,34 do Qwen3-8B-Base. Esses números não foram verificados por terceiros."
+  ],
+  "harpia": "Países com línguas pouco atendidas pelos grandes modelos estão treinando os seus do zero e abrindo os pesos. O caso turco serve de comparação para a discussão brasileira sobre modelos em português, inclusive sobre o tipo de licença: aberta, mas com termos próprios.",
+  "fontes": [
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "BILGEM-AI/Bilge-9B-base",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base"
+    },
+    {
+      "veiculo": "TÜBİTAK BİLGEM",
+      "titulo": "Frequently Asked Questions · Bilge",
+      "url": "https://www.bilge.gov.tr/faq/"
+    },
+    {
+      "veiculo": "ShiftDelete.Net",
+      "titulo": "TÜBİTAK Releases Bilge Open-Weight Turkish LLMs for Free Download",
+      "url": "https://shiftdelete.net/en/tubitak-bilge-turkish-llm-download"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-14",
+  "verificado_em": "2026-12-14",
+  "ordem": 999
+}
