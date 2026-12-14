@@ -1,5 +1,215 @@
 [
  {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Configuring Project-then-Quantize Embedding Compression: An Exact Distortion-Rate Law and Recall Prediction",
+  "url": "https://arxiv.org/abs/2612.17664",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Fix the Code, Tune the Gain: A Gain--Shape Family for Embedding Quantization",
+  "url": "https://arxiv.org/abs/2612.17676",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "CEMA: Cross-Entity Multimodal Alignment for Local-Life Note Retrieval at AMAP",
+  "url": "https://arxiv.org/abs/2612.18101",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Recursive Dense Retrieval",
+  "url": "https://arxiv.org/abs/2612.18472",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Lost in the Expansion: Anchor-Guided Tuning for Expansion-Robust LLM Reranking",
+  "url": "https://arxiv.org/abs/2612.18476",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Design Patent Prior-Art Retrieval Grounded in Examiner Citations",
+  "url": "https://arxiv.org/abs/2612.18571",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Luxical 2.0: Upgraded Lexical-Dense Embeddings",
+  "url": "https://arxiv.org/abs/2612.17639",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "ObjBridge: Bridging Object-Level Language-3D Models to Text-to-Scene Retrieval",
+  "url": "https://arxiv.org/abs/2612.17656",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Label-Free Corrections for Embedding Routers and Decision Models",
+  "url": "https://arxiv.org/abs/2612.17661",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation",
+  "url": "https://arxiv.org/abs/2612.17860",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Energy-Efficient Inference of Multi-Model Workloads on Mixed-Precision Accelerator Systems",
+  "url": "https://arxiv.org/abs/2612.18162",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Discrete Weight Updates for Extreme Low-Bit Training without Master Weights",
+  "url": "https://arxiv.org/abs/2612.18371",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Bias in Quantized MLLMs: Abstention Shifts and Output Instability",
+  "url": "https://arxiv.org/abs/2612.18591",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+  "url": "https://arxiv.org/abs/2612.17862",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Personalising language embeddings reveals structured individual differences in how humans represent meaning",
+  "url": "https://arxiv.org/abs/2612.18258",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection",
+  "url": "https://arxiv.org/abs/2612.18394",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Drought-Responsive Gene Regulation Prediction in Multi-Variety Rice Using Promoter Motif Counts and Biological Context Embeddings",
+  "url": "https://arxiv.org/abs/2612.18528",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "musicspace: Interactive Visualization of Music Recommendation Embedding Spaces",
+  "url": "https://arxiv.org/abs/2612.18630",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness",
+  "url": "https://arxiv.org/abs/2603.07904",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Sparsity",
+  "url": "https://arxiv.org/abs/2607.00760",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "One-Layer Transformers Provably Learn In-Context K-Nearest Neighbor Prediction with Chain-of-Thought",
+  "url": "https://arxiv.org/abs/2610.16798",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+  "url": "https://arxiv.org/abs/2612.17349",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference",
+  "url": "https://arxiv.org/abs/2612.17470",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "DAG-KBQA: Generating and Retrieving Logical Forms for Knowledge Base Question Answering via Directed Acyclic Graph Topology",
+  "url": "https://arxiv.org/abs/2612.17493",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement",
+  "url": "https://arxiv.org/abs/2612.17562",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "The Semantic Structure of Frame-Based Embedding Spaces",
+  "url": "https://arxiv.org/abs/2612.17773",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs",
+  "url": "https://arxiv.org/abs/2612.18774",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models",
+  "url": "https://arxiv.org/abs/2612.18252",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+  "url": "https://arxiv.org/abs/2612.18699",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Can LLMs Take Retrieved Information with a Grain of Salt?",
+  "url": "https://arxiv.org/abs/2605.06919",
+  "data": "14/12/2026",
+  "ts": 1797224400
+ },
+ {
   "fonte": "OpenAI",
   "titulo": "A step toward defining the Standard Model on a lattice",
   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
