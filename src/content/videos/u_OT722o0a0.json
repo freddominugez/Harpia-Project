@@ -1,0 +1,16 @@
+{
+  "id": "u_OT722o0a0",
+  "titulo": "OneComp: One-Command LLM Quantization - Akihiro Yoshida, Senior Researcher, Fujitsu Limited",
+  "canal": "PyTorch Foundation",
+  "modulo": 10,
+  "nivel": "Intermediário",
+  "resumo": "Apresenta o OneComp, biblioteca que escolhe bits por camada conforme a memória da GPU e aplica quantização com correção de erro (QEP e JointQ). Para quem precisa rodar LLMs em hardware limitado.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=u_OT722o0a0",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-15",
+  "verificado_em": "2026-12-15"
+}

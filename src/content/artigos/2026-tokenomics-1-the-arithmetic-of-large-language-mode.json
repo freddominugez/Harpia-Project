@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "titulo": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+  "autores": "Sainju · arXiv",
+  "url": "https://arxiv.org/abs/2612.19087",
+  "grupo": "fund",
+  "selo": "teste",
+  "rotulo": "custo de inferência · módulo 10",
+  "ordem": 999,
+  "fonte_url": "https://arxiv.org/abs/2612.19087",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-15",
+  "verificado_em": "2026-12-15"
+}

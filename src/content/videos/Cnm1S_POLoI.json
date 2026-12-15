@@ -1,0 +1,16 @@
+{
+  "id": "Cnm1S_POLoI",
+  "titulo": "I Tested the Smartest Small Open Models. One is 3.5x Slower",
+  "canal": "Sam Witteveen",
+  "modulo": 10,
+  "nivel": "Intermediário",
+  "resumo": "Compara um transformer em laço de 3B e um MoE de 15B em seis testes: velocidade, raciocínio, código, ferramentas, CPU contra GPU e memória. Para quem escolhe modelo pequeno para uso local.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=Cnm1S_POLoI",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-15",
+  "verificado_em": "2026-12-15"
+}

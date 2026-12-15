@@ -1,0 +1,16 @@
+{
+  "id": "wfnGOIHdK6w",
+  "titulo": "Helion + Megakernels: PyTorch-Native Kernels, from Prototype to SGLang and vLLM Inference - J. Choi",
+  "canal": "PyTorch Foundation",
+  "modulo": 10,
+  "nivel": "Avançado",
+  "resumo": "Mostra como escrever e ajustar kernels em Python com o Helion e fundir blocos de inferência em megakernels, com integração a SGLang e vLLM. Para quem otimiza inferência em GPU.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=wfnGOIHdK6w",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-15",
+  "verificado_em": "2026-12-15"
+}

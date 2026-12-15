@@ -1,0 +1,16 @@
+{
+  "id": "PfOrXJ82NX0",
+  "titulo": "Beyond GPUs: A Practical Playbook for Bringing ExecuTorch to a New Edge... - M. Tatsubori & T. Chiba",
+  "canal": "PyTorch Foundation",
+  "modulo": 10,
+  "nivel": "Avançado",
+  "resumo": "Relata como levar o ExecuTorch ao acelerador AIU da IBM: particionador, compilação antecipada, retorno à CPU e formas dinâmicas. Para quem porta modelos a hardware que não é GPU.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=PfOrXJ82NX0",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-15",
+  "verificado_em": "2026-12-15"
+}
