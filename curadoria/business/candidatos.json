@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-15T07:57:47.350640+00:00",
+  "atualizado_em": "2026-12-15T09:59:44.111252+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -8,35 +8,35 @@
       "status": "ok",
       "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-15T07:57:47.350640+00:00"
+      "verificado_em": "2026-12-15T09:59:44.111252+00:00"
     },
     {
       "id": "fdc",
       "status": "ok",
       "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-15T07:57:47.350640+00:00"
+      "verificado_em": "2026-12-15T09:59:44.111252+00:00"
     },
     {
       "id": "insead",
       "status": "erro",
       "itens": 0,
       "mensagem": "HTTPError",
-      "verificado_em": "2026-12-15T07:57:47.350640+00:00"
+      "verificado_em": "2026-12-15T09:59:44.111252+00:00"
     },
     {
       "id": "mckinsey",
       "status": "ok",
       "itens": 7,
       "mensagem": "",
-      "verificado_em": "2026-12-15T07:57:47.350640+00:00"
+      "verificado_em": "2026-12-15T09:59:44.111252+00:00"
     },
     {
       "id": "wharton",
       "status": "ok",
       "itens": 5,
       "mensagem": "",
-      "verificado_em": "2026-12-15T07:57:47.350640+00:00"
+      "verificado_em": "2026-12-15T09:59:44.111252+00:00"
     }
   ],
   "itens": [
