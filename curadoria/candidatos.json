@@ -1,139 +1,139 @@
 {
- "gerado_em": "2026-11-09",
+ "gerado_em": "2026-12-15",
  "candidatos": [
   {
    "tipo": "artigo",
-   "titulo": "e-means: outperforming k-means (in one-tenth the epochs)",
-   "autores": "Swann Bessa, Pierre-Emmanuel Mazaré, Gergely Szilvasy, Hugo Touvron, David Picard, Matthijs Douze",
+   "titulo": "ClusterEncoder: Structured Latent Representation Learning for Memory-Centric and Compute-in-Memory AI Architectures",
+   "autores": "Sara Ameli",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.09501v1",
-   "resumo": "Lloyd's k-means algorithm is a long-running standard for clustering, with applications in data analysis, retrieval, quantization and data curation. In this paper, we introduce an exponential moving average optimization procedure for k-means with mini-batch updates, powered by modern deep learning machinery and new insights. We also establish scaling laws on how decay rate and batch size impact final performance. This gives us a formulaic rule to fix them for multiple problem sizes and embedding datasets, without the need for any hyperparameter sweep. The resulting clustering algorithm, coined ",
+   "url": "https://arxiv.org/abs/2612.20549v1",
+   "resumo": "Autoencoders provide compact latent representations of high-dimensional data, but their continuous embeddings can be costly to store and process in resource-constrained AI systems. This paper introduces ClusterEncoder, a prototype-based framework that organizes latent representations around representative vectors while preserving within-cluster variation. The framework connects continuous representation learning with soft clustering and vector quantization and can be applied to different encoder architectures. We investigate fully connected, convolutional, and pretrained feature-extraction arc",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Robust Deep Prototype Classifiers via Lipschitz Training",
-   "autores": "Adia Khalid Khan, Lukas Gehring, Benjamin Paaßen",
+   "titulo": "Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing",
+   "autores": "Pavel Chuklanov",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.09327v1",
-   "resumo": "Robustness and interpretability are interrelated and desirable properties of machine learning models. A model that changes its prediction under imperceptible perturbations behaves inconsistently with human-recognizable features and, hence, is not interpretable. Prototype-based classifiers such as Generalized Learning Vector Quantization address both at once. They are interpretable by construction because they make the decision by comparing the input to the prototypical example; and their hypothesis margin yields a closed form robustness certificate. However, on high-dimensional data, these sha",
+   "url": "https://arxiv.org/abs/2612.19771v1",
+   "resumo": "Multilevel retail pricing with competing substitute (cannibalization) and complementary (halo) cross-elasticities defines a frustrated spin system under global linear constraints. We simulate its compilation, classically, for quantum annealers (simulated annealing on quantized, noisy Ising Hamiltonians) and for gate-model processors running the quantum alternating operator ansatz (QAOA). Quadratic penalty encodings lose accuracy through four mechanisms: finite-precision erasure of couplings, slow single-flip Metropolis mixing, chain breaks after minor embedding, and SWAP routing with gate and ",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "MV-IVF: Multi-Vector Retrieval via Multi-Vector Clustering",
-   "autores": "Kishen N Gowda, Laxman Dhulipala, Lars Gottesbüren, Rajesh Jayaram",
+   "titulo": "Your KV Cache Quantizer Forgot to Subtract the Mean: Pre-RoPE Offset Removal with PRO-KV",
+   "autores": "Riyas Mohamed Wazir Mohamed, Yutong Gou, Jifan Shi, Cheng Long",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.09040v1",
-   "resumo": "Multi-vector retrieval represents each query and document as a set of embeddings and scores relevance via fine-grained set-to-set interactions such as MaxSim (Chamfer similarity). This expressiveness improves retrieval quality over single-vector representations, but makes search substantially more expensive. Existing systems address this challenge primarily through proxy representations or filter-and-rerank pipelines that reduce candidate generation to single-vector search. We study the complementary direction of building a native IVF-style index directly over multi-vector data. We introduce M",
+   "url": "https://arxiv.org/abs/2612.19709v1",
+   "resumo": "KV cache quantization in inference engines can break a model entirely: with every layer quantized, vLLM's TurboQuant (k3v4) and int4 and llama.cpp's q4_0 all drop Qwen2.5-7B from 80% to 0% on GSM8K. We trace these collapses to one cause: every key carries a large offset shared by all tokens, and the quantizer spends its range on it. To this end, we propose PRO-KV, which estimates one mean from each request's prompt, subtracts it before the rotary position embedding (RoPE) and adds it back exactly, with no training, calibration or change to the cache format. Across six model families and contex",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Enhancing Local and Global Structure in Compressed AI Agent Memory",
-   "autores": "Henry Han",
+   "titulo": "Photonic Chern-Dirac cavity",
+   "autores": "Jing Li, Zhengting Wu, Huichang Li, Aodong Li, Tao Xiao, Jun Guan",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.08341v1",
-   "resumo": "AI agents store text as embedding vectors and compress them at scale. A compression is accepted when each item's nearest neighbors survive, but agents also consolidate, delete, and compare memories, tasks that depend on which items lie far apart. We evaluate both ends with two label-free fidelities from our prior work: the local fidelity $L$ at 10 neighbors and the global fidelity $G$ at 30 to 50 percent of the memory. At 96 bytes per passage, rescored binary codes reach an $L$ of 0.97 yet move 10.1 percent of passages to another theme; PCA with 8-bit codes, at an $L$ of 0.77, moves 1.7 percen",
+   "url": "https://arxiv.org/abs/2612.18006v1",
+   "resumo": "Topological phases enable robust wave transport through bulk-boundary correspondence, but their functionalities are typically confined to lower-dimensional boundary states. Dirac cavities provide spatially extended bulk modes, yet these modes are usually standing waves, degenerate, and lack intrinsic chirality. Here we show that the chirality of a Chern edge state can be imprinted onto such extended modes. In a photonic Chern-Dirac cavity, a chiral edge state circulating along the interior boundary of a Chern insulator hybridizes with the degenerate dipolar and quadrupolar modes of an embedded",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "GINGER: Spicing Up Graph-Based Vector Search",
-   "autores": "Daniel Salwasser, Lars Gottesbüren, Laxman Dhulipala, Jakub Łącki, Guy Blelloch, Rajesh Jayaram",
+   "titulo": "Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?",
+   "autores": "Oitijhya Hoque, Tasinul Islam Ahon, Sheikh Azizul Hakim",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.08306v1",
-   "resumo": "We present \\textsc{Ginger}, a state-of-the-art open-source C++ library for graph-based approximate nearest neighbor search (ANNS). We developed \\textsc{Ginger} at Google to push the speed and memory efficiency of graph search on large and high-dimensional embedding datasets. \\textsc{Ginger} surpasses existing ANNS libraries with regards to query throughput and indexing time while matching the memory footprint of the most space-efficient competitors. \\textsc{Ginger} builds upon recent advances in proximity graph construction (PiPNN) and vector quantization (TurboQuant). We introduce Nested Turb",
+   "url": "https://arxiv.org/abs/2612.17862v1",
+   "resumo": "Vision-language models (VLMs) are widely deployed with 4-bit weights to satisfy memory constraints, but their safety is typically evaluated on unquantized 16-bit models. We investigate whether 4-bit quantization degrades visual representations or the language backbone's refusal mechanisms, and identify which multimodal inputs are most susceptible to failure. Across four VLMs and two safety benchmarks, post-training 4-bit methods (FP4, NF4, AWQ, and GPTQ) significantly increase unsafe response rates by up to 4.8 percentage points. Moreover, net safety changes obscure severe underlying verdict c",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Balancing hierarchical representation and quantization: A performance trade-off in text embeddings",
-   "autores": "Kai Ponel, Marco Polignano, Erasmo Purificato, Aylin Julia Temizkan, Marco Levantesi, Giovanni Semeraro",
+   "titulo": "UKF-Enhanced TinyML-based Online SOH Estimation for Li-ion Battery Management",
+   "autores": "Hyungjun Ha, Aryan Chollera, Byunghoo Jung",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.06859v1",
-   "resumo": "Hierarchical text embedding models offer variable-length representations, while quantization reduces numerical precision; both aim to improve computational efficiency. This work is an empirical benchmark study of how these two orthogonal, already-established techniques interact. We evaluate 38 tasks from the Massive Text Embedding Benchmark (MTEB) using four transformer-based embedding models, covering 1D and 2D hierarchical representations combined with 32-bit, 8-bit, and binary quantization, for 168 configurations per task. We report each efficiency dimension separately: theoretical per-vect",
+   "url": "https://arxiv.org/abs/2612.17790v1",
+   "resumo": "Accurate and deployable Li-ion battery state-of-health (SOH) estimation is critical for safe and reliable operation in electric vehicles and other applications. Conventional model-based methods provide physical interpretability but remain sensitive to modeling assumptions and tuning, whereas many data-driven methods rely on high-dimensional inputs, temporal windows, or additional sensing hardware that limit real-time embedded deployment. This paper proposes a physics-informed hybrid framework for online, minimum-latency SOH estimation that combines unscented Kalman filter (UKF)-based joint sta",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Enabling AWS Cloud FPGA Development Using High-Level Vitis HLS",
-   "autores": "David Rostcheck",
+   "titulo": "Fix the Code, Tune the Gain: A Gain--Shape Family for Embedding Quantization",
+   "autores": "Mariano Tepper, Tommaso Teofili, Thomas Veasey",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.06829v1",
-   "resumo": "We present a toolchain for development of ML models on AWS EC2 F2 cloud FPGA infrastructure from high-level language, implementing a complete Vitis HLS to HDK bridge to AFI workflow that has been absent from the academic literature despite eight years of AWS FPGA availability. We introduce a four-level methodology (FP32 PyTorch, bit-accurate quantized Python, HLS C-simulation, physical FPGA) to aid in localizing errors, including FPGA-specific circuit errors. Together these tools allow coding agents to effectively implement FPGA designs from user directions, testing and debugging as needed. We",
+   "url": "https://arxiv.org/abs/2612.17676v1",
+   "resumo": "Gain-shape quantizers compress an embedding into a discrete code for its direction and a scalar gain for its magnitude. Existing methods fix the gain in advance, with arguments about the reconstruction: the projection gain minimizes the mean-squared reconstruction error, the stored norm preserves the vector's length, and the unbiased gain of DRIVE and RaBitQ removes the bias of inner-product estimates. None of these criteria targets recall, the quantity that matters in retrieval. We show that these gains are members of a single one-parameter family, obtained by minimizing an anisotropic loss w",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Semantic Residual Vector Quantization for Sign Language Generation",
-   "autores": "Chang Liu, Ke Han, Niccolò Biondi, Gloria Isotton, Elisa Ricci, Davide Talon",
+   "titulo": "Configuring Project-then-Quantize Embedding Compression: An Exact Distortion-Rate Law and Recall Prediction",
+   "autores": "Mariano Tepper, Tommaso Teofili, Thomas Veasey",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.06781v1",
-   "resumo": "Sign language generation (SLG) maps written sentences into signing motion while preserving both lexical content and fine-grained articulation. This requires a model to decide what signs should be expressed and to realize them through precise handshape, trajectory, facial expression and body coordination. Existing pose-based systems and reconstruction-only motion tokenizers often entangle these two decisions, leaving the generator without an explicit text-aligned intermediate target for what to sign before refining how to sign it. To address this issue, we introduce Semantic Residual Vector Qua",
+   "url": "https://arxiv.org/abs/2612.17664v1",
+   "resumo": "Embeddings for vector search are often compressed by projecting them onto a principal subspace, rotating, and quantizing each coordinate with a few bits. In deployments, the number of dimensions, the bits per dimension, the subspace, and the number of candidates to rerank are set by rules of thumb; in published evaluations, by sweeping configurations and measuring recall on each, which requires encoding the database once per configuration. We show that, averaged over a random rotation, the reconstruction error of every such encoder is exactly $2(1 - \\barρ) + \\barρ\\,c$ for any data, where $\\bar",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Where Is VLA Inference Time Spent? Bottlenecks and Optimization Interactions Across GPUs",
-   "autores": "Muhammad Danish Waseem, Ahmed Ali-Eldin Hassan",
+   "titulo": "Quantum emitters in dispersive and absorbing environments: A non-Markovian quantum state diffusion approach",
+   "autores": "Joel Ruusuvuori, Sebastian Toivonen, Kimmo Luoma",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.06710v1",
-   "resumo": "Vision-language-action (VLA) models map camera observations and language instructions to robot actions. However, their large backbones and repeated action generation can make inference take longer than the robot's real-time requirements for its next action. To reduce the load of VLA computations, researchers have proposed multiple optimization approaches, including quantization and pruning. These optimizations can be combined with other general optimizations such as better kernel compilation or using CUDA graphs instead of the eager mode. However, most of these optimization results are usually",
+   "url": "https://arxiv.org/abs/2612.14679v1",
+   "resumo": "The quantization of electromagnetic fields in arbitrary dispersing and absorbing material media is a longstanding problem in quantum electrodynamics with immediate technological applications. The framework of macroscopic quantum electrodynamics offers rigorous methods of field quantization that are, in principle, applicable to any media. However, many approaches based on it are difficult to apply in practice due to relying on explicit computations of the dyadic Green's function. Here, we introduce a new approach by utilizing the formalism of non-Markovian quantum state diffusion, such that the",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Item Representations Matter: Bridging Hard Semantic IDs and Soft Prototype Mixtures for Generative Retrieval",
-   "autores": "Vicente Balmaseda, Dongqi Fu, Jiarui Feng, Ren chen, Hanqing Zeng, Tianxin Wei",
+   "titulo": "GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search",
+   "autores": "Chunyuan Yuan, Chong Zhang, Wei Pan, Xiaoyu He, Ming Pang, Changping Peng",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.05799v1",
-   "resumo": "Modern recommender systems rely on generative retrieval techniques to predict the next item either as discrete codes or as a continuous vector. On the one hand, Semantic IDs (SIDs) give discrete models shared parameters and pretrained semantic structure, but discretizing items into hard codes discards some information from the original content embeddings. On the other hand, continuous models avoid quantization, yet typically use flat item lookup tables with no explicit parameter tying across items. We ask whether a continuous recommender can introduce shared structure without making it a discr",
+   "url": "https://arxiv.org/abs/2612.12974v1",
+   "resumo": "E-commerce search commonly uses multi-stage cascades that optimize query understanding, retrieval, relevance, and ranking with stage-specific objectives, creating objective mismatches and information loss across stages. Generative retrieval offers a more unified alternative through discrete Semantic IDs, but quantizing continuous item embeddings into finite codes can discard fine-grained semantics. Retrieving candidate sets also incurs multi-step autoregressive decoding and beam expansion, while a limited set of decoding paths must cover diverse query facets. These limitations make semantic fi",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "TEMPO: Time Series Understanding via Discrete Tokenization",
-   "autores": "Riccardo Maggioni",
+   "titulo": "Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware",
+   "autores": "Peter Böhm, Saimunur Rahman, Abdelwahed Khamis, Sagun Man Singh Shrestha, Chris McCool, Peyman Moghadam",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.04482v1",
-   "resumo": "Time-series interpretation often requires both numerical observations and textual context. Integrating these inputs into a pretrained language model raises a representation question: how should a signal enter the model's token sequence? We present TEMPO, which extends an LLM's vocabulary with discrete codes from a context-aware Transformer tokenizer using finite scalar quantization. A frozen tokenizer maps four-step patches to a 625-code vocabulary; signal tokens, scale statistics, and text are then processed by the LLM's existing self-attention layers. Adaptation updates the new token embeddi",
+   "url": "https://arxiv.org/abs/2612.12066v1",
+   "resumo": "Vision-language-action (VLA) models bring foundation-model perception to robot navigation, but they are commonly evaluated with the model off-board, while a robot in the field must run its policy on an embedded computer. We propose a deployment method that brings GemNav, a Gemma-4-based navigation VLA, fully on-board NVIDIA Jetson Thor and Orin: a single-forward discrete readout that removes the autoregressive action-decoding loop, a strongly-typed TensorRT export with precision assigned per component by graph surgery, and behavioral validation gates. The deployed engines run one control tick ",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Modular and Efficient Approximate Nearest Neighbors Search with Vectorium and kANNolo",
-   "autores": "Silvio Martinico, Franco Maria Nardini, Cosimo Rulli, Rossano Venturini",
+   "titulo": "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment",
+   "autores": "Dharmendra Singh Chaudhary, Bipin Kumar Marasini, Kohinoor Dallakoti, Ramesh Kathayat, Binod Sapkota",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.03927v1",
-   "resumo": "Approximate Nearest Neighbors (ANN) search over neural embeddings powers modern retrieval systems such as Retrieval-Augmented Generation. Embeddings come in three representations (dense, sparse and multi-vector), and efficient search combines an index structure, a similarity function and a quantization scheme. Existing libraries fix one combination, hard-code each one separately, or factor only one side of the problem, and none covers all three representations. We present Vectorium and kANNolo, two open-source Rust libraries that split this design space into a data-management layer and an inde",
+   "url": "https://arxiv.org/abs/2612.11281v1",
+   "resumo": "Deep learning models perform well across many tasks, but they are computationally heavy and memory-hungry, which makes them difficult to deploy on edge devices such as phones and embedded boards. Model compression aims to make these models smaller and faster while keeping nearly the same accuracy, through pruning, knowledge distillation, and quantization. However, these techniques are usually evaluated in isolation and judged by proxies such as sparsity rather than by the file size and latency that deployment depends on. In this paper, we build a complete compression pipeline and evaluate it e",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Utility-Aware Generative Recommendation: Utility-Enriched Semantic Codes and Utility-Guided Decoding",
-   "autores": "Yang Hu, Duo Wang, Ning Li, Kang Li, Junda She, Chengcheng Guo",
+   "titulo": "hls4ml-trainable: generating on-chip training hardware from Keras models with hls4ml",
+   "autores": "Manuel Blanco Valentin, Ryan Forelli, Houxuan Guo, Ethan Gindlesperger, Seda Ogrenci",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.02981v1",
-   "resumo": "Generative recommendation has been widely adopted in large-scale industrial recommendation systems, where multimodal item embeddings are quantized into offline semantic identifiers (SIDs) and items are retrieved by autoregressively generating their SIDs. However, conventional SID construction often underrepresents item utility reflected in post-exposure behaviors such as shares, long views, and video completion, making semantically similar items with different utility insufficiently distinguishable while struggling to accommodate rapidly changing utility signals. Moreover, generation likelihoo",
+   "url": "https://arxiv.org/abs/2612.08425v1",
+   "resumo": "hls4ml translates trained neural networks into high-level-synthesis ready C++, but the hardware it produces can only run inference. We present hls4ml-trainable, an extension of hls4ml that, from the same Keras model and configuration, also generates the backward pass, the loss gradient and the optimizer update, so that the generated design trains in the fixed-point arithmetic of the hardware. The extension is additive: it adds new files and changes four of hls4ml's own, and a project written with training disabled is file-for-file identical to stock hls4ml. It covers dense, convolutional (also",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "SANAI: Secure ECC Distributed Keyed Parity Embedded in Weights for Protecting Neural Networks against Bit-Flip Attacks",
-   "autores": "Habibur Rahaman, Daniel Lobo, Md Rezoan Ferdous, Swarup Bhunia",
+   "titulo": "Symmetry-Adapted Relaxation Theory (SART): A Density-Matrix formulation",
+   "autores": "Edoardo Vanich, Humahuti Dihingia, Bartosz Tyrcha, Konrad Patkowski, Piotr S Żuchowski, Alston J. Misquitta",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.02042v1",
-   "resumo": "Quantized neural networks store weights in dense memory, where bit flips caused by voltage scaling, aging, radiation, or deliberate attacks such as RowHammer can severely degrade model behavior. A single corrupted high-order bit can cause misclassifications or nonsensical language-model outputs. Embedded error-correcting codes (ECC) avoid dedicated parity storage by hiding parity within model weights, but existing schemes embed uniformly across layers and bit planes, leave parity unsecured, and tolerate bit-error rates (BERs) only up to about 6%. An adversary aware of sensitive weights and the",
+   "url": "https://arxiv.org/abs/2612.07650v1",
+   "resumo": "We present a complete reformulation of Symmetry-Adapted Relaxation Theory (SART) based on an exact density-matrix embedding strategy (DM) at the Hartree-Fock level. As a variational and non-perturbative framework, SART relaxes each monomer wavefunction self-consistently within the exact electrostatic and exchange Hartree-Fock potential of its partner. In this formulation, monomers are solved independently using a non-orthogonal projected Fock equation, yet the converged interaction energy matches the supermolecular Hartree-Fock limit. The DM derivation complements the original second-quantizat",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Context-Shielded Backdoor Attack against Large Vision-Language Models",
-   "autores": "Zhifang Zhang, Qiang Huang, Chenpeng Wang, Weitong Chen, Olaf Maennel, Wei Emma Zhang",
+   "titulo": "From Dynamic Gating to Static Masks: Learned Channel Pruning for YOLO, Measured from Consumer GPUs to the Edge",
+   "autores": "Hector Andres Acosta Pozo, Soon Ki Jung",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2611.01252v1",
-   "resumo": "Large vision-language models (LVLMs) routinely use inference-time visual-token compression to prune hundreds of patch tokens down to a compact budget. Existing LVLM backdoors fire whenever a triggered image appears, whereas prior deployment-triggered attacks activate only when model weights are quantized or pruned. However, conventional LVLM backdoors exhibit nearly 100% attack success rate (ASR) under full-token inference, immediately exposing compromised checkpoints during pre-deployment auditing. We reveal context stripping: surrounding clean visual tokens suppress an embedded trigger at fu",
+   "url": "https://arxiv.org/abs/2612.06692v1",
+   "resumo": "Detectors on fixed cameras run every channel of a network trained for all scenes. We learn which channels a deployment can drop and measure what removing them buys, from consumer GPUs to embedded Jetson Orin Nano and TX2 devices, on YOLOv6-N, S and M. One learned logit per channel, initialized from Taylor importance and trained under a gradual budget on the deployed network, gives a static mask that we fold into the re-parameterized weights and remove exactly with dependency-graph pruning. On VOC the pruned YOLOv6-N keeps 62.1 mAP@0.5:0.95 at 12% fewer MACs against 63.5 unpruned, where magnitu",
    "consulta": "abs:\"embedding\" AND abs:\"quantization\""
   },
   {
@@ -192,10 +192,10 @@
   },
   {
    "tipo": "artigo",
-   "titulo": "Amortized Maximum Inner Product Search with Learned Support Functions",
+   "titulo": "Amortizing Maximum Inner Product Search with Learned Support Functions",
    "autores": "Theo X. Olausson, João Monteiro, Michal Klein, Marco Cuturi",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2603.08001v3",
+   "url": "https://arxiv.org/abs/2603.08001v4",
    "resumo": "Maximum inner product search (MIPS) is a crucial subroutine in machine learning, requiring the identification of a vector taken within a database (the keys) that best aligns with a given query. We propose amortized MIPS: a regression-based approach that trains neural networks to directly predict MIPS solutions, amortizing the cost of repeatedly solving MIPS for queries drawn from a known distribution over a fixed key database. Our key insight is that the MIPS value function is the \\emph{support} function of the set of keys, a well-studied convex function whose gradient yields the optimal key. ",
    "consulta": "abs:\"maximum inner product search\""
   },
@@ -273,6 +273,51 @@
   },
   {
    "tipo": "artigo",
+   "titulo": "Ultra-fast GPU Graph ANNS via Accuracy-Efficiency Co-design",
+   "autores": "ZeAi Sun, Xuhao Chen",
+   "ano": 2026,
+   "url": "https://arxiv.org/abs/2612.03007v2",
+   "resumo": "GPUs have been used to accelerate approximate nearest neighbor search (ANNS). While recent quantized graph ANNS has made significant progress on CPU, we find that directly porting CPU-side methods to GPU is ineffective. This is because using quantized distances to rank the beam perturbs traversal paths, increases search hops, and can offset the savings from cheaper distance computation. We present fastGANN, an accuracy- and hardware-aware GPU graph-ANNS method, to adaptively find the best accuracy-work balance and enhance GPU hardware utilization. fastGANN adopts a hybrid-precision search stra",
+   "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Look Before You Leap: Re-Architecting Disk-Resident Vector Search with TriVS",
+   "autores": "Yizou Chen, Baotong Lu, Peiqi Yin, Zhisheng Hu, Qi Chen, Ming-Chang Yang",
+   "ano": 2026,
+   "url": "https://arxiv.org/abs/2611.29948v1",
+   "resumo": "Disk-resident approximate nearest-neighbor search (ANNS) scales vector search beyond DRAM, yet state-of-the-art systems remain I/O-bound, even with fast SSDs and sophisticated I/O execution. To understand this bottleneck, we conduct an I/O-centric analysis that breaks each query down into an approach phase that locates a query-near region and a converge phase that resolves the final top-k. This analysis reveals complementary I/O tradeoffs: cluster-based search circumvents approach-phase I/O through in-memory routing but reads coarse-grained, full clusters during convergence, whereas graph-base",
+   "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Instant-LIVO: Efficient LiDAR-Inertial-Visual Odometry with Compact Geometry and a Bounded Single-Reference-Frame Map",
+   "autores": "Xinrui Wang, Ziwei Lan, Wenbin He, Mingjing Yang, Yihan Zhang, Yilin Liu",
+   "ano": 2026,
+   "url": "https://arxiv.org/abs/2611.27633v1",
+   "resumo": "LiDAR-Inertial-Visual Odometry (LIVO) is a fundamental technology for autonomous systems; however, deployment on resource-constrained platforms remains challenging due to physical limitations. This paper presents Instant-LIVO, a tightly coupled, high-speed, real-time LIVO system. The system introduces a compact geometric map based on spatial-hashed OctVox and accelerates local-neighborhood retrieval and plane fitting through cache-assisted heuristic staged K-nearest-neighbor searches. It also employs a bounded single-reference-frame visual map that adaptively updates the reference frame accord",
+   "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "Rethinking ANNS on Commodity PIM: PIM-Native Vector Search with Cooperative Filtering",
+   "autores": "Dawei Guo, Yizou Chen, Fan Yang, Hui Li, Ming-Chang Yang",
+   "ano": 2026,
+   "url": "https://arxiv.org/abs/2611.27010v1",
+   "resumo": "Approximate nearest neighbor search (ANNS) is a key primitive in modern data-intensive systems, and its memory-bound vector-scanning stage makes processing-in-memory (PIM) a promising acceleration platform. Existing PIM-based ANNS systems largely transplant CPU-oriented distance evaluation and top-$k$ selection onto PIM, introducing arithmetic- and state-heavy operations that poorly match lightweight, isolated PIM cores. To address these mismatches, we present PIVOT, a PIM-native vector search system with cooperative filtering, which thoroughly rethinks how ANNS should be executed on commodity",
+   "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
+  },
+  {
+   "tipo": "artigo",
+   "titulo": "CARE: Contrastive-Anchored Residual Encoding with Listwise Reconstruction for Retrieval-Oriented Semantic IDs",
+   "autores": "Yuan Xu, Dawei Chen, Xiaoguang Lin, Xin Chen, Yulong Ou, Haijun Wu",
+   "ano": 2026,
+   "url": "https://arxiv.org/abs/2611.20721v1",
+   "resumo": "Generative retrieval replaces nearest-neighbor search with the generation of a document's semantic ID (SID), so the SID tokenizer bounds what the retriever can recall. Common SID constructions (residual k-means, RQ-VAE, finite scalar quantization, capacity balancing) optimize criteria defined on document embeddings alone and do not control whether a query can still find its relevant documents after quantization. We propose two retrieval-oriented SID tokenizers. CARE-SID (Contrastive-Anchored Residual Encoding for Semantic IDs) quantizes in a retrieval-aligned space: a zero-initialized residual",
+   "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
+  },
+  {
+   "tipo": "artigo",
    "titulo": "Implicit Additively Weighted Geodesic Voronoi Diagrams and Applications",
    "autores": "Bruce W. Brewer, Haitao Wang",
    "ano": 2026,
@@ -345,11 +390,11 @@
   },
   {
    "tipo": "artigo",
-   "titulo": "Exploiting Residual Reachability for Cross-Model Migration of Graph-Based Indexes in Approximate Nearest Neighbor Search",
-   "autores": "Baoyuan Gu, Xiaoyao Zhong, Jiabao Jin, Peng Cheng, Wangze Ni, Haotian Li",
+   "titulo": "ResGraph: Cross-Model Graph-based Index Migration via Residual Reachability in ANN Search",
+   "autores": "Baoyuan Gu, Xiaoyao Zhong, Jiabao Jin, Peng Cheng, Wangze Ni, Haoyang Li",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2609.23036v1",
-   "resumo": "Approximate nearest neighbor search (ANNS) underpins large-scale vector retrieval in search, recommendation, and retrieval-augmented generation. Graph-based indexes have demonstrated state-of-the-art search performance for ANNS. They connect each corpus vector to a small set of nearby or navigationally useful vertices and answer queries by traversing the resulting graph. Because these edges are selected using construction-time distances, the graph index is tied to the embedding model. Re-encoding a corpus with a new model may change distances and neighborhoods of the vectors. Reconstructing th",
+   "url": "https://arxiv.org/abs/2609.23036v2",
+   "resumo": "Approximate nearest neighbor search (ANNS) underpins large-scale vector retrieval in search, recommendation, and retrieval-augmented generation. Graph-based indexes have demonstrated state-of-the-art search performance for ANNS: they connect each corpus vector to a small set of nearby or navigationally useful vertices and answer queries by traversing the resulting graph. Because these edges are selected using construction-time distances, the graph index is tied to the embedding model; re-encoding a corpus with a new model may change distances and neighborhoods of the vectors, and reconstructin",
    "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
   },
   {
@@ -363,48 +408,48 @@
   },
   {
    "tipo": "artigo",
-   "titulo": "A Power Law in Logarithm's Clothing: On the Scalability of Graph-Based Vector Search",
-   "autores": "Sajad Faghfoor Maghrebi, Navid Eslami, Niv Dayan",
+   "titulo": "Perception-Aware Structured Coding for Gaussian Source with Limited Common Randomness",
+   "autores": "Likun Cai, Jun Chen, Ashish Khisti",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2609.02143v1",
-   "resumo": "Most vector databases rely on graph-based indexes, notably HNSW and Vamana, for approximate nearest neighbor search. With embedding models widely adopted, the datasets these databases store grow rapidly. At a fixed accuracy, how does search cost scale with dataset size? The prevailing answer is poly-logarithmic growth. Yet the claim is proven only under special conditions and asserted without proof for the indexes used in practice. It is also largely untested: standard benchmarks measure cost at one dataset size, not across sizes. We put the claim to the test. The answer depends on the scale i",
-   "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
+   "url": "https://arxiv.org/abs/2612.11482v1",
+   "resumo": "We study structured coding of an i.i.d. Gaussian source under constraints on communication rate ($R$), common randomness rate ($C$), mean-squared distortion ($D$), and normalized squared Wasserstein-$2$ perception ($P$). Previous work~\\cite{lei} studied lattice-transform coding for Gaussian distortion-rate-common randomness-perception (DRCP) tradeoff, with optimality guarantees for unlimited common randomness and for the perfect-perception $(P=0)$ limit without common randomness. Its quantized-shared-dither (QSD) construction for finite common randomness does not have an asymptotic optimality ",
+   "consulta": "abs:\"lattice quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Fast Metric Decompositions in High Dimension",
-   "autores": "Robert Krauthgamer, Asaf Petruschka, Nir Petruschka",
+   "titulo": "Probabilistic Geometric Degeneracies in Sampled Data",
+   "autores": "Netzer Moriya",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2608.22488v1",
-   "resumo": "Metric decompositions are a fundamental tool in the design of algorithms involving distances. We study fast algorithms for sampling from probabilistic metric decompositions of $n$-point sets in $\\ell_\\infty$ and $\\ell_2$ spaces of high dimension $d$. For $\\ell_\\infty$, we design a padded-decomposition algorithm that runs in time $\\tilde{O}(nd^2)$, which is near-linear in $n$, and achieves padding parameter $\\tilde{O}(\\log n)$. Our algorithm constructs a new sparse neighborhood cover that is based on geometric properties of $\\ell_\\infty$ [Indyk, JCSS'01], and utilizes recent reductions between ",
-   "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
+   "url": "https://arxiv.org/abs/2612.09787v1",
+   "resumo": "Geometric degeneracies, such as near-collinear, coplanar, or nearly spherical point configurations, can destabilize geometric algorithms. Under ideal continuous sampling they are rare, but acquired data are shaped by scene structure, measurement noise, and discretization. We develop a probabilistic framework showing that the sampling law can change both the frequency and the asymptotic regime of geometric degeneracies. For continuous sampling, we prove an unconditional Poisson limit, with total variation rate $O(1/N)$, for near-collinear triples in the plane under the absolute strip-width pred",
+   "consulta": "abs:\"lattice quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "InSituANN: Revisiting IVF for PCIe-Efficient Billion-Scale Vector Search",
-   "autores": "Yuemeng Xu, Zongxi Liu, Junyu Long, Yiming Huang, Jiarui Guo, Yangyujia Wang",
+   "titulo": "Square-Wrapped Lattice Quantization for Rate-Distortion-Perception under Limited Common Randomness",
+   "autores": "Chao Tian",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2608.08751v1",
-   "resumo": "Approximate nearest neighbor search (ANNS) over billion-scale vector datasets has become a foundational operator for modern retrieval systems, powering large-scale recommendation, semantic search, and LLM/RAG workloads. Although GPUs offer massive parallelism and high-bandwidth memory for batched vector search, their limited VRAM capacity makes fully GPU-resident billion-scale indexes difficult to deploy. In CPU-GPU heterogeneous designs, keeping the base vectors in host memory avoids this capacity limit, but naively offloading fine search to the GPU introduces a new bottleneck: large volumes ",
-   "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
+   "url": "https://arxiv.org/abs/2611.38320v1",
+   "resumo": "We study rate-distortion-perception coding of two independent unit-circle source samples using exact square-wrapped lattice quantizers in the latent angular space, while the distortion is measured in the original feature space. The construction uses a fine wrapped lattice for the perception distribution matching and a compatible similar coarse sublattice for conditional quantization. We derive explicit expressions for the communication and common-randomness rates, the distortion anchor, and an explicit coupling-based perception certificate. Three features distinguish the lattice-sublattice con",
+   "consulta": "abs:\"lattice quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "MERIT: Efficient In-Place Deletion for Dynamic Graph-Based Approximate Nearest Neighbor Indexes",
-   "autores": "Zekai Wu, Jiabao Jin, Peng Cheng, Wangze Ni, Haoyang Li, Lei Chen",
+   "titulo": "Quantization and Codebook Stability of Euclidean and KL Lattice Quantizers",
+   "autores": "Haoxuan Luo, Ryan Gabrys, Farzad Farnoud",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2607.29173v3",
-   "resumo": "Graph-based indexes have become the dominant approach to approximate nearest neighbor search (ANNS) over high-dimensional data and play a crucial role in real-world applications such as retrieval-augmented generation, recommendation systems, and vector databases. Despite extensive progress in static graph construction and search, efficient in-place deletion remains challenging because obsolete vectors must be removed without allowing stale incoming edges to consume search capacity or expensive graph-wide maintenance to interrupt online services, e.g., retrieval-augmented generation (RAG) and r",
-   "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
+   "url": "https://arxiv.org/abs/2611.33811v1",
+   "resumo": "Small edits to raw data can cause large changes in the compressed version, which can be costly in applications such as data synchronization and incremental backup. We study quantization stability, the probability that two perturbed distributions map to the same representative, and codebook stability, the probability that the resulting Huffman codebooks are the same. We first quantize the empirical distribution and then construct a Huffman code from the quantized distribution, which can improve codebook stability at the cost of some compression efficiency. We study two quantizers based on a shi",
+   "consulta": "abs:\"lattice quantization\""
   },
   {
    "tipo": "artigo",
-   "titulo": "Differentiable Approximations for Distance Queries",
-   "autores": "Ahmed Abdelkader, David M. Mount",
+   "titulo": "Structure-Preserving Leaky Integrate-and-Fire Dynamics on Arbitrary Time Scales",
+   "autores": "Billur Kaymakçalan, Behiye İlayda Selçuk",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2607.28886v1",
-   "resumo": "The widespread use of gradient-based optimization has motivated the adaptation of various classical algorithms into differentiable solvers compatible with learning pipelines. In this paper, we investigate the enhancement of traditional geometric query problems such that the result consists of both the geometric function as well as its gradient. Specifically, we study the fundamental problem of distance queries against a set of points $P$ in $\\mathbb{R}^d$, which also underlies various similarity measures for learning algorithms. The main result of this paper is a multiplicative $(1+\\varepsilon",
-   "consulta": "abs:\"nearest neighbor search\" AND abs:\"bound\""
+   "url": "https://arxiv.org/abs/2611.17219v1",
+   "resumo": "The leaky integrate-and-fire (LIF) neuron combines a passive membrane law with threshold-triggered firing and reset. We formulate this hybrid neuron model, under constant input, on an arbitrary Hilger time scale $\\mathbb{T}$. Our central result is that, after the first spike, the firing times satisfy $t_{n+1}=Π_{\\mathbb{T}}^{+}(t_n+T_c)$, where $T_c$ is the classical reset-to-threshold travel time. This recursion requires no periodicity, homogeneity, or translation invariance of $\\mathbb{T}$; it holds for every time scale that is unbounded above. To preserve the passive membrane physics, we us",
+   "consulta": "abs:\"lattice quantization\""
   },
   {
    "tipo": "artigo",
@@ -429,7 +474,7 @@
    "titulo": "Tetra: Serving Leech-Lattice Quantized LLMs at 2.7 Bits per Parameter",
    "autores": "Pier-Jean Malandrino",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2609.35465v1",
+   "url": "https://arxiv.org/abs/2609.35465v2",
    "resumo": "Leech-lattice quantization gives good quality at two bits per weight, but its codebooks hold more than 10^14 points, too many for a lookup table. Our earlier kernel expanded the codes at load time and read 4.804 bits per weight from GPU memory for 2 bits of code. We present Tetra, a new codebook on the same lattice. A 24-weight block still takes 48 bits, most of which index a 64-state trellis of the Golay code and one shared 16 KiB table. The kernel decodes a block with six table loads and two small lookups inside the matrix-vector product, and reads 2.148 bits per weight. For full models, we ",
    "consulta": "abs:\"lattice quantization\""
   },
@@ -438,7 +483,7 @@
    "titulo": "EntroPack: Fast and Accurate Entropy-Coded Weight Compression at Arbitrary Bitrates",
    "autores": "Hong Zhang, Zhongjie Duan, Yingda Chen",
    "ano": 2026,
-   "url": "https://arxiv.org/abs/2609.34185v1",
+   "url": "https://arxiv.org/abs/2609.34185v2",
    "resumo": "Weight compression helps large neural networks fit deployment memory budgets, but common fixed-width formats offer only coarse storage choices. Entropy coding supports finer rates, yet the achieved size depends on the quantized weight distribution and coding overhead. Exploiting this flexibility requires accurate rate selection and efficient weight reconstruction for inference. We present EntroPack, an entropy-coded weight compressor that supports arbitrary target bitrates without activation calibration or fine-tuning. It combines row-normalized $E_8$ lattice quantization with a conditional pr",
    "consulta": "abs:\"lattice quantization\""
   },
@@ -494,51 +539,6 @@
    "ano": 2025,
    "url": "https://arxiv.org/abs/2505.13164v1",
    "resumo": "Recent work have shown that the quantization for matrix multiplication problem can be optimally solved by quantizing each column in each matrix using a nested lattice code, and then multiplying the de-quantized matrices. It was further demonstrated that when product codes of sub-dimension $d$ and rate $R$ are used, the de-quantization and inner product operations can be implemented with querying a lookup table (LUT) of size $2^{2dR}$, but this is only useful when $dR$ is sufficiently small. This in turn limits LUT-based inner product decoding to low-rate quantizers. In this work, we develop a ",
-   "consulta": "abs:\"lattice quantization\""
-  },
-  {
-   "tipo": "artigo",
-   "titulo": "Gradient Based Method for the Fusion of Lattice Quantizers",
-   "autores": "Liyuan Zhang, Hanzhong Cao, Jiaheng Li, Minyang Yu",
-   "ano": 2025,
-   "url": "https://arxiv.org/abs/2502.06887v1",
-   "resumo": "In practical applications, lattice quantizers leverage discrete lattice points to approximate arbitrary points in the lattice. An effective lattice quantizer significantly enhances both the accuracy and efficiency of these approximations. In the context of high-dimensional lattice quantization, previous work proposed utilizing low-dimensional optimal lattice quantizers and addressed the challenge of determining the optimal length ratio in orthogonal splicing. Notably, it was demonstrated that fixed length ratios and orthogonality yield suboptimal results when combining low-dimensional lattices",
-   "consulta": "abs:\"lattice quantization\""
-  },
-  {
-   "tipo": "artigo",
-   "titulo": "Parametric Lattices Are Better Quantizers in Dimensions 13 and 14",
-   "autores": "Daniel Pook-Kolb, Erik Agrell, Bruce Allen",
-   "ano": 2024,
-   "url": "https://arxiv.org/abs/2411.19250v1",
-   "resumo": "New lattice quantizers with lower normalized second moments than previously reported are constructed in 13 and 14 dimensions and conjectured to be optimal. Our construction combines an initial numerical optimization with a subsequent analytical optimization of families of lattices, whose Voronoi regions are constructed exactly. The new lattices are constructed from glued products of previously known lattices, by scaling the component lattices and then optimizing the scale factors. A two-parameter family of lattices in 13 dimensions reveals an intricate landscape of phase changes as the paramet",
-   "consulta": "abs:\"lattice quantization\""
-  },
-  {
-   "tipo": "artigo",
-   "titulo": "Approaching Rate-Distortion Limits in Neural Compression with Lattice Transform Coding",
-   "autores": "Eric Lei, Hamed Hassani, Shirin Saeedi Bidokhti",
-   "ano": 2024,
-   "url": "https://arxiv.org/abs/2403.07320v2",
-   "resumo": "Neural compression has brought tremendous progress in designing lossy compressors with good rate-distortion (RD) performance at low complexity. Thus far, neural compression design involves transforming the source to a latent vector, which is then rounded to integers and entropy coded. While this approach has been shown to be optimal on a few specific sources, we show that it can be highly sub-optimal on synthetic sources whose intrinsic dimensionality is greater than one. With integer rounding in the latent space, the quantization regions induced by neural transformations, remain square-like a",
-   "consulta": "abs:\"lattice quantization\""
-  },
-  {
-   "tipo": "artigo",
-   "titulo": "Rejection-Sampled Universal Quantization for Smaller Quantization Errors",
-   "autores": "Chih Wei Ling, Cheuk Ting Li",
-   "ano": 2024,
-   "url": "https://arxiv.org/abs/2402.03030v2",
-   "resumo": "We construct a randomized vector quantizer which has a smaller maximum error compared to all known lattice quantizers with the same entropy for dimensions 5, 6, ..., 48, and also has a smaller mean squared error compared to known lattice quantizers with the same entropy for dimensions 35, ..., 47, in the high resolution limit. Moreover, our randomized quantizer has a desirable property that the quantization error is always uniform over the ball and independent of the input. Our construction is based on applying rejection sampling on universal quantization, which allows us to shape the error di",
-   "consulta": "abs:\"lattice quantization\""
-  },
-  {
-   "tipo": "artigo",
-   "titulo": "CRYSTALS-Kyber With Lattice Quantizer",
-   "autores": "Shuiyin Liu, Amin Sakzad",
-   "ano": 2024,
-   "url": "https://arxiv.org/abs/2401.15534v1",
-   "resumo": "Module Learning with Errors (M-LWE) based key reconciliation mechanisms (KRM) can be viewed as quantizing an M-LWE sample according to a lattice codebook. This paper describes a generic M-LWE-based KRM framework, valid for any dimensional lattices and any modulus $q$ without a dither. Our main result is an explicit upper bound on the decryption failure rate (DFR) of M-LWE-based KRM. This bound allows us to construct optimal lattice quantizers to reduce the DFR and communication cost simultaneously. Moreover, we present a KRM scheme using the same security parameters $(q,k,η_1,η_2)$ as in Kyber",
    "consulta": "abs:\"lattice quantization\""
   },
   {
