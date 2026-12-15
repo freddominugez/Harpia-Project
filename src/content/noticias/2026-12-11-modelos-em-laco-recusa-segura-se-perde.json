@@ -1,0 +1,27 @@
+{
+  "titulo": "Modelo reconhece pedido nocivo, mas deixa de recusar quando repete mais vezes o próprio processamento",
+  "resumo": "No Ouro-1.4B, a recusa coerente cai de 71% para 7,5% quando o modelo passa de 4 para 16 repetições internas, segundo artigo preliminar no arXiv.",
+  "data": "2026-12-11",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "Alguns modelos de linguagem reaproveitam os mesmos blocos internos várias vezes antes de responder, como quem relê um problema. São os modelos em laço, e mais repetições significam mais computação na hora do uso. Um artigo enviado ao arXiv em 11 de dezembro, e revisado no dia 14, mediu o que acontece com a segurança quando se usam mais repetições do que no treino.",
+    "No Ouro-1.4B, passar de 4 para 16 repetições manteve a recusa bruta em 72%. A recusa efetiva, aquela em que o texto continua coerente, caiu de 71% para 7,5%. Ou seja, segundo os autores, o modelo parecia seguir recusando, mas boa parte das respostas tinha se degradado.",
+    "O resultado mais curioso está por dentro. Mesmo quando a recusa falha, ainda dá para ler nas ativações internas do modelo se o pedido é nocivo. A informação continua representada, mas deixa de comandar o comportamento. Os autores associam isso a um desvio gradual da direção interna ligada à recusa.",
+    "Para testar a hipótese, eles criaram o SafeLoop, que mantém essa direção no valor das primeiras repetições, sem novo treino. A recusa efetiva no Ouro-1.4B subiu 31,5 pontos percentuais com 16 repetições e 29 pontos com 24. O estudo inclui 15 condições em cinco famílias de modelos, e os próprios autores relatam modos de falha diferentes entre elas.",
+    "O trabalho é preliminar, sem indicação de revisão por pares na página consultada. Esta matéria se apoia no resumo do artigo, porque o texto completo não pôde ser aberto nesta apuração. Os números principais vêm de um modelo pequeno e não devem ser estendidos a assistentes comerciais."
+  ],
+  "harpia": "Ajuda a explicar um ponto central da interpretabilidade: encontrar uma informação dentro do modelo não garante que ela guie a resposta. Também mostra que um placar de segurança pode esconder falhas se ninguém ler o texto gerado.",
+  "fontes": [
+    {
+      "veiculo": "arXiv",
+      "titulo": "Refusal Beyond Training Depth: Representation-Behavior Dissociation in Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.18672"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-15",
+  "verificado_em": "2026-12-15",
+  "ordem": 999
+}

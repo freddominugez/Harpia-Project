@@ -1,0 +1,27 @@
+{
+  "titulo": "Alunos e professores da Califórnia querem entender como a IA funciona, mais do que ter acesso a ela",
+  "resumo": "Ithaka S+R entrevistou 123 docentes e 115 estudantes em 15 campi. Alunos aprendem sobre IA sobretudo fora da universidade e pouco recorrem à biblioteca.",
+  "data": "2026-12-14",
+  "categoria": "letramento",
+  "icone": "biblioteca",
+  "corpo": [
+    "A Ithaka S+R publicou em 14 de dezembro um estudo sobre o que professores e alunos entendem por letramento em IA na California State University, rede pública com 22 universidades e mais de 470 mil estudantes. Foram entrevistados 123 docentes e 115 estudantes de 15 campi, entre novembro de 2025 e maio de 2026. Assinam Ruby MacDougall e Dylan Ruediger.",
+    "Segundo o trecho do relatório divulgado pelo infoDOCKET, do Library Journal, os dois grupos pedem coisas parecidas: noção básica de como os modelos de linguagem geram respostas, prática de verificação e palavras precisas para descrever os erros. Nenhum dos dois pedia principalmente mais acesso às ferramentas.",
+    "Os estudantes contam que aprendem sobre IA sobretudo fora da instituição, em redes sociais, e raramente usam a biblioteca ou outros serviços do campus para isso. Os autores colocam o letramento informacional, saber avaliar e conferir informação, no centro do letramento em IA.",
+    "Todos os docentes entrevistados tinham alguma regra sobre IA em suas disciplinas, mas os alunos acham difícil interpretar regras que mudam de uma turma para outra. Mais da metade dos professores manifestou forte oposição à IA, e mesmo assim só um quarto proibiu o uso.",
+    "O estudo é qualitativo e trata de uma única rede dos Estados Unidos, então não mede a opinião de universitários em geral. Esta matéria se baseia no resumo e nos trechos publicados pelo infoDOCKET. O relatório completo não foi consultado."
+  ],
+  "harpia": "O pedido por entender o mecanismo e aprender a conferir respostas é a proposta de letramento do Harpya. O dado sobre redes sociais e bibliotecas pouco procuradas indica onde materiais abertos e em linguagem simples podem fazer falta.",
+  "fontes": [
+    {
+      "veiculo": "infoDOCKET, Library Journal",
+      "titulo": "Negotiating AI Literacy: Findings from Faculty and Student Interviews Across the CSU System (New Report From Ithaka S+R)",
+      "url": "https://www.infodocket.com/2026/12/14/negotiating-ai-literacy-findings-from-faculty-and-student-interviews-across-the-csu-system-new-report-from-ithaka-sr/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-15",
+  "verificado_em": "2026-12-15",
+  "ordem": 999
+}

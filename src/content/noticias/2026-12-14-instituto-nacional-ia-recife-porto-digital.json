@@ -1,0 +1,37 @@
+{
+  "titulo": "Instituto Nacional de IA é lançado no Recife com R$ 120 milhões e começa a funcionar em janeiro",
+  "resumo": "Dinheiro inicial vem do FNDCT, via Finep. O Porto Digital administra o instituto nos primeiros cinco anos, com meta de formar 500 profissionais.",
+  "data": "2026-12-14",
+  "categoria": "brasil",
+  "icone": "maquina",
+  "corpo": [
+    "O Ministério da Ciência, Tecnologia e Inovação (MCTI) e o Porto Digital lançaram em 14 de dezembro, no Recife, o Instituto Nacional de Inteligência Artificial. Segundo a Agência Brasil, as atividades começam na primeira semana de janeiro de 2027, em um andar de 400 metros quadrados na sede do Porto Digital. Uma sede de 2.500 metros quadrados está prevista perto do Marco Zero.",
+    "O investimento inicial é de R$ 120 milhões (R$ 120,65 milhões, na conta publicada pelo portal Vermelho). O dinheiro sai do Fundo Nacional de Desenvolvimento Científico e Tecnológico (FNDCT) e é repassado pela Finep. O Porto Digital não é a origem do recurso: administra o instituto nos primeiros cinco anos. O plano é somar depois investimento privado e parcerias internacionais.",
+    "O trabalho foi dividido em quatro eixos, de acordo com o Convergência Digital: pesquisa aplicada, desenvolvimento de negócios, formação de pessoas, infraestrutura e dados. As áreas prioritárias incluem saúde digital, cibersegurança, computação em nuvem, computação quântica, ciência de dados e futuro do trabalho.",
+    "As metas anunciadas são formar 500 profissionais, manter ao menos cinco grupos de pesquisa e reunir cerca de 50 pesquisadores no médio prazo, com centenas ao longo de dez anos. O Vermelho cita ainda a intenção de manter no país 100 especialistas de alto nível.",
+    "Pierre Lucena, presidente do Porto Digital, disse à Agência Brasil que o país faz pesquisa de qualidade, \"mas ainda depende de infraestrutura estrangeira\". São metas de lançamento: as reportagens consultadas não trazem cronograma por etapa nem indicadores de acompanhamento."
+  ],
+  "harpia": "É uma nova estrutura pública de pesquisa e formação em IA, instalada fora do eixo Sudeste e com dinheiro federal identificado. Vale acompanhar se as metas de formação e de pesquisa viram editais, vagas e resultados abertos que escolas e universidades possam usar.",
+  "fontes": [
+    {
+      "veiculo": "Agência Brasil",
+      "titulo": "Instituto Nacional de IA começa a funcionar em janeiro no Recife",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/instituto-nacional-de-ia-comeca-funcionar-em-janeiro-no-recife"
+    },
+    {
+      "veiculo": "Convergência Digital",
+      "titulo": "Porto Digital e MCTI investem R$ 120 milhões em Instituto Nacional de Inteligência Artificial",
+      "url": "https://convergenciadigital.com.br/governo/porto-digital-e-mcti-investem-r-120-milhoes-em-instituto-nacional-de-inteligencia-artificial/"
+    },
+    {
+      "veiculo": "Vermelho",
+      "titulo": "MCTI lança Instituto Nacional de Inteligência Artificial no Recife com aporte de R$ 120,65 milhões",
+      "url": "https://vermelho.org.br/2026/12/14/recife-recebe-instituto-nacional-de-inteligencia-artificial-com-r-12065-milhoes/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-15",
+  "verificado_em": "2026-12-15",
+  "ordem": 999
+}

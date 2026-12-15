@@ -1,0 +1,42 @@
+{
+  "titulo": "Cerca de 70 entidades pedem mais prazo antes da votação do marco legal da IA na Câmara",
+  "resumo": "Carta pede 15 dias entre a divulgação do texto e a votação do PL 2338/2023. Até 14 de dezembro, a ficha da Câmara ainda registrava a espera pelo parecer do relator.",
+  "data": "2026-12-14",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "Cerca de 70 entidades divulgaram em 14 de dezembro uma carta aberta ao Congresso pedindo mais tempo para analisar o PL 2338/2023, o marco legal da inteligência artificial. Segundo o Mobile Time, são entidades do setor produtivo e empresarial, como Abinee, Abes, Abria e Brasscom. O Ceará Agora aponta o Movimento Brasil Competitivo à frente do pedido e diz que há também representantes da sociedade civil, o que o Mobile Time nega.",
+    "A carta pede que uma eventual nova versão seja apresentada ao menos 15 dias antes da votação e que haja mais uma audiência pública. Também pede prazo para o Senado examinar o que a Câmara mudar. O argumento central é que os setores afetados \"devem conhecer integralmente o texto\".",
+    "Em um pedido separado, 30 entidades da saúde, entre elas Anahp, Abramed e Interfarma, também defenderam o adiamento. Segundo o Futuro da Saúde, elas afirmam que a definição de alto risco em discussão alcança quase todo o uso de tecnologia no setor.",
+    "A situação da votação estava indefinida na manhã de 15 de dezembro. Parte da imprensa dava a análise em plenário como prevista para 15 ou 16 de dezembro. A ficha oficial da Câmara, consultada em cópia de 14 de dezembro, mostrava o projeto aguardando o parecer do relator, Aguinaldo Ribeiro (PP-PB), na comissão especial, sem parecer nem substitutivo publicado.",
+    "O projeto já passou pelo Senado em 2024. Se a Câmara aprovar um texto diferente, ele volta aos senadores antes da sanção. Esta matéria não registra resultado de votação, porque nenhuma fonte consultada trazia um."
+  ],
+  "harpia": "O marco legal vai definir deveres de quem cria e de quem usa IA no Brasil, inclusive em áreas como saúde e educação. Saber em que ponto está a tramitação, e que o texto do relator ainda não era público, ajuda a separar lei em vigor de proposta em disputa.",
+  "fontes": [
+    {
+      "veiculo": "Mobile Time",
+      "titulo": "Coalizão com 70 entidades pede adiamento do Marco Regulatório da IA",
+      "url": "https://www.mobiletime.com.br/noticias/15/12/2026/entidades-marco-de-ia/"
+    },
+    {
+      "veiculo": "Câmara dos Deputados",
+      "titulo": "PL 2338/2023, ficha de tramitação",
+      "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262"
+    },
+    {
+      "veiculo": "Futuro da Saúde",
+      "titulo": "Entidades da saúde pedem mais prazo para análise do marco legal da inteligência artificial",
+      "url": "https://futurodasaude.com.br/inteligencia-artificial-entidades-da-saude-pedem-mais-prazo-para-analise-do-marco-legal/"
+    },
+    {
+      "veiculo": "Ceará Agora",
+      "titulo": "Marco Legal da Inteligência Artificial: 70 entidades pedem ao Congresso mais tempo e transparência para evitar aprovação de lei desatualizada",
+      "url": "https://cearaagora.com.br/marco-legal-da-inteligencia-artificial-70-entidades-pedem-ao-congresso-mais-tempo-e-transparencia-para-evitar-aprovacao-de-lei-desatualizada/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-15",
+  "verificado_em": "2026-12-15",
+  "ordem": 999
+}
