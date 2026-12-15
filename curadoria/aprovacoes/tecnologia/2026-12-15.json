@@ -1,0 +1,315 @@
+{
+  "data": "2026-12-15",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-14-deepseek-v4-1-flash-1214-pesos-abertos-mit.json",
+      "sha256": "62559394b4967c069cdb26a1ac98733e807953896196965662705fda5212b868",
+      "pauta": {
+        "responsavel": "tech_pauta_15",
+        "justificativa": "Lançamento técnico primário de modelo de código e uso do computador, com licença e benchmarks identificados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_15",
+        "consultado_em": "2026-12-15",
+        "evidencias": [
+          "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "https://api-docs.deepseek.com/updates/",
+          "https://api-docs.deepseek.com/guides/computer_use/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Ficha oficial informa pesos e código MIT, 763 bilhões de parâmetros e contexto recomendado de um milhão de tokens.",
+            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "resultado": "confirmada",
+            "local": "Ficha oficial, licença e especificações."
+          },
+          {
+            "texto": "Fabricante relata Terminal-Bench 4.1 de 39,2 para 61,1 e OSWorld V2.1 de 74,9 para 83,3 em 82 tarefas offline.",
+            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "resultado": "qualificada",
+            "local": "Tabela de avaliações da ficha; resultado da fabricante sem reprodução independente."
+          },
+          {
+            "texto": "Notas de atualização anunciam chamadas paralelas e documentação de computer use com permissões e requisitos de sistema.",
+            "url": "https://api-docs.deepseek.com/updates/",
+            "resultado": "confirmada",
+            "local": "Change Log de 14/12 e guia de computer use."
+          }
+        ],
+        "escopo": "Ficha, anúncio e guia oficiais consultados. Benchmarks e configuração são alegações do fornecedor; não houve execução independente e não foi inferida VRAM mínima."
+      },
+      "selecao": {
+        "responsavel": "tech_select_15",
+        "nota": 4.1,
+        "justificativa": "Lançamento relevante para software e agentes, com licença verificável e números claramente atribuídos ao fornecedor; limites de benchmark explícitos.",
+        "criterios": {
+          "rigor": 3.8,
+          "relevancia": 4.5,
+          "utilidade": 4.2,
+          "atualidade": 4.7,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_15",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "ce96468358c765de16b1b347be0765b849e6eeee8edd21948910f80da578ebaf"
+    },
+    {
+      "path": "src/content/noticias/2026-12-14-ithaka-letramento-ia-universidades-california.json",
+      "sha256": "5ef3a0be2c7008ed9eb1219b8b4017cd07ecd2d821665cb66a3d7762daf0e408",
+      "pauta": {
+        "responsavel": "tech_pauta_15",
+        "justificativa": "Estudo primário de universidade pública sobre letramento em IA, com distinção de amostra e análise."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_15",
+        "consultado_em": "2026-12-15",
+        "evidencias": [
+          "https://sr.ithaka.org/publications/negotiating-ai-literacy/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Ithaka S+R publicou relatório em 14/12 assinado por Ruby MacDougall e Dylan Ruediger, com 123 docentes e 115 estudantes entrevistados em 15 campi.",
+            "url": "https://sr.ithaka.org/publications/negotiating-ai-literacy/",
+            "resultado": "confirmada",
+            "local": "Introdução, autoria e metodologia."
+          },
+          {
+            "texto": "Autores receberam 221 transcrições de 14 instituições e codificaram amostra estruturada de 46, sendo 25 docentes e 21 estudantes.",
+            "url": "https://sr.ithaka.org/publications/negotiating-ai-literacy/",
+            "resultado": "confirmada",
+            "local": "Appendix A e método de codificação."
+          },
+          {
+            "texto": "Relatório relata demanda por compreensão do mecanismo e verificação, e estudantes recorrendo a redes sociais mais que à biblioteca para aprender IA.",
+            "url": "https://sr.ithaka.org/publications/negotiating-ai-literacy/",
+            "resultado": "qualificada",
+            "local": "Key Findings e Information Sources; entrevistas qualitativas."
+          }
+        ],
+        "escopo": "Relatório HTML original lido; transcrições individuais não acessadas. Amostragem por conveniência, qualitativa e não representativa."
+      },
+      "selecao": {
+        "responsavel": "tech_select_15",
+        "nota": 4.4,
+        "justificativa": "Estudo útil ao desenho de educação em IA, com método e denominadores transparentes e limites de generalização preservados.",
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.6,
+          "utilidade": 4.4,
+          "atualidade": 4.6,
+          "clareza": 4.3
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_15",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "bc410a66c5f360b8d02f653dc84daeffbacabbb9129c4bf60d72782b999de53e"
+    },
+    {
+      "path": "src/content/artigos/2026-luckyspec-window-aware-expert-pruning-for-speculat.json",
+      "sha256": "836642130048d308ed936af348d8e3827a1fc51f02dc931500756017973c5b11",
+      "pauta": {
+        "responsavel": "tech_pauta_15",
+        "justificativa": "Preprint técnico com hardware, baselines e trade-offs claros para inferência MoE."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_15",
+        "consultado_em": "2026-12-15",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.19204",
+          "https://arxiv.org/html/2612.19204"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Liangrui Li apresenta CoPrune e DriftGuard para poda sem treino em verificação especulativa de modelos MoE.",
+            "url": "https://arxiv.org/html/2612.19204",
+            "resultado": "confirmada",
+            "local": "Seções 3–4."
+          },
+          {
+            "texto": "Autores relatam 18,7–20,1% mais throughput em RTX PRO 6000 com Qwen3.8-125B e 5,9–12,3% em L4 com Qwen4-35B-A3B sob suas configurações.",
+            "url": "https://arxiv.org/html/2612.19204",
+            "resultado": "qualificada",
+            "local": "Seção 5; comparativos e hardware específicos."
+          },
+          {
+            "texto": "Verificador é aproximado e possui trade-off de acurácia, com ganhos dependentes de memória e tamanho de lote.",
+            "url": "https://arxiv.org/html/2612.19204",
+            "resultado": "confirmada",
+            "local": "Seção 7, limitações."
+          }
+        ],
+        "escopo": "Texto HTML do preprint de 11/12 consultado; experimentos não reproduzidos, comparativos parciais e ganhos aplicáveis à configuração estudada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_15",
+        "nota": 4.2,
+        "justificativa": "Método de inferência relevante e mensurável; resultados permanecem de preprint de um autor, em hardware e lotes específicos.",
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.5,
+          "utilidade": 4.3,
+          "atualidade": 4.4,
+          "clareza": 4.0
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_15",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "54d806127ce0a097271346be6b97cc3e837e5c53c88d49665b9073c5a4aefd92"
+    },
+    {
+      "path": "src/content/artigos/2026-hrnn-a-hybrid-graph-index-for-approximate-reverse.json",
+      "sha256": "64bdf892af414abfd3465d27b288675b924d9343c00e921eef94a0a6d683e844",
+      "pauta": {
+        "responsavel": "tech_pauta_15",
+        "justificativa": "Artigo de busca vetorial para vizinhos reversos, com versão e método experimental conferidos."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_15",
+        "consultado_em": "2026-12-15",
+        "evidencias": [
+          "https://arxiv.org/html/2606.03225v2"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Versão 2 de 14/12 dos autores Xia, Yang, Li e Wang apresenta índice híbrido para reverse kNN aproximado e pré-cálculo de raio kNN.",
+            "url": "https://arxiv.org/html/2606.03225v2",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e seção 4."
+          },
+          {
+            "texto": "Avaliação principal usa oito bases de até 2,73 milhões de vetores, Xeon 8352V/512GB e consulta com uma thread.",
+            "url": "https://arxiv.org/html/2606.03225v2",
+            "resultado": "confirmada",
+            "local": "Seção 5.1."
+          },
+          {
+            "texto": "Ganho de até uma ordem de magnitude é relato dos autores; HAMG foi reimplementado em C++ por falta do código original.",
+            "url": "https://arxiv.org/html/2606.03225v2",
+            "resultado": "qualificada",
+            "local": "Resumo e seção 5.1, condições de comparação."
+          }
+        ],
+        "escopo": "HTML v2 consultado; experimentos não reproduzidos. A versão v1 de junho tinha título diferente; DOI PVLDB indicado na v2. Avaliação de 100 milhões de vetores é adicional, fora do conjunto principal."
+      },
+      "selecao": {
+        "responsavel": "tech_select_15",
+        "nota": 4.4,
+        "justificativa": "Contribuição diretamente aplicável à busca vetorial, com base e condições de teste explícitas; limitações da reimplementação do baseline registradas.",
+        "criterios": {
+          "rigor": 4.5,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.1,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_15",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "d88bdb796aa3e58761d8dee5ef4d1620943f92e567d12c64a911959e87253bcc"
+    },
+    {
+      "path": "src/content/videos/u_OT722o0a0.json",
+      "sha256": "13c4677ce149fca4a88ded2931d40b6697f680328451f833a5510b4c31a643d6",
+      "pauta": {
+        "responsavel": "tech_pauta_15",
+        "justificativa": "Vídeo institucional PyTorch Foundation sobre quantização por orçamento de memória."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_15",
+        "consultado_em": "2026-12-15",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=u_OT722o0a0"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed do YouTube confirma título e canal PyTorch Foundation para o ID u_OT722o0a0.",
+            "url": "https://www.youtube.com/watch?v=u_OT722o0a0",
+            "resultado": "confirmada",
+            "local": "Metadados oficiais e oEmbed."
+          },
+          {
+            "texto": "Descrição oficial apresenta AutoBit para bits por camada conforme memória GPU e uso de QEP e JointQ.",
+            "url": "https://www.youtube.com/watch?v=u_OT722o0a0",
+            "resultado": "qualificada",
+            "local": "Descrição do canal; não é aferição independente de desempenho."
+          }
+        ],
+        "escopo": "oEmbed e descrição oficial consultados; vídeo de 564 segundos não foi assistido integralmente e nenhum benchmark numérico foi confirmado."
+      },
+      "selecao": {
+        "responsavel": "tech_select_15",
+        "nota": 4.1,
+        "justificativa": "Tutorial técnico relevante para quantização e memória, com escopo restrito aos tópicos anunciados no canal.",
+        "criterios": {
+          "rigor": 3.9,
+          "relevancia": 4.4,
+          "utilidade": 4.3,
+          "atualidade": 4.2,
+          "clareza": 4.1
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_15",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "12999120734559b7ff501c265dd7d6cbfaa8c3e2997d197bafbe4165cf7b8a71"
+    },
+    {
+      "path": "src/content/videos/Txwa0DNwqS4.json",
+      "sha256": "6983c40937fa0f3ab34099c5ba357e6ed996c83eb1418038cee60373b73a3e45",
+      "pauta": {
+        "responsavel": "tech_pauta_15",
+        "justificativa": "Revisão acadêmica em vídeo de eficiência de transformers de visão, diversificando os módulos cobertos."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_15",
+        "consultado_em": "2026-12-15",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=Txwa0DNwqS4"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed do YouTube confirma título e canal Jia-Bin Huang para o ID Txwa0DNwqS4.",
+            "url": "https://www.youtube.com/watch?v=Txwa0DNwqS4",
+            "resultado": "confirmada",
+            "local": "Metadados oficiais e oEmbed."
+          },
+          {
+            "texto": "Descrição e capítulos listam PVT, Swin, ToMe, DynamicViT e aViT, com referências aos trabalhos primários.",
+            "url": "https://www.youtube.com/watch?v=Txwa0DNwqS4",
+            "resultado": "qualificada",
+            "local": "Descrição e capítulos do vídeo; resultados não reproduzidos."
+          }
+        ],
+        "escopo": "oEmbed, capítulos e referências da descrição consultados; vídeo de 1442 segundos não foi assistido integralmente e experimentos citados não foram reproduzidos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_15",
+        "nota": 4.2,
+        "justificativa": "Revisão de literatura técnica com fontes identificadas e boa utilidade didática, sem afirmar avaliação experimental própria.",
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.3,
+          "utilidade": 4.4,
+          "atualidade": 4.4,
+          "clareza": 4.2
+        }
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_15",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "43b5bf4c208c6063dfd10d0039a2c4bb98367968b278cd81f63683f08e0f8e34"
+    }
+  ]
+}

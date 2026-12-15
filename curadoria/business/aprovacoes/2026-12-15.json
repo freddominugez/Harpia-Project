@@ -1,0 +1,129 @@
+{
+  "data": "2026-12-15",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-15-mckinsey-ia-atendimento-economia-esperada.json",
+      "verificacao": {
+        "responsavel": "business_verify_15",
+        "consultado_em": "2026-12-15",
+        "escopo": "Artigo e seção metodológica originais da McKinsey consultados. Pesquisa declaratória de executivos, sem microdados auditados ou amostragem probabilística indicada; comparações entre grupos são observacionais. Há interesse comercial da consultoria.",
+        "evidencias": [
+          "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Artigo de 14 de dezembro de 2026 assinado por Attila Bognár, Becca Kleinstein, Eric Buesing e Maximilian Haug.",
+            "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e autoria da publicação."
+          },
+          {
+            "texto": "A pesquisa ouviu 485 executivos de atendimento em julho e agosto de 2026, em 15 países; 52% da amostra é da América do Norte.",
+            "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+            "resultado": "confirmada",
+            "local": "Seção About the research."
+          },
+          {
+            "texto": "70% aprovaram IA esperando reduzir custos acima de 10%; menos de metade afirma ter alcançado essa economia; 45% citam custos operacionais acima do previsto.",
+            "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+            "resultado": "qualificada",
+            "local": "Seção de AI impact e gráfico de expectativas; percentuais são respostas dos executivos, não auditoria contábil."
+          },
+          {
+            "texto": "37% apontam benefícios principalmente em experiência de clientes ou funcionários e 34% adoção ou mudança organizacional mais lenta.",
+            "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+            "resultado": "qualificada",
+            "local": "Gráfico de motivos do valor não realizado; bases e respostas declaradas."
+          },
+          {
+            "texto": "44% relatam ao menos 40% de contatos iniciados digitalmente, mas 20% resolvem essa proporção sem intervenção humana.",
+            "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+            "resultado": "qualificada",
+            "local": "Seção sobre atendimento digital e resolução; resultados descritivos da pesquisa."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_15",
+        "nota": 8.2,
+        "justificativa": "Métrica prática para confrontar economia esperada e realizada em IA no atendimento, com amostra, método, limitações e interesse comercial expostos no texto.",
+        "criterios": {
+          "rigor": 7.7,
+          "relevancia": 8.8,
+          "utilidade": 8.6,
+          "atualidade": 8.8,
+          "clareza": 8.5,
+          "conflitos": 7
+        }
+      },
+      "sha256": "fc2349d22604ab38d84d93f7098c81be37a7ae5c16ec27e966f2d6c7fd968759",
+      "sha256_publicado": "f16c0a8a6567138cb0b6ce5cee221780efba4982baad3d76489844de15ab188c",
+      "pauta": "business_pauta_15",
+      "publicacao": "business_edit_15"
+    },
+    {
+      "path": "src/content/business/acervo/2026-12-15-lbs-why-does-good-strategy-fail.json",
+      "verificacao": {
+        "responsavel": "business_verify_15",
+        "consultado_em": "2026-12-15",
+        "escopo": "Página, oEmbed, metadados, descrição e capítulos publicados pelo canal institucional London Business School, com credenciais em páginas da escola. Vídeo não assistido integralmente; não se atestam falas, slides, exemplos internos nem resultado empírico.",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=BzspzfjwNEU",
+          "https://www.youtube.com/channel/UCRPKXKBG8n6r6vIXoxsD2pQ",
+          "https://www.london.edu/faculty-and-research/faculty-profiles/s/sergei-guriev",
+          "https://www.london.edu/faculty-and-research/faculty-profiles/m/markides-c"
+        ],
+        "alegacoes": [
+          {
+            "texto": "O canal institucional London Business School publicou Why does good strategy fail? em 18 de novembro de 2026.",
+            "url": "https://www.youtube.com/watch?v=BzspzfjwNEU",
+            "resultado": "confirmada",
+            "local": "Página e metadados do vídeo; título e canal via oEmbed."
+          },
+          {
+            "texto": "Duração publicada de 2.189 segundos, com Sergei Guriev, Costas Markides e Vicky Short na descrição oficial.",
+            "url": "https://www.youtube.com/watch?v=BzspzfjwNEU",
+            "resultado": "confirmada",
+            "local": "Metadados, descrição e capítulos do vídeo; 36min29s."
+          },
+          {
+            "texto": "A descrição anuncia discussão sobre execução, comunicação, cultura, confiança e mudança, sem pesquisa empírica detalhada.",
+            "url": "https://www.youtube.com/watch?v=BzspzfjwNEU",
+            "resultado": "qualificada",
+            "local": "Descrição e capítulos; conteúdo integral não examinado."
+          },
+          {
+            "texto": "Sergei Guriev é decano e professor de economia da London Business School.",
+            "url": "https://www.london.edu/faculty-and-research/faculty-profiles/s/sergei-guriev",
+            "resultado": "confirmada",
+            "local": "Perfil institucional de Sergei Guriev."
+          },
+          {
+            "texto": "Costas Markides é professor de estratégia e empreendedorismo na London Business School.",
+            "url": "https://www.london.edu/faculty-and-research/faculty-profiles/m/markides-c",
+            "resultado": "confirmada",
+            "local": "Perfil institucional de Costas Markides."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_15",
+        "nota": 7.4,
+        "justificativa": "Fonte acadêmica com participantes identificados e perguntas úteis para execução de estratégia; síntese limitada aos tópicos anunciados, sem alegar revisão audiovisual ou achados empíricos.",
+        "criterios": {
+          "rigor": 6.8,
+          "relevancia": 8.2,
+          "utilidade": 7.6,
+          "atualidade": 7.2,
+          "clareza": 8.2,
+          "conflitos": 7.2
+        }
+      },
+      "sha256": "72bcb947f5926911f7beffab1203988ec13095f22ee912be61744aa242a2628e",
+      "sha256_publicado": "6c5b7658648df693166eddfd99a7cb29a265a50869ccbaa060401e64338550e8",
+      "pauta": "business_pauta_15",
+      "publicacao": "business_edit_15"
+    }
+  ]
+}

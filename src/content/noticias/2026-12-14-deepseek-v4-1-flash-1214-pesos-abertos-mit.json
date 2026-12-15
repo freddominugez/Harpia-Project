@@ -1,35 +1,35 @@
 {
-  "titulo": "DeepSeek publica nova versão do V4.1-Flash com pesos abertos sob licença MIT e controle de computador",
-  "resumo": "A versão 1214 sobe de 39,2 para 61,1 no Terminal-Bench 4.1, segundo a própria empresa. Rodar em servidor próprio pede ao menos 614 GB de memória de vídeo.",
+  "titulo": "DeepSeek libera pesos MIT do V4.1-Flash-1214 e amplia o uso de ferramentas e computador",
+  "resumo": "A versão 1214 passa de 39,2 para 61,1 no Terminal-Bench 4.1, em teste divulgado pela DeepSeek. O modelo tem 763 bilhões de parâmetros.",
   "data": "2026-12-14",
   "categoria": "abertos",
   "icone": "chip",
   "corpo": [
-    "A DeepSeek lançou em 14 de dezembro o DeepSeek-V4.1-Flash-1214, que substitui a versão 1017, de outubro. Os pesos estão no Hugging Face e no ModelScope sob licença MIT, que permite uso comercial e modificação. O modelo aceita texto e imagem e trabalha com janela de 1 milhão de tokens.",
-    "Duas mudanças são voltadas a agentes. O modelo passa a pedir várias ferramentas de uma vez, o que reduz idas e vindas, e ganha suporte a operar programas no computador do usuário, em macOS 14 ou superior e Windows 11. Segundo o MarkTechPost, o consentimento por aplicativo vem ligado por padrão.",
-    "Nos testes divulgados pela DeepSeek, a nota no Terminal-Bench 4.1, de tarefas em linha de comando, foi de 39,2 para 61,1. No OSWorld V2.1, de uso de computador, foi de 74,9 para 83,3. Na mesma tabela, o Claude Opus 5.5 marca 66,4 e 87,2. Para o The Decoder, o modelo ainda fica bem atrás dos proprietários comparáveis.",
-    "Todos esses números são da empresa. Nenhuma das reportagens consultadas cita avaliação independente da versão 1214, e um dos testes, o THU-ResearchMath, é um conjunto privado de 65 problemas, que não pode ser conferido por fora.",
-    "Pesos abertos, neste caso, não quer dizer modelo para rodar em casa. De acordo com o MarkTechPost, os arquivos somam cerca de 511 GB e a configuração mínima indicada para o vLLM pede 614 GB de memória de vídeo. Essa configuração foi verificada com a versão de setembro, não com a nova."
+    "A DeepSeek anunciou em 14 de dezembro o DeepSeek-V4.1-Flash-1214, atualização da versão 1017. Os pesos e o código de referência estão no Hugging Face sob licença MIT. A ficha oficial indica entrada de texto e imagem, janela recomendada de 1 milhão de tokens e 763 bilhões de parâmetros no total.",
+    "A empresa diz que chamadas paralelas de ferramentas reduzem esperas em tarefas de agentes. Também anunciou suporte ao uso de computador em aplicações com permissões concedidas pelo usuário. A documentação oficial lista macOS 14 ou posterior e Windows 11 como plataformas para o recurso no DeepSeek Harness; a disponibilidade em outros programas depende da integração.",
+    "Na tabela publicada pela DeepSeek, o Terminal-Bench 4.1 passa de 39,2 na versão 1017 para 61,1 na 1214. O OSWorld V2.1 sobe de 74,9 para 83,3 no subconjunto oficial sem internet, de 82 tarefas. As pontuações de outros modelos na tabela não foram todas medidas sob o mesmo protocolo.",
+    "Os testes são apresentados pela própria empresa e não foram reproduzidos nesta apuração. O THU-ResearchMath, também citado na ficha, é um conjunto privado de 65 problemas; portanto, seu resultado não pode ser auditado com dados públicos.",
+    "A licença permite estudo e adaptação dos pesos, mas executar um modelo desse porte exige infraestrutura considerável. A ficha oficial não estabelece uma necessidade mínima universal de memória de vídeo para a versão 1214; isso varia com formato dos pesos, quantização e configuração de inferência."
   ],
-  "harpia": "Mostra a diferença entre aberto e acessível: a licença MIT deixa qualquer pessoa estudar e adaptar o modelo, mas o tamanho restringe quem consegue executá-lo. Também lembra que placar divulgado pelo fabricante precisa de conferência externa.",
+  "harpia": "Pesos abertos facilitam inspeção e adaptação, mas não garantem execução em hardware comum. Os resultados de benchmark devem ser lidos como dados divulgados pelo fabricante até haver medição independente.",
   "fontes": [
     {
-      "veiculo": "The Decoder",
-      "titulo": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+      "veiculo": "DeepSeek — ficha oficial do modelo",
+      "titulo": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
     },
     {
-      "veiculo": "MarkTechPost",
-      "titulo": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
-      "url": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/"
+      "veiculo": "DeepSeek — notas de lançamento",
+      "titulo": "Change Log: DeepSeek-V4.1-Flash-1214 Update",
+      "url": "https://api-docs.deepseek.com/updates/"
     },
     {
-      "veiculo": "TestingCatalog",
-      "titulo": "DeepSeek releases V4.1-Flash-1214 with better computer use",
-      "url": "https://www.testingcatalog.com/deepseek-releases-v4-1-flash-1214-with-better-computer-use/"
+      "veiculo": "DeepSeek — documentação",
+      "titulo": "Computer Use",
+      "url": "https://api-docs.deepseek.com/guides/computer_use/"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-15",
   "verificado_em": "2026-12-15",

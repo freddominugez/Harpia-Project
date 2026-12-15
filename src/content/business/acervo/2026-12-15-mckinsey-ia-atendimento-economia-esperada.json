@@ -1,0 +1,28 @@
+{
+  "titulo": "McKinsey: menos da metade relata a economia esperada com IA no atendimento",
+  "resumo": "Pesquisa com 485 executivos mostra distância entre a economia prevista para a IA no atendimento e o resultado declarado. Custos de operação acima do esperado são obstáculo frequente.",
+  "fonte": "mckinsey",
+  "url": "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value",
+  "tipo": "noticia",
+  "trilha": "clientes",
+  "autores": "Attila Bognár, Becca Kleinstein, Eric Buesing e Maximilian Haug",
+  "data": "2026-12-14",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo original e seção de metodologia da McKinsey consultados em 15 de dezembro de 2026. Questionário, microdados e resultados individuais não foram disponibilizados para auditoria nesta curadoria.",
+  "evidencia": "Sexta edição da pesquisa State of Customer Care: respostas de 485 executivos de atendimento em julho e agosto de 2026, em 15 países e sete setores predominantes. A McKinsey compara grupos de maturidade construídos a partir das respostas.",
+  "limites": "Amostra concentrada na América do Norte (52%), Europa (26%) e Ásia-Pacífico (16%), sem descrição de amostragem probabilística. Investimentos, economias e obstáculos são respostas declaradas, não verificação contábil ou prova causal. A definição dos grupos de maturidade incorpora capacidades de IA e atendimento, o que limita inferências sobre a causa das diferenças. A McKinsey presta serviços de consultoria relacionados ao tema.",
+  "status": "publicado",
+  "justificativa": "Relevante para decidir investimentos em atendimento: distingue economia de custo, ganho de experiência e despesas de operação, com método e limitações descritos na fonte original.",
+  "revisor": "business_verify_15",
+  "revisado_em": "2026-12-15",
+  "corpo": [
+    "A McKinsey publicou em 14 de dezembro a sexta edição de sua pesquisa sobre atendimento ao cliente. O levantamento ouviu 485 executivos em julho e agosto de 2026, em 15 países e setores como bancos, saúde, tecnologia e telecomunicações. A América do Norte representa 52% das organizações consultadas. Os autores são Attila Bognár, Becca Kleinstein, Eric Buesing e Maximilian Haug.",
+    "Sete em cada dez respondentes dizem que suas organizações aprovaram investimentos em IA com expectativa de reduzir em mais de 10% o custo de atendimento. Menos da metade afirma que essa economia foi alcançada. Entre os motivos apontados para o valor ainda não realizado, 45% citam custos operacionais de IA maiores que o previsto; 37% dizem que os benefícios surgiram sobretudo na experiência de clientes ou funcionários, e 34% apontam adoção ou mudança organizacional mais lenta.",
+    "O uso de canais digitais também não garante resolução sem pessoas: em 44% das organizações pesquisadas, ao menos 40% dos contatos começam digitalmente, mas só 20% das organizações resolvem essa proporção sem intervenção humana. O relatório recomenda medir a resolução por tipo de solicitação, manter transferência contextualizada para atendentes e contabilizar manutenção, dados, monitoramento e governança no custo total da IA.",
+    "Os números descrevem respostas de executivos, sem auditoria dos custos ou experimento que atribua as diferenças à IA. A pesquisa não informa amostragem probabilística, e o grupo chamado de líder é definido em parte pelas próprias capacidades de IA e atendimento que o artigo compara. A McKinsey oferece consultoria na área. Para uma decisão de investimento, o achado serve como pergunta de controle: quais custos e economias foram medidos no próprio atendimento, em vez de presumidos a partir de produtividade?"
+  ],
+  "referencias": [
+    "https://www.mckinsey.com/capabilities/operations/our-insights/state-of-customer-care-2027-leaders-pull-ahead-in-race-to-agentic-value"
+  ]
+}
