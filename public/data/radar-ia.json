@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-16T08:51:19.209809+00:00",
-  "last_successful_at": "2026-12-16T08:51:19.209809+00:00",
+  "checked_at": "2026-12-16T21:25:58.461452+00:00",
+  "last_successful_at": "2026-12-16T21:25:58.461452+00:00",
   "publication_policy": "official_sources_automatic",
   "featured_id": "https://openai.com/index/dynamic-weird-machine-programming",
   "sources": [
@@ -10,7 +10,7 @@
       "nome": "OpenAI",
       "site": "https://openai.com/news/",
       "canal": "https://openai.com/news/rss.xml",
-      "checked_at": "2026-12-16T08:51:19.209809+00:00",
+      "checked_at": "2026-12-16T21:25:58.461452+00:00",
       "status": "ok",
       "item_count": 92
     },
@@ -19,25 +19,25 @@
       "nome": "Anthropic",
       "site": "https://www.anthropic.com/news",
       "canal": "https://www.anthropic.com/news",
-      "checked_at": "2026-12-16T08:51:19.209809+00:00",
+      "checked_at": "2026-12-16T21:25:58.461452+00:00",
       "status": "ok",
-      "item_count": 8
+      "item_count": 9
     },
     {
       "id": "google",
       "nome": "Google DeepMind",
       "site": "https://deepmind.google/blog/",
       "canal": "https://deepmind.google/blog/rss.xml",
-      "checked_at": "2026-12-16T08:51:19.209809+00:00",
+      "checked_at": "2026-12-16T21:25:58.461452+00:00",
       "status": "ok",
-      "item_count": 22
+      "item_count": 24
     },
     {
       "id": "mistral",
       "nome": "Mistral AI",
       "site": "https://mistral.ai/news/",
       "canal": "https://mistral.ai/news/rss",
-      "checked_at": "2026-12-16T08:51:19.209809+00:00",
+      "checked_at": "2026-12-16T21:25:58.461452+00:00",
       "status": "ok",
       "item_count": 7
     },
@@ -46,7 +46,7 @@
       "nome": "Meta AI",
       "site": "https://ai.meta.com/blog/",
       "canal": "https://about.fb.com/news/feed/",
-      "checked_at": "2026-12-16T08:51:19.209809+00:00",
+      "checked_at": "2026-12-16T21:25:58.461452+00:00",
       "status": "ok",
       "item_count": 1
     },
@@ -55,7 +55,7 @@
       "nome": "NVIDIA",
       "site": "https://blogs.nvidia.com/",
       "canal": "https://blogs.nvidia.com/blog/category/deep-learning/feed/",
-      "checked_at": "2026-12-16T08:51:19.209809+00:00",
+      "checked_at": "2026-12-16T21:25:58.461452+00:00",
       "status": "no_recent_items",
       "item_count": 0
     },
@@ -64,7 +64,7 @@
       "nome": "xAI / Grok",
       "site": "https://x.ai/news",
       "canal": "https://x.ai/news",
-      "checked_at": "2026-12-16T08:51:19.209809+00:00",
+      "checked_at": "2026-12-16T21:25:58.461452+00:00",
       "status": "error",
       "item_count": 0,
       "error": "Redirecionamento fora do canal autorizado"
@@ -74,7 +74,7 @@
       "nome": "DeepSeek",
       "site": "https://api-docs.deepseek.com/updates/",
       "canal": "https://api-docs.deepseek.com/updates/",
-      "checked_at": "2026-12-16T08:51:19.209809+00:00",
+      "checked_at": "2026-12-16T21:25:58.461452+00:00",
       "status": "ok",
       "item_count": 2
     },
@@ -83,7 +83,7 @@
       "nome": "Qwen / Alibaba",
       "site": "https://qwen.ai/blog",
       "canal": "https://qwenlm.github.io/blog/index.xml",
-      "checked_at": "2026-12-16T08:51:19.209809+00:00",
+      "checked_at": "2026-12-16T21:25:58.461452+00:00",
       "status": "no_recent_items",
       "item_count": 0
     },
@@ -92,12 +92,40 @@
       "nome": "Moonshot / Kimi",
       "site": "https://www.kimi.com/en/blog/",
       "canal": "https://www.kimi.com/en/blog/",
-      "checked_at": "2026-12-16T08:51:19.209809+00:00",
+      "checked_at": "2026-12-16T21:25:58.461452+00:00",
       "status": "no_recent_items",
       "item_count": 0
     }
   ],
   "items": [
+    {
+      "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source_id": "google",
+      "company": "Google DeepMind",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "summary": "",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
+      "impact_score": 30,
+      "topics": [
+        "Modelos"
+      ]
+    },
+    {
+      "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source_id": "google",
+      "company": "Google DeepMind",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "summary": "",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
+      "impact_score": 30,
+      "topics": [
+        "Modelos"
+      ]
+    },
     {
       "id": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
       "source_id": "meta",
@@ -106,9 +134,24 @@
       "summary": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
       "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
       "published_at": "2026-12-16T05:16:27+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 20,
       "topics": [
+        "APIs e ferramentas"
+      ]
+    },
+    {
+      "id": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source_id": "anthropic",
+      "company": "Anthropic",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
+      "impact_score": 40,
+      "topics": [
+        "Modelos",
         "APIs e ferramentas"
       ]
     },
@@ -120,7 +163,7 @@
       "summary": "",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
       "published_at": "2026-12-15T18:01:30+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -134,7 +177,7 @@
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "published_at": "2026-12-15T18:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 45,
       "topics": [
         "Modelos",
@@ -149,7 +192,7 @@
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "url": "https://openai.com/index/the-judgement-bubble",
       "published_at": "2026-12-15T18:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -163,7 +206,7 @@
       "summary": "",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "published_at": "2026-12-15T17:53:30+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 42,
       "topics": [
         "Modelos",
@@ -178,7 +221,7 @@
       "summary": "",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "published_at": "2026-12-15T09:55:26+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 30,
       "topics": [
         "Modelos"
@@ -192,7 +235,7 @@
       "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
       "published_at": "2026-12-15T06:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 20,
       "topics": [
         "APIs e ferramentas"
@@ -206,7 +249,7 @@
       "summary": "",
       "url": "https://www.anthropic.com/news/security",
       "published_at": "2026-12-15T00:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 25,
       "topics": [
         "Segurança"
@@ -220,7 +263,7 @@
       "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
       "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "published_at": "2026-12-15T00:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -234,7 +277,7 @@
       "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "published_at": "2026-12-14T20:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -248,7 +291,7 @@
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
       "url": "https://openai.com/index/is-insurance-the-answer",
       "published_at": "2026-12-14T18:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 32,
       "topics": [
         "Pesquisa",
@@ -263,7 +306,7 @@
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "url": "https://openai.com/index/meet-skydive",
       "published_at": "2026-12-14T18:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -277,7 +320,7 @@
       "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "url": "https://openai.com/index/preserving-human-understanding",
       "published_at": "2026-12-14T12:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 22,
       "topics": [
         "Pesquisa"
@@ -291,7 +334,7 @@
       "summary": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App & API. The API calling method and pricing remain…",
       "url": "https://api-docs.deepseek.com/updates/#date-2026-12-14",
       "published_at": "2026-12-14T00:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 40,
       "topics": [
         "Modelos",
@@ -306,7 +349,7 @@
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "published_at": "2026-12-11T19:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 45,
       "topics": [
         "Modelos"
@@ -320,7 +363,7 @@
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "published_at": "2026-12-11T14:59:34+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -334,7 +377,7 @@
       "summary": "",
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "published_at": "2026-12-10T17:06:40+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -348,7 +391,7 @@
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "url": "https://openai.com/index/investing-in-san-francisco-housing",
       "published_at": "2026-12-10T15:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -362,7 +405,7 @@
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "published_at": "2026-12-10T14:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -376,7 +419,7 @@
       "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "published_at": "2026-12-10T13:59:25+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -390,7 +433,7 @@
       "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "published_at": "2026-12-10T00:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 22,
       "topics": [
         "Pesquisa"
@@ -404,7 +447,7 @@
       "summary": "",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
       "published_at": "2026-12-08T14:20:38+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -432,7 +475,7 @@
       "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to…",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "published_at": "2026-12-05T00:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 42,
       "topics": [
         "Modelos",
@@ -447,7 +490,7 @@
       "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
       "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "published_at": "2026-12-04T00:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 30,
       "topics": [
         "Modelos"
@@ -461,7 +504,7 @@
       "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
       "url": "https://mistral.ai/news/mistral-crash-dynamics/",
       "published_at": "2026-12-03T12:00:09+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 45,
       "topics": [
         "Modelos"
@@ -475,7 +518,7 @@
       "summary": "",
       "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
       "published_at": "2026-12-02T10:46:44+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 20,
       "topics": [
         "APIs e ferramentas"
@@ -489,7 +532,7 @@
       "summary": "",
       "url": "https://mistral.ai/news/content-authenticity/",
       "published_at": "2026-12-02T10:43:32+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -503,7 +546,7 @@
       "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
       "url": "https://mistral.ai/news/glm-5-4/",
       "published_at": "2026-12-02T05:19:19+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 42,
       "topics": [
         "Modelos",
@@ -518,21 +561,7 @@
       "summary": "",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "published_at": "2026-12-01T17:01:46+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
-      "impact_score": 22,
-      "topics": [
-        "Pesquisa"
-      ]
-    },
-    {
-      "id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "source_id": "google",
-      "company": "Google DeepMind",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "published_at": "2026-12-01T16:58:29+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 22,
       "topics": [
         "Pesquisa"
@@ -546,7 +575,7 @@
       "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
       "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
       "published_at": "2026-12-01T12:00:23+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -560,25 +589,11 @@
       "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
       "url": "https://mistral.ai/news/mistral-multimodal-embed/",
       "published_at": "2026-11-30T12:00:18+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 63,
       "topics": [
         "Modelos",
         "Código aberto"
-      ]
-    },
-    {
-      "id": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source_id": "google",
-      "company": "Google DeepMind",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "published_at": "2026-11-24T13:07:53+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
-      "impact_score": 10,
-      "topics": [
-        "Atualização oficial"
       ]
     },
     {
@@ -589,7 +604,7 @@
       "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by the underwriters…",
       "url": "https://www.anthropic.com/news/ipo-close",
       "published_at": "2026-11-20T00:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 25,
       "topics": [
         "Atualização oficial"
@@ -603,7 +618,7 @@
       "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
       "published_at": "2026-11-18T00:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 10,
       "topics": [
         "Atualização oficial"
@@ -673,7 +688,7 @@
       "summary": "In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know. Today we open these capabilities to…",
       "url": "https://api-docs.deepseek.com/updates/#date-2026-11-13",
       "published_at": "2026-11-13T00:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 70,
       "topics": [
         "Modelos",
@@ -722,20 +737,6 @@
       "topics": [
         "Código aberto",
         "APIs e ferramentas"
-      ]
-    },
-    {
-      "id": "https://www.anthropic.com/news/roadshow-launch",
-      "source_id": "anthropic",
-      "company": "Anthropic",
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
-      "url": "https://www.anthropic.com/news/roadshow-launch",
-      "published_at": "2026-11-10T00:00:00+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
-      "impact_score": 25,
-      "topics": [
-        "Atualização oficial"
       ]
     },
     {
@@ -820,7 +821,7 @@
       "summary": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure.",
       "url": "https://mistral.ai/news/build-with-studio/",
       "published_at": "2026-11-05T12:00:14+00:00",
-      "verified_at": "2026-12-16T08:51:19.209809+00:00",
+      "verified_at": "2026-12-16T21:25:58.461452+00:00",
       "impact_score": 40,
       "topics": [
         "Modelos",
