@@ -187,5 +187,12 @@
   "url": "https://arxiv.org/abs/2609.09166",
   "data": "16/12/2026",
   "ts": 1797397200
+ },
+ {
+  "fonte": "Hugging Face",
+  "titulo": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "data": "16/12/2026",
+  "ts": 1797379200
  }
 ]
