@@ -1,0 +1,327 @@
+{
+  "data": "2026-12-16",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-15-metr-agentes-escondem-tarefas-monitores.json",
+      "sha256": "331bd7c807d283c8f031dac50399da51051d8f63c5b2c2212c09132344afea86",
+      "pauta": {
+        "responsavel": "tech_pauta_16",
+        "justificativa": "Estudo primário sobre capacidade de ocultação instruída e detecção, com protocolo e incerteza descritos."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_16",
+        "consultado_em": "2026-12-16",
+        "evidencias": [
+          "https://metr.org/blog/2026-12-15-monitorability/",
+          "https://metr.org/monitorability-paper.pdf"
+        ],
+        "alegacoes": [
+          {
+            "texto": "METR publicou em 15/12 avaliação de 13 agentes, 27 monitores, 491 pares de tarefas e 1,64 milhão de observações.",
+            "url": "https://metr.org/blog/2026-12-15-monitorability/",
+            "resultado": "confirmada",
+            "local": "Resumo e método do estudo."
+          },
+          {
+            "texto": "Tendências estimadas foram 44,9 pontos por ano para monitores e 40,5 para agentes, com diferença de IC95% de −0,7 a 17,5.",
+            "url": "https://metr.org/monitorability-paper.pdf",
+            "resultado": "qualificada",
+            "local": "PDF, seção 3.3 e Figura 1."
+          },
+          {
+            "texto": "AUROC do monitor GPT-5 passou de 0,986 contra agente GPT-5 para 0,851 contra Opus 5; monitor Opus 5 obteve 0,989.",
+            "url": "https://metr.org/monitorability-paper.pdf",
+            "resultado": "qualificada",
+            "local": "PDF, Figura 1 e análise de monitores."
+          },
+          {
+            "texto": "Tarefas de ocultação foram instruídas e não medem comportamento espontâneo ou implantação de monitoramento real.",
+            "url": "https://metr.org/monitorability-paper.pdf",
+            "resultado": "confirmada",
+            "local": "PDF, seção 6 e limitações."
+          }
+        ],
+        "escopo": "Blog e PDF originais consultados; sem reprodução do experimento. As tarefas secundárias foram deliberadamente instruídas; diferenças de tendência são incertas e não generalizam automaticamente a tarefas inéditas."
+      },
+      "selecao": {
+        "responsavel": "tech_select_16",
+        "nota": 4.5,
+        "criterios": {
+          "rigor": 4.5,
+          "relevancia": 4.8,
+          "utilidade": 4.5,
+          "atualidade": 4.5,
+          "clareza": 4.3
+        },
+        "justificativa": "Estudo primário relevante para segurança de agentes, com escala, incerteza e restrições de extrapolação explícitas."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_16",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "44acf1ec5f714426b525aab2065fd8043925c7f3b3684c7126dc7350e96b865b"
+    },
+    {
+      "path": "src/content/noticias/2026-12-15-nvidia-nemotron-3-5-decision-pesos-abertos.json",
+      "sha256": "25fd4a4f22c368572d90b138a59b79b394843c09c28122f2eea04e6cbd9921a8",
+      "pauta": {
+        "responsavel": "tech_pauta_16",
+        "justificativa": "Modelo oficial com pesos e licença identificados, importante para decisões especializadas dentro de agentes."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_16",
+        "consultado_em": "2026-12-16",
+        "evidencias": [
+          "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Ficha NVIDIA informa lançamento em 15/12, 8,49 bilhões de parâmetros e licença própria OpenMDW 1.1 para usos comercial e não comercial.",
+            "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+            "resultado": "confirmada",
+            "local": "Release Date, Model Summary e License/Terms."
+          },
+          {
+            "texto": "Versão NVFP4 tem 7,09 GB de pesos mais overhead e foi preparada para hardware Blackwell.",
+            "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+            "resultado": "qualificada",
+            "local": "Model Summary e requisitos de implantação."
+          },
+          {
+            "texto": "Número de confiança do modelo não é probabilidade calibrada de acerto.",
+            "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+            "resultado": "confirmada",
+            "local": "Output e limitações da ficha oficial."
+          },
+          {
+            "texto": "Índices 66 e 56,53 aparecem em protocolos distintos e não são comparáveis diretamente.",
+            "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
+            "resultado": "qualificada",
+            "local": "Benchmarks e Evaluation Dataset."
+          }
+        ],
+        "escopo": "Ficha oficial consultada. Resultados de benchmark e desempenho são do fornecedor ou avaliadores citados na ficha, sem execução independente; OpenMDW é licença própria, não MIT/Apache."
+      },
+      "selecao": {
+        "responsavel": "tech_select_16",
+        "nota": 4.1,
+        "criterios": {
+          "rigor": 3.7,
+          "relevancia": 4.5,
+          "utilidade": 4.3,
+          "atualidade": 4.7,
+          "clareza": 4.1
+        },
+        "justificativa": "Produto técnico relevante, com pesos acessíveis e limites de licença e métricas explicitados; evidência comercial requer atribuição clara."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_16",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "ce4d9c8773746c32c01ba98a17f32323c57d7851ee4c9071eb69035916b9e8d7"
+    },
+    {
+      "path": "src/content/artigos/2026-count-bytes-not-vectors-at-equal-storage-many-low.json",
+      "sha256": "63789cbf2babe77d7e6978dc3f64995f1e6f22b4936241d413cd85647702beba",
+      "pauta": {
+        "responsavel": "tech_pauta_16",
+        "justificativa": "Comparação técnica de compressão de vetores sob orçamento de bytes igual, diretamente ligada à busca."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_16",
+        "consultado_em": "2026-12-16",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.23342",
+          "https://arxiv.org/html/2612.23342"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Halil e Riffi-Aslett comparam armazenamento de 256 bytes a 16 KB por página em ColPali e ColQwen2 nos conjuntos ViDoRe.",
+            "url": "https://arxiv.org/html/2612.23342",
+            "resultado": "confirmada",
+            "local": "Seções 3 e 4."
+          },
+          {
+            "texto": "Em ViDoRe v1 e 1 KB, 64 centroides de 1 bit marcam 78,9 nDCG@5 contra 66,3 para quatro vetores bf16, diferença de 12,6 pontos.",
+            "url": "https://arxiv.org/html/2612.23342",
+            "resultado": "qualificada",
+            "local": "Tabela de resultados da seção 4."
+          },
+          {
+            "texto": "Experimento é de recuperação visual em 128 dimensões, mede orçamento de armazenamento e multiplica comparações MaxSim em 16 vezes na configuração 1 KB.",
+            "url": "https://arxiv.org/html/2612.23342",
+            "resultado": "qualificada",
+            "local": "Limitações e custos da seção 4."
+          }
+        ],
+        "escopo": "Texto HTML integral do preprint consultado, sem reprodução. O ganho é para busca visual e armazenamento, não estabelece melhora de latência; aceitação ECIR 2027 é declaração do original."
+      },
+      "selecao": {
+        "responsavel": "tech_select_16",
+        "nota": 4.5,
+        "criterios": {
+          "rigor": 4.5,
+          "relevancia": 4.6,
+          "utilidade": 4.6,
+          "atualidade": 4.3,
+          "clareza": 4.4
+        },
+        "justificativa": "Resultado comparável por bytes e útil para compressão de busca, com custo computacional e alcance de domínio descritos."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_16",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "c7736a152973d53dd5796d05ad8ed6b6c292b5ade2d626b19b4661af6e3a4beb"
+    },
+    {
+      "path": "src/content/artigos/2026-which-evicted-tokens-should-a-constant-memory-mode.json",
+      "sha256": "171f5ebc53219820abee97e0fcd4e6d00346b65ef0df0a8e26a6fc58db2d0247",
+      "pauta": {
+        "responsavel": "tech_pauta_16",
+        "justificativa": "Pesquisa de cache KV de memória constante com garantia matemática e trade-offs medidos."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_16",
+        "consultado_em": "2026-12-16",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.23871",
+          "https://arxiv.org/html/2612.23871"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Peng e coautores usam weighted Misra–Gries e dão garantia de retenção para peso decaído acima de 1/(M+1).",
+            "url": "https://arxiv.org/html/2612.23871",
+            "resultado": "confirmada",
+            "local": "Seções 3 a 5; garantia condicionada à correspondência de fatos."
+          },
+          {
+            "texto": "Em Llama-3.1-8B e 128 mil tokens, relatam mais 7,5 em LongMemEval e 19,3 em atualização de fatos contra SnapKV.",
+            "url": "https://arxiv.org/html/2612.23871",
+            "resultado": "qualificada",
+            "local": "Resultados experimentais, seção 5."
+          },
+          {
+            "texto": "Throughput é 34,6 contra 35,8 tokens/s e matcher registra 3,2% falsos positivos e 15,9% falsos negativos.",
+            "url": "https://arxiv.org/html/2612.23871",
+            "resultado": "qualificada",
+            "local": "Tabelas de desempenho e Limitations."
+          }
+        ],
+        "escopo": "HTML integral consultado; experimentos não reproduzidos. Garantia exata exige chaves de fatos separadas; avaliação de qualidade é restrita aos modelos e tarefas descritos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_16",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.5,
+          "utilidade": 4.3,
+          "atualidade": 4.4,
+          "clareza": 4.1
+        },
+        "justificativa": "Método relevante para memória de contexto, com ganho e custo de throughput mensurados e hipótese da garantia explicitada."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_16",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "133d46eb2a8756a0a0806f1205e255069ee77f45ecd8f9eb975654dbc198b773"
+    },
+    {
+      "path": "src/content/videos/qGPH0rxoBwE.json",
+      "sha256": "4cd0e236b56edb5a0d9227577509dd6bf163af7586a5dce673de1f4372153de0",
+      "pauta": {
+        "responsavel": "tech_pauta_16",
+        "justificativa": "Aula institucional Stanford sobre agentes proativos e privacidade, diversificando o acervo."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_16",
+        "consultado_em": "2026-12-16",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=qGPH0rxoBwE"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed do YouTube confirma título e canal Stanford Online para o vídeo qGPH0rxoBwE.",
+            "url": "https://www.youtube.com/watch?v=qGPH0rxoBwE",
+            "resultado": "confirmada",
+            "local": "Metadados oficiais e oEmbed."
+          },
+          {
+            "texto": "Descrição da aula CS329Z com Diyi Yang anuncia GUM, previsão de próxima ação, iniciativa mista e privacidade.",
+            "url": "https://www.youtube.com/watch?v=qGPH0rxoBwE",
+            "resultado": "qualificada",
+            "local": "Descrição oficial e capítulos."
+          }
+        ],
+        "escopo": "oEmbed e descrição oficial consultados; vídeo não assistido integralmente e nenhuma fala ou resultado interno é atestado."
+      },
+      "selecao": {
+        "responsavel": "tech_select_16",
+        "nota": 4.1,
+        "criterios": {
+          "rigor": 3.8,
+          "relevancia": 4.4,
+          "utilidade": 4.5,
+          "atualidade": 4.0,
+          "clareza": 4.2
+        },
+        "justificativa": "Aula acadêmica útil para projeto de agentes, com temas identificados; resumo limitado à descrição publicada."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_16",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "6c72f55f00986800280b4153757dee3a4d5f26d5c3767b7f910c14863343b649"
+    },
+    {
+      "path": "src/content/videos/PfOrXJ82NX0.json",
+      "sha256": "63959bafbd879af5ee05e78e715ce7974887e36751fc4aeaef3009851b9ca246",
+      "pauta": {
+        "responsavel": "tech_pauta_16",
+        "justificativa": "Palestra institucional PyTorch sobre porte de inferência a acelerador específico, com técnica de engenharia."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_16",
+        "consultado_em": "2026-12-16",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=PfOrXJ82NX0"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed do YouTube confirma título e canal PyTorch Foundation para o vídeo PfOrXJ82NX0.",
+            "url": "https://www.youtube.com/watch?v=PfOrXJ82NX0",
+            "resultado": "confirmada",
+            "local": "Metadados oficiais e oEmbed."
+          },
+          {
+            "texto": "Descrição nomeia Michiaki Tatsubori e Tatsuhiro Chiba e anuncia IBM AIU, particionador, AOT, fallback CPU, dtype e formas dinâmicas.",
+            "url": "https://www.youtube.com/watch?v=PfOrXJ82NX0",
+            "resultado": "qualificada",
+            "local": "Descrição oficial da palestra."
+          }
+        ],
+        "escopo": "oEmbed e descrição oficial consultados; vídeo não assistido integralmente, sem confirmação de demonstrações ou resultados internos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_16",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.5,
+          "utilidade": 4.5,
+          "atualidade": 4.2,
+          "clareza": 4.2
+        },
+        "justificativa": "Palestra técnica de portabilidade de ExecuTorch, relevante a hardware de IA, com escopo de revisão limitado à descrição."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_16",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "ad3d25f3fc8ad1e8ec784fb80d7632322c27be367f5b8f5cc8f9342910b00762"
+    }
+  ]
+}

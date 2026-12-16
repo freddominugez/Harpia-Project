@@ -1,0 +1,116 @@
+{
+  "data": "2026-12-16",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-16-fdc-inovacao-impacto-receita-42-por-cento.json",
+      "sha256": "b6d9f9c04665794827716a40a6d892cdffc853e3c084c4cb3cd5191c599b597b",
+      "sha256_publicado": "384674915299a32f2dcc49769d1d98b0acb231a392d0c4a0270d628a0e6efb2e",
+      "pauta": "business_pauta_16",
+      "verificacao": {
+        "responsavel": "business_verify_16",
+        "consultado_em": "2026-12-16",
+        "escopo": "Matéria institucional FDC e landing Inventta consultadas. Relatório integral exige formulário e não foi lido; pesquisa declaratória sem plano probabilístico informado, microdados auditados ou inferência causal. Instituições atuam em consultoria e formação sobre o tema.",
+        "evidencias": [
+          "https://sejarelevante.fdc.org.br/apenas-42-das-empresas-comprovam-impacto-da-inovacao/",
+          "https://materiais.inventta.net/estudo-o-futuro-da-gestao-da-inovacao-2026"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Fundação Dom Cabral publicou matéria em 15 de dezembro de 2026, assinada pela Redação Seja Relevante.",
+            "url": "https://sejarelevante.fdc.org.br/apenas-42-das-empresas-comprovam-impacto-da-inovacao/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, data e autoria da matéria."
+          },
+          {
+            "texto": "Pesquisa Inventta em parceria com a FDC consultou 300 líderes e gestores.",
+            "url": "https://materiais.inventta.net/estudo-o-futuro-da-gestao-da-inovacao-2026",
+            "resultado": "confirmada",
+            "local": "Página de apresentação, tamanho da amostra."
+          },
+          {
+            "texto": "77% dos respondentes percebem impacto da inovação na receita, 42% dizem comprová-lo numericamente e 32% não têm indicadores para benefícios listados.",
+            "url": "https://sejarelevante.fdc.org.br/apenas-42-das-empresas-comprovam-impacto-da-inovacao/",
+            "resultado": "qualificada",
+            "local": "Parágrafos iniciais; respostas declaradas, sem auditoria."
+          },
+          {
+            "texto": "Crescimento aparece como objetivo para 56% e eficiência para 46% dos participantes.",
+            "url": "https://sejarelevante.fdc.org.br/apenas-42-das-empresas-comprovam-impacto-da-inovacao/",
+            "resultado": "qualificada",
+            "local": "Trecho sobre prioridades em 2026."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_16",
+        "nota": 7.5,
+        "justificativa": "A diferença entre percepção de receita e comprovação numérica oferece pergunta prática de mensuração; limites de amostra, autorrelato e interesse comercial estão expostos.",
+        "criterios": {
+          "rigor": 6.4,
+          "relevancia": 8.2,
+          "utilidade": 8.4,
+          "atualidade": 8.5,
+          "clareza": 8.5,
+          "conflitos": 6.2
+        }
+      },
+      "publicacao": "business_edit_16"
+    },
+    {
+      "path": "src/content/business/acervo/2026-12-16-fdc-semana-quatro-dias-11-empresas.json",
+      "sha256": "1aa73f68c8ee397480bce62004646ded68684d2c9694bfaa5ec813df80826509",
+      "sha256_publicado": "e333f9dcc67840e3acfbf4fba6cb9b73adcf69f1bfc31b8f2da4a9c8e5f6a83c",
+      "pauta": "business_pauta_16",
+      "verificacao": {
+        "responsavel": "business_verify_16",
+        "consultado_em": "2026-12-16",
+        "escopo": "Matéria FDC e nota institucional UFAM consultadas. Artigo acadêmico integral não localizado nem lido; a síntese não informa número de trabalhadores, instrumentos, análise estatística nem grupo de comparação. Relatos não sustentam generalização ou causalidade.",
+        "evidencias": [
+          "https://sejarelevante.fdc.org.br/semana-de-quatro-dias-exige-que-empresas-reinventem-a-gestao/",
+          "https://www.dafes.ufam.edu.br/ultimas-noticias/134-tcc-de-administracao-conquista-premio-de-melhor-trabalho-de-gestao-de-pessoas-no-xxix-semead.html"
+        ],
+        "alegacoes": [
+          {
+            "texto": "FDC publicou síntese em 14 de dezembro de 2026 de estudo sobre profissionais administrativos em 11 empresas piloto de semana de quatro dias.",
+            "url": "https://sejarelevante.fdc.org.br/semana-de-quatro-dias-exige-que-empresas-reinventem-a-gestao/",
+            "resultado": "confirmada",
+            "local": "Abertura e autoria da matéria."
+          },
+          {
+            "texto": "Autores Alice de Freitas Oleto, José Vitor Palhares dos Santos, Marcelo de Souza Ramos e Luân Franklin López de Oliveira e prêmio SemeAd são confirmados institucionalmente.",
+            "url": "https://www.dafes.ufam.edu.br/ultimas-noticias/134-tcc-de-administracao-conquista-premio-de-melhor-trabalho-de-gestao-de-pessoas-no-xxix-semead.html",
+            "resultado": "confirmada",
+            "local": "Notícia UFAM sobre autoria e prêmio."
+          },
+          {
+            "texto": "Síntese relata mais tempo pessoal, foco e motivação, junto de revisão de processos e dificuldades de atendimento a clientes, convivência e picos.",
+            "url": "https://sejarelevante.fdc.org.br/semana-de-quatro-dias-exige-que-empresas-reinventem-a-gestao/",
+            "resultado": "qualificada",
+            "local": "Seções centrais e finais; relatos, sem comparação causal."
+          },
+          {
+            "texto": "Três empresas redistribuíram equipes, contrataram temporários ou suspenderam a folga em períodos de pico.",
+            "url": "https://sejarelevante.fdc.org.br/semana-de-quatro-dias-exige-que-empresas-reinventem-a-gestao/",
+            "resultado": "qualificada",
+            "local": "Seção de adaptação das empresas."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_16",
+        "nota": 7.2,
+        "justificativa": "O estudo de 11 empresas traz questões práticas de cobertura, processos e picos de demanda; o texto preserva os limites da divulgação e evita atribuir causalidade.",
+        "criterios": {
+          "rigor": 6.0,
+          "relevancia": 7.8,
+          "utilidade": 8.1,
+          "atualidade": 8.2,
+          "clareza": 8.3,
+          "conflitos": 6.8
+        }
+      },
+      "publicacao": "business_edit_16"
+    }
+  ]
+}

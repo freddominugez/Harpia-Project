@@ -9,7 +9,7 @@
     "A função prevista é cuidar das decisões curtas dentro de um agente de IA, como escolher qual ferramenta chamar, para qual modelo enviar um pedido ou se uma ação segue uma regra. A ideia é reservar os modelos grandes para o que exige raciocínio longo.",
     "A ficha traz uma ressalva que vale para qualquer sistema do tipo: \"Confidence is not a calibrated probability of correctness.\" Em outras palavras, uma confiança de 90% não significa que o modelo acerta nove em cada dez vezes. O documento também diz que ele não substitui modelos dedicados de segurança e que o modo de maior velocidade pode mudar respostas e reduzir a precisão.",
     "A licença é a OpenMDW 1.1, que permite uso comercial e não comercial. A versão compactada pesa cerca de 7,09 GB e foi preparada para placas NVIDIA da geração Blackwell. A empresa descreve mais de 19 milhões de exemplos de decisão usados no ajuste, mas a ficha não informa que eles estejam disponíveis para download.",
-    "Na medição da Artificial Analysis, o modelo marcou 66 no índice de decisões da empresa. Em outro índice, medido pelos responsáveis por um placar no Hugging Face, ficou com 56,53 no total e caiu para 48,15 na parte com áreas novas e perguntas não públicas."
+    "Na medição da Artificial Analysis, feita em modo de maior vazão, o modelo marcou 66 no índice de decisões. No Decision Index 0.4.1, também em modo de maior vazão, marcou 56,53 no total; o componente privado de domínios novos teve pontuação de 48,15 após ajuste de escala. Os índices usam métodos diferentes e não devem ser comparados como a mesma medida."
   ],
   "harpia": "Modelos que só decidem começam a atuar dentro de agentes, longe dos olhos de quem usa. Saber que o número de confiança não é garantia de acerto ajuda a ler esses sistemas com cuidado, e os pesos abertos permitem conferir isso.",
   "fontes": [
@@ -17,14 +17,9 @@
       "veiculo": "Hugging Face, ficha da NVIDIA",
       "titulo": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
       "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4"
-    },
-    {
-      "veiculo": "MLQ",
-      "titulo": "Nvidia's open Nemotron 3.5 Decision model picks answers in about 18 ms",
-      "url": "https://mlq.ai/news/nvidias-open-nemotron-35-decision-model-picks-answers-in-about-18-ms/"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-16",
   "verificado_em": "2026-12-16",

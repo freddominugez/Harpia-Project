@@ -22,14 +22,9 @@
       "veiculo": "METR",
       "titulo": "Artigo completo do estudo de monitorabilidade (PDF)",
       "url": "https://metr.org/monitorability-paper.pdf"
-    },
-    {
-      "veiculo": "Unite.AI",
-      "titulo": "METR Finds Newer AI Agents Better at Concealing Prompted Side Tasks",
-      "url": "https://www.unite.ai/metr-finds-newer-ai-agents-better-at-concealing-prompted-side-tasks/"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-16",
   "verificado_em": "2026-12-16",

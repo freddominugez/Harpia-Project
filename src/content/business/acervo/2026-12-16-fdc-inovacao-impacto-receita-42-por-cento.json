@@ -1,0 +1,31 @@
+{
+  "titulo": "FDC: só 42% das empresas pesquisadas comprovam impacto da inovação na receita",
+  "resumo": "Em pesquisa com 300 líderes e gestores, 77% percebem que a inovação contribui para a receita; 42% dizem comprová-la com números. A diferença expõe uma lacuna de mensuração, segundo a FDC.",
+  "fonte": "fdc",
+  "url": "https://sejarelevante.fdc.org.br/apenas-42-das-empresas-comprovam-impacto-da-inovacao/",
+  "tipo": "noticia",
+  "trilha": "mensuracao",
+  "autores": "Redação, Seja Relevante / Fundação Dom Cabral",
+  "data": "2026-12-15",
+  "data_precisa": true,
+  "idioma": "pt",
+  "acesso": "Matéria da FDC e página de apresentação da Inventta consultadas em 16 de dezembro de 2026. O estudo integral exige formulário e não foi lido nesta curadoria.",
+  "evidencia": "Divulgação institucional da terceira edição de O Futuro da Gestão da Inovação, pesquisa da Inventta em parceria com a FDC. A matéria informa respostas de 300 líderes e gestores; a página de apresentação confirma o tamanho da amostra.",
+  "limites": "Os percentuais registram percepção e capacidade declarada de comprovar resultados, não auditoria da receita. A divulgação não descreve plano de amostragem nem permite inferir representatividade ou causalidade. A FDC e a Inventta participam do ecossistema de consultoria em inovação; o estudo completo não foi examinado.",
+  "status": "publicado",
+  "justificativa": "A diferença entre perceber ganho e demonstrá-lo numericamente ajuda gestores a revisar indicadores antes de atribuir resultados à inovação.",
+  "revisor": "business_verify_16",
+  "revisado_em": "2026-12-16",
+  "corpo": [
+    "A Fundação Dom Cabral publicou em 15 de dezembro uma síntese da terceira edição de O Futuro da Gestão da Inovação, pesquisa realizada pela Inventta com a FDC e parceiros. Segundo a matéria, foram ouvidos 300 líderes e gestores. A página de apresentação do estudo confirma o tamanho da amostra, mas o relatório completo exige cadastro e não foi analisado nesta revisão.",
+    "Entre os participantes, 77% reconhecem contribuição da inovação para o aumento de receita e 42% dizem conseguir comprovar esse impacto com números. A FDC também informa que 32% não têm indicadores para comprovar nenhum dos benefícios listados. As respostas mostram distância entre percepção e medição; não demonstram que projetos de inovação causaram crescimento de receita.",
+    "A matéria relata que 56% dos participantes apontam crescimento como objetivo da inovação em 2026, seguido de eficiência, citada por 46%. Esses percentuais são descrições das prioridades declaradas pelos respondentes, sem prova de que uma estratégia seja superior a outra.",
+    "Para a gestão, a pergunta prática é quais receitas, custos e prazos cada iniciativa consegue ligar a uma linha de base observável. A divulgação não informa uma amostra probabilística nem oferece microdados para auditoria; os resultados não devem ser extrapolados para todas as empresas brasileiras. A FDC e a Inventta atuam em formação e consultoria relacionadas ao tema."
+  ],
+  "referencias": [
+    "https://sejarelevante.fdc.org.br/apenas-42-das-empresas-comprovam-impacto-da-inovacao/"
+  ],
+  "evidencias_revisao": [
+    "https://materiais.inventta.net/estudo-o-futuro-da-gestao-da-inovacao-2026"
+  ]
+}
