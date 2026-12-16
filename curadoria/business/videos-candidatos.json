@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-16T04:52:15.177455+00:00",
+  "atualizado_em": "2026-12-16T20:02:06.525689+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -9,7 +9,7 @@
       "status": "ok",
       "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:15.177455+00:00"
+      "verificado_em": "2026-12-16T20:02:06.525689+00:00"
     },
     {
       "id": "UC8DhN1cJi0QklBQot5hv_kg",
@@ -17,15 +17,15 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:15.177455+00:00"
+      "verificado_em": "2026-12-16T20:02:06.525689+00:00"
     },
     {
       "id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "fonte": "hbr",
       "status": "ok",
-      "itens": 3,
+      "itens": 2,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:15.177455+00:00"
+      "verificado_em": "2026-12-16T20:02:06.525689+00:00"
     },
     {
       "id": "UCk8n46m74K5XWfdeBzOXDfA",
@@ -33,15 +33,15 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:15.177455+00:00"
+      "verificado_em": "2026-12-16T20:02:06.525689+00:00"
     },
     {
       "id": "UC9aeQQ-NqjHS3nfiod2PMSA",
       "fonte": "insead",
       "status": "ok",
-      "itens": 1,
+      "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:15.177455+00:00"
+      "verificado_em": "2026-12-16T20:02:06.525689+00:00"
     },
     {
       "id": "UCRPKXKBG8n6r6vIXoxsD2pQ",
@@ -49,7 +49,7 @@
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:15.177455+00:00"
+      "verificado_em": "2026-12-16T20:02:06.525689+00:00"
     },
     {
       "id": "UC0wOrSaO_sBGGU9Jderpk7g",
@@ -57,7 +57,7 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:15.177455+00:00"
+      "verificado_em": "2026-12-16T20:02:06.525689+00:00"
     },
     {
       "id": "UCU9Z1eLsDa_meEfsmx-Ys0w",
@@ -65,7 +65,7 @@
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:15.177455+00:00"
+      "verificado_em": "2026-12-16T20:02:06.525689+00:00"
     }
   ],
   "itens": [
@@ -115,21 +115,6 @@
       "revisao_integral": false
     },
     {
-      "id": "7aeb7d8fd749c74edb25",
-      "ambiente": "business",
-      "tipo": "video",
-      "titulo": "Consumer Market Mapping in South Africa and Egypt: SSUP! Team AfroNeurs",
-      "url": "https://www.youtube.com/watch?v=x3zAB2HPSqs",
-      "fonte": "insead",
-      "video_id": "x3zAB2HPSqs",
-      "channel_id": "UC9aeQQ-NqjHS3nfiod2PMSA",
-      "data": "2026-12-03",
-      "verificado_em": "2026-12-16",
-      "status": "candidato",
-      "revisao_editorial": false,
-      "revisao_integral": false
-    },
-    {
       "id": "532bef5f1db4777a994f",
       "ambiente": "business",
       "tipo": "video",
@@ -154,21 +139,6 @@
       "video_id": "ctEoY7hGYb0",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-11-26",
-      "verificado_em": "2026-12-16",
-      "status": "candidato",
-      "revisao_editorial": false,
-      "revisao_integral": false
-    },
-    {
-      "id": "99b106a45d3becea7e3b",
-      "ambiente": "business",
-      "tipo": "video",
-      "titulo": "What to Do When You Disagree with the Company's Strategy",
-      "url": "https://www.youtube.com/watch?v=-cZob5-S_k8",
-      "fonte": "hbr",
-      "video_id": "-cZob5-S_k8",
-      "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
-      "data": "2026-11-24",
       "verificado_em": "2026-12-16",
       "status": "candidato",
       "revisao_editorial": false,

@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-16T04:52:13.509451+00:00",
+  "atualizado_em": "2026-12-16T20:02:02.897092+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -8,46 +8,70 @@
       "status": "ok",
       "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:13.509451+00:00"
+      "verificado_em": "2026-12-16T20:02:02.897092+00:00"
     },
     {
       "id": "fdc",
-      "status": "erro",
-      "itens": 0,
-      "mensagem": "ValueError",
-      "verificado_em": "2026-12-16T04:52:13.509451+00:00"
+      "status": "ok",
+      "itens": 2,
+      "mensagem": "",
+      "verificado_em": "2026-12-16T20:02:02.897092+00:00"
     },
     {
       "id": "insead",
       "status": "erro",
       "itens": 0,
       "mensagem": "HTTPError",
-      "verificado_em": "2026-12-16T04:52:13.509451+00:00"
+      "verificado_em": "2026-12-16T20:02:02.897092+00:00"
     },
     {
       "id": "mckinsey",
       "status": "ok",
-      "itens": 7,
+      "itens": 10,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:13.509451+00:00"
+      "verificado_em": "2026-12-16T20:02:02.897092+00:00"
     },
     {
       "id": "wharton",
       "status": "ok",
       "itens": 5,
       "mensagem": "",
-      "verificado_em": "2026-12-16T04:52:13.509451+00:00"
+      "verificado_em": "2026-12-16T20:02:02.897092+00:00"
     }
   ],
   "itens": [
     {
-      "id": "6b13a2bfcf10c5fe0a10",
+      "id": "f06a71b2a392735f93e2",
       "ambiente": "business",
-      "titulo": "Semana de quatro dias aumenta bem-estar, mas exige que empresas reinventem a gestão do trabalho",
-      "url": "https://sejarelevante.fdc.org.br/semana-de-quatro-dias-exige-que-empresas-reinventem-a-gestao/",
-      "fonte": "fdc",
-      "data": "2026-12-14",
-      "verificado_em": "2026-12-15",
+      "titulo": "Competing in an escalation era: Six strategies for tech, media, and telecom",
+      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+      "fonte": "mckinsey",
+      "data": "2026-12-16",
+      "verificado_em": "2026-12-16",
+      "tipo": "artigo",
+      "status": "candidato",
+      "revisao_editorial": false
+    },
+    {
+      "id": "d2581f007d5435c62605",
+      "ambiente": "business",
+      "titulo": "Agents need master data management, and it needs them",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+      "fonte": "mckinsey",
+      "data": "2026-12-16",
+      "verificado_em": "2026-12-16",
+      "tipo": "artigo",
+      "status": "candidato",
+      "revisao_editorial": false
+    },
+    {
+      "id": "41f92785c7b13751de8a",
+      "ambiente": "business",
+      "titulo": "The future of US consumer cards: Competing beyond the rewards race",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
+      "fonte": "mckinsey",
+      "data": "2026-12-16",
+      "verificado_em": "2026-12-16",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -108,18 +132,6 @@
       "fonte": "wharton",
       "data": "2026-12-03",
       "verificado_em": "2026-12-16",
-      "tipo": "artigo",
-      "status": "candidato",
-      "revisao_editorial": false
-    },
-    {
-      "id": "be0bb7040c07803d26a5",
-      "ambiente": "business",
-      "titulo": "“RH não possui cliente interno, possui um negócio”, avalia Telma Borges",
-      "url": "https://sejarelevante.fdc.org.br/rh-possui-um-negocio-avalia-telma-borges/",
-      "fonte": "fdc",
-      "data": "2026-12-02",
-      "verificado_em": "2026-12-15",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
