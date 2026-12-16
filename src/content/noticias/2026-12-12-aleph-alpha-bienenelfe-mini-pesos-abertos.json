@@ -1,0 +1,37 @@
+{
+  "titulo": "Aleph Alpha abre o Bienenelfe-Mini, modelo pequeno para pesquisa, com versões de várias etapas do treino",
+  "resumo": "O modelo em inglês e alemão tem 11,9 bilhões de parâmetros, mas ativa 0,65 bilhão por token. A licença é Apache 2.0, e a empresa diz que ele não serve para produção.",
+  "data": "2026-12-12",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A empresa alemã Aleph Alpha publicou em 12 de dezembro os pesos do Bienenelfe-Mini, modelo de linguagem em inglês e alemão, sob licença Apache 2.0. Ele tem 11,9 bilhões de parâmetros no total, mas usa cerca de 0,65 bilhão para processar cada token. Essa técnica, chamada mistura de especialistas, aciona só uma parte da rede por vez e reduz o custo de cada resposta.",
+    "O que diferencia o lançamento é o material intermediário. Além da versão final, a empresa publicou versões salvas durante o pré-treino, a etapa seguinte de ajuste e o aprendizado por reforço, esta última a cada 500 passos. Com isso, pesquisadores podem observar em que momento do treino uma habilidade ou um defeito aparece. A ficha do modelo não indica que os dados de treino tenham sido publicados.",
+    "Segundo a ficha, os pesos ocupam cerca de 12,2 GB no formato de 8 bits e 23,8 GB no de 16 bits, o que cabe em uma única placa de data center. O MarkTechPost cita uma versão compactada de cerca de 8 GB voltada a notebooks.",
+    "A própria Aleph Alpha mediu o desempenho: 65,5 na média dos seus testes, contra 59,4 do Qwen3.5 4B e 75,6 do Bienenelfe 1.1, modelo maior da casa. A empresa avisa que essas médias não podem ser comparadas com as de outras publicações, e nenhuma avaliação independente foi encontrada.",
+    "O uso previsto é pesquisa. A empresa escreve que o modelo \"is not intended for production use\", ou seja, não foi feito para produção, e a ficha desaconselha usá-lo em sistemas comerciais ou no apoio a decisões."
+  ],
+  "harpia": "Quase todo modelo aberto mostra só o resultado final. Publicar as etapas do treino permite estudar como um modelo aprende, pergunta central para o Harpya, e em um tamanho que um laboratório de universidade consegue rodar.",
+  "fontes": [
+    {
+      "veiculo": "Aleph Alpha",
+      "titulo": "Bienenelfe-Mini: A Capable MoE for Research",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini/"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "Aleph-Alpha/Bienenelfe-Mini",
+      "url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini"
+    },
+    {
+      "veiculo": "MarkTechPost",
+      "titulo": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+      "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-16",
+  "verificado_em": "2026-12-16",
+  "ordem": 999
+}

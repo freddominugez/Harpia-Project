@@ -1,0 +1,42 @@
+{
+  "titulo": "Estudo em 36 estados dos EUA liga compra de IA para professores a pequena alta nas notas, sem provar o que causou o ganho",
+  "resumo": "Dois anos após a adoção, o ganho médio foi de 0,066 desvio-padrão em matemática e inglês. As redes não foram sorteadas, e os dados registram a compra, não o uso.",
+  "data": "2026-12-14",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "Redes de ensino dos Estados Unidos que compraram ferramentas de IA para professores tiveram, dois anos depois, notas um pouco maiores do que as que não compraram. É o que indica um texto para discussão do National Bureau of Economic Research (NBER), assinado por Christopher Campos, Eric Chyn, Ryan Lee e John Singleton e divulgado em 14 de dezembro.",
+    "O ganho médio chegou a 0,066 desvio-padrão, somando matemática e inglês. No ensino fundamental final americano, a middle school, foi de 0,136. Para dar uma ideia do tamanho, o site About Chromebooks compara o efeito médio a um aluno que passa da posição 50 para perto da 53 numa fila de cem. Segundo a mesma reportagem, o resultado só de inglês ficou pouco abaixo do critério estatístico usual.",
+    "A pesquisa cruzou registros de compra com o desempenho das escolas e comparou redes que adotaram as ferramentas em momentos diferentes. De acordo com a reportagem, foram 353 redes em 36 estados, com alunos do 3º ao 8º ano. As ferramentas, como MagicSchool, Diffit e Brisk, são usadas pelo professor para preparar e adaptar materiais, e não pelo aluno.",
+    "As redes não foram sorteadas. As que compraram eram maiores, mais urbanas ou suburbanas e já tinham notas mais altas, diferença que os autores tentam descontar por método estatístico. Os dados mostram a compra da licença, não o uso em sala, e o trabalho ainda não passou por revisão por pares. Escolas com mais formação sobre IA tiveram ganhos maiores, mas isso é uma correlação.",
+    "O resultado contrasta com um experimento com sorteio feito na Turquia por pesquisadores da Universidade da Pensilvânia, com mais de 2.800 alunos. Segundo o FutureEd, ele não encontrou mudança média nas notas e registrou queda na motivação dos alunos. Para esta matéria foram lidos o resumo do NBER e reportagens, não o texto completo do estudo."
+  ],
+  "harpia": "A pergunta sobre IA na escola costuma mirar o aluno. Aqui quem usa é o professor, e os dois estudos citados apontam para lados diferentes. Ler o tamanho do efeito e o desenho de cada pesquisa é parte do letramento em IA que o Harpya defende.",
+  "fontes": [
+    {
+      "veiculo": "NBER",
+      "titulo": "The Effects of Teacher-Facing Generative AI: National K-12 Evidence",
+      "url": "https://www.nber.org/papers/w36146"
+    },
+    {
+      "veiculo": "About Chromebooks",
+      "titulo": "NBER Study Links District Purchases Of Teacher AI Tools To Higher Student Test Scores",
+      "url": "https://www.aboutchromebooks.com/nber-study-links-district-purchases-of-teacher-ai-tools-to-higher-student-test-scores/"
+    },
+    {
+      "veiculo": "Wisevoter",
+      "titulo": "AI Teacher Tools Linked to Modest Test Score Gains in Study of 36 States",
+      "url": "https://wisevoter.com/world/us/2026/12/14/ai-teacher-tools-test-score-gains"
+    },
+    {
+      "veiculo": "FutureEd",
+      "titulo": "When Teachers Rely on AI, Student Engagement Drops, Study Finds",
+      "url": "https://www.future-ed.org/when-teachers-rely-on-ai-student-engagement-drops-study-finds/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-16",
+  "verificado_em": "2026-12-16",
+  "ordem": 999
+}

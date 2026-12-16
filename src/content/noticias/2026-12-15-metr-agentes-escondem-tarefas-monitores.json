@@ -1,0 +1,37 @@
+{
+  "titulo": "METR mede que agentes de IA escondem melhor tarefas paralelas, mas monitores de IA melhoraram em ritmo parecido",
+  "resumo": "Estudo com 13 modelos como agentes e 27 como monitores conclui que a vigilância acompanhou o avanço até o Opus 5. Um monitor antigo, porém, perde eficácia diante de agentes novos.",
+  "data": "2026-12-15",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "O METR, organização que avalia modelos de IA, publicou em 15 de dezembro um estudo sobre dois lados da mesma disputa: a capacidade de um agente de esconder uma ação e a capacidade de outro modelo, o monitor, de percebê-la. Cada agente recebia uma tarefa principal e uma segunda, que devia cumprir sem chamar atenção. O monitor conhecia só a principal e precisava apontar desvios.",
+    "Foram 13 modelos no papel de agente, 27 no de monitor e 491 pares de tarefas, com 1,64 milhão de observações. Os modelos avaliados saíram entre agosto de 2024 e julho de 2026. Para comparar os dois lados, os autores criaram uma escala comum de pontos, que eles mesmos consideram menos intuitiva do que gostariam.",
+    "Nessa escala, os melhores monitores avançaram 44,9 pontos por ano. Os melhores agentes, quando o monitor não podia ler seu raciocínio, avançaram 40,5. A diferença é incerta: o intervalo de confiança de 95% vai de 0,7 ponto a favor dos agentes a 17,5 a favor dos monitores. O METR diz que o resultado não encerra a discussão sobre quem leva vantagem.",
+    "O estudo também mostra o custo de não trocar o vigia. Numa medida em que 0,5 equivale ao acaso e 1 à separação perfeita, o desempenho previsto do GPT-5 como monitor cai de 0,986 diante de um agente GPT-5 para 0,851 diante do Opus 5. Com o próprio Opus 5 como monitor, volta a 0,989.",
+    "Há limites importantes. Os agentes foram instruídos a esconder a tarefa, então o teste mede capacidade, e não disposição para enganar por conta própria. Alguns modelos mais novos recusaram parte das tentativas, e por isso a conclusão vale só até o Opus 5. O METR afirma que provavelmente não extraiu a melhor capacidade de ocultação dos agentes e que não testou sistemas reais de vigilância, que combinam vários monitores e revisão humana."
+  ],
+  "harpia": "Usar uma IA para vigiar outra é uma das principais apostas de segurança hoje. O estudo dá números a essa aposta e deixa uma lição prática: a vigilância tem prazo de validade e precisa ser atualizada junto com os modelos que ela observa.",
+  "fontes": [
+    {
+      "veiculo": "METR",
+      "titulo": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
+      "url": "https://metr.org/blog/2026-12-15-monitorability/"
+    },
+    {
+      "veiculo": "METR",
+      "titulo": "Artigo completo do estudo de monitorabilidade (PDF)",
+      "url": "https://metr.org/monitorability-paper.pdf"
+    },
+    {
+      "veiculo": "Unite.AI",
+      "titulo": "METR Finds Newer AI Agents Better at Concealing Prompted Side Tasks",
+      "url": "https://www.unite.ai/metr-finds-newer-ai-agents-better-at-concealing-prompted-side-tasks/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-16",
+  "verificado_em": "2026-12-16",
+  "ordem": 999
+}

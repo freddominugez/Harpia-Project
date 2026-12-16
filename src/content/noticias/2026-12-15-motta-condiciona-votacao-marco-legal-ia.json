@@ -1,0 +1,42 @@
+{
+  "titulo": "Presidente da Câmara condiciona votação do marco legal da IA à entrega do parecer e a acordo entre partidos",
+  "resumo": "Hugo Motta disse em 15 de dezembro que a urgência do PL 2338/2023 depende do texto do relator. As fontes consultadas até a manhã do dia 16 não registram votação.",
+  "data": "2026-12-15",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "O presidente da Câmara dos Deputados, Hugo Motta, disse em plenário na terça-feira, 15 de dezembro, que o marco legal da inteligência artificial só avança depois que o relator, Aguinaldo Ribeiro (PP-PB), entregar seu texto. \"Nós estamos aguardando primeiro o relator, deputado Aguinaldo, protocolar o texto\", afirmou, segundo a Agência Estado.",
+    "A segunda condição é política. Se houver concordância dos partidos, disse Motta, a Câmara aprova a urgência e leva o PL 2338/2023 direto ao plenário. O regime de urgência permite votar um projeto sem esperar a conclusão do trabalho na comissão especial, onde ele está hoje.",
+    "A proposta tinha sido incluída na pauta da semana, com votação prevista para terça ou quarta-feira, segundo o Olhar Digital. O Midiamax informou na noite de terça que o parecer ainda não havia sido apresentado. Na manhã de quarta, texto da CNN Brasil republicado pelo KioskNews ainda tratava a votação da urgência como expectativa para o dia.",
+    "O prazo é curto: segundo o Olhar Digital, os trabalhos da legislatura terminam na quinta-feira, 17 de dezembro. O Senado aprovou o projeto em dezembro de 2024. Se os deputados mudarem o texto, ele volta aos senadores.",
+    "Esta matéria descreve a situação até a manhã de 16 de dezembro e não registra resultado. A ficha oficial de tramitação da Câmara não pôde ser aberta nesta apuração."
+  ],
+  "harpia": "O marco legal definirá direitos de quem é afetado por IA e deveres de quem a desenvolve e usa no Brasil. Separar o que foi votado do que está só previsto evita tratar como lei um texto que, até aqui, nem parecer público tem na Câmara.",
+  "fontes": [
+    {
+      "veiculo": "O Povo, com Agência Estado",
+      "titulo": "Motta: Se houver concordância dos partidos, aprovaremos urgência e traremos PL da IA ao plenário",
+      "url": "https://www.opovo.com.br/noticias/politica/2026/12/15/motta-se-houver-concordancia-dos-partidosaprovaremos-urgencia-e-traremos-pl-da-ia-ao-plenario.html"
+    },
+    {
+      "veiculo": "Midiamax",
+      "titulo": "Motta: Se houver concordância dos partidos, aprovaremos urgência e traremos PL da IA ao plenário",
+      "url": "https://midiamax.com.br/brasil/2026/motta-houver-concordancia-partidos-aprovaremos-urgencia-traremos-pl-ia-plenario/"
+    },
+    {
+      "veiculo": "Olhar Digital",
+      "titulo": "Câmara prevê votar projeto que regulamenta a inteligência artificial",
+      "url": "https://olhardigital.com.br/2026/12/15/inteligencia-artificial/camara-preve-votar-projeto-que-regulamenta-a-inteligencia-artificial"
+    },
+    {
+      "veiculo": "CNN Brasil, via KioskNews",
+      "titulo": "Câmara tenta avançar hoje com aumento do Simples e regulamentação da IA",
+      "url": "https://kiosknews.app/article/64ec0bea6562fdd0"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-16",
+  "verificado_em": "2026-12-16",
+  "ordem": 999
+}
