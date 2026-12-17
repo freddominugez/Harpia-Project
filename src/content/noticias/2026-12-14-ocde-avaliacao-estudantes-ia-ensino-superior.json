@@ -1,0 +1,37 @@
+{
+  "titulo": "OCDE diz que controlar a IA em todas as avaliações não deve funcionar e pede mudança nas provas universitárias",
+  "resumo": "Documento recomenda combinar métodos, com parte das avaliações em condições controladas, e não confiar só em detectores de texto gerado por IA.",
+  "data": "2026-12-14",
+  "categoria": "letramento",
+  "icone": "livro",
+  "corpo": [
+    "A OCDE publicou um documento de orientação sobre como avaliar estudantes do ensino superior agora que a IA generativa faz boa parte dos trabalhos escritos. O resumo oficial afirma que tentar controlar o uso de IA em todas as avaliações dificilmente será eficaz e pode prejudicar a aprendizagem.",
+    "No lugar da proibição geral, o texto sugere rever o que se espera que o aluno aprenda, combinar formas de avaliação, coordenar as provas ao longo do curso inteiro e fixar regras claras, justas e aplicáveis. Também propõe que os cursos incluam algumas avaliações em condições controladas.",
+    "Segundo o Poland Insight, provas orais, tarefas práticas e conversas com docentes devem ganhar peso, porque exigem que o estudante explique premissas e justifique decisões. Detectores de IA não bastam: podem deixar passar uso não autorizado ou acusar quem escreveu sozinho. O site coreano EDPL relata que, para a OCDE, a decisão final sobre notas e má conduta cabe ao professor e à universidade.",
+    "O documento reúne números de vários países, de acordo com o Poland Insight. Na Suécia, os casos disciplinares por uso não autorizado de IA passaram de 108 em 2023 para 851 em 2025. Numa pesquisa em sete instituições britânicas, 32% dos estudantes admitiram ter usado IA sem permissão ao menos uma vez.",
+    "A própria cobertura traz a ressalva: mais casos detectados não provam que os alunos trapaceiam mais, já que regras e métodos de detecção também mudaram. Nesta apuração foram lidos o resumo oficial e reportagens. O relatório completo não pôde ser aberto, e os números não foram conferidos nele."
+  ],
+  "harpia": "A pergunta deixa de ser como flagrar a IA e passa a ser o que o aluno precisa saber fazer sem ela e com ela. É uma questão de letramento, e vale também para escolas e universidades brasileiras.",
+  "fontes": [
+    {
+      "veiculo": "OCDE",
+      "titulo": "Assessing students in an age of AI",
+      "url": "https://www.oecd.org/en/publications/assessing-students-in-an-age-of-ai_880142bc-en.html"
+    },
+    {
+      "veiculo": "Poland Insight",
+      "titulo": "AI is reshaping education. OECD calls for changes to university assessment",
+      "url": "https://polandinsight.com/ai-university-assessment-oecd-59146/"
+    },
+    {
+      "veiculo": "EDPL",
+      "titulo": "[OECD] “AI 시대, 대학 시험·평가방식 바꿔야”…학생 실력 어떻게 가려낼까",
+      "url": "https://www.edpl.co.kr/news/articleView.html?idxno=22334"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-17",
+  "verificado_em": "2026-12-17",
+  "ordem": 999
+}

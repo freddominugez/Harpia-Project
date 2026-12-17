@@ -1,0 +1,37 @@
+{
+  "titulo": "Google pagará US$ 1 bilhão em acordo sobre Gemini e crianças, e escolas poderão usar a busca sem IA",
+  "resumo": "A FTC acusa a empresa de ligar o Gemini por padrão para menores de 13 anos sem avisar pais e escolas. O acordo ainda depende da assinatura de um juiz.",
+  "data": "2026-12-16",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "A FTC, agência americana de defesa do consumidor, anunciou em 16 de dezembro um acordo em que o Google pagará US$ 1 bilhão. A acusação é de violar a regra federal de privacidade infantil, conhecida como COPPA, ao ligar o Gemini por padrão para menores de 13 anos sem informar devidamente pais e escolas nem obter consentimento. Segundo a agência, é o maior valor já obtido por violação dessa regra.",
+    "Pela ordem proposta, pais e escolas terão um controle para usar a busca em modo web, sem o chatbot do Gemini, sem pagar mais por isso nem sofrer retaliação. Também poderão ligar e desligar o Gemini. O Google terá de apagar dados de crianças coletados pelo serviço, com exceções para casos de consentimento ou de gestão pela escola.",
+    "A Associated Press informa que escolas de educação básica do mundo todo poderão escolher uma versão da busca sem resumos de IA, sem o modo IA e sem outros componentes de IA, \"nos próximos meses\". Pais poderão fazer o mesmo na conta da criança em casa. O alcance mundial vem do anúncio do Google: a nota da FTC não trata de outros países.",
+    "A medida muda a posição anterior da empresa. Segundo o Stateline, o Google dizia que limitaria o acesso à busca nos distritos que não aceitassem as funções de IA. Los Angeles, Nova York, Chicago e Boston já tinham bloqueado esses recursos, e pais de oito estados entraram com uma ação coletiva. A empresa sustenta que recursos de IA adequados a estudantes podem ajudar no aprendizado.",
+    "A comissão aprovou o acordo por 2 votos a 0. Ele só ganha força de lei quando um juiz federal da Califórnia o assinar, e as fontes lidas não registram essa assinatura. Também não há data exata para a opção chegar às escolas, nem declaração do Google admitindo ou negando a acusação."
+  ],
+  "harpia": "Escolas brasileiras também usam contas do Google. Se a opção chegar aqui como a empresa anunciou, a escola poderá decidir quando a IA entra na pesquisa do aluno, em vez de receber essa escolha pronta.",
+  "fontes": [
+    {
+      "veiculo": "FTC",
+      "titulo": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    },
+    {
+      "veiculo": "ABC7, com Associated Press",
+      "titulo": "Google says it will let schools using its search tool opt out of AI following a $1B settlement",
+      "url": "https://abc7.com/story/google-says-will-let-schools-using-search-tool-opt-ai-following-1b-settlement/20169298/"
+    },
+    {
+      "veiculo": "Stateline",
+      "titulo": "Google to allow schools to opt out of its AI features in billion-dollar FTC settlement",
+      "url": "https://stateline.org/2026/12/16/google-to-allow-schools-to-opt-out-of-its-ai-features-in-billion-dollar-ftc-settlement/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-17",
+  "verificado_em": "2026-12-17",
+  "ordem": 999
+}

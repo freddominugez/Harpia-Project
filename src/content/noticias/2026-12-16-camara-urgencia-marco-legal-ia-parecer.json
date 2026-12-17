@@ -1,0 +1,42 @@
+{
+  "titulo": "Câmara aprova urgência do marco legal da IA por 298 a 154, e relator apresenta parecer no mesmo dia",
+  "resumo": "O PL 2338/2023 pode ir direto ao plenário. O novo texto mantém pagamento a autores e amplia o papel da ANPD. O mérito não havia sido votado nas fontes lidas.",
+  "data": "2026-12-16",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "A Câmara dos Deputados aprovou na quarta-feira, 16 de dezembro, o regime de urgência para o PL 2338/2023, o marco legal da inteligência artificial. Foram 298 votos a favor, 154 contra e 2 abstenções. Com isso, o projeto pode ser votado em plenário sem passar pela comissão especial.",
+    "A urgência passou antes de o parecer do relator, Aguinaldo Ribeiro (PP-PB), ser apresentado. Segundo a Convergência Digital, PL, Novo e Missão criticaram votar sem conhecer o relatório. O PSOL apoiou a urgência, sem compromisso com o mérito.",
+    "O parecer saiu no mesmo dia. De acordo com o Teletime, ele reformula amplamente a versão do Senado e dá à ANPD poder de regular e fiscalizar o desenvolvimento, a distribuição e o uso de sistemas de IA. A agência também passaria a cuidar de direitos de usuários e deveres de aplicações previstos no Marco Civil da Internet, e mudaria de nome para Agência Nacional de Proteção de Dados e de Direitos Digitais.",
+    "Segundo o Metrópoles, o texto mantém o pagamento de direitos autorais pelo uso de obras protegidas no desenvolvimento de IA, sem valor fixo e com negociação individual ou coletiva. As multas podem chegar a 2% do faturamento bruto global do grupo econômico, sem o teto de R$ 50 milhões por infração que havia na versão do Senado. Para crianças e adolescentes, o sistema teria de avisar que é uma IA no início da conversa e a cada três horas.",
+    "Nada disso é lei. Até a noite do dia 16, última informação das fontes lidas, o mérito não tinha sido votado e o relator não confirmava data nem descartava ajustes, segundo o Teletime. Se os deputados aprovarem o texto com mudanças, ele volta ao Senado, que votou sua versão em dezembro de 2024. Esta matéria se apoia em reportagens: o texto integral do parecer não foi lido."
+  ],
+  "harpia": "O parecer é a primeira versão pública do texto que a Câmara pode votar. Ele define quem fiscaliza a IA no país, o que é devido a autores e como um sistema deve se identificar para crianças. Vale acompanhar o que muda até a votação.",
+  "fontes": [
+    {
+      "veiculo": "Mobile Time",
+      "titulo": "Câmara aprova urgência para votar PL do Marco Legal de IA",
+      "url": "https://www.mobiletime.com.br/noticias/16/12/2026/camara-urgencia-votar-ia/"
+    },
+    {
+      "veiculo": "Teletime",
+      "titulo": "Parecer do PL de IA sugere ANPD regulando aplicações de Internet",
+      "url": "https://teletime.com.br/16/12/2026/pl-de-ia-anpd-aplicacoes-internet/"
+    },
+    {
+      "veiculo": "Metrópoles",
+      "titulo": "Relator do marco da IA quer remunerar autores de livros, músicas e notícias",
+      "url": "https://metropoles.com/brasil/relator-do-marco-da-ia-quer-remunerar-autores-de-livros-musicas-e-noticias"
+    },
+    {
+      "veiculo": "Convergência Digital",
+      "titulo": "Sem texto divulgado, Câmara vai votar PL de Inteligência Artificial",
+      "url": "https://convergenciadigital.com.br/governo/sem-texto-divulgado-camara-vai-votar-pl-de-inteligencia-artificial"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-17",
+  "verificado_em": "2026-12-17",
+  "ordem": 999
+}

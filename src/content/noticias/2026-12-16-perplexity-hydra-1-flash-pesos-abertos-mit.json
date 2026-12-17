@@ -1,0 +1,32 @@
+{
+  "titulo": "Perplexity publica os pesos do Hydra 1 Flash, modelo de 321 bilhões de parâmetros para pesquisa na web",
+  "resumo": "Licença MIT e base no GLM-5.3-Flash, da Zhipu. A ficha não informa memória necessária nem limitações, e parte dos testes é da própria empresa.",
+  "data": "2026-12-16",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A Perplexity publicou os pesos do Hydra 1 Flash, modelo voltado a pesquisas na web feitas por vários agentes em paralelo. Os pesos têm licença MIT, que permite uso comercial e modificação. O programa que coordena os agentes saiu com licença Apache 2.0, segundo o FOSS Post.",
+    "O modelo não foi treinado do zero. Ele parte do GLM-5.3-Flash, da chinesa Zhipu, e passou por uma etapa adicional de aprendizado por reforço. São 321 bilhões de parâmetros no total, divididos em especialistas: cada camada tem 288, e só 8 são ativados por vez.",
+    "Há duas medições da Vals AI, que avalia modelos. Num teste de pesquisa jurídica, o Hydra acertou 55,77%, contra 47,60% do modelo de origem, com custo menor por tarefa. Isso o coloca em 11º lugar, longe dos 66,83% do primeiro. Num teste de finanças, fez 63,52%, contra 60,59% da base, e ficou em 23º.",
+    "O ganho com vários agentes vem de um teste criado pela própria Perplexity, com 99 tarefas: 65,5% com um agente e 80,6% com quatro. O FOSS Post observa que ninguém fora da empresa reproduziu esse resultado e que os tempos divulgados foram estimados por modelo, não medidos.",
+    "A ficha não informa a memória necessária, o tamanho do contexto nem as limitações do modelo, de acordo com o FOSS Post. Com esse total de parâmetros, não é um modelo para computador doméstico comum. A página oficial no Hugging Face não pôde ser aberta nesta apuração, que se apoia em dois textos que a descrevem."
+  ],
+  "harpia": "É um exemplo de como pesos abertos circulam: um modelo chinês vira base para uma empresa americana, que devolve o resultado com licença livre. E lembra que abrir os pesos não dispensa informar limites e requisitos.",
+  "fontes": [
+    {
+      "veiculo": "FOSS Post",
+      "titulo": "Perplexity Releases Hydra 1 Flash, A 321B Open-Weight Research Model Under MIT",
+      "url": "https://fosspost.org/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model-under-mit/"
+    },
+    {
+      "veiculo": "HOL",
+      "titulo": "Perplexity Hydra 1 Flash, a 321B open-weight model for web research",
+      "url": "https://hol.org/blog/perplexity-hydra-1-flash"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-17",
+  "verificado_em": "2026-12-17",
+  "ordem": 999
+}
