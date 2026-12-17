@@ -1,192 +1,171 @@
 [
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "RoSC: Robust Semantic Communication for Cross-Modal Retrieval",
-  "url": "https://arxiv.org/abs/2612.22995",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Retrieval Usefulness as an Automatic Preference Signal for Small RAG Models",
+  "url": "https://arxiv.org/abs/2612.25176",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Count Bytes, Not Vectors: At Equal Storage, Many Low-Bit Vectors Beat Few Full-Precision Ones",
-  "url": "https://arxiv.org/abs/2612.23342",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Retrieval Strategies Matter: A Systematic Evaluation of LLM-Based Customs Tariff Classification",
+  "url": "https://arxiv.org/abs/2612.25182",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Are LLM Rankers Worth It? Compact Fine-Tuned Rankers on Two Financial Retrieval Tasks",
-  "url": "https://arxiv.org/abs/2612.23681",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "EnterpriseSaga: A Billion-Token Benchmark for Evidence Retrieval and Reasoning over Evolving Enterprise Knowledge",
+  "url": "https://arxiv.org/abs/2612.25235",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models",
-  "url": "https://arxiv.org/abs/2612.24609",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Analogical Reasoning Between Concept Lattices for Safety-Critical Knowledge Transfer",
+  "url": "https://arxiv.org/abs/2612.25564",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Form Bias in Information Retrieval and RAG: Preferences, Mechanisms, Mitigations, and Challenges",
-  "url": "https://arxiv.org/abs/2612.24877",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering",
+  "url": "https://arxiv.org/abs/2612.25581",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "Understand Once, Retrieve Many Times: SAADI for Single-Pass Retrieval of Distributed Evidence in Long Documents",
-  "url": "https://arxiv.org/abs/2612.23014",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Disagree to Deploy: Discordance Retrieval for Sparse Evaluation of LLMs",
+  "url": "https://arxiv.org/abs/2612.25779",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "DocsQA: A Benchmark for Documentation Retrieval and Answer Coverage in Developer Support",
-  "url": "https://arxiv.org/abs/2612.23599",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Beyond the Top-K: Iterative Retrieval Refinement Lets a Weak Retriever Identify Products",
+  "url": "https://arxiv.org/abs/2612.26040",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
-  "url": "https://arxiv.org/abs/2612.24657",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Alambic: Open Medical Rerankers",
+  "url": "https://arxiv.org/abs/2612.26959",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "OneTrans-V2: Unifying Retrieval, Pre-rank, and Fine-rank with One Transformer in Industrial Recommender",
-  "url": "https://arxiv.org/abs/2609.28589",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "From general benchmarks to domain-specific retrieval: evaluating Bilge-embedding-1B and competing models on Turkish financial legislation",
+  "url": "https://arxiv.org/abs/2612.25729",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.IR",
-  "titulo": "DynaKRAG: A Unified Framework for Learnable Evidence Control in Multi-Hop Retrieval-Augmented Generation",
-  "url": "https://arxiv.org/abs/2607.06507",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "ARAG: Agentic Retrieval Augmented Generation for Personalized Recommendation",
+  "url": "https://arxiv.org/abs/2506.21931",
+  "data": "17/12/2026",
+  "ts": 1797483600
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Beyond Relevance: Utility-Centric Retrieval in the LLM Era",
+  "url": "https://arxiv.org/abs/2604.08920",
+  "data": "17/12/2026",
+  "ts": 1797483600
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "From Interests to Semantic IDs: Retrieval-Grounded Credit Assignment for Generative Recommendation",
+  "url": "https://arxiv.org/abs/2609.29983",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
-  "url": "https://arxiv.org/abs/2612.23073",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization",
+  "url": "https://arxiv.org/abs/2612.26652",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Can a weight editor still identify its target after quantization?",
-  "url": "https://arxiv.org/abs/2612.23086",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "The Finite Convex Geometry of Text Embeddings",
+  "url": "https://arxiv.org/abs/2612.26809",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "A Shared Vocabulary for Latent Thoughts: Training-Free Cross-Model Transfer of Intermediate Representations via Jacobian-Lens Directions",
-  "url": "https://arxiv.org/abs/2612.24054",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "The power of simplicity: band power outperforms frozen EEG embeddings in a controlled temporal test",
+  "url": "https://arxiv.org/abs/2612.25770",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models",
-  "url": "https://arxiv.org/abs/2612.24159",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "DJSCC-DiVeQ: Differentiable Hard Quantization for Constellation-Constrained Semantic Image Transmission",
+  "url": "https://arxiv.org/abs/2612.26169",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning",
-  "url": "https://arxiv.org/abs/2612.24385",
-  "data": "16/12/2026",
-  "ts": 1797397200
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
-  "url": "https://arxiv.org/abs/2612.25092",
-  "data": "16/12/2026",
-  "ts": 1797397200
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input",
-  "url": "https://arxiv.org/abs/2612.23074",
-  "data": "16/12/2026",
-  "ts": 1797397200
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "BRUSH: Bottleneck Retrieval Using Stain-level Human-interpretable concepts",
-  "url": "https://arxiv.org/abs/2612.23259",
-  "data": "16/12/2026",
-  "ts": 1797397200
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes",
-  "url": "https://arxiv.org/abs/2612.23719",
-  "data": "16/12/2026",
-  "ts": 1797397200
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
-  "url": "https://arxiv.org/abs/2612.23758",
-  "data": "16/12/2026",
-  "ts": 1797397200
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Estimating LLM Serving Latency Near and Beyond the Training Data",
-  "url": "https://arxiv.org/abs/2612.25078",
-  "data": "16/12/2026",
-  "ts": 1797397200
- },
- {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
-  "url": "https://arxiv.org/abs/2612.25084",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Euclidean Embedding of Data Using Local Distances",
+  "url": "https://arxiv.org/abs/2605.19243",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "SPECTER3: Embeddings for Scientific Search and Patent Retrieval",
-  "url": "https://arxiv.org/abs/2612.23488",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+  "url": "https://arxiv.org/abs/2612.25450",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Faithful but Wrong: Romanized Code-Mixed Queries Break Retrieval While Faithfulness Metrics Barely Move",
-  "url": "https://arxiv.org/abs/2612.23682",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Yachachiq-Yachakuq: Teacher-Student Transfer and Candidate Reranking for Puno Quechua ASR",
+  "url": "https://arxiv.org/abs/2612.25566",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Compute, Commit, Retrieve: How Recurrent Computation Reaches Attention Memory in Hybrid Language Models",
-  "url": "https://arxiv.org/abs/2612.23920",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues",
+  "url": "https://arxiv.org/abs/2612.25920",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "Select-And-Extract: A Lightweight Plugin for Retrieval-Augmented Generation",
-  "url": "https://arxiv.org/abs/2608.00658",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Implicit Neural Tokenizers",
+  "url": "https://arxiv.org/abs/2612.26601",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "arXiv cs.CL",
-  "titulo": "X-CoSD: Communication-Efficient Cross-Vocabulary Collaborative Speculative Decoding",
-  "url": "https://arxiv.org/abs/2609.09166",
-  "data": "16/12/2026",
-  "ts": 1797397200
+  "titulo": "Retrieval, Reward, and Training Protocols: What Matters in Training Search Agents?",
+  "url": "https://arxiv.org/abs/2605.27881",
+  "data": "17/12/2026",
+  "ts": 1797483600
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits",
+  "url": "https://arxiv.org/abs/2612.13263",
+  "data": "17/12/2026",
+  "ts": 1797483600
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "What Learned KV-Cache Compensation Actually Repairs",
+  "url": "https://arxiv.org/abs/2612.11620",
+  "data": "17/12/2026",
+  "ts": 1797483600
  },
  {
   "fonte": "Hugging Face",
