@@ -1,0 +1,38 @@
+{
+  "titulo": "Mistral publica pesos de prévias do Mistral 5 Flash e Nano, treinados com a NVIDIA, sob licença com restrições comerciais",
+  "resumo": "Os dois modelos de mistura de especialistas têm 1 milhão de tokens de contexto. A licença exige acordo à parte para empresas com receita acima de US$ 1 bilhão.",
+  "data": "2026-12-17",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A Mistral AI publicou no Hugging Face, em 17 de dezembro, os pesos de versões de prévia de dois modelos novos: Mistral 5 Flash, com 422 bilhões de parâmetros no total e 24 bilhões ativos por vez, e Mistral 5 Nano, com 95 bilhões no total e cerca de 7 bilhões ativos. Os dois aceitam texto e imagem, respondem em texto e têm janela de contexto de 1 milhão de tokens.",
+    "Não houve comunicado à imprensa. Segundo o Trending Topics, os modelos simplesmente apareceram no Hugging Face, e o MLQ registrou que a página de notícias da Mistral não trazia post sobre o lançamento naquele dia. Nos repositórios, os modelos aparecem com os nomes NemoChonk-Flash e NemoChonk-Nano, ambos marcados como prévia.",
+    "São os primeiros modelos que a Mistral pré-treinou junto com a NVIDIA, dentro da coalizão Nemotron, segundo o MLQ e o Trending Topics. De acordo com o MLQ, que cita a ficha do Flash, cerca de 8,7% dos dados de pré-treino vieram da NVIDIA. O Trending Topics diz que o Nano roda em uma única GPU H100 ou H200, e o Flash precisa de oito H100 ou duas B200.",
+    "A licença, chamada Mistral 5 Ecosystem Open-Weight License, é descrita como uma MIT modificada. Ela exige licença comercial separada para quem vende acesso ao modelo como serviço e para organizações com receita anual acima de US$ 1 bilhão. Ou seja, os pesos estão abertos para baixar, mas o uso não é livre para todos.",
+    "A Artificial Analysis, empresa que mede modelos de forma independente, deu nota 40 ao Flash e 36 ao Nano em seu índice de inteligência, no nível máximo de raciocínio. Segundo ela, é a nota mais alta entre modelos de pesos abertos feitos fora da China; Kimi K3.1 Pro (47) e DeepSeek V4.1 Flash (41) ficam à frente. O Trending Topics afirma que testes externos de segurança ainda estavam pendentes, segundo as fichas dos modelos.",
+    "As fichas no Hugging Face não foram abertas para esta matéria; tamanho, licença e dados de treino vêm das reportagens, que citam essas fichas. Os veículos divergem no preço por API e em detalhes do número de parâmetros ativos do Nano."
+  ],
+  "harpia": "O Nano cabe numa única placa de servidor e o Flash disputa com os melhores modelos abertos chineses. A licença, porém, não é aberta para todo uso: vale ler as condições antes de chamar o modelo de livre.",
+  "fontes": [
+    {
+      "veiculo": "Artificial Analysis",
+      "titulo": "Mistral 5 Flash scores 40 on the Intelligence Index, the leading open weights model developed outside China",
+      "url": "https://artificialanalysis.ai/articles/mistral-5-flash-and-nano"
+    },
+    {
+      "veiculo": "MLQ",
+      "titulo": "Mistral releases open-weight Mistral 5 Flash and Nano with 1M-token context",
+      "url": "https://mlq.ai/news/mistral-releases-open-weight-mistral-5-flash-and-nano-with-1m-token-context/"
+    },
+    {
+      "veiculo": "Trending Topics",
+      "titulo": "Mistral 5 Builds on Nvidia to Beat China's Open-Weight Models",
+      "url": "https://www.trendingtopics.eu/mistral-5-nvidia-china-open-weight-models/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-18",
+  "verificado_em": "2026-12-18",
+  "ordem": 999
+}

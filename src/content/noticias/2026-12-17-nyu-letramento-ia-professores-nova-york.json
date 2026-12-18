@@ -1,0 +1,28 @@
+{
+  "titulo": "Estudo da NYU sobre formação de professores em IA em Nova York aponta que 90 minutos de aula podem não bastar aos alunos",
+  "resumo": "Mais de 120 professores fizeram cerca de 60 horas de formação. Perto de 30% dos alunos ouvidos ainda não se sentiam capazes de avaliar se uma ferramenta de IA é segura.",
+  "data": "2026-12-17",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "O Research Alliance for New York City Schools, centro de pesquisa da Universidade de Nova York, publicou nesta semana um relatório sobre o primeiro ano de um programa de formação de professores em IA da rede pública da cidade, segundo o Chalkbeat. O programa, chamado Exploring Equity in AI Fellowship, dura dois anos.",
+    "No primeiro ano, mais de 120 professores passaram cerca de 60 horas, ao longo de oito meses, estudando como a IA funciona por dentro e suas implicações sociais, éticas e políticas. Segundo o relatório, quase todos disseram se sentir mais confiantes para avaliar riscos e ensinar o tema, e seus alunos mostraram mais consciência sobre viés e privacidade.",
+    "Os alunos desses professores, porém, mostraram lacunas. Cerca de 30% ainda não se sentiam capazes de avaliar se uma ferramenta de IA é segura. Mais da metade usa IA generativa todo dia ou várias vezes por semana, principalmente para conferir lição de casa (60%) e gerar ideias (57%). Mais de um quarto disse usar IA para completar tarefas de casa, o que, segundo os pesquisadores, pode atrapalhar o aprendizado.",
+    "Os alunos também se preocupam: 86% citaram privacidade e informação falsa, 83% a perda de habilidades e 82% o impacto ambiental. Ao mesmo tempo, as escolas de ensino médio da cidade começaram a dar duas aulas obrigatórias de 45 minutos sobre IA. Para Cheri Fancsali, diretora do centro, o resultado indica que os alunos podem precisar de mais do que 90 minutos.",
+    "A cidade mantém uma moratória de um ano para IA generativa usada por alunos, com proibição no fundamental e uso supervisionado no ensino médio. Fancsali disse ao Chalkbeat: \"We can't just stop at a moratorium\" (não dá para parar na moratória).",
+    "Os alunos pesquisados são de professores do programa e não representam a rede toda. O Chalkbeat não informa o tamanho da amostra de alunos nem a margem de erro, e o relatório original não foi lido para esta matéria."
+  ],
+  "harpia": "É um dos poucos dados sobre o efeito de uma formação longa de professores em letramento em IA, numa rede pública grande. Mostra que entender a IA leva tempo e que uma aula curta para alunos deixa lacunas.",
+  "fontes": [
+    {
+      "veiculo": "Chalkbeat New York",
+      "titulo": "NYC schools roll out AI literacy classes as students lean on generative tools for homework. Is it enough?",
+      "url": "https://www.chalkbeat.org/newyork/2026/12/17/generative-ai-in-nyc-schools-study-finds-gaps-in-training/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-18",
+  "verificado_em": "2026-12-18",
+  "ordem": 999
+}
