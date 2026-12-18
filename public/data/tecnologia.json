@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-18T12:46:54.609105+00:00",
-  "last_successful_at": "2026-12-18T12:46:54.609105+00:00",
+  "checked_at": "2026-12-18T21:59:42.530164+00:00",
+  "last_successful_at": "2026-12-18T21:59:42.530164+00:00",
   "publication_policy": "trusted_technology_rss",
   "sources": [
     {
@@ -9,30 +9,52 @@
       "nome": "MIT News",
       "site": "https://news.mit.edu/topic/electronics",
       "canal": "https://news.mit.edu/rss/topic/electronics",
-      "checked_at": "2026-12-18T12:46:54.609105+00:00",
+      "checked_at": "2026-12-18T21:59:42.530164+00:00",
       "status": "ok",
-      "item_count": 8
+      "item_count": 7
     },
     {
       "id": "ieee-chips",
       "nome": "IEEE Spectrum",
       "site": "https://spectrum.ieee.org/topic/semiconductors/",
       "canal": "https://spectrum.ieee.org/feeds/topic/semiconductors.rss",
-      "checked_at": "2026-12-18T12:46:54.609105+00:00",
+      "checked_at": "2026-12-18T21:59:42.530164+00:00",
       "status": "ok",
-      "item_count": 5
+      "item_count": 6
     },
     {
       "id": "huggingface-llms",
       "nome": "Hugging Face",
       "site": "https://huggingface.co/blog",
       "canal": "https://huggingface.co/blog/feed.xml",
-      "checked_at": "2026-12-18T12:46:54.609105+00:00",
+      "checked_at": "2026-12-18T21:59:42.530164+00:00",
       "status": "ok",
       "item_count": 51
     }
   ],
   "items": [
+    {
+      "id": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source_id": "huggingface-llms",
+      "company": "Hugging Face",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "summary": "",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
+      "tema": "LLMs"
+    },
+    {
+      "id": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+      "source_id": "ieee-chips",
+      "company": "IEEE Spectrum",
+      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
+      "summary": "",
+      "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+      "published_at": "2026-12-17T19:26:05+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
+      "tema": "Chips"
+    },
     {
       "id": "https://huggingface.co/blog/tokenizers-v1-release",
       "source_id": "huggingface-llms",
@@ -41,7 +63,7 @@
       "summary": "",
       "url": "https://huggingface.co/blog/tokenizers-v1-release",
       "published_at": "2026-12-16T00:00:00+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "LLMs"
     },
     {
@@ -52,7 +74,7 @@
       "summary": "",
       "url": "https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207",
       "published_at": "2026-12-07T21:25:00+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "Eletrônica"
     },
     {
@@ -63,7 +85,7 @@
       "summary": "",
       "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
       "published_at": "2026-12-04T18:00:01+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "Chips"
     },
     {
@@ -74,7 +96,7 @@
       "summary": "",
       "url": "https://huggingface.co/blog/qwen4",
       "published_at": "2026-12-04T00:00:00+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "LLMs"
     },
     {
@@ -85,7 +107,7 @@
       "summary": "",
       "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
       "published_at": "2026-12-01T05:00:00+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "Eletrônica"
     },
     {
@@ -96,7 +118,7 @@
       "summary": "",
       "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "published_at": "2026-11-25T00:00:00+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "LLMs"
     },
     {
@@ -107,7 +129,7 @@
       "summary": "",
       "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
       "published_at": "2026-11-23T05:00:00+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "Eletrônica"
     },
     {
@@ -118,7 +140,7 @@
       "summary": "",
       "url": "https://spectrum.ieee.org/sram-memory-z2ram",
       "published_at": "2026-11-21T14:00:02+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "Chips"
     },
     {
@@ -129,7 +151,7 @@
       "summary": "",
       "url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
       "published_at": "2026-11-18T19:00:00+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "Eletrônica"
     },
     {
@@ -140,7 +162,7 @@
       "summary": "",
       "url": "https://huggingface.co/blog/rumble-2-flash",
       "published_at": "2026-11-18T00:00:00+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "LLMs"
     },
     {
@@ -151,7 +173,7 @@
       "summary": "",
       "url": "https://huggingface.co/blog/moe-expert-streaming",
       "published_at": "2026-11-18T00:00:00+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "LLMs"
     },
     {
@@ -162,7 +184,7 @@
       "summary": "",
       "url": "https://huggingface.co/blog/token-pooling",
       "published_at": "2026-11-11T00:00:00+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "LLMs"
     },
     {
@@ -173,7 +195,7 @@
       "summary": "",
       "url": "https://spectrum.ieee.org/find-my-ai-chip",
       "published_at": "2026-11-09T13:00:02+00:00",
-      "verified_at": "2026-12-18T12:46:54.609105+00:00",
+      "verified_at": "2026-12-18T21:59:42.530164+00:00",
       "tema": "Chips"
     }
   ]
