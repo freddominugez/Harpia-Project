@@ -1,0 +1,16 @@
+{
+  "id": "Q5BaZu80m9g",
+  "titulo": "Lecture 126: Together Compiler",
+  "canal": "GPU MODE",
+  "modulo": 10,
+  "nivel": "Avançado",
+  "resumo": "Simran Arora apresenta o Together Compiler, proposta de compilação contínua para inferência de modelos em GPU. Para quem já conhece kernels e serviço de inferência.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=Q5BaZu80m9g",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-18",
+  "verificado_em": "2026-12-18"
+}
