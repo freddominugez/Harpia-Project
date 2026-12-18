@@ -1,5 +1,257 @@
 [
  {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval",
+  "url": "https://arxiv.org/abs/2612.27248",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "AEGIS: Adaptive, Evidence-Grounded Interactive Search for Video Moment Retrieval",
+  "url": "https://arxiv.org/abs/2612.27271",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Monosemantic Retrieval",
+  "url": "https://arxiv.org/abs/2612.27275",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Reflect and Retrieve: Multimodal Agentic Retrieval with Reflection and Query Agents for Document Search",
+  "url": "https://arxiv.org/abs/2612.27276",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Distinct Semantic IDs for Generative Retrieval via Collision Separation with Stage-Aware Quantized Residuals",
+  "url": "https://arxiv.org/abs/2612.27569",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "N-best Verifier for Semantic-ID Generative Retrieval",
+  "url": "https://arxiv.org/abs/2612.27573",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Torn, Stale, or Exposed: What Vector Indexes Show When Wikipedia Edits Arrive Late or Are Undone",
+  "url": "https://arxiv.org/abs/2612.27585",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Already Compressed: A Study of Projection Heads and Index Compression in Visual Late-Interaction Retrieval",
+  "url": "https://arxiv.org/abs/2612.28349",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "How access assignments shape audits of protected vector search",
+  "url": "https://arxiv.org/abs/2612.28824",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking",
+  "url": "https://arxiv.org/abs/2612.29110",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Faithful or Silent? Evaluating Retrieval Design and Abstention Behavior in Medical Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2612.28091",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2612.28510",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations",
+  "url": "https://arxiv.org/abs/2612.27628",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval",
+  "url": "https://arxiv.org/abs/2612.27648",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Stem Fission: Source Separation Using Pre-learned Embeddings",
+  "url": "https://arxiv.org/abs/2612.27694",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Beyond Static Fidelity: Append-Observational Distortion for KV Cache Compression",
+  "url": "https://arxiv.org/abs/2612.27765",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+  "url": "https://arxiv.org/abs/2612.28037",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "FaithKV: Diagnosing and Mitigating Faithfulness Collapse in Heterogeneous KV-Cache Collaboration",
+  "url": "https://arxiv.org/abs/2612.28330",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Attention Regulates Resolution, Not Sharpness: A Diffraction Limit for the Softmax Scale",
+  "url": "https://arxiv.org/abs/2612.29209",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "ReAdam: Reformulating Adam for Low-bit Quantization",
+  "url": "https://arxiv.org/abs/2612.29311",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Representation Regularization and Human Alignment in Embedding-Based Text Evaluation",
+  "url": "https://arxiv.org/abs/2612.27932",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "PeekTok: Pre-Encoder Nested Tokenization for High-Resolution Transformers",
+  "url": "https://arxiv.org/abs/2612.28346",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "SieveTok: Stateless, Exact GPU Tokenization for Batch and Online Workloads",
+  "url": "https://arxiv.org/abs/2612.28884",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+  "url": "https://arxiv.org/abs/2612.29415",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+  "url": "https://arxiv.org/abs/2612.27273",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+  "url": "https://arxiv.org/abs/2612.27635",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Closed-Book Thinking: Cutting the Decoding Cost of Long-Context Reasoning with Notes",
+  "url": "https://arxiv.org/abs/2612.28085",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "IMPACT: Importance-Aware Prefix Alignment for Cross-Tokenizer Knowledge Distillation",
+  "url": "https://arxiv.org/abs/2612.28156",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "WorldSeek-Embedding-Mini: 196 MB Multimodal Embeddings via Grid-Native Distillation",
+  "url": "https://arxiv.org/abs/2612.28382",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "How Often Should ASR Systems Refresh Their Vocabulary? Evidence from Emerging Names and Repeated Rare Words",
+  "url": "https://arxiv.org/abs/2612.29323",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+  "url": "https://arxiv.org/abs/2612.29421",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Predicting Quantization Price for Selecting PTQ Configurations Before Deployment",
+  "url": "https://arxiv.org/abs/2609.28270",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Yo-ByT5: High-Fidelity Yor\\`ub\\'a Diacritic Restoration and Its Robustness to Quantization",
+  "url": "https://arxiv.org/abs/2610.01634",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "The Linguistic Structure of Dependency-Conditioned Embeddings",
+  "url": "https://arxiv.org/abs/2611.25909",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "The Semantic Structure of Frame-Based Embedding Spaces",
+  "url": "https://arxiv.org/abs/2612.17773",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Persona in the Window: Text and Stale KV Cache as Two Representational Stores",
+  "url": "https://arxiv.org/abs/2612.09642",
+  "data": "18/12/2026",
+  "ts": 1797570000
+ },
+ {
   "fonte": "Hugging Face",
   "titulo": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
   "url": "https://huggingface.co/blog/tokenizers-v1-release",
