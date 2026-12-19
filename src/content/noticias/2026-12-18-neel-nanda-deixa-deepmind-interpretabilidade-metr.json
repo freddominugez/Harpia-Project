@@ -1,0 +1,27 @@
+{
+  "titulo": "Chefe de interpretabilidade do Google DeepMind sai da empresa, vai para o METR e diz que proteção da cadeia de raciocínio está sumindo",
+  "resumo": "Neel Nanda publicou artigo no The Guardian defendendo a interpretabilidade e o ritmo mais lento no desenvolvimento de IA. Ele nega ser denunciante, segundo o Gizmodo.",
+  "data": "2026-12-18",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "Neel Nanda, que até esta semana chefiava a equipe de interpretabilidade do Google DeepMind, deixou a empresa e passou a trabalhar no METR, organização que avalia riscos de modelos de IA, segundo reportagem do Gizmodo publicada em 18 de dezembro. A interpretabilidade é a área que tenta entender o que acontece dentro dos modelos.",
+    "Nanda escreveu um artigo de opinião no The Guardian em que, de acordo com o Gizmodo, defende que a interpretabilidade é essencial para impedir que modelos enganem pessoas. Ao jornal britânico, ele disse que os laboratórios de fronteira deveriam temer causar uma \"Chernobyl da IA\", um incidente grande e dramático que vire a opinião pública e a regulação contra eles.",
+    "Numa sequência de mensagens no X, citada pelo Gizmodo, Nanda afirmou que os métodos atuais de alinhamento se resumem a remendar tudo o que os pesquisadores conseguem ver. Disse também que a proteção oferecida pela cadeia de raciocínio, o texto que os modelos escrevem antes de responder e que permite acompanhar o que fazem, está desaparecendo depressa.",
+    "Nanda negou ser um denunciante e negou ter saído porque o Google estaria causando algum dano em segredo, segundo o Gizmodo. Ele defendeu dar ritmo ao desenvolvimento de IA. O Google não quis comentar ao The Guardian. O Gizmodo registra ainda que outro engenheiro do Google, Jeff Klingner, se demitiu na semana anterior.",
+    "Esta curadoria leu a reportagem do Gizmodo. O artigo do The Guardian e a sequência no X não foram abertos, e as falas acima vêm da reportagem."
+  ],
+  "harpia": "Quando um dos nomes mais conhecidos da interpretabilidade diz que uma das poucas janelas para observar os modelos está se fechando, o assunto central do Harpya, entender a IA por dentro, ganha urgência. A saída para uma avaliadora independente também mostra onde esse trabalho está indo.",
+  "fontes": [
+    {
+      "veiculo": "Gizmodo",
+      "titulo": "Google DeepMind Safety Researcher Resigns, Warns of 'AI Chernobyl'",
+      "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-19",
+  "verificado_em": "2026-12-19",
+  "ordem": 999
+}

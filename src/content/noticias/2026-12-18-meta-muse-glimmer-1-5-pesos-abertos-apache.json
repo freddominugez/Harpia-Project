@@ -1,0 +1,33 @@
+{
+  "titulo": "Meta publica pesos do Muse Glimmer 1.5, modelo de 30 bilhões de parâmetros com 1 milhão de tokens de contexto, sob Apache 2.0",
+  "resumo": "Nova versão aceita texto, imagem e vídeo e tem variantes comprimidas para máquinas com 24 GB a 32 GB de memória. Os ganhos em testes são números da própria Meta.",
+  "data": "2026-12-18",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A Meta liberou em 18 de dezembro os pesos do Muse Glimmer 1.5, segundo as páginas de Pasquale Pillitteri e do AI/TLDR. É um modelo denso de cerca de 30 bilhões de parâmetros, ou 29,6 bilhões contando o codificador de visão, que recebe texto, imagem e vídeo e responde só em texto. Áudio não é aceito.",
+    "A janela de contexto passou de 131.072 tokens na versão 1.0 para 1.048.576 tokens. Todas as variantes estão sob a licença Apache 2.0, que permite uso comercial, e os pesos foram publicados no Hugging Face e no portal de desenvolvedores da Meta, de acordo com as duas fontes.",
+    "Segundo Pillitteri, há uma versão completa de 59,6 GB e versões comprimidas em INT4 (16 GB), NVFP4 e GGUF, cada uma com um modelo auxiliar que acelera a geração de texto. O blog afirma que o modelo roda com pelo menos 24 GB de memória de vídeo ou num Mac com 32 GB de memória unificada. Numa placa de 24 GB, o contexto cai para 512 mil tokens, salvo se o codificador de visão for para o processador.",
+    "Os ganhos divulgados são da Meta. No teste de programação DeepSWE v1.1, a empresa informa 74,1 pontos, contra 4,4 da versão 1.0. A medição independente citada por Pillitteri é a da Artificial Analysis, que deu 31 pontos ao modelo na versão 5.1 do seu índice. A Meta exibe 34 pontos numa versão anterior do mesmo índice, e os dois números não são comparáveis.",
+    "Pillitteri registra limites: o suporte em llama.cpp, vLLM e SGLang ainda depende de alterações não incorporadas, as proteções de segurança podem ser removidas com ajuste fino, e a Meta diz que o modelo não se destina a menores de 18 anos. As velocidades e o uso de memória são estimativas da empresa.",
+    "Esta curadoria não conseguiu abrir o post oficial da Meta nem a coleção no Hugging Face. Os números acima vêm das duas páginas citadas e precisam ser conferidos na ficha do modelo antes da publicação."
+  ],
+  "harpia": "Um modelo de 30 bilhões de parâmetros com licença Apache 2.0 e versões que cabem num computador doméstico amplia o que se pode estudar e rodar em casa, sem depender de API. A ressalva do Harpya: quase todos os números de desempenho são da própria Meta.",
+  "fontes": [
+    {
+      "veiculo": "Pasquale Pillitteri",
+      "titulo": "Meta launches Muse Glimmer 1.5, a 30B open-weight model with 1M context",
+      "url": "https://pasqualepillitteri.it/en/news/44105/meta-muse-glimmer-1-5-30b-open-weight-1m-context"
+    },
+    {
+      "veiculo": "AI/TLDR",
+      "titulo": "Muse Glimmer 1.5, Meta's 30B Open-Weight Model",
+      "url": "https://ai-tldr.dev/models/muse-glimmer-1-5/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-19",
+  "verificado_em": "2026-12-19",
+  "ordem": 999
+}
