@@ -1,0 +1,16 @@
+{
+  "id": "uAgMfRIM4Wg",
+  "titulo": "What Is An Agent Benchmark?",
+  "canal": "LangChain",
+  "modulo": 8,
+  "nivel": "Intermediário",
+  "resumo": "Mostra como montar uma tarefa de benchmark de agentes no Harbor, com teste que confere o estado final do ambiente, e como transformar falhas dos traces em benchmark próprio. Para quem já constrói agentes.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=uAgMfRIM4Wg",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-19",
+  "verificado_em": "2026-12-19"
+}

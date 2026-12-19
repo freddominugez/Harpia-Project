@@ -1,0 +1,16 @@
+{
+  "id": "FollDsMrcsw",
+  "titulo": "PyTorch 2.16 Release Live Q&A",
+  "canal": "PyTorch Foundation",
+  "modulo": 10,
+  "nivel": "Intermediário",
+  "resumo": "Mantenedores apresentam o PyTorch 2.16: transporte Mooncake no torch.distributed, compilação antecipada para serviço e kernels Metal no Apple Silicon. Para quem leva modelos para produção.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=FollDsMrcsw",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-19",
+  "verificado_em": "2026-12-19"
+}
