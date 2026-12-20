@@ -1,0 +1,27 @@
+{
+  "titulo": "Hugging Face mapeia 72 avaliadores externos de IA: 31 testaram modelos antes do lançamento, quase todos dos EUA ou do Reino Unido",
+  "resumo": "Levantamento da equipe de políticas da Hugging Face mostra que o acesso antecipado aos modelos se concentra em empresas e em testes de segurança, e quase não chega a grupos acadêmicos.",
+  "data": "2026-12-17",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "Avijit Ghosh e Irene Solaiman, da equipe de políticas da Hugging Face, publicaram em 17 de dezembro um mapa das organizações que avaliam modelos de IA de fora das empresas que os fazem. O trabalho, feito com a coalizão EvalEval, vem acompanhado de um diretório interativo com 72 organizações, atualizado até 11 de dezembro.",
+    "Das 72, 40 tinham algum acordo público com pelo menos um desenvolvedor. Segundo o texto, 31 tiveram acesso antes do lançamento ou trabalharam de dentro do laboratório: 28 testaram modelos antes de saírem e 6 fizeram avaliações embutidas, com METR, Apollo Research e Faculty nas duas situações. As seis avaliadoras embutidas trabalharam com a Anthropic, a OpenAI ou ambas.",
+    "O acesso é concentrado. Das 72 organizações, 36 têm sede nos EUA e 7 no Reino Unido, e os dois países somam 25 das 31 com acesso antecipado, ou 81%. Entre 19 grupos de red teaming, salvaguardas e monitoramento, 15 tiveram acesso; entre 16 grupos dedicados a segurança infantil, danos sociais, equidade ou contexto linguístico e regional, só 1.",
+    "Empresas comerciais ficaram com 20 dos 31 acordos de acesso, e nenhum dos 5 grupos acadêmicos mapeados teve acesso. Na outra ponta, os 5 acadêmicos publicaram benchmarks e ferramentas, contra 2 das 28 empresas comerciais. No total, 18 organizações não publicaram nem uma coisa nem outra.",
+    "Os autores dizem que o levantamento se baseia em fichas de sistema, relatórios e anúncios públicos, e que diferenças na forma de divulgar \"limitam comparações diretas\". A lista cobre as organizações que eles identificaram, não é um censo completo, e a sede de cada uma dá uma visão incompleta de onde atua. O texto propõe 13 condições institucionais e 8 informações técnicas que as avaliações deveriam divulgar."
+  ],
+  "harpia": "Avaliação independente é uma das poucas formas de saber o que um modelo faz de verdade. O mapa mostra quem consegue olhar os modelos antes de chegarem ao público e quem fica de fora, incluindo quem estuda língua, região e danos sociais, temas que importam para o Brasil.",
+  "fontes": [
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-20",
+  "verificado_em": "2026-12-20",
+  "ordem": 999
+}

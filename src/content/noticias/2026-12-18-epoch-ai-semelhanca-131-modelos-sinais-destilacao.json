@@ -1,0 +1,27 @@
+{
+  "titulo": "Epoch AI compara a escrita de 131 modelos e encontra sinais de que alguns aprenderam com modelos de outros laboratórios",
+  "resumo": "Kimi K3 e GLM-5.3 escrevem de forma mais parecida com o Claude Fable 5, segundo o estudo. Os autores avisam que semelhança estatística não prova que um modelo foi treinado com outro.",
+  "data": "2026-12-18",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "A Epoch AI, instituto independente que mede a evolução da IA, publicou em 18 de dezembro o relatório \"Evidence of distillation in AI models' outputs\", de Samuel Prieto e Vanessa Bates Ramirez. O estudo compara a escrita de 131 modelos de laboratórios americanos, chineses e franceses para procurar sinais de destilação, quando um modelo é treinado com as respostas de outro.",
+    "O método usa as respostas de cada modelo em quatro conjuntos de perguntas, sobre direito, ciência, ficção e programação em Python. Com elas, os autores treinam um modelo pequeno, de quatro camadas, que aprende o estilo daquele modelo. A semelhança é medida pela capacidade desse modelo pequeno de prever as respostas de outro, com ajuste para o quanto cada texto é previsível. A direção da influência é deduzida pelas datas de lançamento.",
+    "Segundo o relatório, Kimi K3 e GLM-5.3 são os que escrevem de forma mais parecida com o Claude Fable 5. O MiniMax M3.1 Flash, lançado em 19 de outubro, se parece muito com os modelos GPT-5.6, de julho. O Qwen3.8-2.4T-A95B se parece mais com os modelos Claude Opus do que com o seu irmão Qwen3.8-Max, e o DeepSeek-V4-Pro lembra modelos de laboratórios diferentes conforme o assunto.",
+    "Na maioria dos laboratórios, incluindo OpenAI, Anthropic, Google DeepMind e ByteDance, os modelos se parecem sobretudo com as versões anteriores da própria casa. Os modelos da ByteDance são muito parecidos entre si e não se destacam pela semelhança com os de outras empresas.",
+    "Os autores registram os limites: as semelhanças estatísticas, em tradução livre, \"não provam que um modelo foi treinado com outro\", a direção é inferida pela data, e escrever parecido não significa ter a mesma capacidade. O relatório apresenta ordens de semelhança e gráficos, não percentuais de cópia."
+  ],
+  "harpia": "Saber de onde vem o que um modelo sabe é parte de entender como ele funciona. O estudo dá um método aberto e mensurável para um tema que costuma ser discutido só com acusações, e mostra até onde esse tipo de medida consegue chegar.",
+  "fontes": [
+    {
+      "veiculo": "Epoch AI",
+      "titulo": "Evidence of distillation in AI models' outputs",
+      "url": "https://epoch.ai/publications/evidence-of-distillation"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-20",
+  "verificado_em": "2026-12-20",
+  "ordem": 999
+}

@@ -1,0 +1,32 @@
+{
+  "titulo": "Santa Catarina derruba veto e cria por lei programa de ensino sobre uso ético de IA nas escolas estaduais",
+  "resumo": "A Lei estadual 20.211, de 18 de dezembro, prevê aulas sobre IA, programação, privacidade e desinformação no ensino fundamental e médio, além de formação continuada de professores.",
+  "data": "2026-12-18",
+  "categoria": "brasil",
+  "icone": "escola",
+  "corpo": [
+    "A Assembleia Legislativa de Santa Catarina rejeitou o veto do governador e transformou em lei o projeto do deputado estadual Matheus Cadorin (NOVO) que cria um programa de ensino sobre inteligência artificial nas escolas públicas estaduais. A Lei nº 20.211, de 18 de dezembro de 2026, saiu no Diário Oficial do estado na mesma data, assinada pelo presidente da Alesc, deputado Julio Garcia.",
+    "O texto institui o Programa de Aprendizagem do Uso Ético da Inteligência Artificial para o ensino fundamental e médio da rede estadual. Entre as diretrizes listadas no artigo 2º estão a introdução à IA e às suas aplicações, habilidades de programação e algoritmos, princípios éticos, impactos sociais, econômicos e ambientais, privacidade, segurança e direitos humanos, estudos de caso e estímulo ao pensamento crítico.",
+    "As escolas devem incluir o programa nos seus planos pedagógicos, com atividades práticas e teóricas. Pelo artigo 4º, a Secretaria de Educação, com a Secretaria de Ciência e Tecnologia, fica encarregada de preparar material didático, oferecer formação continuada aos professores, firmar parcerias com universidades, organizações e empresas de tecnologia e acompanhar a execução do programa.",
+    "A lei também trata do uso ético de aplicativos de IA, com limites ao plágio e à desinformação. Segundo o ND Mais, o conteúdo inclui reconhecer informação falsa produzida por IA e riscos de exposição de dados. O texto diz que a lei \"entra em vigor na data de sua publicação\".",
+    "A lei não traz prazo, carga horária nem orçamento para o programa, e não define em que série cada conteúdo entra. Esses detalhes dependem de regulamentação e da organização da Secretaria de Educação."
+  ],
+  "harpia": "Uma rede estadual inteira passa a ter letramento em IA como obrigação legal, com formação de professores no texto. O Harpya acompanha como essas leis viram aula de fato, já que a lei não diz quem paga, quando começa nem quanto tempo terá.",
+  "fontes": [
+    {
+      "veiculo": "Diário Oficial do Estado de Santa Catarina",
+      "titulo": "Lei nº 20.211, de 18 de dezembro de 2026 (edição nº 22906)",
+      "url": "https://portal.doe.sea.sc.gov.br/repositorio/2026/20261218/Jornal/22906-v1.pdf"
+    },
+    {
+      "veiculo": "ND Mais",
+      "titulo": "Inteligência artificial nas escolas de SC vira lei e prevê programação, privacidade e preparo para professores após veto derrubado",
+      "url": "https://ndmais.com.br/educacao/inteligencia-artificial-nas-escolas-de-sc-vira-lei-e-preve-programacao-privacidade-e-preparo-para-professores-apos-veto-derrubado/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-20",
+  "verificado_em": "2026-12-20",
+  "ordem": 999
+}
