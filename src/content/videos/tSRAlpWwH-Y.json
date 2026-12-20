@@ -1,0 +1,16 @@
+{
+  "id": "tSRAlpWwH-Y",
+  "titulo": "External NEURAL Memory for AI",
+  "canal": "Discover AI",
+  "modulo": 8,
+  "nivel": "Avançado",
+  "resumo": "Apresenta a proposta de memória externa neural para agentes com pesos rápidos (fast weights), no lugar de banco vetorial, a partir do artigo arXiv 2612.27029. Para quem já conhece RAG e memória de agentes.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=tSRAlpWwH-Y",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-20",
+  "verificado_em": "2026-12-20"
+}
