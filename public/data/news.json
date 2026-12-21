@@ -1,5 +1,152 @@
 [
  {
+  "fonte": "arXiv cs.IR",
+  "titulo": "TRIM: Training-Free Retrieval from Intermediate Model States",
+  "url": "https://arxiv.org/abs/2612.29933",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory",
+  "url": "https://arxiv.org/abs/2612.30095",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Design Debt in Neural Retrieval: Encoders Should Read Like BM25",
+  "url": "https://arxiv.org/abs/2612.31336",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
+  "url": "https://arxiv.org/abs/2612.30538",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "What Survives the Proof? How Lean Proof Packaging Changes Premise Retrieval Scores",
+  "url": "https://arxiv.org/abs/2612.30549",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/abs/2612.30707",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Query Expansion Is More Than Generation: Improving Dense Retrieval through Better Integration",
+  "url": "https://arxiv.org/abs/2608.25521",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "N-best Verifier for Semantic-ID Generative Retrieval",
+  "url": "https://arxiv.org/abs/2612.27573",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ",
+  "url": "https://arxiv.org/abs/2612.29741",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "An incremental tensor train decomposition for online extended dynamic mode decomposition",
+  "url": "https://arxiv.org/abs/2612.30122",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "BBQ: Regularizing Binary Scalar Quantization via Batch Normalization",
+  "url": "https://arxiv.org/abs/2612.30238",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding",
+  "url": "https://arxiv.org/abs/2612.30841",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization",
+  "url": "https://arxiv.org/abs/2612.30929",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions",
+  "url": "https://arxiv.org/abs/2612.29940",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding",
+  "url": "https://arxiv.org/abs/2612.30433",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Imitation from Observations with Trajectory-Level Generative Embeddings",
+  "url": "https://arxiv.org/abs/2601.00452",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "When Does Reranking Resolve Conflicts in Conversational Memory?",
+  "url": "https://arxiv.org/abs/2612.30091",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+  "url": "https://arxiv.org/abs/2612.31221",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+  "url": "https://arxiv.org/abs/2310.06272",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Retrieval-Augmented Generation in the Agentic Era: Tradition, Present, and Prospect",
+  "url": "https://arxiv.org/abs/2611.30181",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Improved Cross Tokenizer Distillation via Sequence Alignment Maximization",
+  "url": "https://arxiv.org/abs/2612.16905",
+  "data": "21/12/2026",
+  "ts": 1797829200
+ },
+ {
   "fonte": "Hugging Face",
   "titulo": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
   "url": "https://huggingface.co/blog/tokenizers-v1-release",
