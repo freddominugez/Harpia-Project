@@ -1,0 +1,16 @@
+{
+  "id": "0EX_L0qZHzk",
+  "titulo": "MIT Codes EXTERNAL Neural Memory - PART II",
+  "canal": "Discover AI",
+  "modulo": 8,
+  "nivel": "Avançado",
+  "resumo": "Segunda parte sobre a memória externa por pesos rápidos (FWEM): como um programador gera atualizações de pesos em uma passagem, sem retropropagação. Para quem já conhece memória de agentes.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=0EX_L0qZHzk",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-21",
+  "verificado_em": "2026-12-21"
+}
