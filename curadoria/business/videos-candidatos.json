@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-20T15:51:36.262706+00:00",
+  "atualizado_em": "2026-12-21T19:57:29.716437+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -9,7 +9,7 @@
       "status": "ok",
       "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:36.262706+00:00"
+      "verificado_em": "2026-12-21T19:57:29.716437+00:00"
     },
     {
       "id": "UC8DhN1cJi0QklBQot5hv_kg",
@@ -17,15 +17,15 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:36.262706+00:00"
+      "verificado_em": "2026-12-21T19:57:29.716437+00:00"
     },
     {
       "id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "fonte": "hbr",
       "status": "ok",
-      "itens": 2,
+      "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:36.262706+00:00"
+      "verificado_em": "2026-12-21T19:57:29.716437+00:00"
     },
     {
       "id": "UCk8n46m74K5XWfdeBzOXDfA",
@@ -33,7 +33,7 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:36.262706+00:00"
+      "verificado_em": "2026-12-21T19:57:29.716437+00:00"
     },
     {
       "id": "UC9aeQQ-NqjHS3nfiod2PMSA",
@@ -41,7 +41,7 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:36.262706+00:00"
+      "verificado_em": "2026-12-21T19:57:29.716437+00:00"
     },
     {
       "id": "UCRPKXKBG8n6r6vIXoxsD2pQ",
@@ -49,7 +49,7 @@
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:36.262706+00:00"
+      "verificado_em": "2026-12-21T19:57:29.716437+00:00"
     },
     {
       "id": "UC0wOrSaO_sBGGU9Jderpk7g",
@@ -57,7 +57,7 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:36.262706+00:00"
+      "verificado_em": "2026-12-21T19:57:29.716437+00:00"
     },
     {
       "id": "UCU9Z1eLsDa_meEfsmx-Ys0w",
@@ -65,10 +65,25 @@
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:36.262706+00:00"
+      "verificado_em": "2026-12-21T19:57:29.716437+00:00"
     }
   ],
   "itens": [
+    {
+      "id": "6b242e75a87c382c8188",
+      "ambiente": "business",
+      "tipo": "video",
+      "titulo": "1 in 4 People Work in a Broken Organizational Hierarchy",
+      "url": "https://www.youtube.com/watch?v=EAqX2Gv1wac",
+      "fonte": "hbr",
+      "video_id": "EAqX2Gv1wac",
+      "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
+      "data": "2026-12-21",
+      "verificado_em": "2026-12-21",
+      "status": "candidato",
+      "revisao_editorial": false,
+      "revisao_integral": false
+    },
     {
       "id": "6c0b7a4a486a580b2f6d",
       "ambiente": "business",
@@ -79,7 +94,7 @@
       "video_id": "gUhdmVe0f0M",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-12-17",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -94,7 +109,7 @@
       "video_id": "7ebV2iWEt3E",
       "channel_id": "UC1fHbk7N11bB8UnL4tYg26A",
       "data": "2026-12-15",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -109,7 +124,7 @@
       "video_id": "rZKSPbvOrFU",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-12-09",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -124,7 +139,7 @@
       "video_id": "mbK4fMHMf4g",
       "channel_id": "UC1fHbk7N11bB8UnL4tYg26A",
       "data": "2026-12-04",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -139,7 +154,7 @@
       "video_id": "5blTvdIla7g",
       "channel_id": "UC1fHbk7N11bB8UnL4tYg26A",
       "data": "2026-11-27",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false

@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-20T15:51:33.973480+00:00",
+  "atualizado_em": "2026-12-21T19:57:26.800183+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -8,35 +8,35 @@
       "status": "ok",
       "itens": 4,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:33.973480+00:00"
+      "verificado_em": "2026-12-21T19:57:26.800183+00:00"
     },
     {
       "id": "fdc",
       "status": "ok",
       "itens": 2,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:33.973480+00:00"
+      "verificado_em": "2026-12-21T19:57:26.800183+00:00"
     },
     {
       "id": "insead",
       "status": "erro",
       "itens": 0,
       "mensagem": "HTTPError",
-      "verificado_em": "2026-12-20T15:51:33.973480+00:00"
+      "verificado_em": "2026-12-21T19:57:26.800183+00:00"
     },
     {
       "id": "mckinsey",
       "status": "ok",
       "itens": 10,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:33.973480+00:00"
+      "verificado_em": "2026-12-21T19:57:26.800183+00:00"
     },
     {
       "id": "wharton",
       "status": "ok",
       "itens": 6,
       "mensagem": "",
-      "verificado_em": "2026-12-20T15:51:33.973480+00:00"
+      "verificado_em": "2026-12-21T19:57:26.800183+00:00"
     }
   ],
   "itens": [
@@ -47,7 +47,7 @@
       "url": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
       "fonte": "mckinsey",
       "data": "2026-12-17",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -59,7 +59,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/what-ai-shopping-means-for-fashion-brands/",
       "fonte": "wharton",
       "data": "2026-12-17",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -71,7 +71,7 @@
       "url": "https://www.ama.org/2026/12/16/chief-marketing-officer-program-by-duke-universitys-fuqua-school-of-business/",
       "fonte": "ama",
       "data": "2026-12-16",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -83,19 +83,7 @@
       "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
       "fonte": "mckinsey",
       "data": "2026-12-16",
-      "verificado_em": "2026-12-20",
-      "tipo": "artigo",
-      "status": "candidato",
-      "revisao_editorial": false
-    },
-    {
-      "id": "41f92785c7b13751de8a",
-      "ambiente": "business",
-      "titulo": "The future of US consumer credit cards: Competing beyond the rewards race",
-      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
-      "fonte": "mckinsey",
-      "data": "2026-12-16",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -107,7 +95,19 @@
       "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
       "fonte": "mckinsey",
       "data": "2026-12-16",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
+      "tipo": "artigo",
+      "status": "candidato",
+      "revisao_editorial": false
+    },
+    {
+      "id": "41f92785c7b13751de8a",
+      "ambiente": "business",
+      "titulo": "The future of US consumer credit cards: Competing beyond the rewards race",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
+      "fonte": "mckinsey",
+      "data": "2026-12-16",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -119,7 +119,7 @@
       "url": "https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/how-ai-labs-at-salesforce-is-putting-ai-to-work-across-the-enterprise",
       "fonte": "mckinsey",
       "data": "2026-12-11",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -131,7 +131,7 @@
       "url": "https://www.mckinsey.com/industries/engineering-construction-and-building-materials/our-insights/how-to-succeed-in-a-shifting-cementitious-concrete-and-aggregates-market",
       "fonte": "mckinsey",
       "data": "2026-12-07",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -143,7 +143,7 @@
       "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/fit-for-the-race-the-anatomy-of-an-ai-native-organization",
       "fonte": "mckinsey",
       "data": "2026-12-07",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -155,7 +155,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-brand-loyalty-through-product-and-community/",
       "fonte": "wharton",
       "data": "2026-12-03",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -167,7 +167,7 @@
       "url": "https://www.ama.org/2026/12/01/are-marketing-certifications-worth-it/",
       "fonte": "ama",
       "data": "2026-12-01",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -179,7 +179,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/jensen-huangs-return-and-the-power-of-a-ceos-brand/",
       "fonte": "wharton",
       "data": "2026-11-25",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -191,7 +191,7 @@
       "url": "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/",
       "fonte": "ama",
       "data": "2026-11-05",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -203,7 +203,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/building-a-modern-western-lifestyle-brand/",
       "fonte": "wharton",
       "data": "2026-11-05",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -215,7 +215,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/this-week-in-business/why-record-holiday-sales-may-not-tell-the-whole-story/",
       "fonte": "wharton",
       "data": "2026-10-28",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
@@ -227,7 +227,7 @@
       "url": "https://knowledge.wharton.upenn.edu/podcast/marketing-matters/why-your-best-customers-can-be-your-best-marketers/",
       "fonte": "wharton",
       "data": "2026-10-22",
-      "verificado_em": "2026-12-20",
+      "verificado_em": "2026-12-21",
       "tipo": "artigo",
       "status": "candidato",
       "revisao_editorial": false
