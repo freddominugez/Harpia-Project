@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-21T19:57:26.800183+00:00",
+  "atualizado_em": "2026-12-21T21:01:10.710293+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -8,35 +8,35 @@
       "status": "ok",
       "itens": 4,
       "mensagem": "",
-      "verificado_em": "2026-12-21T19:57:26.800183+00:00"
+      "verificado_em": "2026-12-21T21:01:10.710293+00:00"
     },
     {
       "id": "fdc",
       "status": "ok",
       "itens": 2,
       "mensagem": "",
-      "verificado_em": "2026-12-21T19:57:26.800183+00:00"
+      "verificado_em": "2026-12-21T21:01:10.710293+00:00"
     },
     {
       "id": "insead",
       "status": "erro",
       "itens": 0,
       "mensagem": "HTTPError",
-      "verificado_em": "2026-12-21T19:57:26.800183+00:00"
+      "verificado_em": "2026-12-21T21:01:10.710293+00:00"
     },
     {
       "id": "mckinsey",
       "status": "ok",
       "itens": 10,
       "mensagem": "",
-      "verificado_em": "2026-12-21T19:57:26.800183+00:00"
+      "verificado_em": "2026-12-21T21:01:10.710293+00:00"
     },
     {
       "id": "wharton",
       "status": "ok",
       "itens": 6,
       "mensagem": "",
-      "verificado_em": "2026-12-21T19:57:26.800183+00:00"
+      "verificado_em": "2026-12-21T21:01:10.710293+00:00"
     }
   ],
   "itens": [
@@ -89,10 +89,10 @@
       "revisao_editorial": false
     },
     {
-      "id": "f06a71b2a392735f93e2",
+      "id": "41f92785c7b13751de8a",
       "ambiente": "business",
-      "titulo": "Competing in an escalation era: Six strategies for tech, media, and telecom",
-      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+      "titulo": "The future of US consumer credit cards: Competing beyond the rewards race",
+      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
       "fonte": "mckinsey",
       "data": "2026-12-16",
       "verificado_em": "2026-12-21",
@@ -101,10 +101,10 @@
       "revisao_editorial": false
     },
     {
-      "id": "41f92785c7b13751de8a",
+      "id": "f06a71b2a392735f93e2",
       "ambiente": "business",
-      "titulo": "The future of US consumer credit cards: Competing beyond the rewards race",
-      "url": "https://www.mckinsey.com/industries/financial-services/our-insights/the-future-of-us-consumer-cards-competing-beyond-the-rewards-race",
+      "titulo": "Competing in an escalation era: Six strategies for tech, media, and telecom",
+      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
       "fonte": "mckinsey",
       "data": "2026-12-16",
       "verificado_em": "2026-12-21",
