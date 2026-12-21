@@ -1,0 +1,33 @@
+{
+  "titulo": "Capes obriga programas de pós-graduação a oferecer letramento em IA e exige que teses declarem o uso da tecnologia",
+  "resumo": "A Portaria 494/2026 lista sete temas mínimos de formação, mantém a defesa oral como insubstituível e limita detectores de IA à triagem. Programas têm 180 dias para se adequar.",
+  "data": "2026-12-14",
+  "categoria": "brasil",
+  "icone": "escola",
+  "corpo": [
+    "A Capes, órgão federal que avalia e financia a pós-graduação, publicou em 14 de dezembro no Diário Oficial da União a Portaria nº 494, de 10 de dezembro de 2026. O texto regula o uso de inteligência artificial em mestrados e doutorados, nos processos de avaliação da Capes e nos projetos e bolsas que ela financia.",
+    "Pelo artigo 7º, os programas terão de oferecer aos estudantes atividades de letramento em IA com sete conteúdos mínimos: como os sistemas funcionam e seus limites; vieses e erros; integridade científica e autoria; dados pessoais e propriedade intelectual; checagem do que a IA produz; implicações éticas, sociais e ambientais; e as normas sobre o tema. O formato fica a critério de cada programa, e as instituições devem manter formação continuada para docentes e pesquisadores.",
+    "O uso de IA em dissertações, teses e outros trabalhos acadêmicos passa a ser declarado no próprio trabalho, com o nome dos sistemas e a finalidade. A defesa oral é tratada no artigo 8º como \"fundamental e insubstituível\", e o estudante não pode recorrer à IA para formular respostas à banca, salvo tecnologia assistiva para pessoas com deficiência.",
+    "A portaria também limita os detectores de texto gerado por IA. Eles servem só para triagem e alerta inicial: por causa dos falsos positivos, nenhum processo administrativo pode se apoiar apenas no relatório de uma ferramenta dessas. A infração exige análise humana e prova documental.",
+    "Quem avalia propostas para a Capes não pode colocar os documentos em sistemas de IA fora da infraestrutura do órgão. Pareceres, notas e decisões finais ficam reservados a pessoas.",
+    "As instituições têm 180 dias, a partir da entrada em vigor, para cumprir o capítulo sobre a pós-graduação. O texto não fixa carga horária para o letramento e deixa para atos posteriores o modelo da declaração de uso e os procedimentos de verificação."
+  ],
+  "harpia": "A portaria põe letramento em IA como obrigação da pós-graduação e diz quais conteúdos ele precisa ter, incluindo limites e checagem. Também reconhece em norma federal que detector de IA erra. São dois pontos centrais para quem ensina e pesquisa com essas ferramentas.",
+  "fontes": [
+    {
+      "veiculo": "Capes",
+      "titulo": "CAPES publica portaria com diretrizes para o uso da inteligência artificial na pós-graduação e em pesquisas",
+      "url": "https://www.gov.br/capes/pt-br/assuntos/noticias/capes-publica-portaria-com-diretrizes-para-o-uso-da-inteligencia-artificial-na-pos-graduacao-e-em-pesquisas"
+    },
+    {
+      "veiculo": "CRUB",
+      "titulo": "Portaria Capes nº 494, de 10 de dezembro de 2026 (texto integral)",
+      "url": "https://www.crub.org.br/portaria-capes494-10dez26/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-21",
+  "verificado_em": "2026-12-21",
+  "ordem": 999
+}

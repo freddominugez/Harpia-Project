@@ -1,0 +1,37 @@
+{
+  "titulo": "Prime Intellect abre os pesos do INTELLECT-4, modelo de 284 bilhões de parâmetros para agentes, sob licença MIT",
+  "resumo": "Modelo parte do DeepSeek-V4-Flash-Base e ativa 13 bilhões de parâmetros por vez. Todos os resultados divulgados foram medidos pela própria empresa.",
+  "data": "2026-12-18",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A Prime Intellect anunciou em 18 de dezembro o INTELLECT-4, modelo de linguagem voltado a agentes que executam tarefas longas. Os pesos estão no Hugging Face sob licença MIT, segundo o MarkTechPost e outros dois veículos que descrevem o lançamento.",
+    "O modelo tem 284 bilhões de parâmetros no total, dos quais 13 bilhões são usados a cada token, e aceita até 1 milhão de tokens de contexto. Trabalha só com texto. Não foi treinado do zero: a empresa partiu do DeepSeek-V4-Flash-Base, modelo aberto chinês, e fez o pós-treinamento.",
+    "Essa etapa usou 5,2 milhões de sequências de exemplo e cerca de 21,4 mil tarefas de aprendizado por reforço, em 9,5 dias com 456 placas B200, conforme a empresa. Além dos pesos, estão abertas a ferramenta de treino prime-rl, a biblioteca de ambientes verifiers e o Prime Agent, programa que conduz o modelo nas tarefas. As páginas consultadas não mencionam a publicação dos dados de treino.",
+    "A Prime Intellect relata média de 54,3% em 14 conjuntos de testes com agentes. Os números são da própria empresa, e as comparações com outros modelos misturam programas de execução diferentes. O site ExplainX escreveu em 19 de dezembro: \"We found no independent evaluation yet\", ou seja, nenhuma avaliação independente encontrada.",
+    "Rodar em casa está fora do alcance comum: a configuração indicada pede quatro placas com pelo menos 141 GB de memória cada, ou oito H100. Também é necessária uma versão de desenvolvimento do vLLM. Quem usar a rota gratuita no OpenRouter deve saber que os registros de uso são coletados para treinar a próxima versão, de acordo com o MarkTechPost."
+  ],
+  "harpia": "A licença MIT e o código de treino aberto permitem estudar como um modelo de agentes é ajustado, não só usá-lo. Para o Harpya, valem as duas ressalvas: os dados de treino não aparecem entre o que foi aberto, e ninguém de fora confirmou os resultados.",
+  "fontes": [
+    {
+      "veiculo": "MarkTechPost",
+      "titulo": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+      "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/"
+    },
+    {
+      "veiculo": "AI Intel Report",
+      "titulo": "Prime Intellect INTELLECT-4 Ships 284B MoE With 13B Active Parameters and 1M Context",
+      "url": "https://aiintelreport.com/frontier-models/prime-intellect-intellect-4-release"
+    },
+    {
+      "veiculo": "ExplainX",
+      "titulo": "INTELLECT-4: 284B MIT Model Built for Long Agent Runs",
+      "url": "https://explainx.ai/blog/intellect-4-open-weight-rlm-284b-prime-intellect-december-2026"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-21",
+  "verificado_em": "2026-12-21",
+  "ordem": 999
+}
