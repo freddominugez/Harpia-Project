@@ -1,0 +1,43 @@
+{
+  "titulo": "Câmara adia para fevereiro de 2027 a votação do marco legal da IA, depois de pressão de entidades empresariais",
+  "resumo": "Sem acordo, Hugo Motta deixou o PL 2338/2023 para a primeira semana de fevereiro, já com a nova legislatura. O relator promete divulgar a versão final com uma semana de antecedência.",
+  "data": "2026-12-21",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "O PL 2338/2023, o marco legal da inteligência artificial, não foi votado na Câmara na segunda-feira, 21 de dezembro, última sessão antes do recesso. Depois de reunião com os líderes partidários, o presidente da Casa, Hugo Motta (Republicanos-PB), anunciou que a votação fica para a primeira semana de fevereiro de 2027. Segundo a Folha de Curitiba, Motta disse: \"pactuamos que a votação fica para fevereiro de 2027\".",
+    "Foi o segundo adiamento em cinco dias. A votação estava prevista para 17 de dezembro e saiu da pauta por causa do prolongamento da sessão do Congresso que analisava o orçamento, conforme a Revista Oeste. Em 16 de dezembro, a Câmara havia aprovado a urgência do projeto por 298 votos a 154, com duas abstenções, segundo O Tempo.",
+    "Os veículos apontam como motivo a falta de acordo entre os parlamentares e a resistência do setor de tecnologia. A Folha de Curitiba relata uma carta aberta de 52 entidades empresariais, de áreas como tecnologia, telecomunicações, saúde, agronegócio e serviços financeiros, que pediam mais tempo para analisar o parecer apresentado em 16 de dezembro. A Revista Oeste cita ainda divergências sobre direitos autorais e sobre quem controla a regulação.",
+    "Em fevereiro, o texto será votado por deputados de uma nova legislatura, já que os eleitos em outubro tomam posse em 1º de fevereiro. O relator, Aguinaldo Ribeiro (PP-PB), confirmou o acordo e, segundo a Revista Oeste, promete apresentar a nova versão pelo menos uma semana antes da votação. Para a Gazeta do Povo, as mudanças no texto serão negociadas até lá.",
+    "Para o governo, que tinha o projeto entre as prioridades do fim do ano, o adiamento foi lido como derrota pela Revista Oeste. O líder do PT na Câmara, Pedro Uczai (SC), disse que havia condições de aprovar o texto. Segundo a Folha de Curitiba, porém, os líderes do PT e do governo não se opuseram ao adiamento.",
+    "O parecer de Ribeiro muda bastante o texto aprovado pelo Senado: põe um conselho de ministérios ligado à Casa Civil no topo da governança, muda o papel da ANPD e troca o teto de R$ 50 milhões por multas de até 2% do faturamento. Se a Câmara aprovar o projeto com alterações, ele volta ao Senado. Nenhuma das fontes lidas informa se a urgência aprovada em dezembro segue valendo na nova legislatura."
+  ],
+  "harpia": "O adiamento dá cerca de seis semanas para ler e discutir um parecer que reescreve boa parte do texto do Senado, com compromisso de publicação prévia da versão final. Para quem acompanha a lei como tema de letramento, é tempo para entender o que muda antes do voto.",
+  "fontes": [
+    {
+      "veiculo": "Folha de Curitiba",
+      "titulo": "Câmara adia a votação do marco legal da inteligência artificial para fevereiro de 2027 após pressão de 52 entidades empresariais",
+      "url": "https://folhadecuritiba.com.br/camara-adia-marco-legal-inteligencia-artificial-fevereiro-2027"
+    },
+    {
+      "veiculo": "Revista Oeste",
+      "titulo": "Câmara adia marco legal da IA para fevereiro de 2027",
+      "url": "https://revistaoeste.com/politica/camara-adia-marco-legal-da-ia-para-2027/"
+    },
+    {
+      "veiculo": "O Tempo",
+      "titulo": "Câmara adia votação da regulamentação da inteligência artificial para fevereiro de 2027",
+      "url": "https://www.otempo.com.br/politica/congresso/2026/12/21/camara-adia-votacao-da-regulamentacao-da-inteligencia-artificial-para-fevereiro-de-2027"
+    },
+    {
+      "veiculo": "Gazeta do Povo",
+      "titulo": "Câmara adia votação do marco legal da IA para 2027 por falta de acordo",
+      "url": "https://www.gazetadopovo.com.br/republica/camara-adia-votacao-marco-legal-ia-2027-falta-acordo/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-22",
+  "verificado_em": "2026-12-22",
+  "ordem": 999
+}
