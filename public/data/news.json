@@ -1,5 +1,12 @@
 [
  {
+  "fonte": "Google Research",
+  "titulo": "Embedding-free topic discovery in Google Shopping",
+  "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+  "data": "22/12/2026",
+  "ts": 1797955060
+ },
+ {
   "fonte": "arXiv cs.IR",
   "titulo": "Query exposure and ranking fidelity in policy-controlled vector search",
   "url": "https://arxiv.org/abs/2612.31581",
