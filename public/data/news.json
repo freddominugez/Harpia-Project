@@ -1,85 +1,211 @@
 [
  {
-  "fonte": "arXiv cs.LG",
-  "titulo": "Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields",
-  "url": "https://arxiv.org/abs/2612.31495",
+  "fonte": "arXiv cs.IR",
+  "titulo": "Does Reinforcement-Learned Reasoning Make LLM Rerankers Generalise? A Reproducibility Study of Rank-R1",
+  "url": "https://arxiv.org/abs/2612.36112",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Rank-Preserving Pruning and the Limits of Aggregate SLOs in Deadline-Constrained Multi-Evidence Retrieval",
+  "url": "https://arxiv.org/abs/2612.36494",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "BR-Tax-Law: A Test Collection for Statutory Article Retrieval in Brazilian Portuguese",
+  "url": "https://arxiv.org/abs/2612.37623",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors",
+  "url": "https://arxiv.org/abs/2612.37646",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review",
+  "url": "https://arxiv.org/abs/2612.35723",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+  "url": "https://arxiv.org/abs/2612.36145",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Counterfactual Sparse Matching for Shift-Robust Retrieval in Camera Networks",
+  "url": "https://arxiv.org/abs/2612.36485",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking",
+  "url": "https://arxiv.org/abs/2612.36574",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval",
+  "url": "https://arxiv.org/abs/2612.36907",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+  "url": "https://arxiv.org/abs/2612.37124",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
+  "url": "https://arxiv.org/abs/2612.37492",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Bi-Level Optimization for Generative Recommendation: Bridging Tokenization and Generation",
+  "url": "https://arxiv.org/abs/2510.21242",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
-  "url": "https://arxiv.org/abs/2612.31531",
+  "titulo": "A CUDA-centric fixed-radius nearest-neighbor implementation for point clouds",
+  "url": "https://arxiv.org/abs/2612.35755",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
-  "url": "https://arxiv.org/abs/2612.31546",
+  "titulo": "Residual Stream Expansion in Practice: Costs, Trade-offs, and Embedding Skip Connections",
+  "url": "https://arxiv.org/abs/2612.36000",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Two-Matrix Transformation: Post-Training Quantization for Dual-Valued Networks",
-  "url": "https://arxiv.org/abs/2612.31600",
+  "titulo": "Beyond Semantic Relevance: Constraint-Aware Reranking for Industrial Product Matching",
+  "url": "https://arxiv.org/abs/2612.36186",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Diffusion Generative Retrieval of Ordered Slates",
-  "url": "https://arxiv.org/abs/2612.31790",
+  "titulo": "LITHE: Lattice-Indexed Twin Hadamard Encoding for Diffusion Personalization",
+  "url": "https://arxiv.org/abs/2612.36193",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Lower Bounds on Layerwise Calibration Error in Post-Training Neural-Network Weight Quantization",
-  "url": "https://arxiv.org/abs/2612.31837",
+  "titulo": "AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation",
+  "url": "https://arxiv.org/abs/2612.36316",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats",
-  "url": "https://arxiv.org/abs/2612.32523",
+  "titulo": "PINT-JEPA: Spatiotemporal Physics-Informed Joint-Embedding Predictive Architectures for Scientific Forecasting",
+  "url": "https://arxiv.org/abs/2612.37399",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies",
-  "url": "https://arxiv.org/abs/2612.32595",
+  "titulo": "Two-pass Trajectory Calibration for Post-training Quantization",
+  "url": "https://arxiv.org/abs/2612.37417",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Revisiting Project Experience for Organizational Learning: A Temporally Constrained Multimodal Retrieval Framework",
-  "url": "https://arxiv.org/abs/2612.32962",
+  "titulo": "Where Low-Bit VLA Policies Fail: Layer Isolation and Conditional Recovery on LIBERO-Spatial",
+  "url": "https://arxiv.org/abs/2612.35884",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Rethinking Tokenization for Discrete Diffusion Language Models",
-  "url": "https://arxiv.org/abs/2612.33198",
+  "titulo": "Multiscale Local Extended Nearest Neighbors via Bidirectional Evidence",
+  "url": "https://arxiv.org/abs/2612.36087",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models",
-  "url": "https://arxiv.org/abs/2612.33476",
+  "titulo": "SFFS: Sparse FlashAttention with FP8 Softmax",
+  "url": "https://arxiv.org/abs/2612.36450",
   "data": "23/12/2026",
   "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
-  "url": "https://arxiv.org/abs/2612.33978",
+  "titulo": "Design and training of error-robust large-scale AI models for zero-touch deployment on photonic tensor train accelerators",
+  "url": "https://arxiv.org/abs/2612.36956",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Wasserstein-Barycenter Parts for Robust Visual Retrieval",
+  "url": "https://arxiv.org/abs/2612.37547",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "BridgeChain: Online Bridge-Evidence Recovery for Constant-Budget KV Cache Compression",
+  "url": "https://arxiv.org/abs/2612.36074",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "What Do Named Embedding Scores Measure? A Framework for Validating Their Interpretation in Psychological Measurement",
+  "url": "https://arxiv.org/abs/2612.36608",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Recursive Label-Driven Retrieval for Multi-Hop Question Answering",
+  "url": "https://arxiv.org/abs/2612.37322",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "ReDeEP: Detecting Hallucination in Retrieval-Augmented Generation via Mechanistic Interpretability",
+  "url": "https://arxiv.org/abs/2410.11414",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Instinct-Reranker: From Ranking to Decisions in Retrieval",
+  "url": "https://arxiv.org/abs/2612.00868",
+  "data": "23/12/2026",
+  "ts": 1798002000
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Do Reasoning Models Enhance Embedding Models?",
+  "url": "https://arxiv.org/abs/2601.21192",
   "data": "23/12/2026",
   "ts": 1798002000
  },
