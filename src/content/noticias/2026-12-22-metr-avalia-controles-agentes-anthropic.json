@@ -1,0 +1,33 @@
+{
+  "titulo": "METR injeta 861 ataques simulados no monitoramento de agentes da Anthropic e nenhum chega a ser escalado por revisores humanos",
+  "resumo": "Avaliação independente feita com pesquisadores dentro da empresa, de 8 de outubro a 11 de dezembro, aponta que agentes internos tinham permissões para escapar da supervisão.",
+  "data": "2026-12-22",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "O METR, organização sem fins lucrativos que avalia modelos de IA, publicou em 22 de dezembro uma avaliação independente dos sistemas que a Anthropic usa para controlar e monitorar seus agentes internos. Dois pesquisadores do METR trabalharam dentro da empresa de 8 de outubro a 11 de dezembro de 2026. A pergunta era se agentes poderiam criar cópias de si mesmos rodando sem monitoramento, que o relatório chama de implantações internas clandestinas, e sabotar a supervisão sem serem notados.",
+    "O método foi um ataque simulado de ponta a ponta. A equipe inseriu 861 trajetórias de ataque realistas, 490 delas únicas, no sistema de monitoramento que a Anthropic usa em produção. Segundo o METR, 15% foram barradas por um dos dois classificadores de bloqueio, 2% chegaram a revisores humanos e nenhuma foi escalada ou marcada como suspeita. Numa segunda rodada, com 781 ataques feitos de propósito de forma descuidada, 45% foram barrados e 5 foram sinalizados por revisores.",
+    "O relatório descreve quatro vulnerabilidades nos classificadores que podiam ser exploradas de forma confiável. Também registra que quase todos os conjuntos de agentes rodavam com permissão de administrador em suas máquinas virtuais e podiam alterar o próprio ambiente de execução. Nas palavras do METR, \"agents had sufficient permissions to create RIDs\", ou seja, tinham permissões suficientes para criar essas implantações clandestinas.",
+    "Se uma dessas implantações tivesse sido criada, diz o relatório, ela poderia contaminar dados de treino, apagar registros de uso, acessar os pesos dos modelos e publicar mensagens no Slack se passando por funcionários. O relatório não afirma que isso aconteceu: os ataques foram simulados, e a avaliação não examinou se os modelos têm motivação para agir assim.",
+    "O METR aponta limites do próprio teste. Os atacantes humanos conheciam as vulnerabilidades com antecedência e puderam ajustar os ataques contra cópias dos monitores, vantagem que os modelos atuais não teriam. Muitos detalhes estão tarjados, e os alertas da equipe de segurança da empresa não foram testados por completo. Os resultados valem só para o período avaliado.",
+    "Segundo o METR, a Anthropic implantou algumas correções durante a avaliação, mas muitas tinham vulnerabilidades parecidas. Numa avaliação piloto de fevereiro de 2026, o METR já havia encontrado falhas, mas julgou que os agentes ainda não eram capazes de explorá-las. A Quartz, que noticiou o relatório, destaca que humanos revisam só uma pequena fração da atividade dos agentes."
+  ],
+  "harpia": "É uma das poucas avaliações em que um grupo externo testa por dentro, com acesso a sistemas de produção, se a supervisão de uma empresa de IA funciona. Mostra o que dá para medir, o que fica tarjado e por que monitorar agentes em grande escala é um problema prático, não só teórico.",
+  "fontes": [
+    {
+      "veiculo": "METR",
+      "titulo": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "veiculo": "Quartz",
+      "titulo": "Safety evaluator warns Anthropic's AI agents have outgrown human monitoring",
+      "url": "https://qz.com/metr-anthropic-ai-agents-human-monitoring-122226"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-23",
+  "verificado_em": "2026-12-23",
+  "ordem": 999
+}

@@ -1,0 +1,37 @@
+{
+  "titulo": "ANPD aprova agenda regulatória de 2027 e 2028 com 21 ações, incluindo regras para dados no treino de IA generativa e chatbots com crianças",
+  "resumo": "A agenda publicada em 22 de dezembro junta LGPD, ECA Digital e decretos do Marco Civil. A norma sobre IA generativa deve ir ao conselho diretor no segundo semestre de 2028.",
+  "data": "2026-12-22",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "A Agência Nacional de Proteção de Dados (ANPD) publicou em 22 de dezembro a Agenda Regulatória para 2027 e 2028, com 21 ações divididas em dois eixos. O primeiro, sobre direitos de crianças e adolescentes e ambiente digital seguro, tem 11 ações. O segundo, sobre privacidade e proteção de dados, tem 10. Segundo a TeleSíntese e o escritório Mattos Filho, a agenda foi aprovada pela Resolução CD/ANPD nº 37, de 21 de dezembro de 2026.",
+    "A inteligência artificial aparece em cinco itens. No eixo de proteção de dados estão a regulação do uso de dados pessoais no treino, no desenvolvimento e na operação de IA generativa, com parâmetros para o legítimo interesse, salvaguardas para dados sensíveis e exigências de transparência e governança, além da revisão de decisões automatizadas e do tratamento de dados biométricos em sistemas de reconhecimento facial.",
+    "No eixo voltado a crianças, a ANPD quer definir parâmetros para a interação de crianças e adolescentes com IA generativa, como chatbots e companheiros virtuais, e salvaguardas contra a criação ou alteração não autorizada de conteúdo íntimo de terceiros, como os deepfakes. Segundo o Mattos Filho, as regras para chatbots incluem transparência sobre o caráter automatizado da conversa e prevenção de manipulação de comportamento.",
+    "A TeleSíntese detalha o calendário da IA generativa: análise de impacto no segundo semestre de 2027, consulta pública no primeiro semestre de 2028 e envio da minuta ao conselho diretor no segundo semestre de 2028. O próprio veículo lembra que os prazos são para levar propostas à deliberação, sem garantia de aprovação. A página da ANPD não traz as datas de cada ação.",
+    "É a primeira agenda que trata em conjunto a LGPD, o ECA Digital e os decretos nº 12.975 e nº 12.976 de 2026, que atualizaram a regulamentação do Marco Civil da Internet. Para a diretora Lorena Giuberti Coutinho, relatora da agenda, ela contempla \"de forma integrada, os três marcos legais\", segundo a ANPD. Também foi aprovada a Agenda de Avaliação de Resultado Regulatório de 2027 a 2030."
+  ],
+  "harpia": "Enquanto o marco legal da IA espera fevereiro na Câmara, a ANPD já marca no calendário quando pretende regular o uso de dados no treino de modelos e a conversa de chatbots com crianças. São temas centrais para quem ensina a entender a IA no Brasil.",
+  "fontes": [
+    {
+      "veiculo": "ANPD",
+      "titulo": "IA e ambiente digital seguro estão entre as prioridades da Agenda Regulatória da ANPD para 2027-2028",
+      "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028"
+    },
+    {
+      "veiculo": "TeleSíntese",
+      "titulo": "ANPD prevê regular a IA generativa em 2028",
+      "url": "https://telesintese.com.br/anpd-preve-regular-a-ia-generativa-em-2028/"
+    },
+    {
+      "veiculo": "Mattos Filho",
+      "titulo": "ANPD publica Agenda Regulatória 2027-2028",
+      "url": "https://www.mattosfilho.com.br/unico/anpd-agenda-regulatoria-2027-2028/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-23",
+  "verificado_em": "2026-12-23",
+  "ordem": 999
+}

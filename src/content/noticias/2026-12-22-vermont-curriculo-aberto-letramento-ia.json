@@ -1,0 +1,32 @@
+{
+  "titulo": "Professores de Vermont testam currículo aberto de letramento em IA criado na universidade do estado",
+  "resumo": "Reportagem do Hechinger Report mostra escolas dos EUA tentando definir o que é letramento em IA, enquanto a Universidade de Vermont prepara módulos abertos para a educação básica.",
+  "data": "2026-12-22",
+  "categoria": "letramento",
+  "icone": "escola",
+  "corpo": [
+    "Uma reportagem do Hechinger Report, republicada pela Vermont Public em 22 de dezembro, acompanha como escolas dos Estados Unidos tentam ensinar letramento em IA. No distrito de Champlain Valley, em Vermont, 36 professores passam o ano letivo estudando como a IA muda as habilidades que os alunos precisam ter. Na escola de ensino médio Champlain Valley Union, em Hinesburg, a professora Molly Tonino usa obras de arte nas aulas de redação, entre elas um retrato gerado por IA vendido por US$ 432.500 na Christie's.",
+    "Segundo a reportagem, a Vermont AI Literacy Initiative (VALI), sediada na Universidade de Vermont, está testando um currículo aberto de letramento em IA para a educação básica. A página do projeto, mantida pelo Vermont Complex Systems Institute, diz que o material ensina como modelos de linguagem funcionam sem exigir matemática ou programação e que todo o conteúdo será de código aberto, embora ainda não informe qual licença.",
+    "Os três primeiros módulos, de uma a duas horas cada, estão em desenvolvimento, segundo o projeto. O primeiro explica como a IA gera linguagem, com representações vetoriais e previsão de palavras. O segundo trata de vieses, armadilhas e ceticismo. O terceiro discute impacto ambiental, bens comuns e o hábito de terceirizar o pensamento. A coordenação é de Julia Witte Zimmerman, Calla Beauregard e Bryn Loftness.",
+    "A reportagem mostra que não há consenso sobre o que ensinar. Victor Lee, da Faculdade de Educação de Stanford, diz que é difícil definir com precisão o que é letramento em IA. Em Westport, Connecticut, o superintendente Thomas Scarice conta que o distrito adotou um plano estratégico de IA em 2025, atualizado em outubro, que limita o acesso dos alunos à IA ao conteúdo de cada disciplina carregado pelos professores.",
+    "Scarice descreve o uso de chatbots por estudantes como \"a gateway to developing a relationship with a machine\", uma porta para criar uma relação com uma máquina. A página da VALI previa os testes em sala a partir do segundo semestre de 2026, mas não informa em quais escolas eles acontecem nem traz resultados."
+  ],
+  "harpia": "O projeto de Vermont aposta no que o Harpya defende: entender por dentro como o modelo funciona antes de usá-lo, com material aberto. Vale acompanhar quando os módulos e a licença forem publicados, porque podem servir de base para adaptações em português.",
+  "fontes": [
+    {
+      "veiculo": "Vermont Public / The Hechinger Report",
+      "titulo": "Vermont teachers pilot AI literacy curriculum",
+      "url": "https://www.vermontpublic.org/local-news/2026-12-22/vermont-teachers-pilot-ai-literacy-curriculum"
+    },
+    {
+      "veiculo": "Vermont Complex Systems Institute, Universidade de Vermont",
+      "titulo": "VALI: Vermont AI Literacy Initiative",
+      "url": "https://vermontcomplexsystems.org/projects/vali"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-23",
+  "verificado_em": "2026-12-23",
+  "ordem": 999
+}
