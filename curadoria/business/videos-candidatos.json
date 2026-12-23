@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-22T17:41:20.834290+00:00",
+  "atualizado_em": "2026-12-23T17:35:07.409057+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -9,7 +9,7 @@
       "status": "ok",
       "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-22T17:41:20.834290+00:00"
+      "verificado_em": "2026-12-23T17:35:07.409057+00:00"
     },
     {
       "id": "UC8DhN1cJi0QklBQot5hv_kg",
@@ -17,23 +17,23 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-22T17:41:20.834290+00:00"
+      "verificado_em": "2026-12-23T17:35:07.409057+00:00"
     },
     {
       "id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "fonte": "hbr",
       "status": "ok",
-      "itens": 3,
+      "itens": 4,
       "mensagem": "",
-      "verificado_em": "2026-12-22T17:41:20.834290+00:00"
+      "verificado_em": "2026-12-23T17:35:07.409057+00:00"
     },
     {
       "id": "UCk8n46m74K5XWfdeBzOXDfA",
       "fonte": "hbs",
       "status": "ok",
-      "itens": 0,
+      "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-12-22T17:41:20.834290+00:00"
+      "verificado_em": "2026-12-23T17:35:07.409057+00:00"
     },
     {
       "id": "UC9aeQQ-NqjHS3nfiod2PMSA",
@@ -41,7 +41,7 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-22T17:41:20.834290+00:00"
+      "verificado_em": "2026-12-23T17:35:07.409057+00:00"
     },
     {
       "id": "UCRPKXKBG8n6r6vIXoxsD2pQ",
@@ -49,7 +49,7 @@
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-12-22T17:41:20.834290+00:00"
+      "verificado_em": "2026-12-23T17:35:07.409057+00:00"
     },
     {
       "id": "UC0wOrSaO_sBGGU9Jderpk7g",
@@ -57,18 +57,63 @@
       "status": "ok",
       "itens": 0,
       "mensagem": "",
-      "verificado_em": "2026-12-22T17:41:20.834290+00:00"
+      "verificado_em": "2026-12-23T17:35:07.409057+00:00"
     },
     {
       "id": "UCU9Z1eLsDa_meEfsmx-Ys0w",
       "fonte": "wharton",
       "status": "ok",
-      "itens": 2,
+      "itens": 3,
       "mensagem": "",
-      "verificado_em": "2026-12-22T17:41:20.834290+00:00"
+      "verificado_em": "2026-12-23T17:35:07.409057+00:00"
     }
   ],
   "itens": [
+    {
+      "id": "060ce3e725275bf3cc12",
+      "ambiente": "business",
+      "tipo": "video",
+      "titulo": "When \"Convenience\" Diminishes the Customer Experience",
+      "url": "https://www.youtube.com/watch?v=fEu4u41sJ7w",
+      "fonte": "hbr",
+      "video_id": "fEu4u41sJ7w",
+      "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
+      "data": "2026-12-23",
+      "verificado_em": "2026-12-23",
+      "status": "candidato",
+      "revisao_editorial": false,
+      "revisao_integral": false
+    },
+    {
+      "id": "873a67252f8dc743941a",
+      "ambiente": "business",
+      "tipo": "video",
+      "titulo": "We caught up with Brandon Washington (MBA 2028) to look back on his first few months at HBS.",
+      "url": "https://www.youtube.com/watch?v=2tIuX1AlkKg",
+      "fonte": "hbs",
+      "video_id": "2tIuX1AlkKg",
+      "channel_id": "UCk8n46m74K5XWfdeBzOXDfA",
+      "data": "2026-12-23",
+      "verificado_em": "2026-12-23",
+      "status": "candidato",
+      "revisao_editorial": false,
+      "revisao_integral": false
+    },
+    {
+      "id": "514a48d7e44c72dc9fef",
+      "ambiente": "business",
+      "tipo": "video",
+      "titulo": "The Business of Leading a Multi-Team Sports Organization | Wharton Sports Business Summit 2026",
+      "url": "https://www.youtube.com/watch?v=ogsnBP8r80I",
+      "fonte": "wharton",
+      "video_id": "ogsnBP8r80I",
+      "channel_id": "UCU9Z1eLsDa_meEfsmx-Ys0w",
+      "data": "2026-12-23",
+      "verificado_em": "2026-12-23",
+      "status": "candidato",
+      "revisao_editorial": false,
+      "revisao_integral": false
+    },
     {
       "id": "e87e0d1ab7c7d79d1388",
       "ambiente": "business",
@@ -79,7 +124,7 @@
       "video_id": "PM9yfwjBOqg",
       "channel_id": "UCU9Z1eLsDa_meEfsmx-Ys0w",
       "data": "2026-12-22",
-      "verificado_em": "2026-12-22",
+      "verificado_em": "2026-12-23",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -94,7 +139,7 @@
       "video_id": "EAqX2Gv1wac",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-12-21",
-      "verificado_em": "2026-12-22",
+      "verificado_em": "2026-12-23",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -109,7 +154,7 @@
       "video_id": "gUhdmVe0f0M",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-12-17",
-      "verificado_em": "2026-12-22",
+      "verificado_em": "2026-12-23",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -124,7 +169,7 @@
       "video_id": "7ebV2iWEt3E",
       "channel_id": "UC1fHbk7N11bB8UnL4tYg26A",
       "data": "2026-12-15",
-      "verificado_em": "2026-12-22",
+      "verificado_em": "2026-12-23",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -139,7 +184,7 @@
       "video_id": "rZKSPbvOrFU",
       "channel_id": "UCWo4IA01TXzBeGJJKWHOG9g",
       "data": "2026-12-09",
-      "verificado_em": "2026-12-22",
+      "verificado_em": "2026-12-23",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -154,7 +199,7 @@
       "video_id": "mbK4fMHMf4g",
       "channel_id": "UC1fHbk7N11bB8UnL4tYg26A",
       "data": "2026-12-04",
-      "verificado_em": "2026-12-22",
+      "verificado_em": "2026-12-23",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
@@ -169,7 +214,7 @@
       "video_id": "5blTvdIla7g",
       "channel_id": "UC1fHbk7N11bB8UnL4tYg26A",
       "data": "2026-11-27",
-      "verificado_em": "2026-12-22",
+      "verificado_em": "2026-12-23",
       "status": "candidato",
       "revisao_editorial": false,
       "revisao_integral": false
