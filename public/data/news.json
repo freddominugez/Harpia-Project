@@ -1,262 +1,94 @@
 [
  {
-  "fonte": "Google Research",
-  "titulo": "Embedding-free topic discovery in Google Shopping",
-  "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-  "data": "22/12/2026",
-  "ts": 1797955060
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Query exposure and ranking fidelity in policy-controlled vector search",
-  "url": "https://arxiv.org/abs/2612.31581",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Constella: Reducing the Cost of Dense Retrieval on a Frozen Index",
-  "url": "https://arxiv.org/abs/2612.32363",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "ViMELD: Vietnamese Multi-view Enhanced Legal Decoupling Framework for Legal Document Retrieval",
-  "url": "https://arxiv.org/abs/2612.32971",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "JevRerank: Typed Decision Models as Reranking Agents in Information Retrieval",
-  "url": "https://arxiv.org/abs/2612.33328",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Why Closing the Modality Gap Hurts Cross-Modal Retrieval",
-  "url": "https://arxiv.org/abs/2612.33336",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Annotation overlap and publication-level dependence in rare-disease gene-prioritisation benchmarks: an evaluation framework applied to a retrieval-augmented language-model system",
-  "url": "https://arxiv.org/abs/2612.33757",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "HyperGNN-RAG: Learning Hypergraph Retrieval via Higher-Order Message Passing",
-  "url": "https://arxiv.org/abs/2612.34002",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
-  "url": "https://arxiv.org/abs/2612.34037",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Online Retriever Selection from Large Pools under Partial Feedback",
-  "url": "https://arxiv.org/abs/2612.35104",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Advances in Visual Document Retrieval: Architectures, Benchmarks, and Challenges",
-  "url": "https://arxiv.org/abs/2612.31527",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "Representation Learning for Security Alert Classification and Bidirectional Retrieval",
-  "url": "https://arxiv.org/abs/2612.31849",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.IR",
-  "titulo": "ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation",
-  "url": "https://arxiv.org/abs/2612.32148",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
   "fonte": "arXiv cs.LG",
   "titulo": "Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields",
   "url": "https://arxiv.org/abs/2612.31495",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
   "titulo": "What goals are ahead? Kerl: Kernel Mean Embedding to scale RL",
   "url": "https://arxiv.org/abs/2612.31531",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
   "titulo": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
   "url": "https://arxiv.org/abs/2612.31546",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
   "titulo": "Two-Matrix Transformation: Post-Training Quantization for Dual-Valued Networks",
   "url": "https://arxiv.org/abs/2612.31600",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
   "titulo": "Diffusion Generative Retrieval of Ordered Slates",
   "url": "https://arxiv.org/abs/2612.31790",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
   "titulo": "Lower Bounds on Layerwise Calibration Error in Post-Training Neural-Network Weight Quantization",
   "url": "https://arxiv.org/abs/2612.31837",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
   "titulo": "Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats",
   "url": "https://arxiv.org/abs/2612.32523",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
   "titulo": "Small Hyperbolic Blocks, Direction-and-Magnitude Optimization, and Brier Scores for Embedding Hierarchies",
   "url": "https://arxiv.org/abs/2612.32595",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
   "titulo": "Revisiting Project Experience for Organizational Learning: A Temporally Constrained Multimodal Retrieval Framework",
   "url": "https://arxiv.org/abs/2612.32962",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
   "titulo": "Rethinking Tokenization for Discrete Diffusion Language Models",
   "url": "https://arxiv.org/abs/2612.33198",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
   "titulo": "FisherQuant: Trajectory-Sensitive Low-Bit Quantization for Reasoning Models",
   "url": "https://arxiv.org/abs/2612.33476",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
   "fonte": "arXiv cs.LG",
-  "titulo": "Temporal Wave Intelligence: Damped Complex Resonators and Phase-Coherent Attention for Language Models Without Positional Embeddings",
-  "url": "https://arxiv.org/abs/2612.34766",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "titulo": "Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports",
+  "url": "https://arxiv.org/abs/2612.33978",
+  "data": "23/12/2026",
+  "ts": 1798002000
  },
  {
-  "fonte": "arXiv cs.CL",
-  "titulo": "An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules",
-  "url": "https://arxiv.org/abs/2612.32311",
+  "fonte": "Google Research",
+  "titulo": "Embedding-free topic discovery in Google Shopping",
+  "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
   "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "MANTA: Information-Adaptive Context Compression via Matryoshka Tokens and Tolerance-Conditioned Allocation",
-  "url": "https://arxiv.org/abs/2612.32455",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "Scale-Dependent Geometry of Language: From String Metrics to Spherical Similarity and Hyperbolic Macro-Structure",
-  "url": "https://arxiv.org/abs/2612.32580",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse",
-  "url": "https://arxiv.org/abs/2612.32638",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models",
-  "url": "https://arxiv.org/abs/2612.33353",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "Back to the Roots? Rethinking Multilingual LLMs through Foundational Learner Vocabulary",
-  "url": "https://arxiv.org/abs/2612.33806",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "CRED: Contrastive Residual Embedding Decoding for Selective Concept Suppression in Large Language Models",
-  "url": "https://arxiv.org/abs/2612.33835",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches",
-  "url": "https://arxiv.org/abs/2612.34146",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "SOLM: Self-Organizing Lattice Memory for LLM Agents",
-  "url": "https://arxiv.org/abs/2612.34169",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution",
-  "url": "https://arxiv.org/abs/2612.34997",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "TOFU: Tokens or Fragments of UTF-8? Inspecting Tokenizer Vocabularies at the Byte Level",
-  "url": "https://arxiv.org/abs/2612.35311",
-  "data": "22/12/2026",
-  "ts": 1797915600
- },
- {
-  "fonte": "arXiv cs.CL",
-  "titulo": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-  "url": "https://arxiv.org/abs/2612.35527",
-  "data": "22/12/2026",
-  "ts": 1797915600
+  "ts": 1797955060
  },
  {
   "fonte": "Hugging Face",
