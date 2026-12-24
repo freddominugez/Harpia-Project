@@ -1,0 +1,114 @@
+{
+  "data": "2026-12-24",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-24-fdc-tensoes-integracao-pos-fusao.json",
+      "sha256": "7f644911fa7a6c62329617c0e8ff8f303b3179b116b67b34433a7f96a22f911c",
+      "pauta": "business_pauta_24",
+      "verificacao": {
+        "responsavel": "business_verify_24",
+        "consultado_em": "2026-12-24",
+        "escopo": "Reportagem institucional FDC lida. Dissertação integral, instrumentos e dados originais não localizados; estudo qualitativo sem inferência causal nem generalização. FDC oferece educação executiva.",
+        "evidencias": [
+          "https://sejarelevante.fdc.org.br/integracao-pos-fusao-ma-exige-gerir-tensoes-nao-suprimi-las/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "FDC publicou a reportagem em 23 de dezembro sobre dissertação de Tássia Fonte Boa orientada por Douglas Wegner.",
+            "url": "https://sejarelevante.fdc.org.br/integracao-pos-fusao-ma-exige-gerir-tensoes-nao-suprimi-las/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e abertura da reportagem."
+          },
+          {
+            "texto": "Quinze entrevistas identificaram 21 tensões de integração após fusão ou aquisição.",
+            "url": "https://sejarelevante.fdc.org.br/integracao-pos-fusao-ma-exige-gerir-tensoes-nao-suprimi-las/",
+            "resultado": "qualificada",
+            "local": "Seção Seis tensões em três dimensões, método."
+          },
+          {
+            "texto": "Rodada Fuzzy Delphi com 27 especialistas destacou seis tensões e dois grupos focais aprofundaram a análise.",
+            "url": "https://sejarelevante.fdc.org.br/integracao-pos-fusao-ma-exige-gerir-tensoes-nao-suprimi-las/",
+            "resultado": "qualificada",
+            "local": "Seção Seis tensões em três dimensões."
+          },
+          {
+            "texto": "A autora propõe seis mecanismos de gestão, incluindo governança e comunicação estruturada.",
+            "url": "https://sejarelevante.fdc.org.br/integracao-pos-fusao-ma-exige-gerir-tensoes-nao-suprimi-las/",
+            "resultado": "qualificada",
+            "local": "Seção Do diagnóstico à proposta."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_24",
+        "nota": 8.5,
+        "justificativa": "A reportagem identifica método e categorias úteis a gestores; o texto atribui os resultados à FDC e limita a aplicação às condições estudadas.",
+        "criterios": {
+          "rigor": 7.7,
+          "relevancia": 8.7,
+          "utilidade": 8.8,
+          "atualidade": 9.6,
+          "clareza": 8.6,
+          "conflitos": 7.7
+        }
+      },
+      "publicacao": "business_edit_24",
+      "sha256_publicado": "fc1ac3a2d411cd7e986f9900a92d0f4b7b37fd6cf09886d2800fcf79907c81ab"
+    },
+    {
+      "path": "src/content/business/acervo/2026-12-24-mckinsey-precificacao-bancos-corporativos.json",
+      "sha256": "0241b0d6a6edff7ab6c3a1d2f94514f3019e82b22b7d46488d9edd241b2948d7",
+      "pauta": "business_pauta_24",
+      "verificacao": {
+        "responsavel": "business_verify_24",
+        "consultado_em": "2026-12-24",
+        "escopo": "Artigo integral da McKinsey na página consultado. Casos de bancos não identificados, sem amostragem ou controles descritos; números são exemplos da consultoria e não previsão para o setor. Interesse comercial explícito.",
+        "evidencias": [
+          "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Artigo de 17 de dezembro é assinado por Andrea Cristofori, Andreas Reiter, Fadi Zoghby, Helmut Heidegger e Yannis Harizopoulos.",
+            "url": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
+            "resultado": "confirmada",
+            "local": "Cabeçalho, autoria e data."
+          },
+          {
+            "texto": "Autores propõem sete componentes para precificação de serviços bancários corporativos.",
+            "url": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
+            "resultado": "confirmada",
+            "local": "Seção A recipe for pricing excellence."
+          },
+          {
+            "texto": "Exemplo de banco europeu apresenta descontos de cerca de 10% a 80% entre clientes com receitas comparáveis.",
+            "url": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
+            "resultado": "qualificada",
+            "local": "Introdução e exemplos de clientes."
+          },
+          {
+            "texto": "A consultoria relata ganhos de 7% a 12% em carteiras selecionadas, sem banco, amostra ou comparação identificados.",
+            "url": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
+            "resultado": "qualificada",
+            "local": "Casos relatados na introdução."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_24",
+        "nota": 7.8,
+        "justificativa": "A estrutura de sete componentes é útil à gestão de preços; o texto preserva os limites de exemplos confidenciais e o interesse comercial da consultoria.",
+        "criterios": {
+          "rigor": 6.7,
+          "relevancia": 8.1,
+          "utilidade": 8.6,
+          "atualidade": 8.4,
+          "clareza": 8.4,
+          "conflitos": 6.6
+        }
+      },
+      "publicacao": "business_edit_24",
+      "sha256_publicado": "3d9826aa08bee505349b0964d93045052cea387662288be01304405a8b872d13"
+    }
+  ]
+}

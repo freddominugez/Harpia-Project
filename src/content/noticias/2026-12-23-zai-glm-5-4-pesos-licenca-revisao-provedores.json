@@ -5,13 +5,13 @@
   "categoria": "abertos",
   "icone": "codigo",
   "corpo": [
-    "A empresa chinesa Z.ai publicou no Hugging Face os pesos do GLM-5.4, no repositório zai-org/GLM-5.4, com última atualização em 23 de dezembro de 2026. O modelo tinha sido anunciado em 23 de novembro sem pesos, com a promessa de abri-los depois de um reforço de segurança. A CryptoBriefing noticiou a publicação em 23 de dezembro.",
+    "A empresa chinesa Z.ai publicou no Hugging Face os pesos do GLM-5.4, no repositório zai-org/GLM-5.4. O histórico do repositório registra o primeiro envio em 23 de dezembro de 2026. O modelo tinha sido anunciado em novembro sem pesos, com a promessa de abri-los depois de um reforço de segurança.",
     "Segundo a contagem do próprio Hub, o modelo tem 753,99 bilhões de parâmetros, guardados quase todos em precisão de 8 bits, e o repositório ocupa cerca de 780 GB. Há também uma versão separada em BF16. É, portanto, um modelo para servidores com várias placas de vídeo, não para computadores domésticos. A página indica suporte para rodar com SGLang, vLLM, TokenSpeed e Transformers.",
-    "O GLM-5.4 é o primeiro modelo principal da Z.ai com a arquitetura que a empresa chama de Loop Transformer. Segundo a CryptoBriefing, um bloco de 28 camadas é executado duas vezes em cada passagem, e o contexto chega a 1 milhão de tokens. Na página do modelo, a Z.ai afirma que ele alcança inteligência comparável à de modelos de 2 a 3 trilhões de parâmetros. A afirmação é da empresa, e a CryptoBriefing registra que a Z.ai não publicou resultados de testes com o lançamento: \"Performance is still unknown\".",
+    "O GLM-5.4 é o primeiro modelo principal da Z.ai com a arquitetura que a empresa chama de Loop Transformer. O arquivo de configuração dos pesos indica um bloco de 28 camadas executado duas vezes e limite de 1.048.576 posições de contexto. Na página do modelo, a Z.ai afirma que ele alcança inteligência comparável à de modelos de 2 a 3 trilhões de parâmetros. Essa comparação é uma alegação da empresa; a publicação dos pesos ainda precisa de avaliação independente de desempenho.",
     "A licença, chamada GLM-5.4 License, permite usar, copiar, modificar, distribuir, vender e ajustar o modelo. A condição está no segundo item: se o licenciado ou suas afiliadas operam um negócio de modelo como serviço e somam receita acima de US$ 1 bilhão em quaisquer 12 meses seguidos, precisam passar por uma revisão de segurança da Z.ai antes de qualquer uso comercial. A própria Z.ai define o escopo e o método dessa revisão.",
-    "O texto define modelo como serviço como dar a terceiros acesso a inferência ou ajuste fino com controle real sobre entradas, parâmetros ou dados de treino. Ficam de fora produtos que só embutem o modelo em funções específicas e serviços que apenas repassam pedidos a modelos hospedados por outros. Segundo o The New Stack, a licença do GLM-5.3, de agosto, já trazia regra parecida, mas para provedores acima de US$ 10 bilhões de receita, o que torna o novo limite mais baixo."
+    "O texto define modelo como serviço como dar a terceiros acesso a inferência ou ajuste fino com controle real sobre entradas, parâmetros ou dados de treino. Ficam de fora produtos que só embutem o modelo em funções específicas e serviços que apenas repassam pedidos a modelos hospedados por outros."
   ],
-  "harpia": "Ajuda a separar pesos publicados de licença aberta: o GLM-5.4 pode ser baixado e modificado, mas a regra para grandes provedores dá à empresa um poder de veto que licenças como MIT e Apache não têm. A promessa de desempenho ainda depende de testes independentes.",
+  "harpia": "Ajuda a separar pesos publicados de licença sem restrições adicionais: o GLM-5.4 pode ser baixado e modificado, mas o uso comercial por grandes provedores de modelo como serviço depende de aprovação em revisão da Z.ai. A promessa de desempenho ainda depende de testes independentes.",
   "fontes": [
     {
       "veiculo": "Hugging Face",
@@ -24,17 +24,17 @@
       "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE"
     },
     {
-      "veiculo": "CryptoBriefing",
-      "titulo": "Z.ai releases open-source GLM-5.4 weights on Hugging Face",
-      "url": "https://cryptobriefing.com/zai-releases-open-source-glm-5-4-weights/"
+      "veiculo": "Hugging Face",
+      "titulo": "GLM-5.4 model config",
+      "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/config.json"
     },
     {
-      "veiculo": "The New Stack",
-      "titulo": "Z.ai's GLM-5.3 goes open weight, but its new license aims at hyperscalers",
-      "url": "https://thenewstack.io/zai-glm-weights-license/"
+      "veiculo": "Z.ai",
+      "titulo": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
+      "url": "https://z.ai/blog/glm-5.4?lang=en"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-24",
   "verificado_em": "2026-12-24",

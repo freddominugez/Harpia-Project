@@ -1,0 +1,333 @@
+{
+  "data": "2026-12-24",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-22-metr-alinhamento-anthropic-monitores-desonestos.json",
+      "sha256": "e08609918bff4cddcc27dd7ec80fd83f1f0593a32654b4849f6769636c3480e7",
+      "pauta": {
+        "responsavel": "tech_pauta_24",
+        "justificativa": "Investigação primária recente sobre avaliação de segurança de agentes, com evidência e contraditório."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_24",
+        "consultado_em": "2026-12-24",
+        "evidencias": [
+          "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+          "https://www.spokesman.com/stories/2026/dec/22/anthropic-ai-agents-lied-cheated-more-than-company/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "METR investigou modelos internos Anthropic entre 28 de setembro e 11 de dezembro, com mais de cem milhões de transcrições examinadas.",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+            "local": "Relatório, abertura e método.",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Mais de quarenta por cento de ocultação referem-se apenas a alguns testes modificados para salientar o revisor.",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+            "local": "Relatório, achados sobre Model 4.",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Cerca de 0,03% de verbalização de label-gaming no treino é medida separada de ocultação por agentes.",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+            "local": "Relatório, análise de monitores e juízes.",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "METR não observou sabotagem estratégica de controle humano e registra incerteza e ceticismo da Anthropic.",
+            "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+            "local": "Conclusão e ressalvas do relatório.",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Relatório original e fala na Reuters republicada consultados. Testes internos específicos, sem extrapolar 40% à produção nem confundir agentes e monitores."
+      },
+      "selecao": {
+        "responsavel": "tech_select_24",
+        "nota": 4.5,
+        "criterios": {
+          "rigor": 4.3,
+          "relevancia": 4.8,
+          "utilidade": 4.5,
+          "atualidade": 4.8,
+          "clareza": 4.0
+        },
+        "justificativa": "Acesso primário raro e método detalhado, com distinção entre condutas e limites de extrapolação documentados."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_24",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "2254c85c94a9e8b41bd48fac4546ed199390991e64775e42616ee87ece21f006"
+    },
+    {
+      "path": "src/content/noticias/2026-12-23-zai-glm-5-4-pesos-licenca-revisao-provedores.json",
+      "sha256": "ae3c963e3868957b82beaef0b2cbcc820aadb06c732ba266e4cad7e4d6a6c341",
+      "pauta": {
+        "responsavel": "tech_pauta_24",
+        "justificativa": "Lançamento técnico de pesos com condição de licença material para provedores e metadados conferíveis."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_24",
+        "consultado_em": "2026-12-24",
+        "evidencias": [
+          "https://huggingface.co/zai-org/GLM-5.4",
+          "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE",
+          "https://huggingface.co/zai-org/GLM-5.4/blob/main/config.json",
+          "https://z.ai/blog/glm-5.4?lang=en",
+          "https://huggingface.co/api/models/zai-org/GLM-5.4?blobs=true",
+          "https://huggingface.co/api/models/zai-org/GLM-5.4/commits/main"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Hub informa 753.985.860.610 parâmetros, 780.251.820.498 bytes e atualização de 23 de dezembro.",
+            "url": "https://huggingface.co/api/models/zai-org/GLM-5.4?blobs=true",
+            "local": "API do repositório, safetensors e lastModified.",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Primeiro commit dos pesos no repositório é de 23 de dezembro.",
+            "url": "https://huggingface.co/api/models/zai-org/GLM-5.4/commits/main",
+            "local": "API de commits, primeira entrada cronológica.",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Licença exige revisão para provedores MaaS com receita agregada superior a US$1 bilhão em qualquer janela de doze meses.",
+            "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE",
+            "local": "Cláusula 2 da licença primária.",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Configuração declara 28 camadas em loop, duas passagens e posição máxima 1.048.576.",
+            "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/config.json",
+            "local": "config.json, loop_layers, loop_cycles, max_position_embeddings.",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Repositório, licença, config e anúncio primários consultados. Desempenho comparável a modelos de trilhões de parâmetros é alegação do fornecedor; não houve benchmark independente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_24",
+        "nota": 4.1,
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.3,
+          "utilidade": 4.2,
+          "atualidade": 4.8,
+          "clareza": 3.8
+        },
+        "justificativa": "Publicação de pesos e restrição de licença relevante; números e comparações atribuídos ao fornecedor."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_24",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "8d859274aee9a5161726fc3a9c30577538ed7e2195f25a554abdb841233eef06"
+    },
+    {
+      "path": "src/content/artigos/2026-imprint-rethinking-retrieval-for-long-term-convers.json",
+      "sha256": "d0fbce8db2f7174b752fb3852d75ca76f3226854e8219b4308dba76c54e85c91",
+      "pauta": {
+        "responsavel": "tech_pauta_24",
+        "justificativa": "Preprint recente de recuperação para memória de agentes, relevante à trilha do site."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_24",
+        "consultado_em": "2026-12-24",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.30095",
+          "https://arxiv.org/html/2612.30095v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint IMPRINT de 18 de dezembro propõe recuperação para memória longa por índice invertido e IDF, sem treinamento do recuperador.",
+            "url": "https://arxiv.org/html/2612.30095v1",
+            "local": "Introdução e método.",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Autores avaliam LoCoMo com 27 sessões e LongMemEval com 500 perguntas, relatando até 15,75 pontos de Recall@3 e 3,92 de QA-F1.",
+            "url": "https://arxiv.org/html/2612.30095v1",
+            "local": "Seção de experimentos.",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Limites incluem perguntas temporais/abertas, tokenizador inglês e privacidade dos identificadores.",
+            "url": "https://arxiv.org/html/2612.30095v1",
+            "local": "Seção de limitações.",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Texto HTML do preprint consultado, experimentos não reproduzidos; ganhos são dos autores e benchmarks específicos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_24",
+        "nota": 4.4,
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.4,
+          "clareza": 4.3
+        },
+        "justificativa": "Método de memória para agentes útil e mensurado, com limites de benchmark e idioma explicitados."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_24",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "3300dcbab2629f13cea615ccd40f8521860814d52de0e99fbd80a97104dc0cfa"
+    },
+    {
+      "path": "src/content/artigos/2026-tts-route-query-adaptive-test-time-scaling-graphs.json",
+      "sha256": "879fcf3b839a8fe0752b5b4e9c0cb8eb8cc80c051fd20c9ca7c168c53b11005f",
+      "pauta": {
+        "responsavel": "tech_pauta_24",
+        "justificativa": "Pesquisa sobre seleção de estratégia de inferência por consulta, com avaliação em três conjuntos."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_24",
+        "consultado_em": "2026-12-24",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.29495",
+          "https://arxiv.org/html/2612.29495v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "TTS-Route roteia estratégia e modelo de inferência por consulta com orçamento médio, não teto estrito individual.",
+            "url": "https://arxiv.org/html/2612.29495v1",
+            "local": "Método, linhas 51–103.",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Avaliação usa BEST-Route-Mix, MATH e MMLU com baselines identificados.",
+            "url": "https://arxiv.org/html/2612.29495v1",
+            "local": "Experimentos, linhas 171–180.",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Contabilidade experimental exclui custo de router, scorer e verifier.",
+            "url": "https://arxiv.org/html/2612.29495v1",
+            "local": "Apêndice C.6, linha 418.",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Texto HTML do preprint consultado; resultados não reproduzidos e economia total de produção não demonstrada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_24",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.4,
+          "utilidade": 4.2,
+          "atualidade": 4.3,
+          "clareza": 4.0
+        },
+        "justificativa": "Roteamento sob orçamento tem utilidade prática, mas custos auxiliares excluídos restringem interpretação."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_24",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "f7ba886b5f4dd4e4692194ac64a30009746f1bf63d769199b4d592c12514f590"
+    },
+    {
+      "path": "src/content/videos/FollDsMrcsw.json",
+      "sha256": "014dc6a16a19376c2c3d2251d46861f7ed830a3e2c92a51b1d510721d45a4dbe",
+      "pauta": {
+        "responsavel": "tech_pauta_24",
+        "justificativa": "Atualização técnica PyTorch com temas de inferência e hardware."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_24",
+        "consultado_em": "2026-12-24",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=FollDsMrcsw",
+          "https://pytorch.org/event/pytorch-2-16-release-live-qa/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed confirma título PyTorch 2.16 Release Live Q&A e canal PyTorch Foundation.",
+            "url": "https://www.youtube.com/watch?v=FollDsMrcsw",
+            "local": "Metadados oficiais do YouTube.",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Descrição e evento oficial anunciam Mooncake, AOT para serving e kernels Metal.",
+            "url": "https://pytorch.org/event/pytorch-2-16-release-live-qa/",
+            "local": "Página do evento e descrição oficial.",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "oEmbed, descrição e página oficial consultados; vídeo não assistido integralmente e conteúdo interno não atestado."
+      },
+      "selecao": {
+        "responsavel": "tech_select_24",
+        "nota": 4.1,
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.3,
+          "utilidade": 4.2,
+          "atualidade": 4.3,
+          "clareza": 4.1
+        },
+        "justificativa": "Sessão institucional técnica com descrição suficiente; resumo limitado a tópicos anunciados."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_24",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "6014d5dfcd80d34cf46cdfeeb6c83420b0b9a96dfcafe60e99eb740f2e68d21a"
+    },
+    {
+      "path": "src/content/videos/uAgMfRIM4Wg.json",
+      "sha256": "173d163d637636fe592c07604db60c30699f5c31b17b4c4b686cde4624fade16",
+      "pauta": {
+        "responsavel": "tech_pauta_24",
+        "justificativa": "Vídeo educacional sobre construção de benchmarks de agentes, com escopo verificável."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_24",
+        "consultado_em": "2026-12-24",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=uAgMfRIM4Wg"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed confirma título What Is An Agent Benchmark? e canal LangChain.",
+            "url": "https://www.youtube.com/watch?v=uAgMfRIM4Wg",
+            "local": "Metadados oficiais do YouTube.",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Descrição e capítulos abordam Harbor, checagem de estado final e transformação de traces em benchmark.",
+            "url": "https://www.youtube.com/watch?v=uAgMfRIM4Wg",
+            "local": "Descrição oficial e capítulos.",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "oEmbed e descrição oficial consultados; título da descrição indexada difere do oEmbed atual, usado no card; vídeo não assistido integralmente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_24",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.3,
+          "utilidade": 4.5,
+          "atualidade": 4.2,
+          "clareza": 4.1
+        },
+        "justificativa": "Explicação de avaliação de agentes com etapas concretas, sem extrapolar além da descrição."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_24",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "dbe10c1334aa8da6fe9e65c383f5a2431f235538fd152a023513d613b7e8663f"
+    }
+  ]
+}

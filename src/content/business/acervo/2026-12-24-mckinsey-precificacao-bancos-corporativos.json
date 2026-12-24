@@ -1,0 +1,27 @@
+{
+  "titulo": "McKinsey propõe sete componentes para precificar serviços bancários corporativos",
+  "resumo": "Artigo da McKinsey organiza a precificação de bancos corporativos em estratégia por cliente, referências econômicas, negociação entre produtos, ferramentas, revisão de resultados, governança e adoção pelas equipes. Exemplos de bancos ilustram o argumento, mas a publicação não detalha amostras ou um método que permita generalizar os ganhos relatados.",
+  "fonte": "mckinsey",
+  "url": "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking",
+  "tipo": "artigo",
+  "trilha": "crescimento",
+  "autores": "Andrea Cristofori, Andreas Reiter, Fadi Zoghby, Helmut Heidegger e Yannis Harizopoulos",
+  "data": "2026-12-17",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo integral aberto em inglês, com versão PDF de dez páginas indicada na página; o Harpya conferiu o texto da página.",
+  "evidencia": "Artigo de análise da prática de consultoria com sete componentes de precificação e exemplos de bancos não identificados. Não apresenta desenho amostral que permita estimar efeito médio no setor.",
+  "limites": "Os exemplos de descontos e resultados vêm da experiência da McKinsey com instituições não identificadas; a página não detalha seleção de casos, controles ou condições de comparação. Ganhos relatados não são promessa para outros bancos. A consultoria tem interesse comercial no tema.",
+  "status": "publicado",
+  "justificativa": "Fonte aprovada, cinco autores e estrutura de gestão identificáveis; ficha útil para quem estuda pricing, com distinção explícita entre recomendações e evidência comparativa.",
+  "revisor": "business_verify_24",
+  "revisado_em": "2026-12-24",
+  "corpo": [
+    "Andrea Cristofori, Andreas Reiter, Fadi Zoghby, Helmut Heidegger e Yannis Harizopoulos publicaram em 17 de dezembro uma análise sobre precificação em bancos corporativos e comerciais. Eles argumentam que descontos definidos caso a caso podem perder de vista o valor total do relacionamento com o cliente. Em um exemplo de banco europeu, a página mostra descontos de cerca de 10% a 80% entre clientes com receitas comparáveis; o banco não é identificado.",
+    "Os sete componentes propostos começam com uma estratégia por cliente e diretrizes de preço que distingam piso econômico, referência e desvio permitido. Seguem com negociação que considere vários produtos, integração das recomendações ao trabalho dos gerentes, ciclos de revisão dos resultados, responsáveis claros pela precificação e apoio para adoção pelas equipes. O artigo descreve aplicações potenciais de análise de dados e IA como instrumentos de apoio, sujeitos a explicação e supervisão humana.",
+    "A McKinsey relata aumentos de receita entre 7% e 12% em carteiras selecionadas após otimização direcionada e apresenta outros exemplos de bancos. A publicação não identifica as instituições nem detalha método, amostra ou grupo de comparação para estimar um efeito médio. Os números devem ser lidos como casos relatados pela consultoria, não como resultado esperado para qualquer banco ou mercado."
+  ],
+  "referencias": [
+    "https://www.mckinsey.com/industries/financial-services/our-insights/pricing-to-win-in-corporate-and-commercial-banking"
+  ]
+}
