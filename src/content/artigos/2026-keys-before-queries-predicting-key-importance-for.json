@@ -1,0 +1,15 @@
+{
+  "ano": 2026,
+  "titulo": "Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference",
+  "autores": "Fream, Cho, Beckmann, Lucia · arXiv",
+  "url": "https://arxiv.org/abs/2612.40067",
+  "grupo": "fund",
+  "selo": "medido",
+  "rotulo": "cache KV · módulo 10",
+  "ordem": 999,
+  "fonte_url": "https://arxiv.org/abs/2612.40067",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-25",
+  "verificado_em": "2026-12-25"
+}

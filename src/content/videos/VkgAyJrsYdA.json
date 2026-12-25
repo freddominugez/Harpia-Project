@@ -1,0 +1,16 @@
+{
+  "id": "VkgAyJrsYdA",
+  "titulo": "Native Position Reindexing for Sparse Attention [Paper Review]",
+  "canal": "Yannic Kilcher",
+  "modulo": 4,
+  "nivel": "Avançado",
+  "resumo": "Leitura comentada de um artigo que reindexa posições dentro da atenção esparsa durante o treino, para que distâncias longas reutilizem codificações vistas em distâncias curtas. Para quem estuda contexto longo.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-25",
+  "verificado_em": "2026-12-25"
+}

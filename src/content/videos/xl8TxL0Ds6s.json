@@ -1,0 +1,16 @@
+{
+  "id": "xl8TxL0Ds6s",
+  "titulo": "Beyond Chain-of-Thought: A New AI Reasoning Paradigm",
+  "canal": "Discover AI",
+  "modulo": 11,
+  "nivel": "Avançado",
+  "resumo": "Apresenta o Probability-Guided Reasoning da Meta, que troca a votação por autoconsistência por distribuições de probabilidade intermediárias e estimativa do valor de cada trajetória. Para quem estuda raciocínio.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=xl8TxL0Ds6s",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-25",
+  "verificado_em": "2026-12-25"
+}
