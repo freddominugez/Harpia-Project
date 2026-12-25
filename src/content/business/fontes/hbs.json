@@ -7,7 +7,8 @@
   "idioma": "en",
   "hosts": [
     "www.hbs.edu",
-    "www.isc.hbs.edu"
+    "www.isc.hbs.edu",
+    "www.library.hbs.edu"
   ],
   "feed": "",
   "status": "aprovado",
@@ -24,5 +25,5 @@
       "verificado_em": "2026-11-06"
     }
   ],
-  "verificado_em": "2026-11-06"
+  "verificado_em": "2026-12-25"
 }

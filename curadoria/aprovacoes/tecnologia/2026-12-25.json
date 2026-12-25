@@ -1,0 +1,329 @@
+{
+  "data": "2026-12-25",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-22-zyphra-zonos3-small-voz-transcricao-apache.json",
+      "sha256": "787187af2770a0a528f1b14ba3448d477720a7e5eabadb08203f4cdd18570f1c",
+      "pauta": {
+        "responsavel": "tech_research_25",
+        "justificativa": "Abertura de pesos e dados de voz com licença identificada; resultados tratados como alegações da empresa."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_25",
+        "consultado_em": "2026-12-25",
+        "evidencias": [
+          "https://huggingface.co/Zyphra/ZONOS3-Small",
+          "https://runtimewire.com/article/zyphra-zonos3-small-open-audio-model"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Ficha primária declara 61 bilhões de parâmetros totais, 3,9 bilhões ativos por token e licença Apache 2.0.",
+            "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+            "local": "Ficha, Model Details e licença",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Ficha atribui 4,84% de erro médio em 35 línguas no ZTTS2-Eval, teste da própria Zyphra.",
+            "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+            "local": "Ficha, ZTTS2-Eval",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Versão q8 ocupa cerca de 65 GiB em disco e pede aproximadamente 73 GiB de VRAM.",
+            "url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+            "local": "Ficha, hardware",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Reportagem de lançamento foi publicada em 22 de dezembro.",
+            "url": "https://runtimewire.com/article/zyphra-zonos3-small-open-audio-model",
+            "local": "Cabeçalho e data",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Ficha original do modelo e reportagem de data consultadas. Não foi feita avaliação independente do áudio nem auditoria dos dados de treino."
+      },
+      "selecao": {
+        "responsavel": "tech_select_25",
+        "nota": 4.1,
+        "criterios": {
+          "rigor": 3.7,
+          "relevancia": 4.3,
+          "utilidade": 4.2,
+          "atualidade": 4.2,
+          "clareza": 4.1
+        },
+        "justificativa": "Abertura de pesos e dados de voz com licença identificada; resultados tratados como alegações da empresa."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_25",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "c517af5ab48800c417f42b3ef321ab70383610791b6d0a109bcea7780754f306"
+    },
+    {
+      "path": "src/content/noticias/2026-12-24-tencent-hy4-1-flash-pesos-licenca-maas.json",
+      "sha256": "b7f154a308e70e3f418a351a2ffe40ce178b17762d8772a198982e71f1154ac0",
+      "pauta": {
+        "responsavel": "tech_research_25",
+        "justificativa": "Pesos recentes com arquitetura e licença comercial relevantes, com métricas atribuídas ao fornecedor."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_25",
+        "consultado_em": "2026-12-25",
+        "evidencias": [
+          "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+          "https://huggingface.co/tencent/Hy4.1-flash",
+          "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Modelo declara 220 bilhões de parâmetros, 64 bilhões em Engram, cerca de 12 bilhões ativos e 16 de 512 especialistas.",
+            "url": "https://huggingface.co/tencent/Hy4.1-flash",
+            "local": "Ficha, arquitetura",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Contexto anunciado chega a 1.048.576 tokens e modelo auxiliar tem 0,85 bilhão de parâmetros.",
+            "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+            "local": "README, especificação",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Resultado OSWorld 2.1 de 74,9% e vantagem de 6,8 pontos são dados publicados pela Tencent.",
+            "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+            "local": "README, benchmarks",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Cláusula 10.2 exige licença separada para certos provedores MaaS acima de US$ 50 milhões ou produtos com mais de 100 milhões de usuários ativos mensais.",
+            "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE",
+            "local": "Licença, seção 10.2",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "README, ficha e licença primárias consultadas. Desempenho não aferido independentemente; licença foi lida no texto da Tencent."
+      },
+      "selecao": {
+        "responsavel": "tech_select_25",
+        "nota": 4.1,
+        "criterios": {
+          "rigor": 3.8,
+          "relevancia": 4.2,
+          "utilidade": 4.2,
+          "atualidade": 4.8,
+          "clareza": 3.7
+        },
+        "justificativa": "Pesos recentes com arquitetura e licença comercial relevantes, com métricas atribuídas ao fornecedor."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_25",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "cf2d81dd23651df322363829b3a16a29f94ec65f67589bbd58333e658901ddd5"
+    },
+    {
+      "path": "src/content/artigos/2026-look-it-up-a-static-token-table-carries-most-of-a.json",
+      "sha256": "d7b0a53c5c4575b3a1bcb1a09794b04e0618f47316d456134bcd640dcfb6c13f",
+      "pauta": {
+        "responsavel": "tech_research_25",
+        "justificativa": "Experimento medido sobre arquitetura de modelos com controles, ligado ao fundamento do currículo."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_25",
+        "consultado_em": "2026-12-25",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.39962"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint de Zhang, Ma, Chen, Chen e Ghodsi testa tabela estática extraída de camada roteada em GPT-2 124M.",
+            "url": "https://arxiv.org/abs/2612.39962",
+            "local": "Resumo e metadados",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Autores relatam recuperação de 85% do ganho em OpenWebText e controle de troca de linhas que cai a 60%.",
+            "url": "https://arxiv.org/abs/2612.39962",
+            "local": "Resumo e resultados",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Preprint original consultado; números são dos autores, sem reprodução nem revisão por pares confirmada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_25",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.4,
+          "utilidade": 4.1,
+          "atualidade": 4.5,
+          "clareza": 3.8
+        },
+        "justificativa": "Experimento medido sobre arquitetura de modelos com controles, ligado ao fundamento do currículo."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_25",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "a1f6596c1b27e43b204a4a15c7618c94a8125c37aa568d8a15f13af5d3b25dee"
+    },
+    {
+      "path": "src/content/artigos/2026-linear-attention-transformers-are-turing-complete.json",
+      "sha256": "ab951d2129f865c687b9b3162f90a858908307eaaa0fc9e407496c10892de3bd",
+      "pauta": {
+        "responsavel": "tech_research_25",
+        "justificativa": "Prova formal em Lean esclarece limite de expressividade e recurso de precisão numérica."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_25",
+        "consultado_em": "2026-12-25",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.39772"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Sun apresenta prova verificada em Lean 4 da completude de Turing para transformadores de atenção linear sob precisão adequada.",
+            "url": "https://arxiv.org/abs/2612.39772",
+            "local": "Resumo e teorema",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Com precisão fixa, a classe expressiva fica limitada a linguagens regulares; o trabalho analisa crescimento de bits.",
+            "url": "https://arxiv.org/abs/2612.39772",
+            "local": "Resumo e resultados teóricos",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Preprint e prova descrita pelos autores consultados; não houve reprodução da formalização Lean nem revisão por pares confirmada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_25",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 4.6,
+          "relevancia": 4.2,
+          "utilidade": 3.7,
+          "atualidade": 4.4,
+          "clareza": 4.0
+        },
+        "justificativa": "Prova formal em Lean esclarece limite de expressividade e recurso de precisão numérica."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_25",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "b4a911bc0d17a2d7f4a9a8a3d32a085effc0a8f25473a9a2f509a2e971fe3caf"
+    },
+    {
+      "path": "src/content/videos/90JZy6ydEW8.json",
+      "sha256": "25d9c9d39fadcbcffe29d572244f22abf5ea78712cf36611a9380941ead3f414",
+      "pauta": {
+        "responsavel": "tech_research_25",
+        "justificativa": "Aula institucional com exemplo concreto de atenção esparsa e sequência didática clara."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_25",
+        "consultado_em": "2026-12-25",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=90JZy6ydEW8",
+          "https://arxiv.org/html/2512.02556"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed confirma título DeepSeek After V3 Lecture 1 e canal Vizuara.",
+            "url": "https://www.youtube.com/watch?v=90JZy6ydEW8",
+            "local": "oEmbed do YouTube",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Descrição e capítulos indicam exemplo de seis tokens e explicação do Lightning Indexer.",
+            "url": "https://www.youtube.com/watch?v=90JZy6ydEW8",
+            "local": "Descrição oficial, capítulos 11:27–21:36",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Artigo DeepSeek-V3.2 descreve seleção esparsa de chaves por indexador.",
+            "url": "https://arxiv.org/html/2512.02556",
+            "local": "Método do artigo",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "oEmbed, descrição e capítulos publicados pelo canal e artigo original consultados. Vídeo não assistido integralmente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_25",
+        "nota": 4.3,
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.5,
+          "utilidade": 4.5,
+          "atualidade": 4.5,
+          "clareza": 4.0
+        },
+        "justificativa": "Aula institucional com exemplo concreto de atenção esparsa e sequência didática clara."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_25",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "40bf32edd68b66f0a9b5ee10209f8f52c0564c960efd671e132c8af332c0220c"
+    },
+    {
+      "path": "src/content/videos/sCBU2lqtuFs.json",
+      "sha256": "4e760afa388667eac9e669731d83f97606d77cbfd32fefdb1636a0402a9a614b",
+      "pauta": {
+        "responsavel": "tech_research_25",
+        "justificativa": "Continuação com foco no treinamento do indexador, sustentada pelos capítulos e paper original."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_25",
+        "consultado_em": "2026-12-25",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=sCBU2lqtuFs",
+          "https://arxiv.org/html/2512.02556"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed confirma título DeepSeek After V3 Lecture 2 e canal Vizuara.",
+            "url": "https://www.youtube.com/watch?v=sCBU2lqtuFs",
+            "local": "oEmbed do YouTube",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Descrição e capítulos tratam do bloqueio de gradiente pelo top-k e da perda própria com demonstração PyTorch.",
+            "url": "https://www.youtube.com/watch?v=sCBU2lqtuFs",
+            "local": "Descrição oficial, capítulos 03:53–16:31",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "DeepSeek-V3.2 descreve indexador e objetivo de treinamento associado.",
+            "url": "https://arxiv.org/html/2512.02556",
+            "local": "Método do artigo",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "oEmbed, descrição e capítulos publicados pelo canal e artigo original consultados. Vídeo não assistido integralmente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_25",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.4,
+          "utilidade": 4.4,
+          "atualidade": 4.5,
+          "clareza": 3.8
+        },
+        "justificativa": "Continuação com foco no treinamento do indexador, sustentada pelos capítulos e paper original."
+      },
+      "publicacao": {
+        "responsavel": "editorial_round_25",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "e9f8f322b105694da090807e8797a2c47ed2b815217f87453d2de02102a2750c"
+    }
+  ]
+}

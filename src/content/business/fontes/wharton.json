@@ -8,10 +8,11 @@
   "hosts": [
     "knowledge.wharton.upenn.edu",
     "www.wharton.upenn.edu",
-    "wffi.wharton.upenn.edu"
+    "wffi.wharton.upenn.edu",
+    "gail.wharton.upenn.edu"
   ],
   "feed": "https://knowledge.wharton.upenn.edu/category/marketing/feed/",
-  "verificado_em": "2026-11-23",
+  "verificado_em": "2026-12-25",
   "status": "aprovado",
   "escopos": [
     "artigos",

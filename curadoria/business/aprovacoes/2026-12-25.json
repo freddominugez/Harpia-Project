@@ -1,0 +1,117 @@
+{
+  "data": "2026-12-25",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-25-wharton-agentes-compra-recomendacoes-instaveis.json",
+      "sha256": "b184ee7d642d27df042631804968504b9cadfb1afae5fcbc05b0c9e01087ce9c",
+      "pauta": "business_edit_07",
+      "verificacao": {
+        "responsavel": "business_edit_08",
+        "consultado_em": "2026-12-25",
+        "escopo": "Reportagem da Wharton e resumo técnico original GAIL consultados. Relatório SSRN integral e base bruta não auditados; resultados não representam compras reais.",
+        "evidencias": [
+          "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
+          "https://gail.wharton.upenn.edu/research-and-insights/technical-report-agentic-shopping/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Reportagem de Angie Basiouny foi publicada em 15 de dezembro de 2026.",
+            "url": "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
+            "local": "Cabeçalho, autoria e data",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Relatório técnico de Kumar e colegas tem data de 27 de agosto de 2026.",
+            "url": "https://gail.wharton.upenn.edu/research-and-insights/technical-report-agentic-shopping/",
+            "local": "Cabeçalho, autoria e data",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Experimento reporta cerca de 26 mil testes, seis modelos e 200 execuções por condição, com quatro modelos no estudo 5.",
+            "url": "https://gail.wharton.upenn.edu/research-and-insights/technical-report-agentic-shopping/",
+            "local": "How We Tested AI Shopping Agents",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Escolha simulada entre oito relógios varia com fontes, ordem, memória e chamadas de ferramentas.",
+            "url": "https://gail.wharton.upenn.edu/research-and-insights/technical-report-agentic-shopping/",
+            "local": "How We Tested e What We Manipulated",
+            "resultado": "qualificada"
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_edit_10",
+        "nota": 8.4,
+        "criterios": {
+          "rigor": 8.5,
+          "relevancia": 8.7,
+          "utilidade": 8.5,
+          "atualidade": 7.7,
+          "clareza": 8.6,
+          "conflitos": 8.5
+        },
+        "justificativa": "Experimento acadêmico original com método explícito e implicações úteis para varejo; a ficha limita a inferência ao cenário simulado."
+      },
+      "publicacao": "editorial_round_25",
+      "sha256_publicado": "8d1efd4040691ad2a3f34bf3dc1155050d158aad12a57fc6e253d5ee9f0d264e"
+    },
+    {
+      "path": "src/content/business/acervo/2026-12-25-hbr-incerteza-linguagem-persuasiva.json",
+      "sha256": "5b1a29b037e1f72aade07ba792defd78b298406e121e03157a9b6d38c9b91db0",
+      "pauta": "business_edit_07",
+      "verificacao": {
+        "responsavel": "business_edit_08",
+        "consultado_em": "2026-12-25",
+        "escopo": "Cabeçalho/resumo HBR, texto integral HBS e metadados do artigo científico consultados. Corpo HBR restrito; dados brutos não auditados.",
+        "evidencias": [
+          "https://hbr.org/2026/12/when-hedging-makes-marketing-language-more-persuasive",
+          "https://www.library.hbs.edu/working-knowledge/want-to-sound-more-convincing-admit-that-youre-not-sure",
+          "https://doi.org/10.1002/jcpy.70026"
+        ],
+        "alegacoes": [
+          {
+            "texto": "HBR republicou em 24 de dezembro texto de Avery Forman produzido pela HBS Working Knowledge.",
+            "url": "https://hbr.org/2026/12/when-hedging-makes-marketing-language-more-persuasive",
+            "local": "Cabeçalho e crédito HBS",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Texto HBS de 4 de dezembro descreve pesquisa de Demi Oba, Jonah Berger e Reihane Boghrati.",
+            "url": "https://www.library.hbs.edu/working-knowledge/want-to-sound-more-convincing-admit-that-youre-not-sure",
+            "local": "Cabeçalho e seção Hedging",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Autores analisaram 4,7 milhões de avaliações da Amazon e 55 expressões de incerteza; maior experimento citado reuniu 704 participantes.",
+            "url": "https://www.library.hbs.edu/working-knowledge/want-to-sound-more-convincing-admit-that-youre-not-sure",
+            "local": "Personal and likely statements",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Estudo acadêmico saiu no Journal of Consumer Psychology; associação nas avaliações não demonstra causalidade de vendas.",
+            "url": "https://doi.org/10.1002/jcpy.70026",
+            "local": "Metadados do artigo e limite de inferência",
+            "resultado": "qualificada"
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_edit_10",
+        "nota": 8,
+        "criterios": {
+          "rigor": 8,
+          "relevancia": 8.3,
+          "utilidade": 8.1,
+          "atualidade": 8.2,
+          "clareza": 8.2,
+          "conflitos": 7.5
+        },
+        "justificativa": "Republicação recente de pesquisa com estudo observacional e experimentos identificados; orientação de linguagem é apresentada com limites causais."
+      },
+      "publicacao": "editorial_round_25",
+      "sha256_publicado": "9249ef5b786135483da9be1a1b59f98e6b27d24c7fd96d3acb714f45fa59e5d0"
+    }
+  ]
+}

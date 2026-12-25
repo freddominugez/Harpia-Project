@@ -1,0 +1,28 @@
+{
+  "titulo": "Pesquisa da Wharton mostra instabilidade nas escolhas de agentes de compra",
+  "resumo": "Em cerca de 26 mil testes simulados com seis modelos, mudanças nas fontes, na ordem e na memória alteraram recomendações de relógios. O estudo não mede compras reais.",
+  "fonte": "wharton",
+  "url": "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
+  "tipo": "noticia",
+  "trilha": "consumidor",
+  "autores": "Angie Basiouny; pesquisa de Anushka Kumar, Lennart Meincke, Dan Shapiro, Lilach Mollick, Stefano Puntoni e Ethan Mollick",
+  "data": "2026-12-15",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Reportagem da Knowledge at Wharton e resumo técnico original do Wharton Generative AI Labs abertos em inglês. O relatório completo é oferecido por link externo; a revisão usou as páginas abertas.",
+  "evidencia": "O laboratório relata aproximadamente 26 mil testes com seis modelos, 200 execuções por condição e uma grade visual de oito relógios, variando fontes, ordem, memória e chamadas de ferramentas.",
+  "limites": "O cenário simula a escolha de um relógio de atividade sem preferências declaradas, com capturas de tela e temperatura 1,0. O experimento não observa compras reais, outros produtos ou estabilidade em todas as configurações de agentes.",
+  "status": "publicado",
+  "justificativa": "Fonte acadêmica aprovada e relatório original acessível, com método descrito e implicações úteis para varejo e consumidores; limites da simulação explicitados.",
+  "revisor": "business_edit_08",
+  "revisado_em": "2026-12-25",
+  "corpo": [
+    "A Knowledge at Wharton publicou em 15 de dezembro uma reportagem de Angie Basiouny sobre o relatório de Anushka Kumar e colegas do Wharton Generative AI Labs, divulgado em 27 de agosto. Os pesquisadores investigaram se agentes de compra baseados em modelos de linguagem mantêm a mesma escolha quando o contexto apresentado muda. A publicação de dezembro divulga um estudo anterior; não se trata de um experimento feito nesta semana.",
+    "Segundo o relatório original, foram aproximadamente 26 mil testes com seis modelos, em geral 200 execuções por condição. O agente escolhia um relógio de atividade numa grade de oito produtos, sem preferências informadas pelo usuário. Os pesquisadores acrescentaram capturas de fontes externas, mudaram a ordem de apresentação, incluíram uma memória de usuário e alteraram a forma de chamar ferramentas. As escolhas foram mais estáveis quando o agente via apenas a grade; a inclusão de contexto modificou as recomendações de maneira diferente entre modelos.",
+    "Para o varejo, o resultado sugere que a posição de um produto na recomendação pode depender de detalhes do percurso informacional do agente, além dos atributos do produto. Para o consumidor, uma resposta única pode esconder essa sensibilidade. O estudo não permite estimar o que agentes farão em todas as compras: usou um produto, estímulos em imagens, temperatura 1,0 e um cenário simulado, sem observar decisões de clientes reais."
+  ],
+  "referencias": [
+    "https://knowledge.wharton.upenn.edu/article/why-ai-shopping-agents-are-problematic/",
+    "https://gail.wharton.upenn.edu/research-and-insights/technical-report-agentic-shopping/"
+  ]
+}

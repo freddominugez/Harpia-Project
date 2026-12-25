@@ -1,0 +1,31 @@
+{
+  "titulo": "HBR repercute estudo sobre como expressar incerteza em recomendações",
+  "resumo": "Texto republicado pela Harvard Business Review resume pesquisa de Demi Oba, Jonah Berger e Reihane Boghrati sobre a linguagem de recomendações. A análise de 4,7 milhões de avaliações da Amazon encontra associações entre certas expressões de incerteza e utilidade percebida; experimentos complementares testam percepção e persuasão. Os achados não justificam prometer o mesmo efeito para toda marca ou público.",
+  "fonte": "hbr",
+  "url": "https://hbr.org/2026/12/when-hedging-makes-marketing-language-more-persuasive",
+  "tipo": "artigo",
+  "trilha": "marcas",
+  "autores": "Avery Forman; pesquisa de Demi Oba, Jonah Berger e Reihane Boghrati",
+  "data": "2026-12-24",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "HBR mostra cabeçalho e resumo, com corpo restrito; o texto integral original da HBS Working Knowledge, publicado em 4 de dezembro, foi consultado na página aberta.",
+  "evidencia": "A HBR identifica Avery Forman e a republicação do texto da HBS. A HBS descreve análise de 4,7 milhões de avaliações da Amazon e experimentos de percepção, incluindo um com 704 participantes; o artigo acadêmico foi publicado em julho de 2026.",
+  "limites": "As diferenças nas avaliações da Amazon são associações observacionais e não demonstram causalidade. Os experimentos medem percepção em cenários específicos; a transposição para textos de marcas, outros idiomas e conversas geradas por IA exige teste próprio. A página HBR é parcialmente fechada.",
+  "status": "publicado",
+  "justificativa": "Publicação executiva aprovada com texto original aberto na HBS, dados de pesquisa identificáveis e aplicação prática delimitada para comunicação de marcas.",
+  "revisor": "business_edit_08",
+  "revisado_em": "2026-12-25",
+  "corpo": [
+    "A Harvard Business Review republicou em 24 de dezembro um texto de Avery Forman produzido pela Harvard Business School Working Knowledge em 4 de dezembro. A reportagem examina o trabalho de Demi Oba, Jonah Berger e Reihane Boghrati, publicado no Journal of Consumer Psychology em julho de 2026. O corpo da HBR é parcialmente restrito, mas o original da HBS está aberto.",
+    "Os pesquisadores analisaram 4,7 milhões de avaliações da Amazon e 55 formas comuns de expressar incerteza. Segundo a HBS, expressões pessoais como ‘eu acho’ se associaram a uma fração um pouco maior de avaliações julgadas úteis que formulações impessoais. Em experimentos posteriores, participantes avaliaram frases específicas; no maior estudo citado, com 704 pessoas, formas pessoais e termos de maior probabilidade aumentaram medidas de persuasão em uma escala de sete pontos.",
+    "A leitura útil para equipes de marca é testar linguagem que reconheça incerteza sem ocultar a probabilidade e a autoria da recomendação. A associação em avaliações de clientes não prova que trocar uma expressão cause mais vendas. Experimentos com frases não estabelecem o mesmo efeito para toda empresa, idioma ou público; antes de aplicar a orientação, a equipe deve testar compreensão, confiança e resultado no seu contexto."
+  ],
+  "referencias": [
+    "https://hbr.org/2026/12/when-hedging-makes-marketing-language-more-persuasive",
+    "https://www.library.hbs.edu/working-knowledge/want-to-sound-more-convincing-admit-that-youre-not-sure"
+  ],
+  "evidencias_revisao": [
+    "https://doi.org/10.1002/jcpy.70026"
+  ]
+}

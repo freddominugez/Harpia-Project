@@ -9,7 +9,7 @@
     "O modelo é uma mistura de especialistas com 61 bilhões de parâmetros no total e 3,9 bilhões ativos por token. A página do modelo diz que ele fala mais de 100 idiomas e traduz fala para 195. Também clona vozes a partir de trechos de referência de até 240 segundos e cria vozes a partir de uma descrição em texto.",
     "A empresa publicou parte dos dados de treino com licença aberta, separada por família de licença, como CC0 e CC-BY, além de rótulos de transcrição que apontam para áudios hospedados por terceiros. É um passo menos comum em modelos de voz, que costumam sair sem informação sobre os dados.",
     "Os números de qualidade vêm da própria Zyphra. No teste ZTTS2-Eval, criado pela empresa, o ZONOS3-Small teria taxa de erro de palavras de 4,84% na média de 35 idiomas, a menor entre 23 sistemas comparados. Não há, nas fontes consultadas, avaliação independente desses resultados.",
-    "O modelo não roda num computador doméstico comum. A versão de 8 bits ocupa cerca de 65 GB em disco e pede uma placa NVIDIA H100 de 80 GB; a precisão completa pede duas. Para navegador, celular e notebook, a Zyphra recomenda o ZONOS3-Mini, lançado em novembro. Há suporte a vLLM-Omni e SGLang desde o primeiro dia e uma API paga da empresa."
+    "O modelo não roda num computador doméstico comum. A versão de 8 bits ocupa cerca de 65 GiB em disco e pede uma placa NVIDIA H100 de 80 GB; a precisão completa pede duas. Para navegador, celular e notebook, a Zyphra recomenda o ZONOS3-Mini, lançado em novembro. Há suporte a vLLM-Omni e SGLang desde o primeiro dia e uma API paga da empresa."
   ],
   "harpia": "Modelos de voz abertos ainda são raros, e este vem com licença Apache 2.0 e parte dos dados de treino publicada, o que permite estudar de onde vem o que ele aprendeu. A capacidade de clonar voz também reforça a importância de ensinar a desconfiar de áudios.",
   "fontes": [
@@ -24,7 +24,7 @@
       "url": "https://runtimewire.com/article/zyphra-zonos3-small-open-audio-model"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-25",
   "verificado_em": "2026-12-25",
