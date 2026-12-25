@@ -1,0 +1,42 @@
+{
+  "titulo": "Congresso cria comissão mista permanente para proteção de dados, inteligência artificial e segurança cibernética",
+  "resumo": "A Resolução nº 1/2026 do Congresso, publicada no Diário Oficial de 23/12, cria a CMCIBER, com 11 senadores e 11 deputados. Ainda não há data de instalação nem membros indicados.",
+  "data": "2026-12-23",
+  "categoria": "brasil",
+  "icone": "balanca",
+  "corpo": [
+    "O Congresso Nacional criou a Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética, a CMCIBER. O ato é a Resolução nº 1, de 2026, do Congresso, assinada em 21 de dezembro pelo presidente do Congresso, senador Davi Alcolumbre, e publicada no Diário Oficial da União de 23 de dezembro. Segundo o texto, a norma vale desde a publicação.",
+    "A resolução nasceu do Projeto de Resolução do Congresso nº 1, de 2024, apresentado em fevereiro de 2024 pelo senador Eduardo Gomes (PL-TO) e outros parlamentares. De acordo com a ficha de tramitação do Congresso, o substitutivo do relator, senador Laércio Oliveira (PP-SE), foi aprovado em sessão conjunta no dia 17 de dezembro de 2026.",
+    "A comissão terá 11 senadores, 11 deputados e igual número de suplentes. O texto lista 13 atribuições. Entre elas estão elaborar e analisar proposições sobre os três temas, apontar quais devem ter prioridade de tramitação, acompanhar e avaliar políticas públicas do governo federal nessas áreas, fazer audiências públicas e propor medidas, inclusive com comunicação ao Tribunal de Contas da União.",
+    "A presidência terá mandato de um ano e vai alternar entre Senado e Câmara. Na primeira e na terceira sessões legislativas de cada legislatura, o presidente será senador e o vice, deputado. A Mesa do Congresso fixa a divisão das vagas entre partidos e blocos, e os líderes têm dez dias para indicar os nomes; se não indicarem, o presidente do Congresso faz a designação.",
+    "Nenhuma das fontes consultadas informa quando a comissão será instalada nem quem vai compor o colegiado. A instalação depende das indicações e de uma reunião presidida pelo parlamentar mais idoso, que elege a mesa da comissão."
+  ],
+  "harpia": "O Congresso passa a ter um colegiado fixo para acompanhar IA, dados e segurança digital, com poder de priorizar projetos e fiscalizar o governo federal. Para o Harpya, é mais um lugar onde se decide como a IA será regulada no Brasil, e vale acompanhar quem vai ocupar as vagas e quais projetos a comissão escolherá.",
+  "fontes": [
+    {
+      "veiculo": "Congresso Nacional",
+      "titulo": "Projeto de Resolução do Congresso Nacional n° 1, de 2024",
+      "url": "https://www.congressonacional.leg.br/materias/pesquisa/-/materia/162284"
+    },
+    {
+      "veiculo": "Atlas Público (reprodução do Diário Oficial da União)",
+      "titulo": "RESOLUÇÃO Nº 1, DE 2026 - CN",
+      "url": "https://atlaspublico.com.br/regulacao/dou/resolucaon-1-de-2026-cn-1063835"
+    },
+    {
+      "veiculo": "Diário de Pernambuco, com Agência Senado",
+      "titulo": "Congresso cria comissão permanente sobre inteligência artificial e proteção de dados",
+      "url": "https://www.diariodepernambuco.com.br/brasil/2026/12/11732363-congresso-cria-comissao-permanente-sobre-inteligencia-artificial-e-protecao-de-dados.html"
+    },
+    {
+      "veiculo": "Jornal de Brasília",
+      "titulo": "Congresso cria comissão mista sobre proteção de dados e IA",
+      "url": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/congresso-cria-comissao-mista-sobre-protecao-de-dados-e-ia/"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-25",
+  "verificado_em": "2026-12-25",
+  "ordem": 999
+}

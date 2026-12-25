@@ -1,0 +1,37 @@
+{
+  "titulo": "Tencent publica os pesos do Hy4.1 flash, com 220 bilhões de parâmetros e licença que exige contrato de grandes provedores",
+  "resumo": "O Hy4.1 flash aceita texto e imagem e lê até 1 milhão de tokens. A licença deriva da Apache 2.0, mas cobra licença separada de quem vende acesso ao modelo e fatura mais de US$ 50 milhões.",
+  "data": "2026-12-24",
+  "categoria": "abertos",
+  "icone": "chip",
+  "corpo": [
+    "A Tencent publicou os pesos do Hy4.1 flash no Hugging Face, no ModelScope e no AtomGit, em duas versões: o modelo ajustado para instruções e uma versão quantizada em INT4. Segundo os metadados do Hugging Face, o repositório tencent/Hy4.1-flash foi criado em 22 de dezembro e recebeu a última atualização em 24 de dezembro de 2026. O modelo sucede o Hy4 flash, aberto em novembro.",
+    "A ficha técnica informa 220 bilhões de parâmetros no total, dos quais 64 bilhões são de uma tabela de n-gramas que a empresa chama de Engram, e cerca de 12 bilhões ativos por token. É um modelo de mistura de especialistas: cada token aciona 16 de 512 especialistas. Aceita texto e imagem, gera texto e tem contexto de até 1.048.576 tokens. Inclui ainda um pequeno modelo auxiliar de 0,85 bilhão de parâmetros para acelerar a geração.",
+    "Os resultados divulgados são da própria Tencent e não foram verificados por terceiros. A empresa afirma que o modelo acerta 74,9% das tarefas do OSWorld 2.1, teste de uso do computador, 6,8 pontos acima do Hy4 flash. Na tabela de testes do modelo base publicada no repositório, o Hy4.1 flash fica abaixo do Hy4 base, o modelo maior da família, em todas as linhas, e a empresa avisa que o formato das respostas pode ter distorcido algumas notas.",
+    "A licença se chama Tencent Hy License 1.0. O texto diz que deriva da Apache 2.0 com modificações e que não é a Apache 2.0. A diferença está na seção 10: quem oferece o modelo como serviço a terceiros, por API, precisa de uma licença escrita separada da Tencent se faturar mais de US$ 50 milhões em 12 meses ou se usar o modelo em produto com mais de 100 milhões de usuários ativos por mês. Uso apenas interno fica fora dessa exigência.",
+    "Rodar em casa continua fora de alcance para a maioria. O exemplo oficial de uso com vLLM serve a versão INT4 em oito placas de vídeo em paralelo. A Tencent indica receitas para vLLM e SGLang, e o repositório aponta uma versão em GGUF no perfil AngelSlim, nome do kit de compressão de modelos da Tencent."
+  ],
+  "harpia": "É mais um caso de pesos abertos com licença própria. O Hy4.1 flash pode ser baixado e modificado, mas grandes provedores que vendem acesso ao modelo dependem de contrato com a Tencent. Os números de desempenho ainda são só da empresa.",
+  "fontes": [
+    {
+      "veiculo": "GitHub (Tencent Hunyuan)",
+      "titulo": "Tencent-Hunyuan/Hy4.1-flash",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "Tencent Hy License, Version 1.0",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash/raw/main/LICENSE"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-25",
+  "verificado_em": "2026-12-25",
+  "ordem": 999
+}
