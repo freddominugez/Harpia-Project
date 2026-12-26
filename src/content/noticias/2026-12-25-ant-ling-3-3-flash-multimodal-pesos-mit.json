@@ -1,0 +1,32 @@
+{
+  "titulo": "Ant Group abre os pesos do Ling-3.3-flash, modelo de 560 bilhões de parâmetros que lê texto, imagem e vídeo, sob licença MIT",
+  "resumo": "O inclusionAI, laboratório do Ant Group, publicou o Ling-3.3-flash com 25 bilhões de parâmetros ativos por token e contexto de 1 milhão de tokens. Os ganhos divulgados são medidos pela própria equipe.",
+  "data": "2026-12-25",
+  "categoria": "abertos",
+  "icone": "chip",
+  "corpo": [
+    "O inclusionAI, laboratório de IA do Ant Group, publicou os pesos do Ling-3.3-flash no Hugging Face e no ModelScope. Segundo os metadados do Hugging Face, o repositório inclusionAI/Ling-3.3-flash foi criado em 24 de dezembro e atualizado em 25 de dezembro de 2026, sem acesso controlado. A ficha declara a licença MIT, que permite uso comercial, mas o repositório não traz um arquivo LICENSE separado com o texto.",
+    "O modelo sucede o Ling-3.2-flash, aberto no início de dezembro, e mantém a mesma escala: mistura de especialistas com 560 bilhões de parâmetros no total e 25 bilhões ativos por token. Cada token aciona 8 de 512 especialistas, distribuídos em 72 camadas. A diferença principal é que a versão 3.3 é multimodal desde o treino: aceita texto, imagem e vídeo, gera texto e lê até 1 milhão de tokens de contexto. O Hub contabiliza cerca de 564 bilhões de parâmetros nos arquivos publicados, a maior parte em FP8.",
+    "Os resultados são da equipe do inclusionAI e não foram conferidos por terceiros nesta ficha. A empresa afirma que o modelo marca 41 no Artificial Analysis Intelligence Index v5.1.1, 11 pontos acima do Ling-3.2-flash, e que a taxa de alucinação no teste AA-Omniscience caiu de 34,7% para 20,8%. A ficha também registra que a equipe corrigiu enunciados e regras de pontuação de parte das tarefas de dois testes, o SkillsBench e o Toolathlon, antes de medir.",
+    "Rodar o modelo em casa não é viável. As receitas oficiais para SGLang e vLLM usam oito placas de 141 GB, como H200 ou B200, ou quatro placas Blackwell da geração GB300. O Hub já lista 16 versões quantizadas feitas a partir dele, o que pode reduzir essa exigência, mas nenhuma delas foi avaliada pela equipe na ficha.",
+    "O repositório inclui um resumo do conteúdo de treino em PDF, separado da documentação técnica, e uma versão auxiliar para decodificação especulativa, o Ling-3.3-flash-dspark."
+  ],
+  "harpia": "Mostra um grande laboratório chinês mantendo a licença MIT de um lançamento para o outro, o que dá liberdade de uso maior do que as licenças próprias vistas nesta semana. Os números de desempenho ainda dependem de verificação independente.",
+  "fontes": [
+    {
+      "veiculo": "Hugging Face (inclusionAI)",
+      "titulo": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+    },
+    {
+      "veiculo": "newaimodels.org",
+      "titulo": "AI Model Releases December 2026, Verified Release Log",
+      "url": "https://newaimodels.org/releases/2026-12"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-26",
+  "verificado_em": "2026-12-26",
+  "ordem": 999
+}

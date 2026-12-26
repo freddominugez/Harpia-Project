@@ -1,0 +1,31 @@
+{
+  "titulo": "Equipe do vLLM Semantic Router abre o MOBIUS-1, modelo que responde perguntas fechadas com probabilidades, sob licença Apache 2.0",
+  "resumo": "O MOBIUS-1 tem cerca de 28,4 bilhões de parâmetros, lê texto, imagem, vídeo e PDF e devolve escolhas e notas sem gerar texto. Os resultados publicados são da própria equipe.",
+  "data": "2026-12-24",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A equipe do vLLM Semantic Router publicou no Hugging Face os pesos do MOBIUS-1, que ela chama de modelo de decisão. Em vez de escrever respostas, ele recebe um conteúdo e uma lista de perguntas fechadas e devolve, para cada uma, a opção escolhida e a probabilidade de cada alternativa. Segundo os metadados do Hub, o repositório vllm-sr/mobius-1 foi criado em 22 de dezembro de 2026 e não tem acesso controlado. A licença é a Apache 2.0, que permite uso comercial.",
+    "A ficha informa cerca de 28,4 bilhões de parâmetros: 26,51 bilhões no modelo de linguagem, mais o módulo de visão e uma camada final pequena, de 1,7 milhão de parâmetros, no lugar da que gera palavras. O modelo lê texto, imagens, vídeos de até 10 minutos e PDFs de até 50 páginas. Os tipos básicos de pergunta são escolha entre opções, sim ou não e nota em níveis. Extensões opcionais extraem campos, marcam trechos, conferem se uma resposta tem apoio na fonte e localizam objetos em imagens e vídeos.",
+    "Os números são da própria equipe. Ela afirma 74,02 pontos no conjunto público do Jev Decision Index, edição 0.3, medido numa metade separada do teste, e 95,14% de acerto no Decision Bench, primeiro lugar entre 62 execuções no placar de 24 de dezembro. A ficha diz que essa medição foi feita pela equipe, com a ferramenta do próprio placar, pela API do projeto, e que a nota oficial do placar substituirá a sua quando sair.",
+    "A ficha lista limites conhecidos: a marcação de trechos pode falhar com datas e horários em certos formatos, em documentos longos e em tabelas densas, e a extração pode escolher o valor errado quando há vários parecidos, como os itens de uma nota fiscal. A versão em BF16 pede uma placa de vídeo com cerca de 64 GB de memória. Há também versões em FP8 e INT4 e uma API gratuita mediante cadastro."
+  ],
+  "harpia": "Modelos que devolvem probabilidades em vez de texto ajudam a ver quanto uma decisão automática é incerta, um ponto central do letramento em IA. A ficha é honesta sobre limites, mas o desempenho ainda não foi medido por terceiros.",
+  "fontes": [
+    {
+      "veiculo": "Hugging Face (vLLM Semantic Router)",
+      "titulo": "vllm-sr/mobius-1",
+      "url": "https://huggingface.co/vllm-sr/mobius-1"
+    },
+    {
+      "veiculo": "newaimodels.org",
+      "titulo": "AI Model Releases December 2026, Verified Release Log",
+      "url": "https://newaimodels.org/releases/2026-12"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-26",
+  "verificado_em": "2026-12-26",
+  "ordem": 999
+}
