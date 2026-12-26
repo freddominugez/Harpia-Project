@@ -1,0 +1,28 @@
+{
+  "titulo": "Pesquisa da McKinsey mostra alta na percepção de risco tecnológico",
+  "resumo": "Pesquisa da McKinsey com 849 participantes em 83 países registra aumento de 10% para 20% na parcela que vê disrupção tecnológica como risco global de curto prazo. São percepções.",
+  "fonte": "mckinsey",
+  "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+  "tipo": "noticia",
+  "trilha": "estrategia",
+  "autores": "Arvind Govindarajan, Shubham Singhal, Jeffrey Condon e Krzysztof Kwiatkowski",
+  "data": "2026-12-18",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Pesquisa e tabelas publicadas integralmente na página da McKinsey, em inglês; respostas individuais e base bruta não foram auditadas pelo Harpya.",
+  "evidencia": "Survey online de 23 de novembro a 2 de dezembro de 2026, 849 participantes de 83 países, ponderada por país e sua parcela do PIB regional em paridade de poder de compra. A tabela compara percepção de risco tecnológico de setembro e dezembro.",
+  "limites": "A pesquisa mede opiniões de uma amostra de executivos e outros respondentes, não a ocorrência de disrupções nem seu efeito causal no PIB. A pergunta sobre prioridade de investimentos em IA se refere aos participantes do setor privado. A McKinsey vende serviços de consultoria relacionados ao tema.",
+  "status": "publicado",
+  "justificativa": "Fonte institucional aprovada, amostra, datas e método de ponderação declarados, tema relevante para estratégia empresarial e conclusão limitada à percepção dos respondentes.",
+  "revisor": "business_edit_13",
+  "revisado_em": "2026-12-26",
+  "corpo": [
+    "A McKinsey publicou em 18 de dezembro uma edição de sua pesquisa sobre condições econômicas. A coleta online ocorreu de 23 de novembro a 2 de dezembro e reuniu 849 participantes de 83 países, de setores e funções distintos. A consultoria informa que ponderou as respostas pelo país e pela participação dele no PIB regional, em paridade de poder de compra. O Harpya examinou o relatório e suas tabelas, sem acesso às respostas individuais.",
+    "Na pergunta sobre os maiores riscos ao crescimento global nos próximos 12 meses, 20% citaram disrupções tecnológicas em dezembro, ante 10% na rodada de setembro. A categoria chegou pela primeira vez ao grupo dos cinco riscos mais citados desde que entrou na pesquisa, em março de 2024. Os dados mostram uma mudança na percepção dos respondentes; não medem quantas interrupções ocorreram nem demonstram que a IA causou a mudança.",
+    "Entre os respondentes do setor privado, 48% disseram que investimento em IA é uma das prioridades das lideranças de suas empresas, ante 40% em junho. Esse percentual não se refere à amostra completa dos 849 participantes. Geopolítica e preço da energia continuaram entre os riscos globais mais citados, segundo a mesma pesquisa.",
+    "Para uma equipe de estratégia, os resultados são um sinal para testar a exposição da empresa a falhas tecnológicas e o retorno dos projetos de IA com indicadores próprios. A amostra representa respostas à pesquisa, não todas as empresas ou países. A publicação é da própria McKinsey, que também presta consultoria empresarial."
+  ],
+  "referencias": [
+    "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook"
+  ]
+}

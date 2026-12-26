@@ -1,0 +1,27 @@
+{
+  "titulo": "Estudo em biofármacos associa aquisições a menor promoção e preços maiores",
+  "resumo": "Comentário da American Marketing Association apresenta pesquisa de Vardit Landsman e Stefan Stremersch sobre 73 fusões ou aquisições e 375 medicamentos de marca. No setor estudado, empresas compradoras reduziram a promoção dos produtos adquiridos e elevaram preços após os negócios. O artigo original é restrito e os dados são proprietários; os resultados não devem ser transportados a outros mercados sem exame próprio.",
+  "fonte": "ama",
+  "url": "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/",
+  "tipo": "artigo",
+  "trilha": "gestao",
+  "autores": "Lalitha Namrata Manchiraju e Narek Grigorian; pesquisa de Vardit Landsman e Stefan Stremersch",
+  "data": "2026-11-05",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Comentário e entrevista da AMA abertos em inglês. O artigo científico publicado online em 9/10/2025 no Journal of Marketing Research, DOI 10.1177/00222437251389509, tem texto integral restrito; dados brutos proprietários não foram acessados.",
+  "evidencia": "A AMA resume uma amostra de 73 negócios de fusão ou aquisição e 375 medicamentos de marca no setor biofarmacêutico; relata redução de promoção e aumento de preço após a aquisição. O texto entrevista os autores sobre mecanismos e limites.",
+  "limites": "O Harpya não auditou os dados proprietários nem o texto integral do estudo científico. Mudanças posteriores ao negócio não isolam por si só seu efeito causal. Preços, regras e canais de promoção de medicamentos tornam o setor pouco comparável a outros mercados; a entrevista e o resumo da AMA não substituem o método completo.",
+  "status": "publicado",
+  "justificativa": "Fonte acadêmica aprovada e pesquisa identificada com amostra e DOI, útil para discutir integração comercial após aquisições, com limite explícito de acesso e generalização.",
+  "revisor": "business_edit_13",
+  "revisado_em": "2026-12-26",
+  "corpo": [
+    "A American Marketing Association publicou em 5 de novembro um comentário de Lalitha Namrata Manchiraju e Narek Grigorian sobre pesquisa de Vardit Landsman e Stefan Stremersch no Journal of Marketing Research, publicada em 2025. O trabalho examina decisões de marketing posteriores a fusões e aquisições no setor biofarmacêutico. A ficha do Harpya usa o comentário e a entrevista abertos da AMA; o texto integral do artigo científico é restrito.",
+    "A amostra relatada pela AMA reúne 73 negócios e 375 medicamentos de marca. Depois das aquisições, as empresas compradoras tenderam a reduzir os gastos de promoção dos produtos adquiridos e a elevar seus preços. A publicação afirma que a estratégia de combinar menos promoção com preço maior apareceu em 54% dos medicamentos da amostra. Os valores agregados e a interpretação da eficácia promocional vêm dos autores e não foram recalculados pelo Harpya.",
+    "Para gestores, o caso sugere examinar separadamente orçamento promocional, preço, capacidades comerciais da compradora e efeitos sobre clientes após uma aquisição. A sequência temporal observada não basta para atribuir causalidade ao negócio sem conhecer o desenho completo do estudo. Os dados são proprietários e o mercado de medicamentos tem regras e canais particulares; a conclusão não autoriza repetir a estratégia em qualquer setor."
+  ],
+  "referencias": [
+    "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/"
+  ]
+}

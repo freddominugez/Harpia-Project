@@ -1,0 +1,259 @@
+{
+  "data": "2026-12-26",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-25-ant-ling-3-3-flash-multimodal-pesos-mit.json",
+      "sha256": "64f27b4c3bd93a99fd3ffc8c30d722c2d4a4bc0423f72f5a1dcc444b8231bebc",
+      "pauta": {
+        "responsavel": "tech_research_26",
+        "justificativa": "Pesos multimodais com arquitetura e licença declaradas no cadastro primário; benchmarks da equipe claramente atribuídos."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_26",
+        "consultado_em": "2026-12-26",
+        "evidencias": [
+          "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Ficha e metadados do Hub declaram 560 bilhões de parâmetros totais, 25 bilhões ativos, licença MIT e acesso não controlado.",
+            "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+            "local": "Model card e metadados do Hub",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Modelo usa 8 de 512 especialistas em 72 camadas e aceita texto, imagem e vídeo com contexto anunciado de 1 milhão de tokens.",
+            "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+            "local": "Model card, arquitetura",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Índice 41 e redução de 34,7% para 20,8% em AA-Omniscience são resultados divulgados pela própria equipe.",
+            "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+            "local": "Model card, avaliações",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Ficha original e metadados do Hub consultados; licença MIT consta no metadado, sem arquivo LICENSE separado. Números de desempenho são do inclusionAI, sem teste independente; data do cadastro corresponde à criação verificável do repositório no Hub."
+      },
+      "selecao": {
+        "responsavel": "tech_select_26",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 3.7,
+          "relevancia": 4.5,
+          "utilidade": 4.1,
+          "atualidade": 4.8,
+          "clareza": 4.0
+        },
+        "justificativa": "Pesos multimodais com arquitetura e licença declaradas no cadastro primário; benchmarks da equipe claramente atribuídos."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_26",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "ea7f6be07604a47fa0fff2308f9045f14cbdce60c348418514cec11ebce733e0"
+    },
+    {
+      "path": "src/content/noticias/2026-12-24-vllm-sr-mobius-1-modelo-de-decisao-apache.json",
+      "sha256": "e121dad1c8f9a0ec916238ab3104209b6644a6f0255b794b030a875126385814",
+      "pauta": {
+        "responsavel": "tech_research_26",
+        "justificativa": "Modelo de decisão aberto com interface probabilística e limitações documentadas; distinguir equipe Semantic Router do núcleo vLLM."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_26",
+        "consultado_em": "2026-12-26",
+        "evidencias": [
+          "https://huggingface.co/vllm-sr/mobius-1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Ficha declara 28,4 bilhões de parâmetros, entrada de texto, imagem, vídeo de até dez minutos e PDF de até cinquenta páginas.",
+            "url": "https://huggingface.co/vllm-sr/mobius-1",
+            "local": "Model card, modelo e formatos",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Modelo devolve opções e probabilidades para perguntas fechadas, sem geração de texto livre.",
+            "url": "https://huggingface.co/vllm-sr/mobius-1",
+            "local": "Model card, interface",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Jev 74,02 e Decision Bench 95,14% são medições da própria equipe, ainda pendentes de nota oficial do placar.",
+            "url": "https://huggingface.co/vllm-sr/mobius-1",
+            "local": "Model card, resultados e ressalvas",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Repositório declara licença Apache 2.0 e lista limites de span/extract.",
+            "url": "https://huggingface.co/vllm-sr/mobius-1",
+            "local": "Metadados e Known limitations",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Model card e metadados do Hub consultados. Apache 2.0 e acesso aberto conferidos; benchmarks Jev e Decision Bench são medições da equipe, sem comparação independente. Data do cadastro corresponde à criação verificável do repositório no Hub."
+      },
+      "selecao": {
+        "responsavel": "tech_select_26",
+        "nota": 4.0,
+        "criterios": {
+          "rigor": 3.5,
+          "relevancia": 4.3,
+          "utilidade": 4.0,
+          "atualidade": 4.5,
+          "clareza": 3.8
+        },
+        "justificativa": "Modelo de decisão aberto com interface probabilística e limitações documentadas; distinguir equipe Semantic Router do núcleo vLLM."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_26",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "0c4840b82f6bfb3b0c1ce840ae25a9cde4a92d68fb6557ac33e01dbb0d26a071"
+    },
+    {
+      "path": "src/content/artigos/2026-keys-before-queries-predicting-key-importance-for.json",
+      "sha256": "344913b38d991f014f9927719e2c46db1176fc55030d212e64e6d8da1b8fb289",
+      "pauta": {
+        "responsavel": "tech_research_26",
+        "justificativa": "Estudo experimental de prefetch KV com medidas e limites úteis a quem estuda inferência longa."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_26",
+        "consultado_em": "2026-12-26",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.40067"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Fream, Cho, Beckmann e Lucia apresentam Predictive Sparse Attention para antecipar chaves importantes da próxima camada.",
+            "url": "https://arxiv.org/abs/2612.40067",
+            "local": "Resumo e método do preprint",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Autores relatam 1,6× de vazão em H100 com Gemma 4 31B e contexto 32K contra atenção densa com KV na GPU.",
+            "url": "https://arxiv.org/abs/2612.40067",
+            "local": "Resumo e resultados experimentais",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Preprint original e metadados consultados. Autores relatam 1,6× em configuração específica H100/Gemma 4 31B/32K; não houve reprodução nem revisão por pares confirmada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_26",
+        "nota": 4.4,
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.7,
+          "utilidade": 4.5,
+          "atualidade": 4.8,
+          "clareza": 3.9
+        },
+        "justificativa": "Estudo experimental de prefetch KV com medidas e limites úteis a quem estuda inferência longa."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_26",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "1b6e10a5f74693ec06aef453c18079d23efc0108b270d5dc064df3d004b4e48f"
+    },
+    {
+      "path": "src/content/artigos/2026-knit-recovering-the-passage-that-top-k-truncation.json",
+      "sha256": "6f866fc63eb6a6f51c0f6cde7d8a1ab860719efc2b0b4bf0245773982661a924",
+      "pauta": {
+        "responsavel": "tech_research_26",
+        "justificativa": "Método sem treinamento para recuperar passagens omitidas pelo top-k em RAG, distinto das pautas recentes de eficiência de atenção."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_26",
+        "consultado_em": "2026-12-26",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.30020"
+        ],
+        "alegacoes": [
+          {
+            "texto": "KNIT propõe recuperar passagens que o truncamento top-k deixa fora de cadeias de evidência multi-hop, sem treinamento adicional.",
+            "url": "https://arxiv.org/abs/2612.30020",
+            "local": "Resumo e proposta do preprint",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Autores relatam melhora de completude da cadeia em 25 combinações pipeline/corpus, com significância em 23 delas.",
+            "url": "https://arxiv.org/abs/2612.30020",
+            "local": "Resumo e resultados",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Preprint original de Lyu, Liu e Qu consultado. Comparações de 25 combinações são dos autores; não houve reprodução, acesso aos corpora completos ou revisão por pares confirmada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_26",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.5,
+          "utilidade": 4.3,
+          "atualidade": 4.0,
+          "clareza": 4.0
+        },
+        "justificativa": "Método sem treinamento para recuperar passagens omitidas pelo top-k em RAG, distinto das pautas recentes de eficiência de atenção."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_26",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "21023a3e35a0681cda89bb53df948240ab2765ddb74b7e5c0affd50f6663f176"
+    },
+    {
+      "path": "src/content/videos/wfnGOIHdK6w.json",
+      "sha256": "3ee076cfaa8176c21a7db5c76e95691b1cbc6b78f5fa2914d52fcb0896985f58",
+      "pauta": {
+        "responsavel": "tech_research_26",
+        "justificativa": "Apresentação institucional de engenharia de kernels de inferência, com descrição suficiente e metadados oEmbed confirmados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_26",
+        "consultado_em": "2026-12-26",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=wfnGOIHdK6w"
+        ],
+        "alegacoes": [
+          {
+            "texto": "oEmbed do YouTube confirma título e canal PyTorch Foundation para a palestra de J. Choi.",
+            "url": "https://www.youtube.com/watch?v=wfnGOIHdK6w",
+            "local": "Metadados públicos oEmbed",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Descrição institucional apresenta Helion e megakernels para inferência, com integração citada a SGLang e vLLM.",
+            "url": "https://www.youtube.com/watch?v=wfnGOIHdK6w",
+            "local": "Descrição publicada pelo canal",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "oEmbed confirmou título e PyTorch Foundation; a descrição institucional sustenta o resumo Helion, megakernels, SGLang e vLLM. A página não publicou capítulos. Vídeo não assistido integralmente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_26",
+        "nota": 4.0,
+        "criterios": {
+          "rigor": 3.8,
+          "relevancia": 4.3,
+          "utilidade": 4.1,
+          "atualidade": 3.7,
+          "clareza": 4.1
+        },
+        "justificativa": "Apresentação institucional de engenharia de kernels de inferência, com descrição suficiente e metadados oEmbed confirmados."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_26",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "cbdc5f013eca4cf35e44ca1f06d49a27cfb10988050c58d3c706ed6c78fdeabc"
+    }
+  ]
+}

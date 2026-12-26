@@ -1,7 +1,7 @@
 {
   "titulo": "Equipe do vLLM Semantic Router abre o MOBIUS-1, modelo que responde perguntas fechadas com probabilidades, sob licença Apache 2.0",
   "resumo": "O MOBIUS-1 tem cerca de 28,4 bilhões de parâmetros, lê texto, imagem, vídeo e PDF e devolve escolhas e notas sem gerar texto. Os resultados publicados são da própria equipe.",
-  "data": "2026-12-24",
+  "data": "2026-12-22",
   "categoria": "abertos",
   "icone": "codigo",
   "corpo": [
@@ -16,14 +16,9 @@
       "veiculo": "Hugging Face (vLLM Semantic Router)",
       "titulo": "vllm-sr/mobius-1",
       "url": "https://huggingface.co/vllm-sr/mobius-1"
-    },
-    {
-      "veiculo": "newaimodels.org",
-      "titulo": "AI Model Releases December 2026, Verified Release Log",
-      "url": "https://newaimodels.org/releases/2026-12"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-26",
   "verificado_em": "2026-12-26",

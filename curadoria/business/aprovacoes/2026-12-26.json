@@ -1,0 +1,114 @@
+{
+  "data": "2026-12-26",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-26-mckinsey-risco-tecnologico-prioridade-ia.json",
+      "verificacao": {
+        "responsavel": "business_edit_13",
+        "consultado_em": "2026-12-26",
+        "escopo": "Survey e tabelas originais da McKinsey conferidos; opiniões de respondentes, não eventos observados. Amostra e ponderação declaradas; sem acesso a respostas individuais e sem inferência causal.",
+        "evidencias": [
+          "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Artigo de 18 de dezembro de 2026 assinado por Arvind Govindarajan, Shubham Singhal, Jeffrey Condon e Krzysztof Kwiatkowski.",
+            "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e autoria do relatório."
+          },
+          {
+            "texto": "Pesquisa online entre 23 de novembro e 2 de dezembro com 849 respostas de 83 países, ponderadas por país e participação no PIB regional em paridade de poder de compra.",
+            "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+            "resultado": "confirmada",
+            "local": "Nota metodológica do levantamento, logo após Key takeaways."
+          },
+          {
+            "texto": "A parcela que citou disrupção tecnológica como risco ao crescimento global nos próximos doze meses passou de 10% em setembro para 20% em dezembro.",
+            "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+            "resultado": "qualificada",
+            "local": "Seção A growing focus on technology’s potential economic effects e Exhibit 1; mede percepção."
+          },
+          {
+            "texto": "Entre participantes do setor privado, 48% citam investimento em IA como prioridade da liderança, ante 40% em junho.",
+            "url": "https://www.mckinsey.com/mgi/our-research/economic-conditions-outlook",
+            "resultado": "qualificada",
+            "local": "Parágrafo após Exhibit 3; base restrita a respondentes privados."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_edit_14",
+        "nota": 8.1,
+        "justificativa": "Pesquisa recente de fonte aprovada oferece sinal útil para planejamento empresarial, com tamanho da amostra, período, método e limites de percepção explícitos.",
+        "criterios": {
+          "rigor": 7.7,
+          "relevancia": 8.6,
+          "utilidade": 8.1,
+          "atualidade": 9.2,
+          "clareza": 8.7,
+          "conflitos": 7
+        }
+      },
+      "sha256": "873d0d2476245d2cfedb1a9a5d690199b42be540a070df89b6c43720f1486801",
+      "sha256_publicado": "44668996110f8173646f4df92512835406f4964295232df3f601061a821d1c6c",
+      "pauta": "business_edit_12",
+      "publicacao": "business_edit_15"
+    },
+    {
+      "path": "src/content/business/acervo/2026-12-26-ama-fusoes-marketing-biofarma.json",
+      "verificacao": {
+        "responsavel": "business_edit_13",
+        "consultado_em": "2026-12-26",
+        "escopo": "Comentário e entrevista originais da AMA consultados. Estudo científico identificado por DOI, mas texto integral restrito e dados proprietários inacessíveis; síntese limita-se à divulgação, sem atribuição causal ou extrapolação setorial.",
+        "evidencias": [
+          "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Comentário da American Marketing Association publicado em 5 de novembro de 2026, assinado por Lalitha Namrata Manchiraju e Narek Grigorian.",
+            "url": "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e assinatura da página da AMA."
+          },
+          {
+            "texto": "A divulgação atribui a pesquisa no Journal of Marketing Research a Vardit Landsman e Stefan Stremersch e informa amostra de 73 negócios e 375 medicamentos de marca.",
+            "url": "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/",
+            "resultado": "confirmada",
+            "local": "Abertura e primeiro bloco de resultados da AMA."
+          },
+          {
+            "texto": "Segundo a AMA, empresas adquirentes reduziram promoção e elevaram preços dos medicamentos adquiridos; a combinação ocorreu em 54% dos produtos da amostra.",
+            "url": "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/",
+            "resultado": "qualificada",
+            "local": "Resumo dos achados e proporção divulgada pela AMA; dados e artigo integral não auditados."
+          },
+          {
+            "texto": "A entrevista reconhece que a comparação com produtos paralelos da própria compradora não foi testada diretamente.",
+            "url": "https://www.ama.org/2026/11/05/less-spending-higher-revenue-how-mergers-and-acquisitions-affect-marketing-decisions-in-the-biopharma-industry/",
+            "resultado": "confirmada",
+            "local": "Pergunta e resposta dos autores sobre marcas já pertencentes à adquirente."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_edit_14",
+        "nota": 7.7,
+        "justificativa": "Pesquisa acadêmica identificada e divulgada por fonte aprovada, útil para decisões de integração comercial após aquisições, com acesso restrito, dados proprietários e limites de generalização declarados.",
+        "criterios": {
+          "rigor": 7.2,
+          "relevancia": 8,
+          "utilidade": 7.7,
+          "atualidade": 7.4,
+          "clareza": 8.4,
+          "conflitos": 7.5
+        }
+      },
+      "sha256": "a43590152615603d92a17e144ca14e28dc101094d22b5edc95bcc53773302ca2",
+      "sha256_publicado": "e736dec89688df55883e8681e788fc92f6f4a8a9c1fdad740c70bb55060693d8",
+      "pauta": "business_edit_12",
+      "publicacao": "business_edit_15"
+    }
+  ]
+}
