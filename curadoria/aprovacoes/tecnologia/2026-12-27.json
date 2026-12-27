@@ -14,7 +14,9 @@
         "consultado_em": "2026-12-27",
         "evidencias": [
           "https://models.bggpt.ai/blog/bggpt-4-release-en/",
-          "https://bnrnews.bg/en/post/575439/insait-releases-bggpt-4-for-free-use-by-businesses-and-institutions"
+          "https://bnrnews.bg/en/post/575439/insait-releases-bggpt-4-for-free-use-by-businesses-and-institutions",
+          "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B",
+          "https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B"
         ],
         "alegacoes": [
           {
@@ -40,9 +42,21 @@
             "url": "https://bnrnews.bg/en/post/575439/insait-releases-bggpt-4-for-free-use-by-businesses-and-institutions",
             "local": "Reportagem de 21 de dezembro",
             "resultado": "confirmada"
+          },
+          {
+            "texto": "O repositório oficial BgGPT-4-Q3.8-27B está público e declara licença Apache 2.0.",
+            "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-Q3.8-27B",
+            "local": "Model card e metadados de licença no Hugging Face.",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O repositório oficial BgGPT-4-G4-31B está público e declara licença Apache 2.0.",
+            "url": "https://huggingface.co/INSAIT-Institute/BgGPT-4-G4-31B",
+            "local": "Model card e metadados de licença no Hugging Face.",
+            "resultado": "confirmada"
           }
         ],
-        "escopo": "Blog primário INSAIT, repositórios oficiais dos pesos e notícia BNR consultados. Licença Apache 2.0 declarada no blog e metadados dos modelos no Hugging Face. Avaliação é do próprio INSAIT, alguns benchmarks agentivos/programação são pequenos, sem reprodução independente."
+        "escopo": "Blog primário INSAIT, repositórios oficiais dos pesos e notícia BNR consultados. Licença Apache 2.0 declarada no blog e metadados dos modelos no Hugging Face. Avaliação é do próprio INSAIT, alguns benchmarks agentivos/programação são pequenos, sem reprodução independente. Repositórios oficiais dos dois modelos no Hugging Face reabertos para conferir disponibilidade e licença."
       },
       "selecao": {
         "responsavel": "tech_select_27",
