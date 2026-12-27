@@ -1,0 +1,172 @@
+{
+  "data": "2026-12-27",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-21-insait-bggpt-4-bulgaro-pesos-apache.json",
+      "sha256": "f2582ecdc63f44f4e3c22e10c2680c6cea18eace5e84862f500e29ed4142891c",
+      "pauta": {
+        "responsavel": "tech_research_27",
+        "justificativa": "Lançamento institucional de dois pesos búlgaros permissivos, relevante à adaptação para línguas locais; métricas internas com limites declarados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_27",
+        "consultado_em": "2026-12-27",
+        "evidencias": [
+          "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+          "https://bnrnews.bg/en/post/575439/insait-releases-bggpt-4-for-free-use-by-businesses-and-institutions"
+        ],
+        "alegacoes": [
+          {
+            "texto": "INSAIT divulgou em 21 de dezembro dois modelos BgGPT 4 derivados de Qwen 3.8 e Gemma 4, sob Apache 2.0.",
+            "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+            "local": "Abertura e seção What is new",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A suíte búlgara do instituto relata médias 69,3 e 62,7 versus 48,6 e 51,9 das bases.",
+            "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+            "local": "Tabela dos doze benchmarks em búlgaro",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "O blog declara 262.144 tokens de contexto e versões quantizadas de aproximadamente 10 a 34 GB.",
+            "url": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
+            "local": "Tabela de modelos e quantização",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "BNR relata o anúncio do ministério búlgaro e a distribuição gratuita para empresas e instituições.",
+            "url": "https://bnrnews.bg/en/post/575439/insait-releases-bggpt-4-for-free-use-by-businesses-and-institutions",
+            "local": "Reportagem de 21 de dezembro",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Blog primário INSAIT, repositórios oficiais dos pesos e notícia BNR consultados. Licença Apache 2.0 declarada no blog e metadados dos modelos no Hugging Face. Avaliação é do próprio INSAIT, alguns benchmarks agentivos/programação são pequenos, sem reprodução independente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_27",
+        "nota": 4.1,
+        "criterios": {
+          "rigor": 3.7,
+          "relevancia": 4.4,
+          "utilidade": 4.3,
+          "atualidade": 4.1,
+          "clareza": 4.0
+        },
+        "justificativa": "Lançamento institucional de dois pesos búlgaros permissivos, relevante à adaptação para línguas locais; métricas internas com limites declarados."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_27",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "563cfaff805d79c4c371ba7fbfc9a1cbfa998f2ccdc608d2299ec4b183dbefdb"
+    },
+    {
+      "path": "src/content/artigos/2026-triad-a-tri-mode-autoregressive-diffusion-language.json",
+      "sha256": "377e255133033e36b143a67fb9b7550f50ac5d7a6c84158389ac12b0113e3614",
+      "pauta": {
+        "responsavel": "tech_research_27",
+        "justificativa": "Preprint experimental distinto da curadoria recente, útil para entender modo autorregressivo e difusão; resultados restritos às condições dos autores."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_27",
+        "consultado_em": "2026-12-27",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.29567"
+        ],
+        "alegacoes": [
+          {
+            "texto": "TriAD de Liu e coautores combina modos autorregressivo, difusão e híbrido sobre backbone Qwen3-8B congelado.",
+            "url": "https://arxiv.org/abs/2612.29567",
+            "local": "Resumo e seção Method",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Autores relatam 5,47 vezes de aceleração apenas na etapa de decodificação em H200, lote um.",
+            "url": "https://arxiv.org/abs/2612.29567",
+            "local": "Resultados de inferência",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "A média de oito tarefas de difusão é 70,7, contra 69,9 de Nemotron, enquanto o AR original é 73,5.",
+            "url": "https://arxiv.org/abs/2612.29567",
+            "local": "Tabelas de benchmarks",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Preprint arXiv v2 consultado; métricas são dos autores em uma H200 e lote um. Não houve reprodução nem revisão por pares confirmada; comparação de tokens de treino não equivale a custo total."
+      },
+      "selecao": {
+        "responsavel": "tech_select_27",
+        "nota": 4.24,
+        "criterios": {
+          "rigor": 3.9,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.2,
+          "clareza": 4.0
+        },
+        "justificativa": "Preprint experimental distinto da curadoria recente, útil para entender modo autorregressivo e difusão; resultados restritos às condições dos autores."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_27",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "7ff5e46a6d9cf6e16350d9c96773855bfbbe0539720b79440eb23824ab8386cf"
+    },
+    {
+      "path": "src/content/artigos/2026-thinking-fast-when-you-have-no-time-training-reaso.json",
+      "sha256": "ca6840fc788d2c6f59a02b96b6cc9cd46b9beb9b4ab262d1cd2d877ea6d76817",
+      "pauta": {
+        "responsavel": "tech_research_27",
+        "justificativa": "Preprint sobre orçamento compartilhado de raciocínio com medidas concretas de economia de tokens, útil à operação de agentes."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_27",
+        "consultado_em": "2026-12-27",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.29871"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Maheshwari, Corrado e Hanna treinam modelos de matemática por PPO sob orçamento conjunto de cinco questões.",
+            "url": "https://arxiv.org/abs/2612.29871",
+            "local": "Resumo, método e identificação de autores",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Autores relatam aproximadamente 50% e 35% menos tokens nos quizzes GSM8K e Math com acurácia comparável.",
+            "url": "https://arxiv.org/abs/2612.29871",
+            "local": "Resultados dos quizzes",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Resultados são em matemática e modelos de 1,5 a 3 bilhões de parâmetros; tokens não medem tempo ou energia.",
+            "url": "https://arxiv.org/abs/2612.29871",
+            "local": "Experimentos e limitações",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Preprint original arXiv consultado; resultados não reproduzidos e restritos a matemática/modelos pequenos. Economia de tokens não prova igual economia de latência ou energia; aceite de conferência não confirmado independentemente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_27",
+        "nota": 4.28,
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.5,
+          "utilidade": 4.5,
+          "atualidade": 4.0,
+          "clareza": 4.2
+        },
+        "justificativa": "Preprint sobre orçamento compartilhado de raciocínio com medidas concretas de economia de tokens, útil à operação de agentes."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_27",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "0a86aca52b66349ad8902a6e4f53e4755041af77a323460b15478d8de90793e6"
+    }
+  ]
+}

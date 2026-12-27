@@ -7,8 +7,8 @@
   "corpo": [
     "O INSAIT, instituto de ciência da computação e IA da Universidade de Sófia, publicou em 21 de dezembro de 2026 os pesos da quarta geração do BgGPT, sua família de modelos voltada para a língua búlgara. Segundo o blog do projeto, os dois modelos estão em uma coleção no Hugging Face e saem sob licença Apache 2.0, que permite uso comercial.",
     "Os modelos partem de bases abertas de outras empresas. O BgGPT-4-Q3.8-27B tem 27,8 bilhões de parâmetros e foi construído sobre o Qwen 3.8, da Alibaba. O BgGPT-4-G4-31B tem 31,3 bilhões e parte do Gemma 4, do Google. Os dois leem até 262.144 tokens de contexto. Em precisão BF16, ocupam 54,7 GB e 62,5 GB; as versões quantizadas vão de cerca de 10 GB a 34 GB.",
-    "Os números de desempenho são do INSAIT e não foram conferidos por terceiros. Na média de 12 testes em búlgaro, o instituto relata 69,3% para a versão baseada no Qwen e 62,7% para a baseada no Gemma, contra 48,6% e 51,9% dos modelos de origem. A mesma tabela coloca modelos abertos maiores, como o DeepSeek V4.1 Flash, com 65,4%. O instituto diz ainda que os erros graves de língua caíram para 0,37 a cada mil caracteres, ante 2,51 e 1,39 nas bases.",
-    "O próprio blog registra limites: os testes são pequenos, e diferenças de poucos pontos devem ser lidas com cautela. Parte dos testes foi criada pelo próprio INSAIT. Segundo o instituto, uma versão quantizada de 14,2 GB mantém 98% da nota média, e uma de 10,3 GB mantém 93%.",
+    "Os números de desempenho são da avaliação conduzida pelo próprio INSAIT. Na média de 12 testes em búlgaro, o instituto relata 69,3% para a versão baseada no Qwen e 62,7% para a baseada no Gemma, contra 48,6% e 51,9% dos modelos de origem. A mesma tabela coloca modelos abertos maiores, como o DeepSeek V4.1 Flash, com 65,4%. O instituto diz ainda que os erros graves de língua caíram para 0,37 a cada mil caracteres, ante 2,51 e 1,39 nas bases.",
+    "O próprio blog registra limites: alguns testes de habilidades agentivas e programação são pequenos, e diferenças de poucos pontos devem ser lidas com cautela. Parte dos testes em búlgaro foi criada pelo próprio INSAIT. Segundo o instituto, uma versão quantizada de 14,2 GB mantém 98% da nota média, e uma de 10,3 GB mantém 93%.",
     "A Rádio Nacional da Bulgária informou que o lançamento foi anunciado também pelo Ministério da Educação e Ciência e que os modelos são gratuitos para empresas e instituições búlgaras. Segundo a emissora e o INSAIT, as versões anteriores da série passaram de 450 mil downloads, número que não separa a nova geração."
   ],
   "harpia": "Mostra um caminho que interessa ao Brasil: adaptar um modelo aberto para uma língua e uma realidade nacional, com licença permissiva e versões quantizadas de 10 a 34 GB. A ressalva é que a avaliação ainda é do próprio instituto.",
@@ -24,7 +24,7 @@
       "url": "https://bnrnews.bg/en/post/575439/insait-releases-bggpt-4-for-free-use-by-businesses-and-institutions"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-27",
   "verificado_em": "2026-12-27",

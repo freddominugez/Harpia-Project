@@ -4,7 +4,7 @@
   "canal": "FAR․AI",
   "modulo": 7,
   "nivel": "Avançado",
-  "resumo": "Apresenta um teorema, em probabilidade e teoria da informação, segundo o qual duas formas de representar os mesmos dados acabam se correspondendo, e o que isso diz sobre conceitos de humanos e modelos.",
+  "resumo": "Apresenta, com base em probabilidade e teoria da informação, um teorema segundo o qual representações independentes dos mesmos dados podem se corresponder sob uma série de premissas, e discute seus limites para conceitos humanos e de IA.",
   "catalogo": null,
   "trilha": "llm",
   "ordem": 999,
