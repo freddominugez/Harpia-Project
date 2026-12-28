@@ -1,6 +1,6 @@
 {
   "ambiente": "business",
-  "atualizado_em": "2026-12-28T21:10:00.719974+00:00",
+  "atualizado_em": "2026-12-28T22:20:30.171709+00:00",
   "politica": "candidatos_sem_publicacao_automatica",
   "fontes": [
     {
@@ -8,35 +8,35 @@
       "status": "ok",
       "itens": 4,
       "mensagem": "",
-      "verificado_em": "2026-12-28T21:10:00.719974+00:00"
+      "verificado_em": "2026-12-28T22:20:30.171709+00:00"
     },
     {
       "id": "fdc",
       "status": "ok",
       "itens": 1,
       "mensagem": "",
-      "verificado_em": "2026-12-28T21:10:00.719974+00:00"
+      "verificado_em": "2026-12-28T22:20:30.171709+00:00"
     },
     {
       "id": "insead",
       "status": "erro",
       "itens": 0,
       "mensagem": "HTTPError",
-      "verificado_em": "2026-12-28T21:10:00.719974+00:00"
+      "verificado_em": "2026-12-28T22:20:30.171709+00:00"
     },
     {
       "id": "mckinsey",
       "status": "ok",
       "itens": 10,
       "mensagem": "",
-      "verificado_em": "2026-12-28T21:10:00.719974+00:00"
+      "verificado_em": "2026-12-28T22:20:30.171709+00:00"
     },
     {
       "id": "wharton",
       "status": "ok",
       "itens": 6,
       "mensagem": "",
-      "verificado_em": "2026-12-28T21:10:00.719974+00:00"
+      "verificado_em": "2026-12-28T22:20:30.171709+00:00"
     }
   ],
   "itens": [
@@ -65,10 +65,10 @@
       "revisao_editorial": false
     },
     {
-      "id": "f06a71b2a392735f93e2",
+      "id": "d2581f007d5435c62605",
       "ambiente": "business",
-      "titulo": "Competing in an escalation era: Six strategies for tech, media, and telecom",
-      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+      "titulo": "Agents need master data management, and it needs them",
+      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
       "fonte": "mckinsey",
       "data": "2026-12-16",
       "verificado_em": "2026-12-28",
@@ -77,10 +77,10 @@
       "revisao_editorial": false
     },
     {
-      "id": "d2581f007d5435c62605",
+      "id": "f06a71b2a392735f93e2",
       "ambiente": "business",
-      "titulo": "Agents need master data management, and it needs them",
-      "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them",
+      "titulo": "Competing in an escalation era: Six strategies for tech, media, and telecom",
+      "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
       "fonte": "mckinsey",
       "data": "2026-12-16",
       "verificado_em": "2026-12-28",
