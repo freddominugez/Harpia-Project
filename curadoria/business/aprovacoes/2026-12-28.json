@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-28",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-28-pearson-digital-marketing-9ed.json",
+      "sha256": "4ea29b51f98bd00cdd5c6d877e2486f7936841e6f8f9f5751863f8982b564b38",
+      "sha256_publicado": "9a43fb0e2597f8eadc91fa82a9a04bcd5c02448f431368d877ab9ac3db338749",
+      "pauta": "business_edit_12",
+      "verificacao": {
+        "responsavel": "business_edit_13",
+        "consultado_em": "2026-12-28",
+        "escopo": "Catálogo e sumário oficiais da Pearson consultados. A ficha é indicação bibliográfica da edição identificada; livro integral não lido, exemplos e resultados não auditados. Nenhuma licença da capa foi identificada, por isso a arte é original do site.",
+        "evidencias": [
+          "https://www.pearson.com/en-us/subject-catalog/p/digital-marketing/P200000012456/9781292738086"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A Pearson identifica Digital Marketing, 9ª edição, por Dave Chaffey, Fiona Ellis-Chadwick e Majd Abed-Rabbo.",
+            "url": "https://www.pearson.com/en-us/subject-catalog/p/digital-marketing/P200000012456/9781292738086",
+            "resultado": "confirmada",
+            "local": "Cabeçalho e autores do catálogo oficial."
+          },
+          {
+            "texto": "O catálogo informa publicação em 30 de abril de 2025 e copyright de 2026.",
+            "url": "https://www.pearson.com/en-us/subject-catalog/p/digital-marketing/P200000012456/9781292738086",
+            "resultado": "confirmada",
+            "local": "Metadados editoriais no topo da página."
+          },
+          {
+            "texto": "A edição paperback corresponde ao ISBN-13 9781292738086.",
+            "url": "https://www.pearson.com/en-us/subject-catalog/p/digital-marketing/P200000012456/9781292738086",
+            "resultado": "confirmada",
+            "local": "Lista de produtos, entrada Paperback."
+          },
+          {
+            "texto": "O sumário divide dez capítulos entre fundamentos, desenvolvimento da estratégia e implementação de marketing digital.",
+            "url": "https://www.pearson.com/en-us/subject-catalog/p/digital-marketing/P200000012456/9781292738086",
+            "resultado": "confirmada",
+            "local": "Table of contents, Partes 1 a 3 e capítulos 1 a 10."
+          },
+          {
+            "texto": "O catálogo apresenta dados, privacidade e avaliação de IA generativa como temas da obra; a indicação não pressupõe leitura integral.",
+            "url": "https://www.pearson.com/en-us/subject-catalog/p/digital-marketing/P200000012456/9781292738086",
+            "resultado": "qualificada",
+            "local": "Title overview, parágrafos de apresentação da Pearson; escopo de acesso declarado na ficha."
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_edit_14",
+        "nota": 7.8,
+        "justificativa": "Livro de editora aprovada com edição, ISBN, autores e sumário verificados; roteiro de estudo útil ao Harpya Business com limites de acesso e imagem explícitos.",
+        "criterios": {
+          "rigor": 7,
+          "relevancia": 8.6,
+          "utilidade": 8.3,
+          "atualidade": 7.2,
+          "clareza": 9,
+          "conflitos": 7.1
+        }
+      },
+      "publicacao": "business_edit_15"
+    }
+  ]
+}

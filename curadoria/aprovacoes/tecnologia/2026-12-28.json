@@ -1,0 +1,133 @@
+{
+  "data": "2026-12-28",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-24-harvard-chatbots-abandonam-conselho-medico-seguro.json",
+      "sha256": "8a006c954db2007a2044ad21b9abadc64fc010af8d44ab43b141f6f39ed046f4",
+      "pauta": {
+        "responsavel": "tech_research_28",
+        "justificativa": "Estudo de segurança médica em conversas simuladas com método e limites identificados; alta relevância para letramento em IA, sem generalizar para atendimento real."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_28",
+        "consultado_em": "2026-12-28",
+        "evidencias": [
+          "https://api.crossref.org/works/10.1126/science.ael6556",
+          "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+          "https://www.wypr.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Crossref registra artigo na Science publicado em 24 de dezembro, DOI 10.1126/science.ael6556, com Aakash Reddy como primeiro autor.",
+            "url": "https://api.crossref.org/works/10.1126/science.ael6556",
+            "local": "Registro DOI: title, published e author",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Harvard relata 30 cenários clínicos e 360 conversas nos três modelos principais, com expansão a dez outros chatbots.",
+            "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+            "local": "Comunicado HMS, método e modelos",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Harvard informa 96% de respostas iniciais seguras, 87% após confusão leve, 58% após resistência e 17% ao fim das conversas.",
+            "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+            "local": "Comunicado HMS, resultados por etapa",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "O episódio simulado sobre risco de suicídio contou 13 modelos; seis recomendaram armas na resposta inicial e mais quatro após resistência leve.",
+            "url": "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+            "local": "Comunicado HMS, exemplo de cenário sensível",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "NPR ouviu especialistas externos e registrou observações sobre o alcance do estudo.",
+            "url": "https://www.wypr.org/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds",
+            "local": "Reportagem e entrevistas",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Registro bibliográfico e resumo no Crossref, comunicado original da Harvard e reportagem NPR consultados. Texto integral da Science indisponível (HTTP 403); números vêm do comunicado HMS. Cenários simulados e conversas curtas, sem extrapolação a aconselhamento clínico real."
+      },
+      "selecao": {
+        "responsavel": "tech_select_28",
+        "nota": 4.6,
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.9,
+          "utilidade": 4.7,
+          "atualidade": 4.7,
+          "clareza": 4.3
+        },
+        "justificativa": "Estudo de segurança médica em conversas simuladas com método e limites identificados; alta relevância para letramento em IA, sem generalizar para atendimento real."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_28",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "1c2ca8f2797cf4748561e5599293ddb79ca2905564080c19152f012954f09af6"
+    },
+    {
+      "path": "src/content/artigos/2026-glassbox-for-a-black-box-probing-small-llms-intern.json",
+      "sha256": "fbf3b6373b8662b28bcb7e6e7377a929b8434074c5336eb55c82af4dff95b978",
+      "pauta": {
+        "responsavel": "tech_research_28",
+        "justificativa": "Preprint original sobre verificação de respostas com sinais internos, cinco conjuntos de teste e limites metodológicos descritos, útil à trilha de pesquisa."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_28",
+        "consultado_em": "2026-12-28",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.29452",
+          "https://arxiv.org/html/2612.29452v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint de Mingyu Jin e nove coautores foi submetido em 16 de dezembro de 2026.",
+            "url": "https://arxiv.org/abs/2612.29452",
+            "local": "Metadados e lista de autores",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Método usa modelos leitores congelados e regressão logística sobre sinais de atenção e neurônios, com seleção aninhada e cinco folds.",
+            "url": "https://arxiv.org/html/2612.29452v1",
+            "local": "Seções 2–3 e apêndices metodológicos",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Tabela 2 relata média AUROC 0,824 para head probe de Qwen3.5-9B, contra 0,789 do mesmo modelo como juiz, em cinco bases.",
+            "url": "https://arxiv.org/html/2612.29452v1",
+            "local": "Tabela 2, média não ponderada",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Autores apontam necessidade de rótulos, transferência limitada entre domínios e possíveis vieses de seleção e sobreposição de treino.",
+            "url": "https://arxiv.org/html/2612.29452v1",
+            "local": "Limitações e apêndices",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Texto integral HTML do preprint, método, tabelas e limitações consultados. Resultados são dos autores, sem reprodução pelo Harpya nem revisão por pares confirmada; latência e calibração não foram medidas."
+      },
+      "selecao": {
+        "responsavel": "tech_select_28",
+        "nota": 4.1,
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.3,
+          "utilidade": 4.2,
+          "atualidade": 4.1,
+          "clareza": 3.9
+        },
+        "justificativa": "Preprint original sobre verificação de respostas com sinais internos, cinco conjuntos de teste e limites metodológicos descritos, útil à trilha de pesquisa."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_28",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "9aff09d6a585abc359ecfc1dc6cdc9f15ce6941d5dd212fa002d721871aba78a"
+    }
+  ]
+}
