@@ -1,5 +1,243 @@
 [
  {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Rank-1 Fails First: Lower-Tail Margins in Dimension-Reduced Dense Retrieval",
+  "url": "https://arxiv.org/abs/2612.41879",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "FlowBD-R1: Ontology-guided evidence retrieval for redox flow-battery research",
+  "url": "https://arxiv.org/abs/2612.42468",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "SMARTool: Structured Memory-Augmented Retrieval for Realistic Multi-Turn Tool Selection",
+  "url": "https://arxiv.org/abs/2612.42692",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss",
+  "url": "https://arxiv.org/abs/2612.43014",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Learning to Walk Knowledge Graphs for Long-Document Retrieval",
+  "url": "https://arxiv.org/abs/2612.44061",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "AGE: Aggregating Generations as Evidence for Composed Image Retrieval",
+  "url": "https://arxiv.org/abs/2612.41543",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "The Shape of Robustness: Understanding and Mitigating Corpus Poisoning Through Embedding Geometry",
+  "url": "https://arxiv.org/abs/2612.42831",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Retrieval Layers: Fast End-to-End Retrieval with Sparse Attention",
+  "url": "https://arxiv.org/abs/2612.44477",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Unsupervised dense retrieval with conterfactual contrastive learning",
+  "url": "https://arxiv.org/abs/2412.20756",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "MMSRARec: Summarization and Retrieval Augumented Sequential Recommendation Based on Multimodal Large Language Model",
+  "url": "https://arxiv.org/abs/2512.20916",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "When Should Retrieval Trust Its Imagination? From Generated Visual Queries to Retrieval Utility",
+  "url": "https://arxiv.org/abs/2601.20391",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.IR",
+  "titulo": "Relevance-Resolution Transfer via Scale-Decomposable Fractional Diffusion for Multi-Length Cross-Modal Hash Retrieval",
+  "url": "https://arxiv.org/abs/2609.34393",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights",
+  "url": "https://arxiv.org/abs/2612.41547",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "The Convex Hull of Scalar Softmax Attention",
+  "url": "https://arxiv.org/abs/2612.41648",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing",
+  "url": "https://arxiv.org/abs/2612.41824",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Where Does the Adapter Go? Disentangling Sub-Step Deletion from Group-Scale Collateral Damage in Quantized LoRA Merging via Subspace-Compensated Folding",
+  "url": "https://arxiv.org/abs/2612.41870",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+  "url": "https://arxiv.org/abs/2612.41896",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Beyond Discrete Samples: Embeddings as Geometric Lenses on High-Dimensional Data",
+  "url": "https://arxiv.org/abs/2612.42233",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Subgroup Rank-1 Lattices: Structured Quadrature with an $O(n\\log d)$ Feature Transform and Deterministic Guarantees in Korobov and Sobolev Spaces",
+  "url": "https://arxiv.org/abs/2612.42471",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "PanoSpec: Draft-as-Prior for Communication-Efficient Speculative Decoding with KV Cache Offloading",
+  "url": "https://arxiv.org/abs/2612.42594",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression",
+  "url": "https://arxiv.org/abs/2612.42842",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression",
+  "url": "https://arxiv.org/abs/2612.42997",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "EMBER: Benchmarking EEG-to-Multimodal Retrieval and Reconstruction",
+  "url": "https://arxiv.org/abs/2612.43585",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.LG",
+  "titulo": "Venice: Universal Spectral Rate-Distortion Quantization Framework for Vector Search",
+  "url": "https://arxiv.org/abs/2612.43859",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion",
+  "url": "https://arxiv.org/abs/2612.42098",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Lightweight Detection of AI-Generated Text Across Domains: A Comparative Study of TF-IDF and Sentence Embedding Classifiers on the HC3 Benchmark",
+  "url": "https://arxiv.org/abs/2612.42461",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Retrieval as a Local Gradient Step for Language Models",
+  "url": "https://arxiv.org/abs/2612.44519",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Ruri v2 and v3: Scaling Synthetic Training Data for Japanese Text Embeddings",
+  "url": "https://arxiv.org/abs/2612.45014",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "DSparse: Long-Context KV Retrieval for Parallel Speculative Decoding",
+  "url": "https://arxiv.org/abs/2612.45354",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+  "url": "https://arxiv.org/abs/2612.44916",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Instruction Retrieval at Inference Time for Small Language Models",
+  "url": "https://arxiv.org/abs/2510.13935",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "SimReg: Achieving Higher Performance in the Pretraining via Embedding Similarity Regularization",
+  "url": "https://arxiv.org/abs/2605.08809",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "QuantiBias: Benchmarking Quantization-Induced Bias in LLMs",
+  "url": "https://arxiv.org/abs/2607.21063",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
+  "fonte": "arXiv cs.CL",
+  "titulo": "Memory That Looks Forward: A Zero-Inference Prospective Term for Personal Memory Retrieval",
+  "url": "https://arxiv.org/abs/2609.22091",
+  "data": "29/12/2026",
+  "ts": 1798520400
+ },
+ {
   "fonte": "Google Research",
   "titulo": "Embedding-free topic discovery in Google Shopping",
   "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
