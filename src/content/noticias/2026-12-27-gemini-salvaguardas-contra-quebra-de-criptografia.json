@@ -1,6 +1,6 @@
 {
   "titulo": "Google começa a limitar o Gemini para que o modelo não ajude a quebrar criptografia de uso amplo",
-  "resumo": "Salvaguardas valem primeiro para o Gemini Carbon e o Neon. A política de uso proibido passa a citar a redução da segurança da criptografia. Não há dado público sobre eficácia.",
+  "resumo": "Google diz ter iniciado salvaguardas no Gemini Carbon e Neon e anuncia mudança futura na política de uso. Não divulgou resultados para medir sua eficácia.",
   "data": "2026-12-27",
   "categoria": "pesquisa",
   "icone": "chip",
@@ -9,14 +9,22 @@
     "De acordo com o Google, o bloqueio também mira pedidos que enfraqueçam as hipóteses matemáticas em que a criptografia se apoia, ou que diminuam a distância entre classes de complexidade computacional de modo que afete a criptografia. A empresa diz que vai atualizar sua política de uso proibido de IA generativa para dizer de forma explícita que reduzir a segurança da criptografia de uso amplo não é permitido.",
     "O Google lista o que continua liberado: migrar código para criptografia pós-quântica, usar bibliotecas criptográficas, fazer revisões de segurança e operações de defesa, estudar criptografia e criptoanálise em nível de livro-texto, e gerar e conferir provas matemáticas. A empresa afirma esperar que as salvaguardas atinjam \"um número limitado de pedidos muito específicos\".",
     "O próprio Google reconhece que barreiras baseadas em IA para trabalho de uso duplo podem gerar recusas desnecessárias, e diz que está ajustando o sistema para reduzir falsos positivos. O texto não traz taxa de falsos positivos, método de avaliação nem números sobre quanto as salvaguardas funcionam. Tudo o que se sabe sobre o desempenho delas, até aqui, é afirmação da empresa.",
-    "A empresa liga a medida a um alerta de 2 de dezembro da NSA, da CISA e do Escritório do Diretor Nacional de Cibersegurança dos Estados Unidos, que pede migração mais rápida para criptografia pós-quântica. O SiliconANGLE, que noticiou o anúncio no mesmo dia, informa que o Google é uma de oito empresas de IA e de internet que declararam apoio ao alerta, e relata movimentos parecidos de Anthropic e OpenAI no começo de dezembro."
+    "A empresa liga a medida a um alerta de 2 de dezembro da NSA, da CISA e do Escritório do Diretor Nacional de Cibersegurança dos Estados Unidos, que pede migração mais rápida para criptografia pós-quântica. Segundo o Google, a empresa se juntou a outras sete organizações de IA e internet em apoio à transição. A política de uso ainda mostrava o texto anterior em 29 de dezembro; sua atualização havia sido anunciada, mas não estava em vigor."
   ],
   "harpia": "Mostra que laboratórios já tratam a criptoanálise como capacidade perigosa e passam a recusar pedidos por tema. Para quem estuda os limites dos modelos, a questão aberta é como medir o que essas barreiras bloqueiam, com que erro, e quem confere isso de fora da empresa.",
   "fontes": [
-    { "veiculo": "Google DeepMind", "titulo": "Dedicated cryptanalysis safeguards for Gemini", "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" },
-    { "veiculo": "SiliconANGLE", "titulo": "Google rolls out safeguards to stop Gemini from being used to break cryptography", "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography/" }
+    {
+      "veiculo": "Google DeepMind",
+      "titulo": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "veiculo": "Google",
+      "titulo": "Generative AI Prohibited Use Policy vigente",
+      "url": "https://policies.google.com/terms/generative-ai/use-policy"
+    }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2026-12-29",
   "verificado_em": "2026-12-29",

@@ -1,0 +1,66 @@
+{
+  "data": "2026-12-29",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-29-mckinsey-seis-estrategias-tech-midia-telecom.json",
+      "sha256": "1b5bef34808be8940b528bf0297ca4ab312248a0ab46a2390a88be693b4da073",
+      "pauta": "business_edit_07",
+      "verificacao": {
+        "responsavel": "business_edit_08",
+        "consultado_em": "2026-12-29",
+        "escopo": "Artigo original integral da McKinsey consultado, incluindo autoria, data, seção metodológica, três perguntas e seis estratégias. Exemplos e dados subjacentes não foram auditados independentemente; o quadro não testa efeito causal.",
+        "evidencias": [
+          "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom"
+        ],
+        "alegacoes": [
+          {
+            "texto": "O artigo da McKinsey foi publicado em 16 de dezembro de 2026 e identifica cinco autores principais e dois colaboradores.",
+            "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+            "local": "Cabeçalho e About the authors",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A seção About this analysis define seis abordagens com base em características observadas do mercado e exemplos selecionados, para discussão estratégica.",
+            "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+            "local": "About this analysis",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O quadro considera horizonte próximo a médio de um a três anos e três perguntas: competir diretamente; especialização ou extensão entre arenas; ativos estruturais ou capacidades tecnológicas.",
+            "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+            "local": "Identifying the strategy options",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "As seis estratégias são oferecer capacidade em gargalos, habilitar ecossistemas, aprofundar especialização, estender capacidades, fornecer globalmente e concentrar-se regionalmente.",
+            "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+            "local": "Six strategies for TMT to survive and thrive",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O quadro não prescreve uma opção para todas as empresas nem comprova retorno causal da estratégia escolhida.",
+            "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+            "local": "About this analysis e Choosing a strategy",
+            "resultado": "qualificada"
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_edit_10",
+        "nota": 7.8,
+        "criterios": {
+          "rigor": 7.2,
+          "relevancia": 8.2,
+          "utilidade": 8.4,
+          "atualidade": 7.3,
+          "clareza": 8.2,
+          "conflitos": 7.1
+        },
+        "justificativa": "Quadro de decisão concreto e atual para tecnologia, mídia e telecom, com autoria e método explicitados. A edição distingue exemplos de prova causal e expõe o interesse comercial da consultoria."
+      },
+      "publicacao": "business_edit_11",
+      "sha256_publicado": "9f528195e63b40f66b6c8ebd90507fd3e23441ac5f65ae48b220024a9e6738b6"
+    }
+  ]
+}

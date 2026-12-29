@@ -1,0 +1,204 @@
+{
+  "data": "2026-12-29",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-27-gemini-salvaguardas-contra-quebra-de-criptografia.json",
+      "sha256": "da1216a6a32896402f80dbe9355b4e51d84f3b63fd3112aa93c772de9dcc933e",
+      "pauta": {
+        "responsavel": "tech_research_29",
+        "justificativa": "Anúncio primário sobre salvaguardas de criptoanálise e seus limites, relevante para entender o uso seguro de modelos de IA."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_29",
+        "consultado_em": "2026-12-29",
+        "evidencias": [
+          "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "https://policies.google.com/terms/generative-ai/use-policy"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Google DeepMind anunciou em 27 de dezembro salvaguardas inicialmente aplicadas aos modelos Gemini Carbon e Neon.",
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            "local": "Data e parágrafo started rolling out",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A medida busca impedir pedidos para quebrar esquemas de criptografia de uso amplo e hipóteses matemáticas que os sustentam.",
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            "local": "Parágrafo In line with this policy update",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A empresa anuncia atualização futura da política e enumera usos defensivos, educacionais e provas matemáticas que continuam permitidos.",
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            "local": "Parágrafos sobre usos permitidos e atualização de política",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A empresa reconhece recusas desnecessárias e não apresenta métricas públicas de eficácia nem de falsos positivos.",
+            "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+            "local": "Parágrafos finais de limitações e ausência de avaliação quantitativa",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "A página da política vigente em 29 de dezembro informa que a versão atual é anterior e apresenta atualização para 5 de janeiro de 2027.",
+            "url": "https://policies.google.com/terms/generative-ai/use-policy",
+            "local": "Aviso de prévia no topo da página",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Anúncio da própria empresa e texto vigente da política consultados; implementação e eficácia não foram testadas externamente. Nenhuma instrução operacional de criptoanálise foi reproduzida."
+      },
+      "selecao": {
+        "responsavel": "tech_select_29",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 3.7,
+          "relevancia": 4.6,
+          "utilidade": 4.2,
+          "atualidade": 4.8,
+          "clareza": 4.4
+        },
+        "justificativa": "Anúncio recente da fonte primária com política e limites explicitados; a notícia não transforma promessa de salvaguarda em eficácia comprovada."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_29",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "bad6f89fc21079e64aaaefccafb3c1b7d7d27e79c5e94f488523b4a9c7dc9d0b"
+    },
+    {
+      "path": "src/content/artigos/2026-local-large-language-models-on-a-consumer-mac-appr.json",
+      "sha256": "6febda9be6567e6c2cf3609f070194226b1898bf00f813de0d1d6452f0e5e25b",
+      "pauta": {
+        "responsavel": "tech_research_29",
+        "justificativa": "Preprint original de benchmark de modelos locais em hardware de consumo, útil à trilha de inferência com limitações claras."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_29",
+        "consultado_em": "2026-12-29",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.39960",
+          "https://arxiv.org/html/2612.39960v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Arman Sarvardin e Adiyet Yerlanuly submeteram o preprint em 23 de dezembro de 2026.",
+            "url": "https://arxiv.org/abs/2612.39960",
+            "local": "Cabeçalho, autores e histórico do arXiv",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Os autores compararam três configurações locais e sete hospedadas em 57 tarefas, usando um Mac M4 Pro com 48 GB.",
+            "url": "https://arxiv.org/html/2612.39960v1",
+            "local": "Resumo e seção de metodologia",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "No conjunto de tarefas, o melhor local acertou 55 de 56 tarefas pontuadas e os melhores hospedados 56 de 56; isso não prova equivalência geral.",
+            "url": "https://arxiv.org/html/2612.39960v1",
+            "local": "Resumo e resultados",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Os modelos hospedados geraram texto de 1,6 a 6,1 vezes mais rápido e lidaram melhor com entradas longas na configuração estudada.",
+            "url": "https://arxiv.org/html/2612.39960v1",
+            "local": "Resumo e tabelas de latência",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Os autores declaram uma execução por tarefa, conjunto de tarefas fácil, uma máquina e um usuário, sem medir energia.",
+            "url": "https://arxiv.org/html/2612.39960v1",
+            "local": "Seção V-B, limitações",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Texto integral do preprint consultado. Benchmark de autoria dos pesquisadores, sem reprodução independente; uma máquina e conjunto próprio pequeno e fácil limitam qualquer generalização."
+      },
+      "selecao": {
+        "responsavel": "tech_select_29",
+        "nota": 4.0,
+        "criterios": {
+          "rigor": 3.3,
+          "relevancia": 4.4,
+          "utilidade": 4.5,
+          "atualidade": 4.4,
+          "clareza": 4.3
+        },
+        "justificativa": "Card bibliográfico útil para discutir latência e privacidade de inferência local, mantendo explícitos amostra pequena e limites do teste."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_29",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "b42cff415c7c40f87191d28e8480053260e6351b7fb6b874d58f8daf3ad28dcb"
+    },
+    {
+      "path": "src/content/artigos/2026-zero-entropy-speculative-decoding.json",
+      "sha256": "b7a6bb3f7effe3119ae2c71cc918d79eb867bd38abdb01ffccbb31a695ebe771",
+      "pauta": {
+        "responsavel": "tech_research_29",
+        "justificativa": "Preprint original de decodificação especulativa exata e aproximada com medições delimitadas, útil à trilha de inferência."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_29",
+        "consultado_em": "2026-12-29",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.25280",
+          "https://arxiv.org/html/2612.25280v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Morris Yau, Chris Re e Percy Liang submeteram Zero Entropy Speculative Decoding em 15 de dezembro de 2026.",
+            "url": "https://arxiv.org/abs/2612.25280",
+            "local": "Cabeçalho, autores e histórico do arXiv",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A variante ZE fixa bits aleatórios e constrói uma árvore de rascunho para decodificação exata.",
+            "url": "https://arxiv.org/html/2612.25280v1",
+            "local": "Resumo e seção 2",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "ZE apresentou 1,15 vez o throughput de DFlash-2 no painel de dez benchmarks e configuração de GPU descritos pelos autores.",
+            "url": "https://arxiv.org/html/2612.25280v1",
+            "local": "Resumo e resultados",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "A variante MZE relaxa exatidão e apresenta garantia contrafactual por prefixo.",
+            "url": "https://arxiv.org/html/2612.25280v1",
+            "local": "Resumo e seção 1",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "MZE teve aceleração ponta a ponta de 1,32 vez em 2.111 prompts de dez benchmarks numa H100, com diferença de acurácia agregada inferior a um ponto percentual.",
+            "url": "https://arxiv.org/html/2612.25280v1",
+            "local": "Resumo, introdução e resultados",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Preprint integral consultado; resultados relatados pelos autores em modelo, hardware e benchmarks específicos, sem reprodução independente. O card é da fila acumulada, não uma notícia da semana."
+      },
+      "selecao": {
+        "responsavel": "tech_select_29",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.2,
+          "utilidade": 4.3,
+          "atualidade": 3.8,
+          "clareza": 4.4
+        },
+        "justificativa": "Método e medições originais oferecem referência para inferência, sem prometer aceleração universal e sem duplicata de URL ou paper."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_29",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "24d747060908f8c04c563ecdf0a06e1a45edea2d9f20f049e1fc529ee9f41700"
+    }
+  ]
+}

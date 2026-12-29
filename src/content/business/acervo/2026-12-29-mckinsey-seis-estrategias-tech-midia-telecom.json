@@ -1,0 +1,28 @@
+{
+  "titulo": "McKinsey propõe seis caminhos estratégicos para tecnologia, mídia e telecom",
+  "resumo": "Artigo da McKinsey organiza seis caminhos para empresas de tecnologia, mídia e telecom em mercados de investimento acelerado. O quadro pergunta se vale competir diretamente, onde a vantagem se acumula e de quais ativos ela depende. É uma ferramenta de discussão para decisões nos próximos um a três anos, não evidência de retorno garantido.",
+  "fonte": "mckinsey",
+  "url": "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom",
+  "tipo": "artigo",
+  "trilha": "estrategia",
+  "autores": "Benedict Vanderspar, Brendan Gaffey, Kevin Russell, Naveen Sastry e Tanguy Catlin; com Karan Ratnam e Natalya Goryunova",
+  "data": "2026-12-16",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Artigo integral e versão em PDF disponíveis na página da McKinsey, em inglês. Os exemplos e cálculos citados pela consultoria não foram reproduzidos independentemente pelo Harpya.",
+  "evidencia": "Análise da McKinsey baseada em características de mercado observadas e exemplos selecionados; não mede retorno causal.",
+  "limites": "O quadro é análise estratégica de uma consultoria, não experimento nem teste causal de desempenho. Exemplos selecionados não demonstram que a adoção de uma estratégia produzirá crescimento ou retorno em outra empresa. A McKinsey presta serviços de consultoria no setor analisado, interesse comercial que deve acompanhar a leitura.",
+  "status": "publicado",
+  "justificativa": "Fonte institucional aprovada, autoria e método declarados, quadro de decisão aplicável à estratégia de empresas de tecnologia, mídia e telecom com limitações explícitas.",
+  "revisor": "business_edit_08",
+  "revisado_em": "2026-12-29",
+  "corpo": [
+    "A McKinsey publicou em 16 de dezembro uma análise sobre como empresas de tecnologia, mídia e telecom podem escolher uma posição em mercados com ciclos rápidos de investimento e inovação. O texto é assinado por Benedict Vanderspar, Brendan Gaffey, Kevin Russell, Naveen Sastry e Tanguy Catlin, com contribuição de Karan Ratnam e Natalya Goryunova. A própria consultoria descreve o trabalho como um quadro para discussão baseado em características observadas de mercado e exemplos selecionados.",
+    "A escolha começa com três perguntas: a empresa deve competir diretamente numa arena global ou atender seus participantes? Se competir, sua vantagem se aprofunda pela especialização numa arena ou pode ser estendida a várias? Essa vantagem depende de ativos estruturais e integração com um ecossistema ou de capacidades tecnológicas que precisam avançar continuamente? As respostas ajudam a comparar posição, capacidades necessárias e investimento exigido, com horizonte de um a três anos.",
+    "O quadro reúne seis caminhos. Entregar capacidade para gargalos de oferta, como infraestrutura ou componentes escassos; fortalecer um ecossistema em que parceiros desenvolvem sobre a plataforma; aprofundar capacidades especializadas; estender ativos e competências a mercados adjacentes; fornecer insumos aos líderes de arenas globais; ou concentrar a oferta em exigências regionais, como infraestrutura local, compras e regulação. A McKinsey ressalta que nem todas as opções cabem a qualquer empresa e sugere uma abordagem principal com poucas complementares.",
+    "Para usar o quadro, uma equipe pode identificar seu ativo difícil de substituir, estimar o capital e a velocidade necessários e testar se clientes realmente valorizam essa posição. Os exemplos da consultoria ilustram possibilidades, mas não medem o efeito causal de adotar qualquer uma das seis estratégias. Projeções de investimento do setor também não equivalem a retorno esperado para uma empresa específica. A McKinsey vende consultoria para esse mercado; por isso, suas recomendações devem ser confrontadas com dados e restrições próprios."
+  ],
+  "referencias": [
+    "https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/competing-in-an-escalation-era-six-strategies-for-tech-media-and-telecom"
+  ]
+}
