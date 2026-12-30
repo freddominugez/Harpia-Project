@@ -1,0 +1,38 @@
+{
+  "titulo": "Fermion Research comprime o Inkling 2 Mini, de 26,4 bilhões de parâmetros, num arquivo de 4,8 GB para rodar em notebook",
+  "resumo": "O Neutrino-2 sai sob licença própria, livre para uso pessoal e pesquisa. A empresa diz reter quase todo o desempenho do original; nenhum teste independente foi publicado.",
+  "data": "2026-12-24",
+  "categoria": "abertos",
+  "icone": "chip",
+  "corpo": [
+    "A Fermion Research lançou na semana do Natal o Neutrino-2, versão comprimida do Inkling 2 Mini, modelo de raciocínio de 26,4 bilhões de parâmetros publicado pela Thinking Machines Lab. Segundo a NeoTeo, o arquivo principal de pesos tem 4,80 GB, contra 19,53 GB da versão oficial do Inkling 2 Mini, uma redução de cerca de quatro vezes. O The New Stack noticiou o lançamento em 24 de dezembro.",
+    "O Inkling 2 Mini repete camadas a cada token, e a Fermion afirma que esse tipo de modelo é o mais difícil de comprimir. De acordo com o Let's Data Science, as quantizações feitas pela comunidade ficavam entre 7 e 9 GB. A empresa não detalhou o método de compressão; a reportagem fala em uma versão abaixo de 2 bits por peso, lida diretamente por programas próprios para chips Apple, processadores ARM e placas NVIDIA.",
+    "Para rodar, a NeoTeo lista computadores Apple com macOS 26 ou posterior, ou máquinas com Linux ou Windows e placa NVIDIA com pelo menos 6 GB de memória. Abaixo de cerca de 8 GB, parte do modelo fica na memória do sistema, a geração fica mais lenta e o contexto cai para 16 mil tokens. O contexto completo, de 131 mil tokens, pede 16 GB ou mais.",
+    "Os números de desempenho são todos da própria Fermion. Na média de nove testes, com 11.689 perguntas, a empresa relata 86,97% de acerto, contra 88,01% do modelo original. A maior perda está no GPQA Diamond, de perguntas científicas difíceis, que cai de 85,61% para 78,79%. A empresa também afirma chegar a 102,1 tokens por segundo num MacBook Air M5 de 16 GB sem ventoinha, com um módulo auxiliar de 131 MB que adianta a geração.",
+    "O Let's Data Science registra que \"the sources give no independent evaluation\", ou seja, ninguém de fora conferiu os resultados. O The New Stack aponta outras lacunas: a empresa revelou poucos detalhes da quantização e não publicou testes de programação em repositórios reais, como o SWE-bench. A NeoTeo cita relatos de usuários sobre repetição e laços em chamadas de ferramentas.",
+    "Os pesos usam a Fermion Community License 1.1, que é gratuita para uso pessoal, educacional e de pesquisa. Empresas com até 1 milhão de dólares de receita anual e até 1 milhão de dólares de investimento recebido podem usar de graça após um cadastro; as demais precisam de licença comercial, com preço não divulgado. Só a interface de agentes Collider sai sob Apache 2.0. Nenhuma das reportagens informa onde os pesos estão hospedados."
+  ],
+  "harpia": "Mostra a compressão levando um modelo de raciocínio de 26 bilhões de parâmetros para um notebook comum, caminho para usar IA em casa sem nuvem. Mas a licença restringe uso comercial e os resultados ainda não têm verificação externa, então não dá para chamar de modelo aberto sem ressalvas.",
+  "fontes": [
+    {
+      "veiculo": "The New Stack",
+      "titulo": "A startup shrank a 26B reasoning model to 4.8GB, it now runs on a MacBook Air",
+      "url": "https://thenewstack.io/fermion-neutrino-2-local/"
+    },
+    {
+      "veiculo": "NeoTeo",
+      "titulo": "Fermion releases Neutrino-2 for local reasoning",
+      "url": "https://www.neoteo.com/en/fermion-releases-neutrino-2-for-local-reasoning"
+    },
+    {
+      "veiculo": "Let's Data Science",
+      "titulo": "Fermion Research releases Neutrino-2, a 26B reasoning model in 4.8 GB",
+      "url": "https://letsdatascience.com/news/fermion-research-releases-neutrino-2-a-26b-reasoning-model-i-c755572b"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-30",
+  "verificado_em": "2026-12-30",
+  "ordem": 999
+}
