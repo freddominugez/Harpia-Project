@@ -1,0 +1,31 @@
+{
+  "titulo": "Wharton examina decisões de cobrança em microcrédito para veículos elétricos",
+  "resumo": "Reportagem da Wharton descreve uma política de priorização para um credor indiano de veículos elétricos, construída com dados de mais de 7.300 empréstimos. A comparação retrospectiva conservadora sugere fluxo de recursos 1,5% maior, mas a política ainda não foi implantada. Os resultados não demonstram efeito causal nem podem ser generalizados a outros credores.",
+  "fonte": "wharton",
+  "url": "https://knowledge.wharton.upenn.edu/article/what-an-indian-ev-lenders-data-reveals-about-scaling-microfinance/",
+  "tipo": "artigo",
+  "trilha": "estrategia",
+  "autores": "Shankar Parameshwaran; pesquisa de Vikas Deep, Neha Sharma e Leann Thayaparan",
+  "data": "2026-12-07",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Reportagem da Knowledge at Wharton e resumo acadêmico no SSRN consultados em inglês. O PDF do estudo não estava acessível e não foi lido pelo Harpya.",
+  "evidencia": "Estudo com dados de um credor indiano e mais de 7.300 empréstimos; comparação retrospectiva, sem implantação da política.",
+  "limites": "Dados observacionais de um único credor indiano entre 2022 e 2025; a política proposta ainda não foi implantada, e não há demonstração de efeito causal ou validade para outros contextos. O PDF do estudo não foi lido. A seção 'Key Takeaways' da reportagem agrupa 1,5% e cerca de 15% como resultados em dados sintéticos, mas o corpo distingue comparação retrospectiva conservadora de simulação; o resumo acadêmico usa ainda comparador diferente para o ganho superior a 15%. Por isso a ficha não usa esse segundo percentual.",
+  "status": "publicado",
+  "justificativa": "Fonte acadêmica aprovada, reportagem integral e resumo de pesquisa consultados, com utilidade para discutir alocação de cobrança e limites de inferência explicitados.",
+  "revisor": "business_edit_08",
+  "revisado_em": "2026-12-30",
+  "corpo": [
+    "A Knowledge at Wharton publicou em 7 de dezembro uma reportagem de Shankar Parameshwaran sobre pesquisa de Vikas Deep, Neha Sharma e Leann Thayaparan. O trabalho usa dados de mais de 7.300 empréstimos concedidos entre 2022 e 2025 por um credor comercial indiano que financia veículos elétricos para trabalhadores por conta própria e pequenas empresas. O resumo acadêmico está disponível no SSRN; o PDF não pôde ser consultado nesta revisão.",
+    "A proposta é ordenar contas em atraso segundo o valor de cobrar ou recuperar o veículo imediatamente, comparado ao de manter contato e dar tempo para o pagamento. O modelo considera histórico de parcelas, momento do atraso, características do empréstimo e o valor que restaria do ativo. Na reportagem, a equipe argumenta que recuperar cedo demais pode interromper o meio de trabalho de alguém que voltaria a pagar, enquanto esperar demais também pode reduzir o valor recuperável.",
+    "Segundo a reportagem, uma comparação retrospectiva com a prática do credor, sob a hipótese conservadora de benefício zero para a espera, apontou fluxo de recursos 1,5% maior para a política proposta. Isso é uma avaliação de dados existentes, não uma melhora observada após implantação. A página também cita uma simulação de ganho maior, mas seu quadro de destaques e o resumo do estudo descrevem os comparadores de modo diferente; a ficha não usa esse número como resultado comparável.",
+    "Os autores estavam em conversas com o credor para implantar a política, informa a reportagem; portanto, ainda não havia teste operacional publicado. Para gestores, a contribuição é considerar conjuntamente capacidade de cobrança, valor do ativo e possibilidade de recuperação do mutuário. Os dados pertencem a um credor, a comparação não estabelece causalidade e o método completo não foi auditado aqui porque o PDF não estava acessível."
+  ],
+  "referencias": [
+    "https://knowledge.wharton.upenn.edu/article/what-an-indian-ev-lenders-data-reveals-about-scaling-microfinance/"
+  ],
+  "evidencias_revisao": [
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6288498"
+  ]
+}

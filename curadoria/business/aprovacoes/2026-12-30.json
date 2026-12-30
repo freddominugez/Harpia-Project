@@ -1,0 +1,73 @@
+{
+  "data": "2026-12-30",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2026-12-30-wharton-microcredito-veiculos-eletricos-india.json",
+      "sha256": "b0efe99675cb881c67101684c4a236665bd0f0877db67b7e0bac610d4fea9232",
+      "pauta": "business_research_30",
+      "verificacao": {
+        "responsavel": "business_edit_08",
+        "consultado_em": "2026-12-30",
+        "escopo": "Reportagem integral da Knowledge at Wharton e abstract SSRN consultados. PDF acadêmico inacessível e não lido; dados individuais, simulação e política não auditados. Divergência entre Key Takeaways, corpo da reportagem e comparador do abstract para 1,5% e cerca de 15%; a ficha omite o segundo percentual.",
+        "evidencias": [
+          "https://knowledge.wharton.upenn.edu/article/what-an-indian-ev-lenders-data-reveals-about-scaling-microfinance/",
+          "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6288498"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Reportagem assinada por Shankar Parameshwaran foi publicada em 7 de dezembro de 2026.",
+            "url": "https://knowledge.wharton.upenn.edu/article/what-an-indian-ev-lenders-data-reveals-about-scaling-microfinance/",
+            "local": "Cabeçalho, data e Written By",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Vikas Deep, Neha Sharma e Leann Thayaparan estudaram mais de 7.300 empréstimos de 2022 a 2025 de um credor indiano de veículos elétricos.",
+            "url": "https://knowledge.wharton.upenn.edu/article/what-an-indian-ev-lenders-data-reveals-about-scaling-microfinance/",
+            "local": "From Subjective Judgement to Analytics",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A política de dupla prioridade compara recuperação imediata do ativo com continuidade do atendimento ao mutuário em atraso.",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6288498",
+            "local": "Abstract, dual-based priority policy",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A reportagem atribui melhora de 1,5% no fluxo de recursos a comparação retrospectiva conservadora com a estratégia do credor, não a implantação observada.",
+            "url": "https://knowledge.wharton.upenn.edu/article/what-an-indian-ev-lenders-data-reveals-about-scaling-microfinance/",
+            "local": "Outcomes With a Dual-Priority Policy",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "A reportagem informa que autores ainda conversavam com o credor sobre a implantação da política.",
+            "url": "https://knowledge.wharton.upenn.edu/article/what-an-indian-ev-lenders-data-reveals-about-scaling-microfinance/",
+            "local": "Learning From Analytics, parágrafo final",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O resumo SSRN compara ganho superior a 15% com benchmarks setoriais; a reportagem descreve 15% em simulação da política proposta contra a estratégia existente.",
+            "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6288498",
+            "local": "Abstract, avaliação empírica",
+            "resultado": "qualificada"
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_edit_10",
+        "nota": 7.4,
+        "criterios": {
+          "rigor": 7.1,
+          "relevancia": 7.5,
+          "utilidade": 7.7,
+          "atualidade": 6.9,
+          "clareza": 7.6,
+          "conflitos": 8
+        },
+        "justificativa": "Pesquisa acadêmica com dados de crédito e método resumido verificáveis; utilidade para decisão de cobrança, desde que a ficha não apresente simulação ou retrospectiva como implantação causal e explicite acesso incompleto ao estudo."
+      },
+      "publicacao": "business_edit_11",
+      "sha256_publicado": "1dfe29934372a92a5e962dc49ca860e41b10bfd9f59f10a6ce2fd5191153e69c"
+    }
+  ]
+}

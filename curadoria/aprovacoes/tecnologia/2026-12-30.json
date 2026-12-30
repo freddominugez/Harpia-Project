@@ -1,0 +1,272 @@
+{
+  "data": "2026-12-30",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2026-12-24-fermion-neutrino-2-raciocinio-26b-em-4-8-gb.json",
+      "sha256": "a360fb0c61ef9c09b8fa52922013279e2263fe2d15798ec9b9886cedb19f0287",
+      "pauta": {
+        "responsavel": "tech_research_30",
+        "justificativa": "Modelo local recente com pesos identificáveis, requisitos técnicos e licença verificáveis; medições da fabricante exigem ressalva."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_30",
+        "consultado_em": "2026-12-30",
+        "evidencias": [
+          "https://www.fermionresearch.com/research/neutrino-2/",
+          "https://huggingface.co/FermionResearch/Neutrino-2",
+          "https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md",
+          "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Fermion anunciou Neutrino-2 em 23 de dezembro como compressão do Inkling-2-Mini de 26,4 bilhões de parâmetros.",
+            "url": "https://www.fermionresearch.com/research/neutrino-2/",
+            "local": "Cabeçalho e apresentação do anúncio",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Arquivos oficiais da variante NVIDIA e da variante Apple ocupam aproximadamente 4,80 e 4,84 GB.",
+            "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+            "local": "Lista de arquivos do repositório oficial",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A ficha especifica requisitos de memória e contexto distintos para NVIDIA e Apple Silicon.",
+            "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+            "local": "Model card, requisitos de execução",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Os números de qualidade em nove benchmarks e de velocidade em MacBook Air M5 são testes divulgados pela fabricante, não reprodução independente.",
+            "url": "https://www.fermionresearch.com/research/neutrino-2/",
+            "local": "Tabelas de benchmark e configuração",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "A licença Community 1.1 tem limites de receita e captação para uso comercial gratuito; outros usos comerciais exigem licença.",
+            "url": "https://huggingface.co/FermionResearch/Neutrino-2/blob/main/LICENSE.md",
+            "local": "Seções de concessão e uso comercial",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O modelo original Inkling-2-Mini é distribuído pela Thinking Machines Lab com licença Apache 2.0.",
+            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+            "local": "Ficha e licença do modelo original",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Anúncio e repositórios oficiais consultados. Os benchmarks e velocidades são dados da própria Fermion; kernels e processo de conversão não foram reproduzidos. Licenças de pesos e software distinguem-se."
+      },
+      "selecao": {
+        "responsavel": "tech_select_29",
+        "nota": 4.1,
+        "criterios": {
+          "rigor": 3.7,
+          "relevancia": 4.4,
+          "utilidade": 4.5,
+          "atualidade": 4.2,
+          "clareza": 4.4
+        },
+        "justificativa": "Tamanho, requisitos e licença são verificáveis; desempenho foi atribuído à fabricante e contextualizado, sem promessa universal."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_29",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "84e15ad46389d68446c93b9863e55e319925282ab4e09681f4da57a5c76b18f9"
+    },
+    {
+      "path": "src/content/artigos/2026-realcodebench-bridging-the-gap-between-coding-agent-benchmarks.json",
+      "sha256": "f1614cfe3cd63fb8f24a4a1359ede5a8e493049103fda2e967efdba3414c954b",
+      "pauta": {
+        "responsavel": "tech_research_30",
+        "justificativa": "Preprint original sobre avaliação interativa de agentes de programação com cenários reconstruídos e limites observáveis."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_30",
+        "consultado_em": "2026-12-30",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.46964",
+          "https://arxiv.org/html/2612.46964v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Mengjie Ren, Guozhao Mo, Xingyu Li e Jie Lou submeteram RealCodeBench em 29 de dezembro de 2026.",
+            "url": "https://arxiv.org/abs/2612.46964",
+            "local": "Cabeçalho, autores e histórico do arXiv",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O benchmark reúne 100 cenários de múltiplos turnos reconstruídos de sessões de contribuidores e agentes.",
+            "url": "https://arxiv.org/html/2612.46964v1",
+            "local": "Resumo e seção de construção do benchmark",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A avaliação compara nove agentes de programação e inclui Lifecycle Score para penalizar falhas intermediárias.",
+            "url": "https://arxiv.org/html/2612.46964v1",
+            "local": "Resumo e metodologia",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O agente de maior sucesso, GPT-6.2 Sol, cumpriu todos os requisitos em 22% dos cenários apesar de média Final Score 88,81/100.",
+            "url": "https://arxiv.org/html/2612.46964v1",
+            "local": "Resumo e resultados",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Usuário simulado, cenários reconstruídos e sessão específica limitam transferência para toda atividade de desenvolvimento.",
+            "url": "https://arxiv.org/html/2612.46964v1",
+            "local": "Método e limitações",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Texto integral do preprint original consultado; benchmark dos autores com tarefas reconstruídas, usuário simulado e avaliação de uma sessão, sem reprodução independente nem generalização a todos os fluxos de software."
+      },
+      "selecao": {
+        "responsavel": "tech_select_29",
+        "nota": 4.3,
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.8,
+          "utilidade": 4.5,
+          "atualidade": 5.0,
+          "clareza": 4.3
+        },
+        "justificativa": "Avaliação primária recente e diretamente útil à trilha de agentes; resultado de 22% fica limitado aos cenários e métricas do estudo."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_29",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "83082d1af46f7b93c6b56a6cdc4a99b19ca811df924fe60c234fe773363b0dc3"
+    },
+    {
+      "path": "src/content/artigos/2026-pushes-in-a-burst-share-their-clicks-randomized-evidence.json",
+      "sha256": "13a117c1cf3ea81922858d1f86a83f3a3d90535b6cad89e0526da1e187cde636",
+      "pauta": {
+        "responsavel": "tech_research_30",
+        "justificativa": "Estudo original com holdout aleatorizado sobre substituição de cliques entre notificações, útil ao desenho de sistemas de recomendação."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_30",
+        "consultado_em": "2026-12-30",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.44087",
+          "https://arxiv.org/html/2612.44087v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Yufan Liu e Bharath Narasimhan submeteram em 28 de dezembro estudo aceito no WSDM 2027, DOI 10.1145/3862322.3877454.",
+            "url": "https://arxiv.org/abs/2612.44087",
+            "local": "Metadados arXiv e referência de conferência",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Um holdout aleatorizado reteve pequena fração fixa de notificações candidatas para estimar substituição de cliques.",
+            "url": "https://arxiv.org/html/2612.44087v1",
+            "local": "Método e desenho de randomização",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Quando há nova notificação em até um minuto, 60% dos cliques do item retido se redistribuem para notificações seguintes na hora; no agregado, 6% se recuperam.",
+            "url": "https://arxiv.org/html/2612.44087v1",
+            "local": "Resumo e resultados",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Em avaliação offline do corte de 10% dos envios, a regra proposta perdeu 44% menos cliques que o escore grosseiro de comparação.",
+            "url": "https://arxiv.org/html/2612.44087v1",
+            "local": "Resumo e avaliação offline",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Os desfechos analisados são cliques; a avaliação do filtro é offline e não demonstra efeitos em satisfação ou retenção.",
+            "url": "https://arxiv.org/html/2612.44087v1",
+            "local": "Desenho do desfecho e limites",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Preprint integral e metadados DOI consultados. Randomização sustenta a medida de substituição nessa plataforma; comparação de filtro é offline, desfecho apenas cliques, sem extrapolar a satisfação."
+      },
+      "selecao": {
+        "responsavel": "tech_select_29",
+        "nota": 4.5,
+        "criterios": {
+          "rigor": 4.7,
+          "relevancia": 4.2,
+          "utilidade": 4.4,
+          "atualidade": 5.0,
+          "clareza": 4.3
+        },
+        "justificativa": "Evidência experimental forte para substituição de cliques e aplicação de produto delimitada por métrica, plataforma e simulação offline."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_29",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "a01240145f30b03637ab9956ea7e4bce128b8cd375fb7fa2a185eb6f0812accd"
+    },
+    {
+      "path": "src/content/videos/xl8TxL0Ds6s.json",
+      "sha256": "f7d504162bdaf0c411c64ea80442fd4fc7e164f767ec622a72dcba73c57640d4",
+      "pauta": {
+        "responsavel": "tech_research_30",
+        "justificativa": "Vídeo de apresentação de método de raciocínio ligado a preprint original, com título e canal conferidos via oEmbed."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_30",
+        "consultado_em": "2026-12-30",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=xl8TxL0Ds6s",
+          "https://arxiv.org/abs/2612.29759"
+        ],
+        "alegacoes": [
+          {
+            "texto": "YouTube identifica o vídeo Beyond Chain-of-Thought: A New AI Reasoning Paradigm no canal Discover AI.",
+            "url": "https://www.youtube.com/watch?v=xl8TxL0Ds6s",
+            "local": "Metadados oEmbed de título e canal",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A descrição pública do vídeo apresenta Probability-Guided Reasoning e liga o tema ao preprint original.",
+            "url": "https://www.youtube.com/watch?v=xl8TxL0Ds6s",
+            "local": "Descrição pública do vídeo",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "O preprint de Probability-Guided Reasoning descreve sinais de Answer Probability e Path Probability para orientar inferência.",
+            "url": "https://arxiv.org/abs/2612.29759",
+            "local": "Resumo original do arXiv",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O conteúdo integral do vídeo não foi assistido; a ficha resume apenas a proposta descrita pelo canal e pelo preprint.",
+            "url": "https://www.youtube.com/watch?v=xl8TxL0Ds6s",
+            "local": "Escopo da revisão dos metadados",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Título e canal via oEmbed, descrição/HTML públicos do YouTube e resumo do preprint consultados. Vídeo de 24 de dezembro, 36m50s; sem capítulos disponíveis e não assistido integralmente. Resumo do catálogo não atesta conteúdo audiovisual integral."
+      },
+      "selecao": {
+        "responsavel": "tech_select_29",
+        "nota": 4.0,
+        "criterios": {
+          "rigor": 3.6,
+          "relevancia": 4.4,
+          "utilidade": 4.1,
+          "atualidade": 3.9,
+          "clareza": 4.0
+        },
+        "justificativa": "Apresentação acessível de paper original com autoria e título conferidos; revisão de vídeo limitada explicitamente à descrição e metadados."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_29",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "7eb6e07c72ed47d6083c03e6916d361733216a39cdd9f943332f531d1bd7428f"
+    }
+  ]
+}
