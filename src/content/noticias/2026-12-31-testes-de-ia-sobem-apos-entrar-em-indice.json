@@ -1,0 +1,26 @@
+{
+  "titulo": "Estudo indica que testes de IA sobem 0,37 desvio-padrão depois de entrar no índice da Artificial Analysis",
+  "resumo": "Pesquisadores de Hong Kong e Pequim analisaram 578 lançamentos de modelos e viram notas maiores nos testes que passam a contar no ranking. A causa não foi provada.",
+  "data": "2026-12-24",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "Um artigo publicado no arXiv em 24 de dezembro por Yukun Zhang, da Universidade Chinesa de Hong Kong, e Qiqi Xu, da Universidade Renmin da China, pergunta se as notas dos modelos de IA mudam quando um teste passa a fazer parte de um ranking influente. O alvo é o Intelligence Index da Artificial Analysis, que reúne vários testes numa só nota.",
+    "Os autores acompanharam dez testes que entraram no índice em quatro revisões feitas em 2025 e 2026 e compararam com testes que não mudaram de situação. Segundo o artigo, depois da entrada as notas sobem em média 0,37 desvio-padrão a mais, com intervalo de confiança de 0,28 a 0,47. Nas revisões de 2025, isso equivale a cerca de 1,0 a 1,3 ponto no índice.",
+    "O efeito aparece concentrado nos modelos de raciocínio, com 0,53 desvio-padrão, enquanto nos demais fica perto de zero. Um padrão parecido, de 0,38, surge no Open LLM Leaderboard. O estudo também conta que nenhum lançamento citava o índice em 2024 e que, no segundo semestre de 2026, um terço dos lançamentos analisados passou a citá-lo.",
+    "Os próprios autores avisam que o desenho não prova a causa. No resumo, escrevem que se o índice provoca a alta \"não está identificado\". O trabalho é uma pré-publicação e ainda não passou por revisão de pares."
+  ],
+  "harpia": "Quando um ranking vira meta, a nota pode deixar de medir o que promete. O estudo dá números a essa suspeita e ajuda quem lê comparações de modelos a desconfiar de ganhos concentrados nos testes que mais aparecem nos anúncios.",
+  "fontes": [
+    {
+      "veiculo": "arXiv",
+      "titulo": "Entering the Index: Do AI Benchmark Scores Respond to a Leading Leaderboard?",
+      "url": "https://arxiv.org/pdf/2612.40417v1"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-31",
+  "verificado_em": "2026-12-31",
+  "ordem": 999
+}

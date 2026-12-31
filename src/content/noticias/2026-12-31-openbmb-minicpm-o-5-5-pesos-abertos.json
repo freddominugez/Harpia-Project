@@ -1,0 +1,31 @@
+{
+  "titulo": "OpenBMB abre os pesos do MiniCPM-o 5.5, modelo de 35 bilhões de parâmetros que ouve, vê e fala ao mesmo tempo",
+  "resumo": "Modelo de mistura de especialistas ativa cerca de 3 bilhões de parâmetros por token e sai sob Apache 2.0, depois de semanas disponível só por API.",
+  "data": "2026-12-29",
+  "categoria": "abertos",
+  "icone": "onda",
+  "corpo": [
+    "A comunidade OpenBMB publicou em 29 de dezembro os pesos do MiniCPM-o 5.5, modelo que recebe áudio e vídeo de forma contínua, responde com voz e pode chamar ferramentas durante a conversa. Segundo as reportagens, o modelo tem 35 bilhões de parâmetros no total e ativa cerca de 3 bilhões a cada token. Até então ele só podia ser usado pela API da ModelBest.",
+    "A licença informada para os pesos é a Apache 2.0, que permite uso comercial. Além da versão completa em BF16, com cerca de 67 GiB, saíram versões comprimidas em AWQ e GPTQ, perto de 22,5 GiB, e arquivos GGUF para o llama.cpp. Na checagem do blog da OrcaRouter, feita no dia do lançamento, o repositório GGUF ainda não estava acessível.",
+    "Os requisitos ainda são de máquina grande. O guia citado pelas reportagens indica uma placa H100 de 80 GB para conversa por turnos e duas para uso em tempo real. O jornalista Pasquale Pillitteri relata que um Mac com chip Apple e 32 GB roda a versão comprimida, mas sem chamada de ferramentas.",
+    "A OpenBMB divulga resultados acima de concorrentes em testes de conversa simultânea, como 76,6 no Omni-StreamingEval contra 61,5 do Doubao. Os números são da própria equipe e não passaram por avaliação independente. A OrcaRouter observa que valores divulgados na semana anterior eram diferentes dos atuais, e Pillitteri aponta um teste em que o modelo fica abaixo do concorrente."
+  ],
+  "harpia": "Um modelo aberto que conversa por voz e vídeo em tempo real mostra até onde a IA multimodal já pode ser estudada fora das grandes plataformas. O custo de hardware, porém, ainda deixa a versão completa longe do computador de casa.",
+  "fontes": [
+    {
+      "veiculo": "Pasquale Pillitteri",
+      "titulo": "MiniCPM-o 5.5: full-duplex voice model with tools",
+      "url": "https://pasqualepillitteri.it/en/news/49613/minicpm-o-5-5-full-duplex-voice-model-tools"
+    },
+    {
+      "veiculo": "OrcaRouter",
+      "titulo": "MiniCPM-o 5.5 Open Weights: 35B-A3B Omni Agent Goes Local",
+      "url": "https://www.orcarouter.ai/blog/minicpm-o-5-5-open-weights"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2026-12-31",
+  "verificado_em": "2026-12-31",
+  "ordem": 999
+}
