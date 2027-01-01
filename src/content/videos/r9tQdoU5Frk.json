@@ -1,0 +1,16 @@
+{
+  "id": "r9tQdoU5Frk",
+  "titulo": "TinyASR vs Whisper vs Parakeet: 32MB CPU Beats 2GB GPU",
+  "canal": "Prompt Engineering",
+  "modulo": 9,
+  "nivel": "Intermediário",
+  "resumo": "Comparação do TinyASR, modelo de transcrição de voz de cerca de 32 MB rodando em CPU num Apple M2 Max, com Parakeet v3 e Whisper Large v3 Turbo em GPU, em áudio com ruído, jargão e quatro idiomas.",
+  "catalogo": null,
+  "trilha": "llm",
+  "ordem": 999,
+  "fonte_url": "https://www.youtube.com/watch?v=r9tQdoU5Frk",
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2027-01-01",
+  "verificado_em": "2027-01-01"
+}
