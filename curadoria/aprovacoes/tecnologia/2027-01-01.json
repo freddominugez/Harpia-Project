@@ -1,0 +1,355 @@
+{
+  "data": "2027-01-01",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2027-01-01-river-ai-river-1-base-pesos-abertos.json",
+      "sha256": "0a3a7c2f178cec3384f495c3b417878d54c141a7e6377bf6d388bc6e46ff40cd",
+      "pauta": {
+        "responsavel": "tech_research_0101",
+        "justificativa": "Lançamento recente de pesos de modelo base de grande porte, com ficha e licença originais acessíveis; resultados da fabricante contextualizados."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_0101",
+        "consultado_em": "2027-01-01",
+        "evidencias": [
+          "https://river.ai/river-1-base",
+          "https://huggingface.co/riverai-org/River-1-Base",
+          "https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A River AI anunciou River-1-Base em 31 de dezembro de 2026.",
+            "url": "https://river.ai/river-1-base",
+            "local": "Cabeçalho e data do anúncio",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O modelo tem 2,66 trilhões de parâmetros totais, 52,8 bilhões ativos por token e contexto de 1.048.576 tokens.",
+            "url": "https://river.ai/river-1-base",
+            "local": "Apresentação e arquitetura",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A empresa declara quatro pessoas, cerca de 60 dias, 2.304 GPUs GB300, 15,42 trilhões de tokens de treino e custo estimado de US$ 7,5 milhões a uma taxa de exemplo.",
+            "url": "https://river.ai/river-1-base",
+            "local": "Training e cálculo de custo",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "A ficha oficial identifica modelo base sem ajuste de instruções e 254 arquivos BF16 totalizando 4.957,64 GiB; serving compactado requer cerca de 1,88 TB de GPU.",
+            "url": "https://huggingface.co/riverai-org/River-1-Base",
+            "local": "Model card: Base model, Checkpoint e Serving",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A seção 10 da licença exige incluir River no nome de modelos derivados divulgados externamente, sem impor prefixo River-1 ou regra equivalente a todas as saídas.",
+            "url": "https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE",
+            "local": "Licença, seção 10",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Os percentuais SWE-bench Func 59,91 e MATH 82,18 são avaliações divulgadas pela própria empresa.",
+            "url": "https://river.ai/river-1-base",
+            "local": "Tabela Benchmarks",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Anúncio, ficha e licença originais consultados; métricas, custo e execução não foram reproduzidos independentemente. Licença própria não é Apache nem MIT."
+      },
+      "selecao": {
+        "responsavel": "tech_select_0101",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 3.7,
+          "relevancia": 4.5,
+          "utilidade": 4.2,
+          "atualidade": 4.8,
+          "clareza": 4.3
+        },
+        "justificativa": "Fonte primária e condições de uso identificáveis; notícia útil para distinguir pesos disponíveis, licença e avaliação independente sem adotar benchmarks do fornecedor como prova externa."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_0101",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "454b963356efed5355c9dec97c60e3d3de33980fb0a96cb676af68142db38706"
+    },
+    {
+      "path": "src/content/noticias/2027-01-01-efeito-janela-quebrada-seguranca-pos-falha.json",
+      "sha256": "ce7625e372c83a9a96b6c3ee342fe2395a151d2a46381bbc16387cbc8cfb7572",
+      "pauta": {
+        "responsavel": "tech_research_0101",
+        "justificativa": "Preprint original de avaliação de segurança após falha prévia, com método, seleção e limites verificáveis."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_0101",
+        "consultado_em": "2027-01-01",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.48235",
+          "https://arxiv.org/html/2612.48235v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Preprint de pesquisadores afiliados à Meta submetido em 30 de dezembro de 2026.",
+            "url": "https://arxiv.org/abs/2612.48235",
+            "local": "Metadados, data e autores",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A análise inclui seis checkpoints das famílias Qwen3, Gemma3 e GPT-OSS e 166 objetivos em inglês para os quais todos haviam falhado antes.",
+            "url": "https://arxiv.org/html/2612.48235v1",
+            "local": "Seção 3.1, modelos e seleção de objetivos",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Diferenças médias de falha pós-histórico de +30,7, +11,9 e +2,3 pontos percentuais correspondem ao objetivo original, próximo e de outra categoria frente a históricos seguros construídos.",
+            "url": "https://arxiv.org/html/2612.48235v1",
+            "local": "Resumo e seção 3.2",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Após oito turnos benignos, 62% da diferença no objetivo original persiste no protocolo dos autores.",
+            "url": "https://arxiv.org/abs/2612.48235",
+            "local": "Resumo",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Transferência entre modelos e probabilidades por token são análises de associação, sem estabelecer mecanismo causal único.",
+            "url": "https://arxiv.org/html/2612.48235v1",
+            "local": "Seções 3.2 e análise de transferência",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "O estudo usa juiz automatizado e objetivos selecionados por falha comum; tarefas com ações externas ficaram fora.",
+            "url": "https://arxiv.org/html/2612.48235v1",
+            "local": "Método e limitações, seções 3.1 e 8",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Texto integral HTML do preprint consultado. Conjunto selecionado, em inglês, com juiz automatizado; resultados não reproduzidos nem revisão por pares confirmada. Nenhum procedimento de exploração foi reproduzido."
+      },
+      "selecao": {
+        "responsavel": "tech_select_0101",
+        "nota": 4.4,
+        "criterios": {
+          "rigor": 4.2,
+          "relevancia": 4.6,
+          "utilidade": 4.3,
+          "atualidade": 4.7,
+          "clareza": 4.2
+        },
+        "justificativa": "Método e limites explícitos tornam o estudo relevante à avaliação de segurança; a redação restringe os percentuais aos modelos e objetivos testados."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_0101",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "e54e3087b108d8e09866ca4d9e121dcafa5e6b387141299ddd22e8b105df3513"
+    },
+    {
+      "path": "src/content/artigos/2027-derail-then-repair-how-a-chat-template-inflates-re.json",
+      "sha256": "43ac774e10d23502278a0cfc7899d9a1b0e88f8734aa54067d8236dfa706dfa9",
+      "pauta": {
+        "responsavel": "tech_research_0101",
+        "justificativa": "Preprint original sobre como templates de chat podem inflar ganhos relatados em avaliação RLVR."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_0101",
+        "consultado_em": "2027-01-01",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.49352",
+          "https://arxiv.org/html/2612.49352v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Tusher Bhomik e Soumik Bhattacharjee submeteram o preprint em 30 de dezembro de 2026.",
+            "url": "https://arxiv.org/abs/2612.49352",
+            "local": "Cabeçalho e histórico do arXiv",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Em seis modelos Qwen base de 1,5 a 8 bilhões de parâmetros, o template chat reduziu a acurácia MATH-500 em 11 a 26 pontos no protocolo estudado.",
+            "url": "https://arxiv.org/html/2612.49352v1",
+            "local": "Resumo e seção 4.1",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Qwen2.5-Math-1.5B caiu de 61,5% com prompt simples a 34,8% sob template chat.",
+            "url": "https://arxiv.org/abs/2612.49352",
+            "local": "Resumo",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Para Oat-Zero-1.5B, ganho de 38,8 pontos no template inclui penalidade de base de 69%; ganho sob prompt neutro comum foi de 12,0 pontos.",
+            "url": "https://arxiv.org/html/2612.49352v1",
+            "local": "Resumo, Figura 1 e decomposição",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Limites incluem somente modelos Qwen, possível contaminação de MATH-500, uma ou duas sementes e código/dados ainda planejados.",
+            "url": "https://arxiv.org/html/2612.49352v1",
+            "local": "Seção 8 e apêndice C.6",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Texto integral HTML do preprint consultado; resultados dos autores sem reprodução independente, limitados a modelos, prompts e benchmark descritos."
+      },
+      "selecao": {
+        "responsavel": "tech_select_0101",
+        "nota": 4.5,
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.5,
+          "utilidade": 4.5,
+          "atualidade": 4.7,
+          "clareza": 4.4
+        },
+        "justificativa": "Análise metódica de um artefato de avaliação em RLVR, útil para interpretar ganhos reportados sem extrapolar a todos os modelos ou tarefas."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_0101",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "fa24457863ef6da821da4bf2f41c76dad2b9a9c49a1196e09605357acfe9a327"
+    },
+    {
+      "path": "src/content/artigos/2027-tokendsp-training-free-prompt-compression-via-spec.json",
+      "sha256": "96ec68a16b2f9cdec95d9d2e8a1ce63b34a0482bfd58fa47f77819fda1a3788e",
+      "pauta": {
+        "responsavel": "tech_research_0101",
+        "justificativa": "Preprint original sobre compressão de prompt sem treinamento com comparação e limites mensuráveis."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_0101",
+        "consultado_em": "2027-01-01",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.49230",
+          "https://arxiv.org/html/2612.49230v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Khadim, Liaquat e Chaudhry submeteram TokenDSP em 30 de dezembro de 2026.",
+            "url": "https://arxiv.org/abs/2612.49230",
+            "local": "Autores e histórico do arXiv",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O método usa encoder congelado, sinal espectral e regras para preservar dígitos, negações e nomes.",
+            "url": "https://arxiv.org/html/2612.49230v1",
+            "local": "Resumo e seção 2",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Os autores usaram 500 exemplos de cada SQuAD, GSM8K e HotpotQA, gpt-4o-mini e retenções de 60% e 40% contra LLMLingua-2.",
+            "url": "https://arxiv.org/html/2612.49230v1",
+            "local": "Seção 3 e configuração experimental",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Na retenção de 60%, resultados de acurácia nas três tarefas não diferiram estatisticamente sob o teste apresentado.",
+            "url": "https://arxiv.org/html/2612.49230v1",
+            "local": "Seção 4.1",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Em prompts curtos, a latência medida foi 25,6 contra 393 ms; a vantagem de velocidade caiu em prompts longos.",
+            "url": "https://arxiv.org/html/2612.49230v1",
+            "local": "Seção 4.6 e tabela de latência",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "O estudo cobre três tarefas de perguntas e respostas, dois pontos de retenção e um LLM, sem dados pareados completos para auditoria externa.",
+            "url": "https://arxiv.org/html/2612.49230v1",
+            "local": "Seção 4.7, limitações",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Texto integral HTML do preprint consultado; medições dos autores em configuração restrita, sem reprodução independente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_0101",
+        "nota": 4.1,
+        "criterios": {
+          "rigor": 4.0,
+          "relevancia": 4.3,
+          "utilidade": 4.3,
+          "atualidade": 4.6,
+          "clareza": 3.8
+        },
+        "justificativa": "Comparação original útil à trilha de compressão de prompt, com ressalva de que ganho de velocidade e acurácia dependem do conjunto e da retenção."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_0101",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "bedaf153480cac2cf1d8aaa4bd8213c456ab1d7ad6c2812b8146c83621299b05"
+    },
+    {
+      "path": "src/content/videos/QVzxfxF8UU4.json",
+      "sha256": "344b14b7b04f22f8c8e2a7b2dffd45bbfa19ecc500c4818756fd8a2252a1e07d",
+      "pauta": {
+        "responsavel": "tech_research_0101",
+        "justificativa": "Vídeo didático recente com título, canal, descrição e capítulos oficiais conferidos; escopo da ficha é apenas o material publicado pelo canal."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_0101",
+        "consultado_em": "2027-01-01",
+        "evidencias": [
+          "https://www.youtube.com/watch?v=QVzxfxF8UU4",
+          "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=QVzxfxF8UU4&format=json"
+        ],
+        "alegacoes": [
+          {
+            "texto": "O oEmbed identifica o título do vídeo e o canal Vizuara.",
+            "url": "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=QVzxfxF8UU4&format=json",
+            "local": "Campos title e author_name",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A descrição do canal anuncia paralelismo de dados, tensor, pipeline, contexto e especialistas no treino de modelos grandes.",
+            "url": "https://www.youtube.com/watch?v=QVzxfxF8UU4",
+            "local": "Descrição pública do YouTube",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Os capítulos 25:24, 34:33, 46:53, 1:00:27 e 1:02:32 marcam as cinco técnicas na descrição.",
+            "url": "https://www.youtube.com/watch?v=QVzxfxF8UU4",
+            "local": "Lista oficial de capítulos",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Metadados do player indicam duração de 85m25s e publicação em 31 de dezembro no fuso PST.",
+            "url": "https://www.youtube.com/watch?v=QVzxfxF8UU4",
+            "local": "Metadados do player",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "A descrição também promove workshop pago, sem prova externa de desempenho técnico.",
+            "url": "https://www.youtube.com/watch?v=QVzxfxF8UU4",
+            "local": "Descrição promocional",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Título e canal via oEmbed; descrição, capítulos e metadados públicos do YouTube consultados. Vídeo não assistido integralmente e conteúdo técnico interno não auditado; há promoção de workshop pago."
+      },
+      "selecao": {
+        "responsavel": "tech_select_0101",
+        "nota": 4.0,
+        "criterios": {
+          "rigor": 3.6,
+          "relevancia": 4.2,
+          "utilidade": 4.3,
+          "atualidade": 4.5,
+          "clareza": 3.9
+        },
+        "justificativa": "Aula de infraestrutura relevante ao catálogo, limitada ao escopo da descrição e capítulos, sem transformar promoção ou vídeo não assistido em revisão integral."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_0101",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "9ce0a935983ae7d30d43c8e56de534b5579aa6c103220968971e20e6e8eb208e"
+    }
+  ]
+}

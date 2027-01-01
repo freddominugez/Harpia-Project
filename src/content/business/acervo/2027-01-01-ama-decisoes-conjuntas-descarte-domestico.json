@@ -1,0 +1,32 @@
+{
+  "titulo": "Pesquisa examina por que descartar um bem doméstico envolve mais o parceiro que comprá-lo",
+  "resumo": "Síntese da American Marketing Association apresenta pesquisa com dez estudos pré-registrados sobre decisões em domicílios compartilhados. Em uma observação num centro Goodwill, 64% dos doadores e 8% dos compradores disseram ter consultado o parceiro. São autorrelatos em contexto específico, sem amostra detalhada no material aberto; as sugestões para revenda e doação não foram testadas como intervenções comerciais.",
+  "fonte": "ama",
+  "url": "https://www.ama.org/2026/12/10/one-buys-two-decide-why-letting-go-is-a-team-sport/",
+  "tipo": "artigo",
+  "trilha": "consumidor",
+  "autores": "Simangaliso Bayabonga Zulu e Rohan Kar; pesquisa de Theresa A. Kwon, Peggy J. Liu e Kelly L. Haws",
+  "data": "2026-12-10",
+  "data_precisa": true,
+  "idioma": "en",
+  "acesso": "Síntese e entrevista da AMA consultadas integralmente em inglês. Resumo do artigo científico no Journal of Marketing Research consultado; texto integral restrito. O estudo saiu online em julho de 2025 e na edição 63(1) de fevereiro de 2026.",
+  "evidencia": "Dez estudos pré-registrados sobre compra e descarte em domicílios; percentuais Goodwill são autorrelatos de campo.",
+  "limites": "A página da AMA informa 64% e 8% para participantes de um centro Goodwill, mas o material aberto não detalha tamanho da amostra, recrutamento ou instrumentos desse estudo de campo. O resumo científico confirma a direção do efeito em dez estudos pré-registrados, sem fornecer os métodos e resultados completos. Não é possível extrapolar os percentuais a todos os domicílios, nem inferir eficácia das propostas comerciais para plataformas de revenda e doação. O artigo integral e dados subjacentes não foram auditados.",
+  "status": "publicado",
+  "justificativa": "Fonte acadêmica aprovada, pesquisa identificada por DOI e questão útil a serviços de revenda e doação, com limites de acesso, amostra e aplicação explicitados.",
+  "revisor": "business_verify_0101",
+  "revisado_em": "2027-01-01",
+  "corpo": [
+    "A American Marketing Association publicou em 10 de dezembro uma síntese de Simangaliso Bayabonga Zulu e Rohan Kar sobre pesquisa de Theresa A. Kwon, Peggy J. Liu e Kelly L. Haws. O estudo saiu online em julho de 2025 e compõe a edição de fevereiro de 2026 do Journal of Marketing Research. Segundo o resumo científico, dez estudos pré-registrados examinam quando uma pessoa prefere decidir sozinha ou com outra que compartilha a casa. O texto integral do estudo é restrito; esta ficha usa a síntese aberta e o resumo acadêmico.",
+    "A distinção examinada é entre adquirir e descartar produtos usados no domicílio. O resumo da pesquisa relata maior preferência por uma decisão conjunta no descarte. A AMA descreve uma observação em um centro Goodwill: 64% dos consumidores que tinham acabado de doar um item doméstico disseram ter consultado o parceiro, ante 8% dos que tinham acabado de comprar um item. Esses números são autorrelatos do estudo de campo apresentados pela AMA; o material acessível não informa amostra e instrumentos suficientes para estimar sua representatividade.",
+    "A explicação proposta pelos pesquisadores é que descartar algo da casa pode afetar o direito percebido de uso de outra pessoa. O padrão diminui quando o parceiro não pode usar o produto, quando a outra pessoa não mora no mesmo domicílio ou quando a compra é cara para o orçamento habitual: nesses casos, a aquisição também tende a pedir uma decisão conjunta. O estudo trata de relações de convivência e produtos domésticos; a entrevista da AMA diz que outras relações familiares exigem pesquisa adicional.",
+    "Para plataformas de revenda, campanhas de doação e programas de troca, a AMA sugere facilitar a coordenação entre pessoas da mesma casa antes de retirar um produto. Essa é uma hipótese de desenho de serviço, não uma intervenção cuja eficácia comercial tenha sido demonstrada pelo material consultado. Os percentuais de Goodwill não devem ser aplicados a todo público; equipes precisam testar seus próprios fluxos de autorização e decisão."
+  ],
+  "referencias": [
+    "https://www.ama.org/2026/12/10/one-buys-two-decide-why-letting-go-is-a-team-sport/",
+    "https://journals.sagepub.com/doi/10.1177/00222437251361007"
+  ],
+  "evidencias_revisao": [
+    "https://doi.org/10.1177/00222437251361007"
+  ]
+}

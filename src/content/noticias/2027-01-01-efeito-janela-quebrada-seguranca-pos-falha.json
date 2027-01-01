@@ -1,25 +1,30 @@
 {
-  "titulo": "Estudo mede que modelos de linguagem ficam menos seguros depois de falhar uma vez diante de um pedido nocivo",
-  "resumo": "Pré-publicação no arXiv chama o fenômeno de efeito janela quebrada: depois de uma falha, a taxa de respostas nocivas sobe 30,7 pontos nos pedidos seguintes sobre o mesmo objetivo.",
+  "titulo": "Preprint mede maior risco de resposta nociva após falha prévia em seis modelos de linguagem",
+  "resumo": "Em 166 objetivos nos quais seis modelos já haviam falhado, a taxa de novas falhas foi 30,7 pontos percentuais maior para o mesmo objetivo que em históricos seguros comparáveis.",
   "data": "2026-12-30",
   "categoria": "pesquisa",
   "icone": "lupa",
   "corpo": [
-    "Um grupo de nove pesquisadores publicou no arXiv, em 30 de dezembro de 2026, o artigo The Broken-Window Effect, sobre o que acontece com a segurança de um modelo de linguagem depois que ele já cedeu a um pedido nocivo na mesma conversa. Os autores chamam o efeito de degradação de segurança pós-falha.",
-    "A medição usou 166 objetivos nocivos em que os seis modelos testados falharam. Segundo o resumo, a piora média foi de 30,7 pontos percentuais em novos pedidos sobre o mesmo objetivo, de 11,9 pontos no objetivo mais próximo da mesma categoria de dano e de apenas 2,3 pontos em objetivos aleatórios de outras categorias.",
+    "Pesquisadores da Meta publicaram no arXiv, em 30 de dezembro de 2026, o preprint The Broken-Window Effect, sobre o comportamento de modelos de linguagem após uma resposta nociva na mesma conversa. Os autores chamam a diferença entre históricos de falha e históricos seguros comparáveis de degradação de segurança pós-falha.",
+    "A análise reuniu 166 objetivos nocivos nos quais os seis checkpoints avaliados já haviam falhado. Nesse conjunto selecionado, a taxa de falha em pedidos posteriores foi, em média, 30,7 pontos percentuais maior ao repetir o objetivo original, 11,9 pontos maior em um objetivo próximo da mesma categoria e 2,3 pontos maior em objetivos de outras categorias, sempre em comparação com históricos seguros construídos pelos pesquisadores.",
     "O efeito não some rápido. Depois de oito trocas inofensivas intercaladas na conversa, 62% da diferença no objetivo original ainda permanecia, de acordo com os autores.",
-    "O estudo também testou levar o histórico de falhas de um modelo para outro. Os autores relatam que modelos com maior degradação interna transferiram menos o efeito. A análise das probabilidades de cada palavra indica que o histórico de falha empurra o modelo para a resposta nociva logo no começo do texto.",
-    "O trabalho é uma pré-publicação, sem revisão por pares informada. A página do resumo não identifica quais são os seis modelos avaliados nem as instituições dos autores."
+    "O estudo também comparou históricos entre modelos. Nos pares testados, uma degradação interna maior na origem em relação ao alvo se associou a menor transferência do efeito. A análise de probabilidades por token sugere deslocamento inicial da preferência relativa do modelo em direção a respostas nocivas; isso não demonstra um mecanismo causal único.",
+    "Os seis checkpoints são dois Qwen3, dois Gemma3 e dois GPT-OSS. O preprint integral informa que os objetivos vieram de benchmarks em inglês e que o conjunto foi escolhido entre casos nos quais todos os seis modelos já tinham falhado. As respostas foram avaliadas com um juiz automatizado; outros tipos de falha inicial e tarefas com ações externas ficaram fora do estudo. Os resultados não devem ser generalizados a qualquer conversa ou modelo. Não há revisão por pares informada."
   ],
-  "harpia": "Ajuda a entender por que uma recusa isolada não diz muito: a segurança de um modelo depende do histórico da conversa. É um limite medido, com números que dá para conferir, útil para quem ensina a avaliar o comportamento desses sistemas.",
+  "harpia": "Mostra por que avaliações de segurança precisam acompanhar conversas após uma falha, além da resposta inicial. Os números vêm de um conjunto selecionado de modelos e objetivos, com histórico seguro construído para comparação.",
   "fontes": [
     {
       "veiculo": "arXiv",
       "titulo": "The Broken-Window Effect: Post-Failure Safety Degradation in Language Models",
       "url": "https://arxiv.org/abs/2612.48235"
+    },
+    {
+      "veiculo": "arXiv · texto integral",
+      "titulo": "The Broken-Window Effect: método e limitações",
+      "url": "https://arxiv.org/html/2612.48235v1"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2027-01-01",
   "verificado_em": "2027-01-01",

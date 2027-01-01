@@ -1,0 +1,74 @@
+{
+  "data": "2027-01-01",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2027-01-01-ama-decisoes-conjuntas-descarte-domestico.json",
+      "sha256": "c787a148531c13525163d357fad0d32f6a57b705225bd45428cbe8f7cdecce24",
+      "pauta": "business_research_0101",
+      "verificacao": {
+        "responsavel": "business_verify_0101",
+        "consultado_em": "2027-01-01",
+        "escopo": "Síntese e entrevista integrais da AMA e abstract aberto do Journal of Marketing Research consultados. Texto científico integral, amostra e instrumentos do estudo Goodwill, dados e financiamento não auditados. Os percentuais de campo são autorrelatos, sem generalização ou teste da eficácia das propostas comerciais.",
+        "evidencias": [
+          "https://www.ama.org/2026/12/10/one-buys-two-decide-why-letting-go-is-a-team-sport/",
+          "https://journals.sagepub.com/doi/10.1177/00222437251361007",
+          "https://doi.org/10.1177/00222437251361007"
+        ],
+        "alegacoes": [
+          {
+            "texto": "A matéria da AMA foi publicada em 10 de dezembro de 2026 por Simangaliso Bayabonga Zulu e Rohan Kar.",
+            "url": "https://www.ama.org/2026/12/10/one-buys-two-decide-why-letting-go-is-a-team-sport/",
+            "local": "Cabeçalho, data e autores",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O estudo científico é de Theresa A. Kwon, Peggy J. Liu e Kelly L. Haws; apareceu online em 11 de julho de 2025 e no volume 63(1) do Journal of Marketing Research.",
+            "url": "https://journals.sagepub.com/doi/10.1177/00222437251361007",
+            "local": "Cabeçalho, First published online e Volume 63 Issue 1",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O abstract descreve dez estudos pré-registrados e maior preferência por decisão conjunta no descarte do que na compra de muitos produtos domésticos.",
+            "url": "https://journals.sagepub.com/doi/10.1177/00222437251361007",
+            "local": "Abstract",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A AMA informa que 64% dos doadores e 8% dos compradores de item doméstico em um centro Goodwill disseram ter consultado o parceiro.",
+            "url": "https://www.ama.org/2026/12/10/one-buys-two-decide-why-letting-go-is-a-team-sport/",
+            "local": "Abertura, estudo de campo Goodwill",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "A diferença diminui quando o parceiro não pode usar o item, não vive na mesma casa ou a compra supera o orçamento habitual.",
+            "url": "https://journals.sagepub.com/doi/10.1177/00222437251361007",
+            "local": "Abstract; contexto adicional na AMA, But Not Every Product Requires a Household Summit",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Facilitar a coordenação doméstica em revenda e doação é sugestão editorial da AMA, sem eficácia comercial testada no material consultado.",
+            "url": "https://www.ama.org/2026/12/10/one-buys-two-decide-why-letting-go-is-a-team-sport/",
+            "local": "Why Marketers Should Care e entrevista",
+            "resultado": "qualificada"
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_0101",
+        "nota": 7.5,
+        "criterios": {
+          "rigor": 7.3,
+          "relevancia": 7.7,
+          "utilidade": 7.6,
+          "atualidade": 6.8,
+          "clareza": 8.3,
+          "conflitos": 7.3
+        },
+        "justificativa": "Dez estudos pré-registrados e artigo original identificado por DOI dão base à análise de decisões domésticas. A ficha separa autores, datas e autorrelatos de campo, registra o acesso parcial ao estudo e trata propostas para revenda e doação como hipóteses não testadas."
+      },
+      "publicacao": "business_edit_0101",
+      "sha256_publicado": "07ed1d4ee7594f05900075b164cbf4401d60e4e04112132f1261c7fc390c2920"
+    }
+  ]
+}

@@ -8,9 +8,9 @@
     "A River AI publicou em 31 de dezembro de 2026 os pesos do River-1-Base no Hugging Face, no repositório riverai-org/River-1-Base. Segundo a página da empresa, o modelo tem 2,66 trilhões de parâmetros no total, dos quais 52,8 bilhões ficam ativos a cada token, e lê nativamente até 1.048.576 tokens de contexto.",
     "É um modelo base, sem ajuste para seguir instruções. A própria empresa o descreve como pré-treinado apenas e lista o ajuste posterior como próximo passo. Na prática, ele continua textos; conversar ou usar ferramentas exige treino adicional.",
     "A River AI afirma que o modelo foi feito por uma equipe de quatro pessoas em cerca de 60 dias, com 2.304 GPUs NVIDIA GB300 e 15,42 trilhões de tokens de treino. A empresa estima o custo em cerca de US$ 7,5 milhões, numa conta que usa um preço de mercado de exemplo de US$ 5,45 por hora de GPU.",
-    "Rodar em casa não é uma opção realista. Segundo a AlphaSignal, que cita a ficha do modelo, os pesos somam 254 arquivos e quase 5 mil GiB em BF16, e o formato da própria River exige cerca de 1,88 TB de memória de GPU.",
-    "A licença não é Apache 2.0 nem MIT. É a River Open Model License, escrita pela empresa. A River resume a regra principal como a exigência de manter \"River\" no nome de modelos derivados, mas a Archyde, citando análise do texto, relata que uma cláusula exige o prefixo \"River-1\" e alcança também resultados gerados. Quem for usar o modelo precisa ler o texto completo.",
-    "Os números de desempenho divulgados, como 59,91% numa variante do SWE-bench Verified e 82,18% no MATH, vêm da própria River AI, medidos com um conjunto de avaliação interno. A Archyde registra que nada foi reproduzido de forma independente no dia do lançamento."
+    "Rodar em casa não é uma opção realista. A ficha oficial informa 254 arquivos de pesos, com 4.957,64 GiB no formato BF16. Para servir o modelo com pesos compactados, a River descreve cerca de 1,88 TB de memória de GPU, além de tabelas de memória condicional mantidas na RAM do servidor.",
+    "A licença dos pesos não é Apache 2.0 nem MIT. A River Open Model License, datada de 31 de dezembro, permite uso e redistribuição sob suas condições. Sua seção 10 exige incluir \"River\" no nome de qualquer modelo de IA criado ou melhorado com esses pesos que seja lançado, publicado ou distribuído externamente. O texto não exige o prefixo \"River-1\" nem estende essa regra a toda resposta gerada. Há ainda uma política de uso responsável; interessados devem ler a licença integral.",
+    "Os números de desempenho divulgados, como 59,91% numa variante do SWE-bench Verified e 82,18% no MATH, vêm da própria River AI e de seu protocolo de avaliação. A empresa não apresentou reprodução independente desses resultados no anúncio."
   ],
   "harpia": "O caso reúne três distinções que o Harpya pede ao leitor: peso aberto não é licença aberta, modelo base não é assistente pronto e número da empresa não é número medido por terceiros. Também mostra que tamanho aberto não significa poder rodar em casa.",
   "fontes": [
@@ -20,17 +20,17 @@
       "url": "https://river.ai/river-1-base"
     },
     {
-      "veiculo": "AlphaSignal",
-      "titulo": "River AI's River-1-Base Packs 2.66T Parameters but Runs on Just 52.8B",
-      "url": "https://alphasignal.ai/model/river-ai-s-river-1-base-packs-2-66t-parameters-but-runs-on-just-52-8b"
+      "veiculo": "River AI · Hugging Face",
+      "titulo": "River-1-Base: ficha técnica e arquivos",
+      "url": "https://huggingface.co/riverai-org/River-1-Base"
     },
     {
-      "veiculo": "Archyde",
-      "titulo": "River AI Releases Open-Weight River-1-Base Model Built by Four People in Roughly 60 Days",
-      "url": "https://www.archyde.com/river-releases-open-weight-river-1-base-model-built-four-people-roughly/"
+      "veiculo": "River AI · licença",
+      "titulo": "River Open Model License Agreement",
+      "url": "https://huggingface.co/riverai-org/River-1-Base/blob/main/LICENSE"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2027-01-01",
   "verificado_em": "2027-01-01",
