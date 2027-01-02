@@ -1,0 +1,26 @@
+{
+  "titulo": "Preprint mostra que o formato de chat derruba modelos base e faz ganhos de aprendizado por reforço em matemática parecerem maiores",
+  "resumo": "No MATH-500, o Qwen2.5-Math-1.5B cai de 61,5% para 34,8% só pelo formato de chat; em um checkpoint público, esse tombo explica 69% do ganho relatado.",
+  "data": "2026-12-30",
+  "categoria": "pesquisa",
+  "icone": "lupa",
+  "corpo": [
+    "Treinar modelos de linguagem com aprendizado por reforço e recompensas verificáveis virou prática comum para melhorar o desempenho em matemática. Um preprint de Tusher Bhomik e Soumik Bhattacharjee, publicado no arXiv em 30 de dezembro de 2026, examina um detalhe dessa receita: treinar um modelo base, que nunca aprendeu a conversar, apresentando cada problema dentro de um formato de chat, e medir o ganho no mesmo formato.",
+    "Segundo os autores, o formato de chat sozinho prejudica modelos base da família Qwen. No benchmark MATH-500, o Qwen2.5-Math-1.5B cai de 61,5% para 34,8% de acerto, porque muitas respostas desandam para texto sem relação com o problema. O treino corrige esse estrago rapidamente, e a correção acaba contada como ganho do aprendizado por reforço.",
+    "Em seis modelos base Qwen de 1,5 a 8 bilhões de parâmetros, o formato de chat reduz o acerto de 11 a 26 pontos nas configurações usadas no treino. Em dois de quatro checkpoints públicos cobertos por uma regra fixada antes da análise, ambos da família Oat-Zero, a penalidade inicial equivale a pelo menos metade do ganho relatado. No Oat-Zero-1.5B, ela responde por 69% de um ganho de 38,8 pontos, e o ganho justo fica em 12,0 pontos.",
+    "Os autores dizem que o efeito é pequeno com exemplos no prompt, em benchmarks muito difíceis e em checkpoints treinados com formatos menos danosos. Eles recomendam relatar resultados também com um prompt neutro comum aos dois modelos. O trabalho não passou por revisão por pares."
+  ],
+  "harpia": "Ganhos anunciados em pesquisa de IA dependem de como a medida é feita. O caso mostra, com números, como uma escolha de formato pode inflar um resultado, algo que interessa a quem acompanha avaliações e limites medidos dos modelos.",
+  "fontes": [
+    {
+      "veiculo": "arXiv",
+      "titulo": "Derail, Then Repair: How a Chat Template Inflates Reported RL Gains in Math Language Models",
+      "url": "https://arxiv.org/abs/2612.49352"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2027-01-02",
+  "verificado_em": "2027-01-02",
+  "ordem": 999
+}

@@ -1,0 +1,27 @@
+{
+  "titulo": "Estudo mostra que Ollama e KoboldCpp apagam em silêncio as regras do prompt de sistema quando a entrada passa do limite",
+  "resumo": "Em oito modelos pequenos rodando em casa, o corte feito pelo Ollama elevou a quebra de regras de 45% para 93%, enquanto respostas comuns seguiram parecendo normais.",
+  "data": "2026-12-31",
+  "categoria": "pesquisa",
+  "icone": "maquina",
+  "corpo": [
+    "Quem roda modelos de linguagem no próprio computador costuma colocar as regras de segurança no prompt de sistema, no começo da entrada. Um preprint publicado no arXiv em 31 de dezembro de 2026 por Stanley Nwakamma testou o que seis programas locais fazem quando a entrada fica maior que a janela de contexto do modelo.",
+    "Com as configurações padrão, o Ollama 0.40.26 remove sem aviso todas as regras do prompt de sistema quando uma única mensagem é longa demais, para modelos empacotados como os da sua biblioteca de downloads, segundo o estudo. O KoboldCpp 1.127.1 também as remove em silêncio. Já llama.cpp, LM Studio, llama-cpp-python e vLLM devolvem erro em vez de responder.",
+    "Em oito modelos de conversa de 3 a 14 bilhões de parâmetros, com doze regras e documentos reais, o corte do Ollama elevou a taxa de regras quebradas de 45% para 93%, alta de 48 pontos, com intervalo de 95% entre 33 e 63. Pedidos inofensivos continuaram sendo respondidos corretamente em 96% dos casos, por isso, nas palavras do autor, \"nothing looks wrong\" (nada parece errado).",
+    "O artigo aponta uma configuração já existente, ou um pequeno programa intermediário que encurta o documento em vez das regras, como forma de eliminar a perda. Também descreve duas falhas à parte: o Llama Guard 3 continua sinalizando pedidos nocivos após o corte, mas rotula quase todos com a primeira categoria da lista, e o Gemma 2 9B perde as regras mesmo sem corte quando elas ficam fora da sua janela de atenção de 4.096 tokens.",
+    "O trabalho é de um único autor e não passou por revisão por pares. Código e respostas salvas estão publicados no Zenodo."
+  ],
+  "harpia": "Rodar modelos abertos em casa é uma das frentes do Harpya. O estudo mostra um risco prático e pouco visível nessa escolha: a ferramenta pode descartar as regras sem avisar, e o usuário só percebe se testar entradas longas.",
+  "fontes": [
+    {
+      "veiculo": "arXiv",
+      "titulo": "Cut without warning: long inputs erase safety rules in local language model programs",
+      "url": "https://arxiv.org/abs/2612.50961"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2027-01-02",
+  "verificado_em": "2027-01-02",
+  "ordem": 999
+}

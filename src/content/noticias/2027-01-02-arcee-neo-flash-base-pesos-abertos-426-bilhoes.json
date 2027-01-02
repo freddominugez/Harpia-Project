@@ -1,0 +1,32 @@
+{
+  "titulo": "Arcee publica os pesos do Neo-Flash-Base, modelo base de 426 bilhões de parâmetros que repete camadas, sob licença OpenMDW",
+  "resumo": "Modelo de especialistas ativa 7,04 bilhões de parâmetros por passagem e aceita 512 mil tokens; a Arcee também abriu o Neo-Lite-Base, de 206 bilhões.",
+  "data": "2027-01-01",
+  "categoria": "abertos",
+  "icone": "codigo",
+  "corpo": [
+    "A Arcee AI publicou no Hugging Face, em 1º de janeiro de 2027, os pesos do Neo-Flash-Base e do Neo-Lite-Base, os dois primeiros modelos da sua segunda geração, chamada Neo. A ficha do modelo informa a licença OpenMDW 1.1. São modelos base: não foram ajustados para seguir instruções nem conversar, e servem para completar texto e para novos treinos. A empresa diz que versões pós-treinadas virão em breve.",
+    "Segundo a ficha, o Neo-Flash-Base é um modelo de mistura de especialistas com 426 bilhões de parâmetros no total, 48 camadas e 576 especialistas por camada, dos quais quatro são ativados por token, além de um compartilhado. A novidade é a repetição de camadas: as 24 camadas do meio são percorridas três vezes com os mesmos pesos, o que dobra a profundidade efetiva para 96. Uma passagem ativa 7,04 bilhões de parâmetros por token; contando as repetições, são 13,19 bilhões.",
+    "O treino usou 18 trilhões de tokens, dos quais cerca de 40% eram código, e a janela de contexto chega a 524.288 tokens. De acordo com o MLQ.ai, que se baseia no blog da empresa, o treino levou cerca de 19 dias em 2.016 GPUs Nvidia GB300. O Neo-Lite-Base, de 206 bilhões de parâmetros, teria passado por 65 trilhões de tokens, o que a Arcee chama de maior orçamento de treino já relatado para um modelo de pesos abertos, até onde sabe.",
+    "A Arcee afirma que o Neo-Flash-Base supera o Trinity Large, seu modelo anterior, em 5,16 pontos no seu conjunto de testes de código, com cerca de 24% menos computação. São medições da própria empresa, sem testes independentes até agora, como registra o MLQ.ai.",
+    "Rodar o modelo em casa não é realista: os pesos em BF16 somam cerca de 852 GB, e a versão preparada para inferência tem 340 GB. A ficha descreve testes em quatro GPUs NVIDIA GB300."
+  ],
+  "harpia": "Mais um modelo grande com pesos publicados, de uma empresa dos EUA, e com técnica de repetição de camadas que já apareceu em modelos menores. Vale acompanhar a licença OpenMDW e a chegada de testes independentes antes de tomar os números da empresa como fato.",
+  "fontes": [
+    {
+      "veiculo": "Hugging Face",
+      "titulo": "arcee-ai/Neo-Flash-Base",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base"
+    },
+    {
+      "veiculo": "MLQ.ai",
+      "titulo": "Arcee releases 426B-parameter Neo-Flash open base model trained in 19 days",
+      "url": "https://mlq.ai/news/arcee-releases-426b-parameter-neo-flash-open-base-model-trained-in-19-days"
+    }
+  ],
+  "status": "rascunho",
+  "origem": "curadoria-diaria",
+  "adicionado_em": "2027-01-02",
+  "verificado_em": "2027-01-02",
+  "ordem": 999
+}
