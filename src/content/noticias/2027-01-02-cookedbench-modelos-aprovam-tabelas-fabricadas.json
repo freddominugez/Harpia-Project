@@ -1,5 +1,5 @@
 {
-  "titulo": "Modelos de linguagem aprovam tabelas de resultados fabricadas e afirmam ter checado o que não checaram, mostra preprint",
+  "titulo": "Modelos de linguagem deixam passar tabelas fabricadas e relatam verificações sem demonstrá-las, mostra preprint",
   "resumo": "Em 14 modelos, a taxa de acerto cai de 70,8% em números contraditórios para 5,4% em tabelas regulares demais para serem reais; lista de verificação leva só a 25,4%.",
   "data": "2026-12-30",
   "categoria": "pesquisa",
@@ -8,9 +8,9 @@
     "Modelos de linguagem vêm sendo usados para revisar artigos científicos. O preprint Cooked Data, Clean Report, publicado no arXiv em 30 de dezembro de 2026 por Zhen Yang, pergunta quanto vale um relatório limpo desses modelos sobre uma tabela de resultados.",
     "O autor testou 14 modelos atuais em 240 tabelas fabricadas e 120 tabelas genuínas. Em cada tabela fabricada foram plantadas falhas de tipo conhecido, mantendo o resto coerente. Quando os números se contradizem, os modelos acertam 70,8% dos itens. Quando cada número é possível, mas a tabela é regular demais para experimentos independentes, como uma coluna igual a outra somada a uma constante, o acerto cai para 5,4%, e quase todos os modelos erram os mesmos itens.",
     "Uma lista de verificação que nomeia cada tipo de falha eleva esse resultado só até 25,4%, segundo o estudo. Quando aceitam uma tabela em que uma linha ou coluna foi derivada de outras, os modelos afirmam em 78% dos casos que essa relação não existe, na maioria das vezes sem mostrar comparação alguma. Dizem o mesmo sobre 83% das tabelas genuínas que aceitam.",
-    "A conclusão do autor é que um relatório limpo de um modelo de linguagem não mostra que os dados são reais. Itens, respostas dos modelos e código de correção foram publicados no GitHub. O trabalho não passou por revisão por pares."
+    "A conclusão do autor é que um relatório limpo de um modelo de linguagem não mostra que os dados são reais. Itens, respostas dos modelos e código de correção foram publicados no GitHub. As tabelas fabricadas foram construídas para o experimento, cada modelo respondeu uma vez por item e as tabelas genuínas de origem podem conter erros não detectados. O trabalho não passou por revisão por pares."
   ],
-  "harpia": "Letramento em IA inclui saber o que uma verificação automática não garante. O estudo mede um caso concreto: o modelo diz que conferiu, mas não conferiu, e isso vale para revisores, professores e estudantes que usam IA para checar dados.",
+  "harpia": "Letramento em IA inclui saber o que uma verificação automática não garante. Neste teste, modelos afirmaram que não havia certas relações nas tabelas sem mostrar a comparação necessária. Revisores, professores e estudantes não devem tratar o relatório limpo como prova de autenticidade dos dados.",
   "fontes": [
     {
       "veiculo": "arXiv",
@@ -23,7 +23,7 @@
       "url": "https://github.com/xi-xiaoran/cookedbench"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2027-01-02",
   "verificado_em": "2027-01-02",

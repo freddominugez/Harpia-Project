@@ -1,0 +1,72 @@
+{
+  "data": "2027-01-02",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/business/acervo/2027-01-02-fdc-matriz-expansao-marca-asia.json",
+      "sha256": "89a988bbedd86201c0db8555f77dacba323e69ce69435ce57d8b89797547ae00",
+      "pauta": "business_research_0102",
+      "verificacao": {
+        "responsavel": "business_verify_0102",
+        "consultado_em": "2027-01-02",
+        "escopo": "Artigo original integral da Fundação Dom Cabral consultado. Relato dos próprios consultores; cliente anônimo, matriz detalhada, dados subjacentes, adoção da recomendação e resultados comerciais não disponibilizados. Pesos são escolhas dos autores, sem validação de desempenho independente.",
+        "evidencias": [
+          "https://sejarelevante.fdc.org.br/licoes-de-uma-consultoria-global-na-asia/"
+        ],
+        "alegacoes": [
+          {
+            "texto": "O artigo foi publicado em 30 de dezembro de 2026 e assinado por Wagner Andreo Alledo Filho, Bruno Pereira, Raphael Foureaux, Denise Baumgratz e Daniel Gregol.",
+            "url": "https://sejarelevante.fdc.org.br/licoes-de-uma-consultoria-global-na-asia/",
+            "local": "Cabeçalho, data, autoria e nota biográfica ao final",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Os autores relatam três semanas de consultoria para uma marca chinesa de vestuário associada a influenciador; usam nome fictício por confidencialidade.",
+            "url": "https://sejarelevante.fdc.org.br/licoes-de-uma-consultoria-global-na-asia/",
+            "local": "Parágrafos iniciais e seção sobre a cliente",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Matriz de seis critérios pondera aderência cultural/produto 35%, oportunidade 20%, comércio eletrônico 20%, demografia 15%, logística 5% e regulação 5% para seis mercados.",
+            "url": "https://sejarelevante.fdc.org.br/licoes-de-uma-consultoria-global-na-asia/",
+            "local": "Seção Escolher mercados com método, parágrafos sobre pesos e países",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "A matriz apontou Tailândia como recomendação principal, Indonésia em seguida e Singapura como possível polo regional; uma ferramenta permitiria alterar pesos.",
+            "url": "https://sejarelevante.fdc.org.br/licoes-de-uma-consultoria-global-na-asia/",
+            "local": "Seção Escolher mercados com método, resultado e ferramenta interativa",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Os autores reconhecem possível subestimação do estigma de origem e falta de projeções financeiras por criador de conteúdo.",
+            "url": "https://sejarelevante.fdc.org.br/licoes-de-uma-consultoria-global-na-asia/",
+            "local": "Seção Aprendizados da consultoria global, limitações da sessão de validação",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O texto não publica notas por país, adoção do plano ou desempenho comercial posterior; a recomendação é proposta da equipe, não resultado demonstrado.",
+            "url": "https://sejarelevante.fdc.org.br/licoes-de-uma-consultoria-global-na-asia/",
+            "local": "Escopo do artigo integral, matriz descrita e conclusão sem acompanhamento",
+            "resultado": "qualificada"
+          }
+        ]
+      },
+      "selecao": {
+        "responsavel": "business_select_0102",
+        "nota": 7.1,
+        "criterios": {
+          "rigor": 6.1,
+          "relevancia": 7.7,
+          "utilidade": 7.4,
+          "atualidade": 8.6,
+          "clareza": 7.7,
+          "conflitos": 6.6
+        },
+        "justificativa": "Caso recente com critérios de escolha explícitos e aplicáveis como roteiro de discussão, embora os pesos sejam julgamento dos consultores e não haja dados completos nem resultado comercial. A ficha identifica a recomendação como proposta, não validação da estratégia."
+      },
+      "publicacao": "business_edit_0102",
+      "sha256_publicado": "350edfff31a095720fa1f947d63317c60d5c6f04d447df890166c5f484f71f4b"
+    }
+  ]
+}

@@ -1,17 +1,17 @@
 {
-  "titulo": "Auditoria de 15 benchmarks de agentes citados por laboratórios encontra falhas graves de correção em 17% a 96% das tarefas",
-  "resumo": "Preprint usa um agente auditor calibrado em falhas já conhecidas e estima que corrigir notas mal atribuídas mudaria médias de placares em até 9,7 pontos.",
+  "titulo": "Auditor automático sinaliza possíveis falhas em 17% a 96% das tarefas de 15 benchmarks de agentes",
+  "resumo": "Preprint usa dois modelos para apontar possíveis erros de correção. Regraduação direta de três placares não confirmou projeções de até 9,7 pontos.",
   "data": "2026-12-31",
   "categoria": "pesquisa",
   "icone": "lupa",
   "corpo": [
     "Pesquisadores da Gradient Network e da Universidade Lehigh publicaram no arXiv, em 31 de dezembro de 2026, o preprint Verifying the Verifiers. O alvo são os verificadores: os programas que decidem se um agente de IA resolveu ou não cada tarefa de um benchmark. Se o verificador reprova trabalho certo ou aprova trabalho errado, a nota do modelo deixa de medir o que promete.",
-    "Os autores construíram um agente auditor, chamado Verifier², que lê o enunciado, os testes, a solução de referência e execuções de agentes e aponta defeitos de correção. Um segundo modelo confirma ou rejeita cada apontamento. Antes de usar a ferramenta, eles mediram quanto ela acha entre falhas já documentadas por mantenedores e revisores: 70%, contra 51% do mesmo modelo com uma instrução de uma frase, segundo o artigo.",
-    "Aplicado a 15 benchmarks que laboratórios de IA citam em lançamentos de modelos, o auditor encontrou pelo menos uma falha grave confirmada em 17% a 96% das tarefas, conforme o benchmark. Em oito placares, inverter os resultados que o juiz automático considera mal corrigidos moveria as médias entre menos 5,0 e mais 9,7 pontos.",
+    "Os autores construíram um agente auditor, chamado Verifier², que lê o enunciado, os testes, a solução de referência e execuções de agentes e aponta possíveis defeitos de correção. Um segundo modelo mantém ou rejeita cada apontamento; essa etapa não equivale a validação humana. Antes de usar a ferramenta, eles mediram quanto ela acha entre falhas já documentadas por mantenedores e revisores: 70%, contra 51% do mesmo modelo com uma instrução de uma frase, segundo o artigo.",
+    "Aplicado a 15 benchmarks que laboratórios de IA citam em lançamentos de modelos, o auditor sinalizou pelo menos uma possível falha grave, mantida por um segundo modelo, em 17% a 96% das tarefas, conforme o benchmark. Isso não equivale a confirmação humana de cada falha. Em oito placares, inverter os resultados que o juiz automático considera mal corrigidos moveria as médias entre menos 5,0 e mais 9,7 pontos.",
     "O próprio estudo registra limites. Em três placares, refazer a correção das mesmas submissões com um verificador alterado mudou de 0,7% a 4,4% dos resultados e não confirmou esses deslocamentos. Retirar as tarefas apontadas, um teste de robustez comum, reordenou os modelos tanto quanto retirar tarefas ao acaso. Em simulações, esse teste só atinge 80% de poder estatístico quando as falhas custam de 9 a 16 pontos a metade dos modelos.",
     "Os números dependem de um juiz automático e não passaram por revisão por pares. O código foi publicado no GitHub pelos autores."
   ],
-  "harpia": "Notas de benchmark aparecem em quase todo anúncio de modelo. O estudo mostra que parte delas pode vir de correção defeituosa e que os testes usuais de robustez não bastam para descobrir isso, um ponto central para quem quer ler avaliações com senso crítico.",
+  "harpia": "Notas de benchmark aparecem em quase todo anúncio de modelo. O estudo aponta o risco de correção defeituosa e mostra limites de testes usuais de robustez; as estimativas do auditor automático ainda exigem confirmação independente.",
   "fontes": [
     {
       "veiculo": "arXiv",
@@ -24,7 +24,7 @@
       "url": "https://github.com/bbsngg/verifier2"
     }
   ],
-  "status": "rascunho",
+  "status": "publicado",
   "origem": "curadoria-diaria",
   "adicionado_em": "2027-01-02",
   "verificado_em": "2027-01-02",

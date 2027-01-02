@@ -1,0 +1,296 @@
+{
+  "data": "2027-01-02",
+  "timezone": "America/Fortaleza",
+  "items": [
+    {
+      "path": "src/content/noticias/2027-01-02-auditoria-15-benchmarks-agentes-falhas-correcao.json",
+      "sha256": "29d4ecaf6079a500e3bc6a61632ca57c1081615ebe6bc890aa450ced84516e9e",
+      "pauta": {
+        "responsavel": "tech_research_0102",
+        "justificativa": "Preprint original sobre limites dos verificadores de benchmarks de agentes; distinção entre sinalização automática e regraduação direta necessária."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_0102",
+        "consultado_em": "2027-01-02",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.50941",
+          "https://arxiv.org/html/2612.50941v1",
+          "https://github.com/bbsngg/verifier2"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Song e colaboradores publicaram o preprint em 31 de dezembro de 2026.",
+            "url": "https://arxiv.org/abs/2612.50941",
+            "local": "Metadados de autoria e submissão",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O auditor Verifier² recuperou 70% de falhas conhecidas contra 51% do controle de uma frase.",
+            "url": "https://arxiv.org/html/2612.50941v1",
+            "local": "Resumo e Tabela 2",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Um auditor e segundo juiz sinalizaram possíveis defeitos graves em 17% a 96% das tarefas dos 15 benchmarks, sem confirmação humana item a item.",
+            "url": "https://arxiv.org/html/2612.50941v1",
+            "local": "Resumo e Tabela 9",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Inversão de julgamentos em oito placares projetou variação entre menos 5 e mais 9,7 pontos.",
+            "url": "https://arxiv.org/html/2612.50941v1",
+            "local": "Seção 7 e Tabela 4",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Regraduação direta de três placares mudou 0,7% a 4,4% dos resultados e não confirmou as projeções maiores.",
+            "url": "https://arxiv.org/html/2612.50941v1",
+            "local": "Seção 7 e Tabela 4",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "O teste de remoção das tarefas apontadas teve baixa potência nos cenários simulados pelos autores.",
+            "url": "https://arxiv.org/html/2612.50941v1",
+            "local": "Seção 7.1",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Os autores disponibilizaram o código do auditor no GitHub.",
+            "url": "https://github.com/bbsngg/verifier2",
+            "local": "Página inicial do repositório",
+            "resultado": "confirmada"
+          }
+        ],
+        "escopo": "Preprint integral HTML e repositório de código consultados. Defeitos nos 15 benchmarks são sinalizações de modelos; a validação humana item a item não foi realizada pelo Harpya, e as estimativas não foram reproduzidas. Sem revisão por pares confirmada."
+      },
+      "selecao": {
+        "responsavel": "tech_select_0102",
+        "nota": 4.3,
+        "criterios": {
+          "rigor": 3.8,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.8,
+          "clareza": 4.2
+        },
+        "justificativa": "Avaliação de benchmarks relevante, com contraste entre estimativa automatizada e regraduação real; texto evita tratar alertas do juiz como falhas comprovadas."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_0102",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "334685546d4ecd3cd8ba080c86191dfa8d3919c14022fcca2b5992ccaa5594c8"
+    },
+    {
+      "path": "src/content/noticias/2027-01-02-cookedbench-modelos-aprovam-tabelas-fabricadas.json",
+      "sha256": "84052d6761ea7114cd95379d7fe87a98a823a996dbb20cdd1c28a6964684767e",
+      "pauta": {
+        "responsavel": "tech_research_0102",
+        "justificativa": "Estudo original de revisão automática de tabelas de pesquisa com dados sintéticos e limitações explícitas."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_0102",
+        "consultado_em": "2027-01-02",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.49090",
+          "https://arxiv.org/html/2612.49090v1",
+          "https://github.com/xi-xiaoran/cookedbench"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Zhen Yang submeteu Cooked Data, Clean Report em 30 de dezembro de 2026.",
+            "url": "https://arxiv.org/abs/2612.49090",
+            "local": "Metadados de autoria e submissão",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O estudo avaliou 14 modelos em 240 tabelas fabricadas e 120 genuínas, com uma resposta por item.",
+            "url": "https://arxiv.org/html/2612.49090v1",
+            "local": "Seções 3 e 4",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O acerto foi 70,8% em números contraditórios e 5,4% em padrões regulares improváveis.",
+            "url": "https://arxiv.org/html/2612.49090v1",
+            "local": "Resumo e seção 5",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Checklist explícito elevou o acerto da condição de padrões regulares para 25,4%.",
+            "url": "https://arxiv.org/html/2612.49090v1",
+            "local": "Resumo e seção 5",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Em 78% das negativas de relação, os relatórios não mostraram comparação que sustentasse a resposta; isso não prova que o modelo não comparou internamente.",
+            "url": "https://arxiv.org/html/2612.49090v1",
+            "local": "Seção 5",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Itens, respostas e código de correção foram publicados pelos autores.",
+            "url": "https://github.com/xi-xiaoran/cookedbench",
+            "local": "Página inicial do repositório",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Tabelas fabricadas são sintéticas, tabelas genuínas podem conter erros e o estudo não testa toda revisão científica.",
+            "url": "https://arxiv.org/html/2612.49090v1",
+            "local": "Seção 6",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Texto integral HTML do preprint e repositório consultados. Resultados em tabelas sintéticas e chamadas únicas; sem reprodução independente ou revisão por pares confirmada. Relatórios sem comparação visível não demonstram estado interno do modelo."
+      },
+      "selecao": {
+        "responsavel": "tech_select_0102",
+        "nota": 4.4,
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.5,
+          "utilidade": 4.7,
+          "atualidade": 4.7,
+          "clareza": 4.2
+        },
+        "justificativa": "Estudo com conjunto e método identificados sobre limites de revisão automática; percentuais ficam vinculados às tabelas e protocolo dos autores."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_0102",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "969a155d1b83677c7146be069784683e011d14e395bd52763e289f81c310695d"
+    },
+    {
+      "path": "src/content/artigos/2027-gainrank-marginal-gain-reranking-for-deep-research.json",
+      "sha256": "590de5deb94f56688bf8798203cea2b67973439dd900476c0d1e65b98d4f5049",
+      "pauta": {
+        "responsavel": "tech_research_0102",
+        "justificativa": "Preprint sobre reranqueamento por ganho marginal na pesquisa iterativa, com avaliação empírica e limites de disponibilidade."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_0102",
+        "consultado_em": "2027-01-02",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.49492",
+          "https://arxiv.org/html/2612.49492v1"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Chen, Wang, Zhuang, Zuccon e Leelanupab submeteram GainRank em 30 de dezembro de 2026.",
+            "url": "https://arxiv.org/abs/2612.49492",
+            "local": "Metadados de autoria e submissão",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "O reranker 0,6B foi treinado com 2,45 milhões de candidatos rotulados por Qwen3.5-27B e histórico de páginas visitadas.",
+            "url": "https://arxiv.org/html/2612.49492v1",
+            "local": "Seção 3",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Com Tongyi, ganhos médios de 7,0 e 8,0 pontos em InfoSeek-Eval e BrowseComp-Plus foram relatados em quatro retrievers.",
+            "url": "https://arxiv.org/html/2612.49492v1",
+            "local": "Seções 4 e 5",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Em orçamento de 100 turnos com ITER-4B e AgentIR-4B, monoT5 superou o método em comparações descritas.",
+            "url": "https://arxiv.org/html/2612.49492v1",
+            "local": "Seção 6.3",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Avaliação usa juízes LLM e uma seed; código e modelo ainda foram prometidos, sem reprodução externa.",
+            "url": "https://arxiv.org/html/2612.49492v1",
+            "local": "Limitações e disponibilidade",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Preprint integral HTML consultado. Resultados dos autores com avaliações por juízes LLM e uma seed; código e modelo prometidos, sem reprodução independente."
+      },
+      "selecao": {
+        "responsavel": "tech_select_0102",
+        "nota": 4.3,
+        "criterios": {
+          "rigor": 4.1,
+          "relevancia": 4.6,
+          "utilidade": 4.5,
+          "atualidade": 4.6,
+          "clareza": 4.0
+        },
+        "justificativa": "Card de pesquisa relevante para recuperação iterativa, com ganhos condicionados às bases, agentes e orçamento, sem prometer vantagem universal."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_0102",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "d627727e9ead3bc70072ee8e3809b3ef5d68e583e936d81586cbad34b620d091"
+    },
+    {
+      "path": "src/content/artigos/2027-the-complexity-of-exact-quantization-with-scaled-c.json",
+      "sha256": "2a2345cb5256d2827f5165b1f3b2caaff49cbc918333d4a978cc72da8cf4b504",
+      "pauta": {
+        "responsavel": "tech_research_0102",
+        "justificativa": "Preprint original de quantização com prova teórica e medições CPU delimitadas, útil ao caminho de representação vetorial."
+      },
+      "verificacao": {
+        "responsavel": "tech_verify_0102",
+        "consultado_em": "2027-01-02",
+        "evidencias": [
+          "https://arxiv.org/abs/2612.45115",
+          "https://arxiv.org/html/2612.45115v2"
+        ],
+        "alegacoes": [
+          {
+            "texto": "Wei e colaboradores submeteram o preprint em 28 de dezembro de 2026, com versão 2 revisada em 31 de dezembro.",
+            "url": "https://arxiv.org/abs/2612.45115",
+            "local": "Histórico e autores",
+            "resultado": "confirmada"
+          },
+          {
+            "texto": "Para codebook fixo no modelo real-RAM com floor de custo unitário, o algoritmo alcança tempo Θ(D), contra Θ(D log D) sem floor.",
+            "url": "https://arxiv.org/html/2612.45115v2",
+            "local": "Seções 1, 3 e 4",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Testes CPU após rotação mediram 0,85 a 7,98 microssegundos por vetor e solução ótima em 80 mil casos.",
+            "url": "https://arxiv.org/html/2612.45115v2",
+            "local": "Apêndice F",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Em quatro datasets com 4 bits, throughput foi 1,61 a 3,89 vezes o CAQ na configuração medida.",
+            "url": "https://arxiv.org/html/2612.45115v2",
+            "local": "Apêndice F",
+            "resultado": "qualificada"
+          },
+          {
+            "texto": "Medições usam uma thread CPU e não avaliam GPU ou inferência de LLM; formalização Lean cobre parte dos lemas.",
+            "url": "https://arxiv.org/html/2612.45115v2",
+            "local": "Seção 5 e Apêndices E e F",
+            "resultado": "qualificada"
+          }
+        ],
+        "escopo": "Versão 2 integral HTML consultada. Garantia no modelo teórico de aritmética exata; medições específicas em uma thread CPU e sem teste GPU ou inferência de LLM. Não reproduzido pelo Harpya."
+      },
+      "selecao": {
+        "responsavel": "tech_select_0102",
+        "nota": 4.2,
+        "criterios": {
+          "rigor": 4.4,
+          "relevancia": 4.2,
+          "utilidade": 4.0,
+          "atualidade": 4.3,
+          "clareza": 3.9
+        },
+        "justificativa": "Resultado matemático original com medições CPU contextualizadas; card não atribui ganho de GPU ou de inferência de modelos ao método."
+      },
+      "publicacao": {
+        "responsavel": "tech_edit_0102",
+        "status": "aguardando_portao"
+      },
+      "sha256_publicado": "d8d06466f2a9d1762b2d7ed407f4271158dabe92cc264992f74beb47df27dcfb"
+    }
+  ]
+}
